@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-28",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1400,
+ "totale": 1401,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -14877,6 +14877,16 @@
    "fonte": "https://content.apricaspa.it/sites/default/files/2026-11/calendario-rd-verzuolo.pdf",
    "verificato": "2026-11-28",
    "nota": "Il calendario Aprica 2027 è per le famiglie e non dice se vale per le attività. Verificare sul sito del gestore."
+  },
+  {
+   "id": "gambolo",
+   "nome": "Gambolò",
+   "provincia": "PV",
+   "gestore": "Teknoservice S.r.l.",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.comune.gambolo.pv.it/s3/3031/allegati/calendario-raccolta-rifiuti-2027.pdf",
+   "verificato": "2026-11-28",
+   "nota": "Il calendario 2027 è dichiaratamente per le utenze domestiche. Verificare sul sito del gestore."
   }
  ]
 }

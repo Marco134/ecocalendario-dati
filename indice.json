@@ -9357,6 +9357,22 @@
       ]
     },
     {
+      "id": "gambolo",
+      "nome": "Gambolò",
+      "provincia": "PV",
+      "gestore": "Teknoservice S.r.l.",
+      "lat": 45.2498,
+      "lon": 8.8616,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/gambolo/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "garbagnate-monastero",
       "nome": "Garbagnate Monastero",
       "provincia": "LC",
