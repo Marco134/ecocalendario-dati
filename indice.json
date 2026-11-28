@@ -1630,6 +1630,22 @@
       ]
     },
     {
+      "id": "bassano-bresciano",
+      "nome": "Bassano Bresciano",
+      "provincia": "BS",
+      "gestore": "Aprica",
+      "lat": 45.3302,
+      "lon": 10.1268,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/bassano-bresciano/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
       "id": "baveno",
       "nome": "Baveno",
       "provincia": "VB",
