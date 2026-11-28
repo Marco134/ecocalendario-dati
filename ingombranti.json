@@ -6123,6 +6123,25 @@
       "regole_en": [
         "Bookings on 800 681 650; skips for bulky waste, wood and garden waste in piazzale Olimpia on the scheduled days."
       ]
+    },
+    {
+      "id": "econord-rovellasca",
+      "nome": "Econord · Rovellasca",
+      "gestori": [],
+      "comuni": [
+        "rovellasca"
+      ],
+      "telefono": "800178973",
+      "prenota_url": null,
+      "prenotazione": true,
+      "fonte": "https://www.comune.rovellasca.co.it/halley//ht/eg681/ROVELLASCA_CALENDARIO_A3_2027.pdf",
+      "verificato": "2026-11-28",
+      "regole": [
+        "Ritiro gratuito a domicilio di ingombranti e RAEE su prenotazione al numero verde 800 178 973."
+      ],
+      "regole_en": [
+        "Free home pickup of bulky waste and WEEE by booking on 800 178 973."
+      ]
     }
   ]
 }

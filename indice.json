@@ -17981,6 +17981,22 @@
       ]
     },
     {
+      "id": "rovellasca",
+      "nome": "Rovellasca",
+      "provincia": "CO",
+      "gestore": "Econord",
+      "lat": 45.6679,
+      "lon": 9.0523,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/rovellasca/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "rovello-porro",
       "nome": "Rovello Porro",
       "provincia": "CO",
