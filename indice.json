@@ -3726,6 +3726,22 @@
       "zone_url": "https://www.sileaspa.it/calendario-raccolta-rifiuti/"
     },
     {
+      "id": "caltagirone",
+      "nome": "Caltagirone",
+      "provincia": "CT",
+      "gestore": "Impregico",
+      "lat": 37.2381,
+      "lon": 14.5127,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/caltagirone/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
       "id": "caluso",
       "nome": "Caluso",
       "provincia": "TO",
@@ -5203,6 +5219,22 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/castegnato/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "castel-di-iudica",
+      "nome": "Castel di Iudica",
+      "provincia": "CT",
+      "gestore": "Gial Ambiente",
+      "lat": 37.4944,
+      "lon": 14.6494,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/castel-di-iudica/zona-unica.json",
           "valido_al": "2026-12-31"
         }
       ]
@@ -9923,6 +9955,29 @@
       ]
     },
     {
+      "id": "grammichele",
+      "nome": "Grammichele",
+      "provincia": "CT",
+      "gestore": "Gial Ambiente",
+      "lat": 37.215,
+      "lon": 14.6372,
+      "zone": [
+        {
+          "id": "urbano",
+          "nome": "Centro abitato",
+          "file": "comuni/grammichele/zona-urbano.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "extraurbano",
+          "nome": "Zone extraurbane",
+          "file": "comuni/grammichele/zona-extraurbano.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://gialambiente.it/comune-di-grammichele/"
+    },
+    {
       "id": "grandate",
       "nome": "Grandate",
       "provincia": "CO",
@@ -11170,6 +11225,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "licodia-eubea",
+      "nome": "Licodia Eubea",
+      "provincia": "CT",
+      "gestore": "Impregico",
+      "lat": 37.1557,
+      "lon": 14.7033,
+      "zone": [
+        {
+          "id": "urbano",
+          "nome": "Centro abitato",
+          "file": "comuni/licodia-eubea/zona-urbano.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "extraurbano",
+          "nome": "Zone extraurbane",
+          "file": "comuni/licodia-eubea/zona-extraurbano.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.impregico.it/licodia-eubea/"
     },
     {
       "id": "lierna",
@@ -12427,6 +12505,29 @@
       ]
     },
     {
+      "id": "mazzarrone",
+      "nome": "Mazzarrone",
+      "provincia": "CT",
+      "gestore": "Impregico",
+      "lat": 37.084,
+      "lon": 14.5616,
+      "zone": [
+        {
+          "id": "urbano",
+          "nome": "Centro abitato",
+          "file": "comuni/mazzarrone/zona-urbano.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "extraurbano",
+          "nome": "Zone extraurbane",
+          "file": "comuni/mazzarrone/zona-extraurbano.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.impregico.it/mazzarone-ct/"
+    },
+    {
       "id": "mazzo-di-valtellina",
       "nome": "Mazzo di Valtellina",
       "provincia": "SO",
@@ -12755,6 +12856,75 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "militello-in-val-di-catania",
+      "nome": "Militello in Val di Catania",
+      "provincia": "CT",
+      "gestore": "Gial Ambiente",
+      "lat": 37.2748,
+      "lon": 14.794,
+      "zone": [
+        {
+          "id": "urbano",
+          "nome": "Centro abitato",
+          "file": "comuni/militello-in-val-di-catania/zona-urbano.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "extraurbano",
+          "nome": "Zone extraurbane",
+          "file": "comuni/militello-in-val-di-catania/zona-extraurbano.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://gialambiente.it/comune-di-militello-in-val-di-catania/"
+    },
+    {
+      "id": "mineo",
+      "nome": "Mineo",
+      "provincia": "CT",
+      "gestore": "Gial Ambiente",
+      "lat": 37.2649,
+      "lon": 14.6911,
+      "zone": [
+        {
+          "id": "urbano",
+          "nome": "Centro abitato",
+          "file": "comuni/mineo/zona-urbano.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "extraurbano",
+          "nome": "Zone extraurbane",
+          "file": "comuni/mineo/zona-extraurbano.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://gialambiente.it/comune-di-mineo/"
+    },
+    {
+      "id": "mirabella-imbaccari",
+      "nome": "Mirabella Imbaccari",
+      "provincia": "CT",
+      "gestore": "Impregico",
+      "lat": 37.3244,
+      "lon": 14.446,
+      "zone": [
+        {
+          "id": "urbano",
+          "nome": "Centro abitato",
+          "file": "comuni/mirabella-imbaccari/zona-urbano.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "extraurbano",
+          "nome": "Zone extraurbane",
+          "file": "comuni/mirabella-imbaccari/zona-extraurbano.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.impregico.it/mirabella-imbaccari-ct/"
     },
     {
       "id": "misinto",
@@ -14837,6 +15007,29 @@
       ]
     },
     {
+      "id": "palagonia",
+      "nome": "Palagonia",
+      "provincia": "CT",
+      "gestore": "Gial Ambiente",
+      "lat": 37.3277,
+      "lon": 14.7458,
+      "zone": [
+        {
+          "id": "urbano",
+          "nome": "Centro abitato",
+          "file": "comuni/palagonia/zona-urbano.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "extraurbano",
+          "nome": "Zone extraurbane",
+          "file": "comuni/palagonia/zona-extraurbano.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://gialambiente.it/comune-di-palagonia/"
+    },
+    {
       "id": "palazzo-canavese",
       "nome": "Palazzo Canavese",
       "provincia": "TO",
@@ -16761,6 +16954,52 @@
       ]
     },
     {
+      "id": "raddusa",
+      "nome": "Raddusa",
+      "provincia": "CT",
+      "gestore": "Gial Ambiente",
+      "lat": 37.4729,
+      "lon": 14.5317,
+      "zone": [
+        {
+          "id": "urbano",
+          "nome": "Centro abitato",
+          "file": "comuni/raddusa/zona-urbano.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "extraurbano",
+          "nome": "Zone extraurbane",
+          "file": "comuni/raddusa/zona-extraurbano.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://gialambiente.it/comune-di-raddusa/"
+    },
+    {
+      "id": "ramacca",
+      "nome": "Ramacca",
+      "provincia": "CT",
+      "gestore": "Gial Ambiente",
+      "lat": 37.3849,
+      "lon": 14.6938,
+      "zone": [
+        {
+          "id": "urbano",
+          "nome": "Centro abitato",
+          "file": "comuni/ramacca/zona-urbano.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "extraurbano",
+          "nome": "Zone extraurbane",
+          "file": "comuni/ramacca/zona-extraurbano.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://gialambiente.it/comune-di-ramacca/"
+    },
+    {
       "id": "rancio-valcuvia",
       "nome": "Rancio Valcuvia",
       "provincia": "VA",
@@ -18002,6 +18241,29 @@
       ]
     },
     {
+      "id": "san-cono",
+      "nome": "San Cono",
+      "provincia": "CT",
+      "gestore": "Impregico",
+      "lat": 37.2899,
+      "lon": 14.366,
+      "zone": [
+        {
+          "id": "urbano",
+          "nome": "Centro abitato",
+          "file": "comuni/san-cono/zona-urbano.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "extraurbano",
+          "nome": "Zone extraurbane",
+          "file": "comuni/san-cono/zona-extraurbano.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.impregico.it/san-cono-ct/"
+    },
+    {
       "id": "san-daniele-po",
       "nome": "San Daniele Po",
       "provincia": "CR",
@@ -18284,6 +18546,29 @@
           "valido_al": "2027-01-31"
         }
       ]
+    },
+    {
+      "id": "san-michele-di-ganzaria",
+      "nome": "San Michele di Ganzaria",
+      "provincia": "CT",
+      "gestore": "Impregico",
+      "lat": 37.2795,
+      "lon": 14.4261,
+      "zone": [
+        {
+          "id": "urbano",
+          "nome": "Centro abitato",
+          "file": "comuni/san-michele-di-ganzaria/zona-urbano.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "extraurbano",
+          "nome": "Zone extraurbane",
+          "file": "comuni/san-michele-di-ganzaria/zona-extraurbano.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.impregico.it/san-michele-di-ganzaria/"
     },
     {
       "id": "san-paolo",
@@ -18787,6 +19072,29 @@
         "fonte": "https://www.setaspa.com/tarip",
         "nome": "TARIP"
       }
+    },
+    {
+      "id": "scordia",
+      "nome": "Scordia",
+      "provincia": "CT",
+      "gestore": "Gial Ambiente",
+      "lat": 37.2965,
+      "lon": 14.8461,
+      "zone": [
+        {
+          "id": "urbano",
+          "nome": "Centro abitato",
+          "file": "comuni/scordia/zona-urbano.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "extraurbano",
+          "nome": "Zone extraurbane",
+          "file": "comuni/scordia/zona-extraurbano.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://gialambiente.it/comune-di-scordia/"
     },
     {
       "id": "sedrina",
@@ -21905,6 +22213,29 @@
         }
       ],
       "zone_url": "https://www.teknoserviceitalia.com/piemonte/torino/vistrorio/"
+    },
+    {
+      "id": "vizzini",
+      "nome": "Vizzini",
+      "provincia": "CT",
+      "gestore": "Impregico",
+      "lat": 37.161,
+      "lon": 14.7485,
+      "zone": [
+        {
+          "id": "urbano",
+          "nome": "Centro abitato",
+          "file": "comuni/vizzini/zona-urbano.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "extraurbano",
+          "nome": "Zone extraurbane",
+          "file": "comuni/vizzini/zona-extraurbano.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.impregico.it/vizzini-ct/"
     },
     {
       "id": "vizzolo-predabissi",

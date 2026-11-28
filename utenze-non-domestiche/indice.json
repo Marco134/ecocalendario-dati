@@ -4631,6 +4631,22 @@
    "zone_url": "https://www.sileaspa.it/calendario-raccolta-rifiuti/"
   },
   {
+   "id": "caltagirone",
+   "nome": "Caltagirone",
+   "provincia": "CT",
+   "gestore": "Impregico",
+   "lat": 37.2381,
+   "lon": 14.5127,
+   "zone": [
+    {
+     "id": "unica",
+     "nome": "Utenze non domestiche",
+     "file": "comuni/caltagirone/zona-unica.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
    "id": "caluso",
    "nome": "Caluso",
    "provincia": "TO",
@@ -6553,6 +6569,22 @@
      "id": "info-und",
      "nome": "Servizi per le attività",
      "file": "comuni/castel-dario/zona-info-und.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "castel-di-iudica",
+   "nome": "Castel di Iudica",
+   "provincia": "CT",
+   "gestore": "Gial Ambiente",
+   "lat": 37.4944,
+   "lon": 14.6494,
+   "zone": [
+    {
+     "id": "unica",
+     "nome": "Utenze non domestiche",
+     "file": "comuni/castel-di-iudica/zona-unica.json",
      "valido_al": "2026-12-31"
     }
    ]
@@ -11738,6 +11770,22 @@
    "zone_url": "https://serviziambientali.idealservice.it/it/comuni/gradoli/calendario?tipologiaUtenza=non-domestica"
   },
   {
+   "id": "grammichele",
+   "nome": "Grammichele",
+   "provincia": "CT",
+   "gestore": "Gial Ambiente",
+   "lat": 37.215,
+   "lon": 14.6372,
+   "zone": [
+    {
+     "id": "unica",
+     "nome": "Utenze non domestiche",
+     "file": "comuni/grammichele/zona-unica.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
    "id": "grantola",
    "nome": "Grantola",
    "provincia": "VA",
@@ -13092,6 +13140,22 @@
      "id": "cartone-commerciale",
      "nome": "Cartone commerciale",
      "file": "comuni/levone/zona-cartone-commerciale.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "licodia-eubea",
+   "nome": "Licodia Eubea",
+   "provincia": "CT",
+   "gestore": "Impregico",
+   "lat": 37.1557,
+   "lon": 14.7033,
+   "zone": [
+    {
+     "id": "unica",
+     "nome": "Utenze non domestiche",
+     "file": "comuni/licodia-eubea/zona-unica.json",
      "valido_al": "2026-12-31"
     }
    ]
@@ -14484,6 +14548,22 @@
    ]
   },
   {
+   "id": "mazzarrone",
+   "nome": "Mazzarrone",
+   "provincia": "CT",
+   "gestore": "Impregico",
+   "lat": 37.084,
+   "lon": 14.5616,
+   "zone": [
+    {
+     "id": "unica",
+     "nome": "Utenze non domestiche",
+     "file": "comuni/mazzarrone/zona-unica.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
    "id": "mazzo-di-valtellina",
    "nome": "Mazzo di Valtellina",
    "provincia": "SO",
@@ -14895,6 +14975,38 @@
    "ecocentri": "ecocentri/conser-vco-und-miazzina.json"
   },
   {
+   "id": "militello-in-val-di-catania",
+   "nome": "Militello in Val di Catania",
+   "provincia": "CT",
+   "gestore": "Gial Ambiente",
+   "lat": 37.2748,
+   "lon": 14.794,
+   "zone": [
+    {
+     "id": "unica",
+     "nome": "Utenze non domestiche",
+     "file": "comuni/militello-in-val-di-catania/zona-unica.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "mineo",
+   "nome": "Mineo",
+   "provincia": "CT",
+   "gestore": "Gial Ambiente",
+   "lat": 37.2649,
+   "lon": 14.6911,
+   "zone": [
+    {
+     "id": "unica",
+     "nome": "Utenze non domestiche",
+     "file": "comuni/mineo/zona-unica.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
    "id": "minervino-murge",
    "nome": "Minervino Murge",
    "provincia": "BT",
@@ -14914,6 +15026,22 @@
      "id": "non-alimentari",
      "nome": "Utenze non alimentari",
      "file": "comuni/minervino-murge/zona-non-alimentari.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "mirabella-imbaccari",
+   "nome": "Mirabella Imbaccari",
+   "provincia": "CT",
+   "gestore": "Impregico",
+   "lat": 37.3244,
+   "lon": 14.446,
+   "zone": [
+    {
+     "id": "unica",
+     "nome": "Utenze non domestiche",
+     "file": "comuni/mirabella-imbaccari/zona-unica.json",
      "valido_al": "2026-12-31"
     }
    ]
@@ -17378,6 +17506,22 @@
      "nome": "Paisco Loveno · UND ordinaria",
      "file": "comuni/paisco-loveno/zona-unica.json",
      "valido_al": "2027-01-31"
+    }
+   ]
+  },
+  {
+   "id": "palagonia",
+   "nome": "Palagonia",
+   "provincia": "CT",
+   "gestore": "Gial Ambiente",
+   "lat": 37.3277,
+   "lon": 14.7458,
+   "zone": [
+    {
+     "id": "unica",
+     "nome": "Utenze non domestiche",
+     "file": "comuni/palagonia/zona-unica.json",
+     "valido_al": "2026-12-31"
     }
    ]
   },
@@ -19910,6 +20054,38 @@
    ]
   },
   {
+   "id": "raddusa",
+   "nome": "Raddusa",
+   "provincia": "CT",
+   "gestore": "Gial Ambiente",
+   "lat": 37.4729,
+   "lon": 14.5317,
+   "zone": [
+    {
+     "id": "unica",
+     "nome": "Utenze non domestiche",
+     "file": "comuni/raddusa/zona-unica.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "ramacca",
+   "nome": "Ramacca",
+   "provincia": "CT",
+   "gestore": "Gial Ambiente",
+   "lat": 37.3849,
+   "lon": 14.6938,
+   "zone": [
+    {
+     "id": "unica",
+     "nome": "Utenze non domestiche",
+     "file": "comuni/ramacca/zona-unica.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
    "id": "rancio-valcuvia",
    "nome": "Rancio Valcuvia",
    "provincia": "VA",
@@ -21393,6 +21569,22 @@
    ]
   },
   {
+   "id": "san-cono",
+   "nome": "San Cono",
+   "provincia": "CT",
+   "gestore": "Impregico",
+   "lat": 37.2899,
+   "lon": 14.366,
+   "zone": [
+    {
+     "id": "unica",
+     "nome": "Utenze non domestiche",
+     "file": "comuni/san-cono/zona-unica.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
    "id": "san-didero",
    "nome": "San Didero",
    "provincia": "TO",
@@ -21804,6 +21996,22 @@
      "nome": "Zona Oltrepò · UND ordinaria",
      "file": "comuni/san-mauro-torinese/zona-oltrepo.json",
      "valido_al": "2027-01-31"
+    }
+   ]
+  },
+  {
+   "id": "san-michele-di-ganzaria",
+   "nome": "San Michele di Ganzaria",
+   "provincia": "CT",
+   "gestore": "Impregico",
+   "lat": 37.2795,
+   "lon": 14.4261,
+   "zone": [
+    {
+     "id": "unica",
+     "nome": "Utenze non domestiche",
+     "file": "comuni/san-michele-di-ganzaria/zona-unica.json",
+     "valido_al": "2026-12-31"
     }
    ]
   },
@@ -22536,6 +22744,22 @@
      "id": "servizi-attivita",
      "nome": "Servizi per le attività · turni da confermare",
      "file": "comuni/scoppito/zona-servizi-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "scordia",
+   "nome": "Scordia",
+   "provincia": "CT",
+   "gestore": "Gial Ambiente",
+   "lat": 37.2965,
+   "lon": 14.8461,
+   "zone": [
+    {
+     "id": "unica",
+     "nome": "Utenze non domestiche",
+     "file": "comuni/scordia/zona-unica.json",
      "valido_al": "2026-12-31"
     }
    ]
@@ -26395,6 +26619,22 @@
      "id": "cartone-commerciale",
      "nome": "Cartone commerciale",
      "file": "comuni/vistrorio/zona-cartone-commerciale.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "vizzini",
+   "nome": "Vizzini",
+   "provincia": "CT",
+   "gestore": "Impregico",
+   "lat": 37.161,
+   "lon": 14.7485,
+   "zone": [
+    {
+     "id": "unica",
+     "nome": "Utenze non domestiche",
+     "file": "comuni/vizzini/zona-unica.json",
      "valido_al": "2026-12-31"
     }
    ]

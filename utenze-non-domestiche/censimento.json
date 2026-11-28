@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-28",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1380,
+ "totale": 1395,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -14677,6 +14677,156 @@
    "fonte": "https://www.gelsiambiente.it/wp-content/uploads/2025/03/Verano-Brianza_Calendario-servizi.pdf",
    "verificato": "2026-11-28",
    "nota": "Il calendario dei servizi Gelsia è per le famiglie e non dice se vale per le attività. Verificare sul sito del gestore (gelsiambiente.it)."
+  },
+  {
+   "id": "caltagirone",
+   "nome": "Caltagirone",
+   "provincia": "CT",
+   "gestore": "Impregico",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.kalatambientesrr.it/wp-content/uploads/2025/12/Caltagirone-UND-2026.pdf",
+   "verificato": "2026-11-28",
+   "nota": "Calendario 2026 della SRR Kalat dedicato alle utenze non domestiche."
+  },
+  {
+   "id": "castel-di-iudica",
+   "nome": "Castel di Iudica",
+   "provincia": "CT",
+   "gestore": "Gial Ambiente",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.kalatambientesrr.it/wp-content/uploads/2025/12/Castel-Iudica-UND-2026.pdf",
+   "verificato": "2026-11-28",
+   "nota": "Calendario 2026 della SRR Kalat dedicato alle utenze non domestiche."
+  },
+  {
+   "id": "grammichele",
+   "nome": "Grammichele",
+   "provincia": "CT",
+   "gestore": "Gial Ambiente",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.kalatambientesrr.it/wp-content/uploads/2025/12/UND-2026.pdf",
+   "verificato": "2026-11-28",
+   "nota": "Calendario 2026 della SRR Kalat dedicato alle utenze non domestiche."
+  },
+  {
+   "id": "licodia-eubea",
+   "nome": "Licodia Eubea",
+   "provincia": "CT",
+   "gestore": "Impregico",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.kalatambientesrr.it/wp-content/uploads/2025/12/UND-2026.pdf",
+   "verificato": "2026-11-28",
+   "nota": "Calendario 2026 della SRR Kalat dedicato alle utenze non domestiche."
+  },
+  {
+   "id": "militello-in-val-di-catania",
+   "nome": "Militello in Val di Catania",
+   "provincia": "CT",
+   "gestore": "Gial Ambiente",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.kalatambientesrr.it/wp-content/uploads/2025/12/UND-2026.pdf",
+   "verificato": "2026-11-28",
+   "nota": "Calendario 2026 della SRR Kalat dedicato alle utenze non domestiche."
+  },
+  {
+   "id": "mineo",
+   "nome": "Mineo",
+   "provincia": "CT",
+   "gestore": "Gial Ambiente",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.kalatambientesrr.it/wp-content/uploads/2025/12/UND-2026.pdf",
+   "verificato": "2026-11-28",
+   "nota": "Calendario 2026 della SRR Kalat dedicato alle utenze non domestiche."
+  },
+  {
+   "id": "mirabella-imbaccari",
+   "nome": "Mirabella Imbaccari",
+   "provincia": "CT",
+   "gestore": "Impregico",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.kalatambientesrr.it/wp-content/uploads/2025/12/UND-2026.pdf",
+   "verificato": "2026-11-28",
+   "nota": "Calendario 2026 della SRR Kalat dedicato alle utenze non domestiche."
+  },
+  {
+   "id": "palagonia",
+   "nome": "Palagonia",
+   "provincia": "CT",
+   "gestore": "Gial Ambiente",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.kalatambientesrr.it/wp-content/uploads/2025/12/UND-2026.pdf",
+   "verificato": "2026-11-28",
+   "nota": "Calendario 2026 della SRR Kalat dedicato alle utenze non domestiche."
+  },
+  {
+   "id": "raddusa",
+   "nome": "Raddusa",
+   "provincia": "CT",
+   "gestore": "Gial Ambiente",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.kalatambientesrr.it/wp-content/uploads/2025/12/UND-2026.pdf",
+   "verificato": "2026-11-28",
+   "nota": "Calendario 2026 della SRR Kalat dedicato alle utenze non domestiche."
+  },
+  {
+   "id": "ramacca",
+   "nome": "Ramacca",
+   "provincia": "CT",
+   "gestore": "Gial Ambiente",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.kalatambientesrr.it/wp-content/uploads/2025/12/UND-2026.pdf",
+   "verificato": "2026-11-28",
+   "nota": "Calendario 2026 della SRR Kalat dedicato alle utenze non domestiche."
+  },
+  {
+   "id": "san-cono",
+   "nome": "San Cono",
+   "provincia": "CT",
+   "gestore": "Impregico",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.kalatambientesrr.it/wp-content/uploads/2025/12/UND-2026.pdf",
+   "verificato": "2026-11-28",
+   "nota": "Calendario 2026 della SRR Kalat dedicato alle utenze non domestiche."
+  },
+  {
+   "id": "san-michele-di-ganzaria",
+   "nome": "San Michele di Ganzaria",
+   "provincia": "CT",
+   "gestore": "Impregico",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.kalatambientesrr.it/wp-content/uploads/2025/12/UND-2026.pdf",
+   "verificato": "2026-11-28",
+   "nota": "Calendario 2026 della SRR Kalat dedicato alle utenze non domestiche."
+  },
+  {
+   "id": "scordia",
+   "nome": "Scordia",
+   "provincia": "CT",
+   "gestore": "Gial Ambiente",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.kalatambientesrr.it/wp-content/uploads/2025/12/UND-2026.pdf",
+   "verificato": "2026-11-28",
+   "nota": "Calendario 2026 della SRR Kalat dedicato alle utenze non domestiche."
+  },
+  {
+   "id": "vizzini",
+   "nome": "Vizzini",
+   "provincia": "CT",
+   "gestore": "Impregico",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.kalatambientesrr.it/wp-content/uploads/2025/12/UND-2026.pdf",
+   "verificato": "2026-11-28",
+   "nota": "Calendario 2026 della SRR Kalat dedicato alle utenze non domestiche."
+  },
+  {
+   "id": "mazzarrone",
+   "nome": "Mazzarrone",
+   "provincia": "CT",
+   "gestore": "Impregico",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.kalatambientesrr.it/wp-content/uploads/2025/12/UND-2026.pdf",
+   "verificato": "2026-11-28",
+   "nota": "Calendario 2026 della SRR Kalat dedicato alle utenze non domestiche."
   }
  ]
 }
