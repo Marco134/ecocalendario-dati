@@ -28792,6 +28792,132 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "erchie",
+      "nome": "Erchie",
+      "provincia": "BR",
+      "gestore": "Monteco",
+      "consorzio": "monteco-erchie",
+      "lat": 40.438,
+      "lon": 17.735,
+      "zone_url": "https://www.montecospa.it/it/erchie",
+      "zone": [
+        {
+          "id": "zona-gialla",
+          "nome": "Zona gialla",
+          "file": "comuni/erchie/zona-zona-gialla.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-verde",
+          "nome": "Zona verde",
+          "file": "comuni/erchie/zona-zona-verde.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "francavilla-fontana",
+      "nome": "Francavilla Fontana",
+      "provincia": "BR",
+      "gestore": "Monteco",
+      "consorzio": "monteco-francavilla-fontana",
+      "lat": 40.531,
+      "lon": 17.587,
+      "zone_url": "https://www.montecospa.it/it/francavilla-fontana",
+      "zone": [
+        {
+          "id": "porta-a-porta",
+          "nome": "Aree servite porta a porta",
+          "file": "comuni/francavilla-fontana/zona-porta-a-porta.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "agro-prossimita",
+          "nome": "Agro · Isole di prossimità",
+          "file": "comuni/francavilla-fontana/zona-agro-prossimita.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "oria",
+      "nome": "Oria",
+      "provincia": "BR",
+      "gestore": "Monteco",
+      "consorzio": "monteco-oria",
+      "lat": 40.495,
+      "lon": 17.643,
+      "zone_url": "https://www.montecospa.it/it/oria",
+      "zone": [
+        {
+          "id": "zona-1",
+          "nome": "Zona 1",
+          "file": "comuni/oria/zona-zona-1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-2",
+          "nome": "Zona 2",
+          "file": "comuni/oria/zona-zona-2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "agro",
+          "nome": "Agro",
+          "file": "comuni/oria/zona-agro.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "san-michele-salentino",
+      "nome": "San Michele Salentino",
+      "provincia": "BR",
+      "gestore": "Monteco",
+      "consorzio": "monteco-san-michele-salentino",
+      "lat": 40.631,
+      "lon": 17.632,
+      "zone_url": "https://www.montecospa.it/it/san-michele-salentino",
+      "zone": [
+        {
+          "id": "centro-urbano",
+          "nome": "Centro urbano",
+          "file": "comuni/san-michele-salentino/zona-centro-urbano.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "agro",
+          "nome": "Agro",
+          "file": "comuni/san-michele-salentino/zona-agro.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "torre-santa-susanna",
+      "nome": "Torre Santa Susanna",
+      "provincia": "BR",
+      "gestore": "Monteco",
+      "consorzio": "monteco-torre-santa-susanna",
+      "lat": 40.467,
+      "lon": 17.738,
+      "zone_url": "https://www.montecospa.it/it/torre-santa-susanna",
+      "zone": [
+        {
+          "id": "zona-gialla",
+          "nome": "Zona gialla",
+          "file": "comuni/torre-santa-susanna/zona-zona-gialla.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-verde",
+          "nome": "Zona verde",
+          "file": "comuni/torre-santa-susanna/zona-zona-verde.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -29441,6 +29567,36 @@
       "gestore": "Monteco",
       "ecocentri": "ecocentri/monteco-san-pancrazio.json",
       "regole": "regole/monteco-san-pancrazio.json"
+    },
+    "monteco-erchie": {
+      "nome": "Monteco · Erchie",
+      "gestore": "Monteco",
+      "ecocentri": "ecocentri/monteco-erchie.json",
+      "regole": "regole/monteco-erchie.json"
+    },
+    "monteco-francavilla-fontana": {
+      "nome": "Monteco · Francavilla Fontana",
+      "gestore": "Monteco",
+      "ecocentri": "ecocentri/monteco-francavilla-fontana.json",
+      "regole": "regole/monteco-francavilla-fontana.json"
+    },
+    "monteco-oria": {
+      "nome": "Monteco · Oria",
+      "gestore": "Monteco",
+      "ecocentri": "ecocentri/monteco-oria.json",
+      "regole": "regole/monteco-oria.json"
+    },
+    "monteco-san-michele-salentino": {
+      "nome": "Monteco · San Michele Salentino",
+      "gestore": "Monteco",
+      "ecocentri": "ecocentri/monteco-san-michele-salentino.json",
+      "regole": "regole/monteco-san-michele-salentino.json"
+    },
+    "monteco-torre-santa-susanna": {
+      "nome": "Monteco · Torre Santa Susanna",
+      "gestore": "Monteco",
+      "ecocentri": "ecocentri/monteco-torre-santa-susanna.json",
+      "regole": "regole/monteco-torre-santa-susanna.json"
     }
   },
   "tipi_en": {

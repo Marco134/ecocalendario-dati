@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-28",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1402,
+ "totale": 1407,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -14897,6 +14897,58 @@
    "fonte": "https://www.comune.rovellasca.co.it/halley//ht/eg681/ROVELLASCA_CALENDARIO_A3_2027.pdf",
    "verificato": "2026-11-28",
    "nota": "Il calendario 2027 non dice se vale per le attività (cita le utenze non domestiche solo per l’accesso alla piattaforma ecologica). Verificare sul sito del gestore."
+  },
+  {
+   "id": "erchie",
+   "nome": "Erchie",
+   "provincia": "BR",
+   "gestore": "Monteco",
+   "stato": "scheda_informativa",
+   "fonte": "https://cloud.municipiumapp.it/s3/2647/allegati/ordinanza-sindacale-141-del-31-08-2026.pdf",
+   "verificato": "2026-11-28",
+   "nota": "Scheda UND con regole e accesso al centro verificati. Manca il calendario specifico per attività.",
+   "valido_al": "2026-12-31",
+   "zone_und": 1
+  },
+  {
+   "id": "francavilla-fontana",
+   "nome": "Francavilla Fontana",
+   "provincia": "BR",
+   "gestore": "Monteco",
+   "stato": "fonte_individuata",
+   "fonte": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/2920/allegati/2024/ordinanza-rifiuti/20240066o.pdf",
+   "verificato": "2026-11-28",
+   "nota": "L’ordinanza 66/2024 dettaglia il centro storico food. Da confermare validità, perimetro e turni correnti delle altre categorie UND."
+  },
+  {
+   "id": "oria",
+   "nome": "Oria",
+   "provincia": "BR",
+   "gestore": "Monteco",
+   "stato": "fonte_individuata",
+   "fonte": "https://lecce.montecosrl.it/sites/default/files/calendario/calendario-UND-oria_0.pdf",
+   "verificato": "2026-11-28",
+   "nota": "Individuato un prospetto commerciale storico. Serve il calendario vigente."
+  },
+  {
+   "id": "san-michele-salentino",
+   "nome": "San Michele Salentino",
+   "provincia": "BR",
+   "gestore": "Monteco",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.montecospa.it/it/san-michele-salentino",
+   "verificato": "2026-11-28",
+   "nota": "Da acquisire il calendario delle attività."
+  },
+  {
+   "id": "torre-santa-susanna",
+   "nome": "Torre Santa Susanna",
+   "provincia": "BR",
+   "gestore": "Monteco",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.montecospa.it/it/torre-santa-susanna",
+   "verificato": "2026-11-28",
+   "nota": "Da acquisire il calendario delle attività."
   }
  ]
 }

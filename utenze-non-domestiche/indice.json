@@ -26935,6 +26935,24 @@
     }
    ],
    "zone_url": "https://www.ambienteservizi.net/comuni/zoppola"
+  },
+  {
+   "id": "erchie",
+   "nome": "Erchie",
+   "provincia": "BR",
+   "gestore": "Monteco",
+   "consorzio": "monteco-erchie-und",
+   "lat": 40.438,
+   "lon": 17.735,
+   "zone_url": "https://www.montecospa.it/it/erchie",
+   "zone": [
+    {
+     "id": "attivita",
+     "nome": "Attività",
+     "file": "comuni/erchie/zona-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
   }
  ],
  "consorzi": {
@@ -27832,6 +27850,12 @@
    "gestore": "Gial Ambiente",
    "ecocentri": "ecocentri/gial-mesagne-und.json",
    "regole": "regole/gial-mesagne-und.json"
+  },
+  "monteco-erchie-und": {
+   "nome": "Monteco · Erchie",
+   "gestore": "Monteco",
+   "ecocentri": "ecocentri/monteco-erchie-und.json",
+   "regole": "regole/monteco-erchie-und.json"
   }
  }
 }
