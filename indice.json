@@ -4429,6 +4429,22 @@
       ]
     },
     {
+      "id": "carde",
+      "nome": "Cardè",
+      "provincia": "CN",
+      "gestore": "Aprica",
+      "lat": 44.7442,
+      "lon": 7.4782,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/carde/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "carema",
       "nome": "Carema",
       "provincia": "TO",
@@ -10925,6 +10941,22 @@
       ]
     },
     {
+      "id": "lagnasco",
+      "nome": "Lagnasco",
+      "provincia": "CN",
+      "gestore": "Aprica",
+      "lat": 44.6247,
+      "lon": 7.5553,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/lagnasco/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "lanzada",
       "nome": "Lanzada",
       "provincia": "SO",
@@ -17184,6 +17216,22 @@
       ]
     },
     {
+      "id": "rifreddo",
+      "nome": "Rifreddo",
+      "provincia": "CN",
+      "gestore": "Aprica",
+      "lat": 44.6505,
+      "lon": 7.3491,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/rifreddo/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "ripalta-arpina",
       "nome": "Ripalta Arpina",
       "provincia": "CR",
@@ -21626,6 +21674,22 @@
           "nome": "Zona unica",
           "file": "comuni/verrua-savoia/zona-unica.json",
           "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "verzuolo",
+      "nome": "Verzuolo",
+      "provincia": "CN",
+      "gestore": "Aprica",
+      "lat": 44.5996,
+      "lon": 7.4831,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/verzuolo/zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
