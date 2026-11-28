@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-28",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1407,
+ "totale": 1409,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -14949,6 +14949,26 @@
    "fonte": "https://www.montecospa.it/it/torre-santa-susanna",
    "verificato": "2026-11-28",
    "nota": "Da acquisire il calendario delle attività."
+  },
+  {
+   "id": "villa-castelli",
+   "nome": "Villa Castelli",
+   "provincia": "BR",
+   "gestore": "Cogeir",
+   "stato": "fonte_individuata",
+   "fonte": "https://comune.villacastelli.br.it/servizio/calendario-raccolta-differenziata-2/",
+   "verificato": "2026-11-28",
+   "nota": "Il Comune conferma il porta a porta per famiglie e attività. Verificare il calendario commerciale per zona e le eventuali differenze dai turni illustrati nel prospetto domestico."
+  },
+  {
+   "id": "ceglie-messapica",
+   "nome": "Ceglie Messapica",
+   "provincia": "BR",
+   "gestore": "Cogeir",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.comune.ceglie-messapica.br.it/Novita/Avvisi/Igiene-urbana-2026-calendario-degli-interventi-ambientali-e-servizio-estivo-aggiuntivo-nel-centro-storico",
+   "verificato": "2026-11-28",
+   "nota": "Acquisito l’avviso del servizio estivo aggiuntivo 2026 per le attività del centro storico e ottocentesco. Restano da verificare i turni commerciali ordinari e il prospetto del centro abitato."
   }
  ]
 }

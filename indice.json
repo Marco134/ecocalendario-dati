@@ -28918,6 +28918,60 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "villa-castelli",
+      "nome": "Villa Castelli",
+      "provincia": "BR",
+      "gestore": "Cogeir",
+      "consorzio": "cogeir-villa-castelli",
+      "lat": 40.584,
+      "lon": 17.474,
+      "zone_url": "https://comune.villacastelli.br.it/servizio/calendario-raccolta-differenziata-2/",
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/villa-castelli/zona-zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-v",
+          "nome": "Zona V",
+          "file": "comuni/villa-castelli/zona-zona-v.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-r",
+          "nome": "Zona R",
+          "file": "comuni/villa-castelli/zona-zona-r.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-e",
+          "nome": "Zona E",
+          "file": "comuni/villa-castelli/zona-zona-e.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "ceglie-messapica",
+      "nome": "Ceglie Messapica",
+      "provincia": "BR",
+      "gestore": "Cogeir",
+      "consorzio": "cogeir-ceglie-messapica",
+      "lat": 40.647,
+      "lon": 17.514,
+      "zone_url": "https://www.comune.ceglie-messapica.br.it/Novita/Comunicati/Calendario-Raccolta-Differenziata-oggi-vigente-nel-Centro-Abitato",
+      "zone": [
+        {
+          "id": "agro-postazioni",
+          "nome": "Agro · Postazioni di raccolta",
+          "file": "comuni/ceglie-messapica/zona-agro-postazioni.json",
+          "valido_al": "2027-03-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -29597,6 +29651,18 @@
       "gestore": "Monteco",
       "ecocentri": "ecocentri/monteco-torre-santa-susanna.json",
       "regole": "regole/monteco-torre-santa-susanna.json"
+    },
+    "cogeir-villa-castelli": {
+      "nome": "Cogeir · Villa Castelli",
+      "gestore": "Cogeir",
+      "ecocentri": "ecocentri/cogeir-villa-castelli.json",
+      "regole": "regole/cogeir-villa-castelli.json"
+    },
+    "cogeir-ceglie-messapica": {
+      "nome": "Cogeir · Ceglie Messapica",
+      "gestore": "Cogeir",
+      "ecocentri": "ecocentri/cogeir-ceglie-messapica.json",
+      "regole": "regole/cogeir-ceglie-messapica.json"
     }
   },
   "tipi_en": {
