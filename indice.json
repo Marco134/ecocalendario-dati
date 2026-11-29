@@ -29603,6 +29603,72 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "spoleto",
+      "nome": "Spoleto",
+      "provincia": "PG",
+      "gestore": "Valle Umbra Servizi",
+      "consorzio": "valle-umbra-servizi",
+      "lat": 42.7458,
+      "lon": 12.7383,
+      "zone_url": "https://www.valleumbraservizi.it/comunicazione/news/distribuzione-dei-calendari-di-raccolta-differenziata-2026",
+      "zone": [
+        {
+          "id": "a",
+          "nome": "Zona A",
+          "file": "comuni/spoleto/zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "b",
+          "nome": "Zona B",
+          "file": "comuni/spoleto/zona-b.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "centro-storico",
+          "nome": "Centro storico",
+          "file": "comuni/spoleto/zona-centro-storico.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "nocera-umbra",
+      "nome": "Nocera Umbra",
+      "provincia": "PG",
+      "gestore": "Valle Umbra Servizi",
+      "consorzio": "valle-umbra-servizi",
+      "lat": 43.1125,
+      "lon": 12.7881,
+      "zone_url": "https://www.valleumbraservizi.it/comunicazione/news/distribuzione-dei-calendari-di-raccolta-differenziata-2026",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Calendario domestico",
+          "file": "comuni/nocera-umbra/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "valtopina",
+      "nome": "Valtopina",
+      "provincia": "PG",
+      "gestore": "Valle Umbra Servizi",
+      "consorzio": "valle-umbra-servizi",
+      "lat": 43.0577,
+      "lon": 12.754,
+      "zone_url": "https://www.valleumbraservizi.it/comunicazione/news/distribuzione-dei-calendari-di-raccolta-differenziata-2026",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Calendario domestico",
+          "file": "comuni/valtopina/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {

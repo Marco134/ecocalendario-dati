@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1432,
+ "totale": 1435,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -15227,6 +15227,39 @@
    "verificato": "2026-11-29",
    "zone_und": 1,
    "nota": "Accesso ai centri verificato. Da confermare turni UND per civico e categoria e recuperi festivi."
+  },
+  {
+   "id": "spoleto",
+   "nome": "Spoleto",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.valleumbraservizi.it/centri-di-raccolta",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Verificato l’accesso ai centri. Turni e recuperi delle attività da confermare per civico e categoria."
+  },
+  {
+   "id": "nocera-umbra",
+   "nome": "Nocera Umbra",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.valleumbraservizi.it/centri-di-raccolta",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Verificato l’accesso ai centri. Turni e recuperi delle attività da confermare per civico e categoria."
+  },
+  {
+   "id": "valtopina",
+   "nome": "Valtopina",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.valleumbraservizi.it/centri-di-raccolta",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Verificato l’accesso ai centri. Turni e recuperi delle attività da confermare per civico e categoria."
   }
  ]
 }

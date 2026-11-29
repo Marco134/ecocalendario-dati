@@ -27385,6 +27385,60 @@
      "valido_al": "2026-12-31"
     }
    ]
+  },
+  {
+   "id": "spoleto",
+   "nome": "Spoleto",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "consorzio": "valle-umbra-servizi-und",
+   "lat": 42.7458,
+   "lon": 12.7383,
+   "zone_url": "https://www.valleumbraservizi.it/centri-di-raccolta",
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività · Turni da confermare",
+     "file": "comuni/spoleto/zona-servizi-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "nocera-umbra",
+   "nome": "Nocera Umbra",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "consorzio": "valle-umbra-servizi-und",
+   "lat": 43.1125,
+   "lon": 12.7881,
+   "zone_url": "https://www.valleumbraservizi.it/centri-di-raccolta",
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività · Turni da confermare",
+     "file": "comuni/nocera-umbra/zona-servizi-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "valtopina",
+   "nome": "Valtopina",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "consorzio": "valle-umbra-servizi-und",
+   "lat": 43.0577,
+   "lon": 12.754,
+   "zone_url": "https://www.valleumbraservizi.it/centri-di-raccolta",
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività · Turni da confermare",
+     "file": "comuni/valtopina/zona-servizi-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
   }
  ],
  "consorzi": {
