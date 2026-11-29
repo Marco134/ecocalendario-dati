@@ -29519,6 +29519,90 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "campello-sul-clitunno",
+      "nome": "Campello sul Clitunno",
+      "provincia": "PG",
+      "gestore": "Valle Umbra Servizi",
+      "consorzio": "valle-umbra-servizi",
+      "lat": 42.8261,
+      "lon": 12.7747,
+      "zone_url": "https://www.valleumbraservizi.it/comunicazione/news/distribuzione-dei-calendari-di-raccolta-differenziata-2026",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Calendario domestico",
+          "file": "comuni/campello-sul-clitunno/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "castel-ritaldi",
+      "nome": "Castel Ritaldi",
+      "provincia": "PG",
+      "gestore": "Valle Umbra Servizi",
+      "consorzio": "valle-umbra-servizi",
+      "lat": 42.8225,
+      "lon": 12.6759,
+      "zone_url": "https://www.valleumbraservizi.it/comunicazione/news/distribuzione-dei-calendari-di-raccolta-differenziata-2026",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Calendario domestico",
+          "file": "comuni/castel-ritaldi/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "montefalco",
+      "nome": "Montefalco",
+      "provincia": "PG",
+      "gestore": "Valle Umbra Servizi",
+      "consorzio": "valle-umbra-servizi",
+      "lat": 42.8918,
+      "lon": 12.6492,
+      "zone_url": "https://www.valleumbraservizi.it/comunicazione/news/distribuzione-dei-calendari-di-raccolta-differenziata-2026",
+      "zone": [
+        {
+          "id": "fuori-centro-storico",
+          "nome": "Fuori dal centro storico",
+          "file": "comuni/montefalco/zona-fuori-centro-storico.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "centro-storico",
+          "nome": "Centro storico",
+          "file": "comuni/montefalco/zona-centro-storico.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "trevi",
+      "nome": "Trevi",
+      "provincia": "PG",
+      "gestore": "Valle Umbra Servizi",
+      "consorzio": "valle-umbra-servizi",
+      "lat": 42.8767,
+      "lon": 12.7451,
+      "zone_url": "https://www.valleumbraservizi.it/comunicazione/news/distribuzione-dei-calendari-di-raccolta-differenziata-2026",
+      "zone": [
+        {
+          "id": "fuori-centro-storico",
+          "nome": "Fuori dal centro storico",
+          "file": "comuni/trevi/zona-fuori-centro-storico.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "centro-storico",
+          "nome": "Centro storico",
+          "file": "comuni/trevi/zona-centro-storico.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {

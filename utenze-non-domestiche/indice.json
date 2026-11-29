@@ -27313,6 +27313,78 @@
      "valido_al": "2026-12-31"
     }
    ]
+  },
+  {
+   "id": "campello-sul-clitunno",
+   "nome": "Campello sul Clitunno",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "consorzio": "valle-umbra-servizi-und",
+   "lat": 42.8261,
+   "lon": 12.7747,
+   "zone_url": "https://www.valleumbraservizi.it/centri-di-raccolta",
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività · Turni da confermare",
+     "file": "comuni/campello-sul-clitunno/zona-servizi-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "castel-ritaldi",
+   "nome": "Castel Ritaldi",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "consorzio": "valle-umbra-servizi-und",
+   "lat": 42.8225,
+   "lon": 12.6759,
+   "zone_url": "https://www.valleumbraservizi.it/centri-di-raccolta",
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività · Turni da confermare",
+     "file": "comuni/castel-ritaldi/zona-servizi-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "montefalco",
+   "nome": "Montefalco",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "consorzio": "valle-umbra-servizi-und",
+   "lat": 42.8918,
+   "lon": 12.6492,
+   "zone_url": "https://www.valleumbraservizi.it/centri-di-raccolta",
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività · Turni da confermare",
+     "file": "comuni/montefalco/zona-servizi-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "trevi",
+   "nome": "Trevi",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "consorzio": "valle-umbra-servizi-und",
+   "lat": 42.8767,
+   "lon": 12.7451,
+   "zone_url": "https://www.valleumbraservizi.it/centri-di-raccolta",
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività · Turni da confermare",
+     "file": "comuni/trevi/zona-servizi-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
   }
  ],
  "consorzi": {

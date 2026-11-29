@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1428,
+ "totale": 1432,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -15183,6 +15183,50 @@
    "verificato": "2026-11-29",
    "zone_und": 1,
    "nota": "Accesso ai centri documentato. Richiedere a VUS i turni di raccolta al civico, le categorie di attività e le variazioni."
+  },
+  {
+   "id": "campello-sul-clitunno",
+   "nome": "Campello sul Clitunno",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.valleumbraservizi.it/centri-di-raccolta",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Accesso ai centri verificato. Da confermare turni UND per civico e categoria e recuperi festivi."
+  },
+  {
+   "id": "castel-ritaldi",
+   "nome": "Castel Ritaldi",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.valleumbraservizi.it/centri-di-raccolta",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Accesso ai centri verificato. Da confermare turni UND per civico e categoria e recuperi festivi."
+  },
+  {
+   "id": "montefalco",
+   "nome": "Montefalco",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.valleumbraservizi.it/centri-di-raccolta",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Accesso ai centri verificato. Da confermare turni UND per civico e categoria e recuperi festivi."
+  },
+  {
+   "id": "trevi",
+   "nome": "Trevi",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.valleumbraservizi.it/centri-di-raccolta",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Accesso ai centri verificato. Da confermare turni UND per civico e categoria e recuperi festivi."
   }
  ]
 }

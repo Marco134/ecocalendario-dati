@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "comune": "Trevi",
+  "provincia": "PG",
+  "gestore": "Valle Umbra Servizi",
+  "zona": "Fuori dal centro storico",
+  "valido_dal": "2026-11-29",
+  "valido_al": "2026-12-31",
+  "fonte": "https://www.valleumbraservizi.it/public/vus/News/Allegati/Calendari%20di%20raccolta%202026/tre.pdf",
+  "raccolte": {
+    "2026-12-02": [
+      "organico"
+    ],
+    "2026-12-05": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2026-12-09": [
+      "organico",
+      "plastica"
+    ],
+    "2026-12-11": [
+      "carta"
+    ],
+    "2026-12-12": [
+      "organico"
+    ],
+    "2026-12-16": [
+      "organico"
+    ],
+    "2026-12-19": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2026-12-23": [
+      "organico",
+      "plastica"
+    ],
+    "2026-12-26": [
+      "organico",
+      "carta"
+    ],
+    "2026-12-30": [
+      "organico"
+    ]
+  },
+  "esposizione": "Dalle 20:00 della vigilia alle 06:00.",
+  "esposizione_entro": "06:00",
+  "note": [
+    "Vetro nei contenitori stradali. Imballaggi in metallo insieme al secco residuo."
+  ],
+  "eccezioni": [
+    {
+      "data": "2026-12-26",
+      "tipo": "spostato",
+      "raccolta": "carta",
+      "da": "2026-12-25"
+    }
+  ]
+}
