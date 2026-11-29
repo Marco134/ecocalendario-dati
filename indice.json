@@ -29333,6 +29333,42 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "castiglione-del-lago",
+      "nome": "Castiglione del Lago",
+      "provincia": "PG",
+      "gestore": "TSA Trasimeno Servizi Ambientali",
+      "consorzio": "tsa-castiglione-del-lago",
+      "lat": 43.1281,
+      "lon": 12.0462,
+      "zone_url": "https://www.tsaweb.it/pagine/calendari-castiglione-del-lago",
+      "zone": [
+        {
+          "id": "c1",
+          "nome": "C1 · Via della Piana, Piazza del Popolo e altre vie verificate",
+          "file": "comuni/castiglione-del-lago/zona-c1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "c2",
+          "nome": "C2 · Via Roma, Lungolago e altre vie verificate",
+          "file": "comuni/castiglione-del-lago/zona-c2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "c3",
+          "nome": "C3 · Via Pozzuolo, Piazza San Lorenzo e Piazza Libertà",
+          "file": "comuni/castiglione-del-lago/zona-c3.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "c4",
+          "nome": "C4 · Via Romagna",
+          "file": "comuni/castiglione-del-lago/zona-c4.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -30096,6 +30132,12 @@
       "gestore": "TSA Trasimeno Servizi Ambientali",
       "ecocentri": "ecocentri/tsa-magione.json",
       "regole": "regole/tsa-magione.json"
+    },
+    "tsa-castiglione-del-lago": {
+      "nome": "TSA Trasimeno Servizi Ambientali · Castiglione del Lago",
+      "gestore": "TSA Trasimeno Servizi Ambientali",
+      "ecocentri": "ecocentri/tsa-castiglione-del-lago.json",
+      "regole": "regole/tsa-castiglione-del-lago.json"
     }
   },
   "tipi_en": {

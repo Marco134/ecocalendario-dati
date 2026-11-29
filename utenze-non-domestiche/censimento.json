@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1422,
+ "totale": 1423,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -15115,6 +15115,17 @@
    "valido_al": "2026-12-31",
    "zone_und": 4,
    "nota": "Due prospetti commerciali per tre civici, ciascuno con variante per la ristorazione. Da confermare turni festivi, altri civici e circuiti delle frazioni."
+  },
+  {
+   "id": "castiglione-del-lago",
+   "nome": "Castiglione del Lago",
+   "provincia": "PG",
+   "gestore": "TSA Trasimeno Servizi Ambientali",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.tsaweb.it/pagina/ecoisole-informatizzate-castiglione | https://www.tsaweb.it/pagine/calendari-castiglione-del-lago | https://www.comune.castiglione-del-lago.pg.it/s3/1790/allegati/regolamento-comunale-per-la-gestione-dei-rifiuti-urbani-e-dei-rifiuti-speciali-e-di-gestione-centri-di-raccolta-comunali-ai-sensi-della-l-r-11-2009.pdf",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Ecoisole e modalità per le attività documentate. Restano da verificare applicabilità dei calendari per via e per categoria, turni e recuperi festivi."
   }
  ]
 }

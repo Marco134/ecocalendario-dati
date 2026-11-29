@@ -27187,6 +27187,24 @@
      "valido_al": "2026-12-31"
     }
    ]
+  },
+  {
+   "id": "castiglione-del-lago",
+   "nome": "Castiglione del Lago",
+   "provincia": "PG",
+   "gestore": "TSA Trasimeno Servizi Ambientali",
+   "consorzio": "tsa-castiglione-del-lago-und",
+   "lat": 43.1281,
+   "lon": 12.0462,
+   "zone_url": "https://www.tsaweb.it/pagine/calendari-castiglione-del-lago",
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività · Turni da confermare",
+     "file": "comuni/castiglione-del-lago/zona-servizi-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
   }
  ],
  "consorzi": {
@@ -28138,6 +28156,12 @@
    "gestore": "TSA Trasimeno Servizi Ambientali",
    "ecocentri": "ecocentri/tsa-magione-und.json",
    "regole": "regole/tsa-magione-und.json"
+  },
+  "tsa-castiglione-del-lago-und": {
+   "nome": "TSA Trasimeno Servizi Ambientali · Castiglione del Lago",
+   "gestore": "TSA Trasimeno Servizi Ambientali",
+   "ecocentri": "ecocentri/tsa-castiglione-del-lago-und.json",
+   "regole": "regole/tsa-castiglione-del-lago-und.json"
   }
  }
 }

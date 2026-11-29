@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "aggiornato": "2026-11-29",
+  "gestore": "TSA Trasimeno Servizi Ambientali",
+  "numero_verde": "800 23 91 95",
+  "fonte": "https://www.tsaweb.it/pagine/ricicleria-castiglione-del-lago",
+  "accesso": "Per le famiglie, tessera sanitaria dell’intestatario TARI.",
+  "avviso": "Stazione e Pineta chiuse l’8, 25 e 26 dicembre. Per inerti domestici rivolgersi a Pineta.",
+  "centri": [
+    {
+      "id": "tsa-castiglione-stazione",
+      "tipo": "raccolta",
+      "comune": "Castiglione del Lago",
+      "indirizzo": "Ricicleria Stazione",
+      "per": "domestiche",
+      "orari": {
+        "1": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ],
+        "3": [
+          [
+            "09:00",
+            "12:00"
+          ]
+        ],
+        "5": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ],
+        "6": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "avviso": "Da aprile a settembre i turni pomeridiani sono 15:30–18:30. Chiusura l’8, 25 e 26 dicembre.",
+      "lat": 43.11982865,
+      "lon": 12.03410304,
+      "fonte": "https://www.tsaweb.it/pagine/ricicleria-castiglione-del-lago"
+    },
+    {
+      "id": "tsa-castiglione-pineta",
+      "tipo": "raccolta",
+      "comune": "Castiglione del Lago",
+      "indirizzo": "Ricicleria in località Pineta",
+      "per": "domestiche",
+      "orari": {
+        "2": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ],
+        "4": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ],
+        "5": [
+          [
+            "09:00",
+            "12:00"
+          ]
+        ],
+        "6": [
+          [
+            "09:00",
+            "12:00"
+          ]
+        ],
+        "7": [
+          [
+            "09:00",
+            "12:00"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "avviso": "Da aprile a settembre i turni pomeridiani sono 15:30–18:30. Chiusura l’8, 25 e 26 dicembre.",
+      "lat": 43.06318968,
+      "lon": 12.06693916,
+      "fonte": "https://www.tsaweb.it/pagine/ricicleria-castiglione-del-lago"
+    }
+  ]
+}
