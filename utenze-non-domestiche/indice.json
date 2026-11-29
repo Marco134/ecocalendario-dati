@@ -27673,6 +27673,42 @@
      "valido_al": "2026-12-31"
     }
    ]
+  },
+  {
+   "id": "assisi",
+   "nome": "Assisi",
+   "provincia": "PG",
+   "gestore": "ECE",
+   "consorzio": "ece-assisi-und",
+   "lat": 43.0701,
+   "lon": 12.6174,
+   "zone_url": "https://www.ece-ambiente.com/assisi",
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività · Turni da confermare",
+     "file": "comuni/assisi/zona-servizi-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "valfabbrica",
+   "nome": "Valfabbrica",
+   "provincia": "PG",
+   "gestore": "ECE",
+   "consorzio": "ece-valfabbrica-und",
+   "lat": 43.1602,
+   "lon": 12.604,
+   "zone_url": "https://www.ece-ambiente.com/valfabbrica",
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività · Turni da confermare",
+     "file": "comuni/valfabbrica/zona-servizi-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
   }
  ],
  "consorzi": {
@@ -28660,6 +28696,16 @@
    "gestore": "GESENU per conto di Sogeco",
    "ecocentri": "ecocentri/gesenu-lisciano-niccone-und.json",
    "regole": "regole/gesenu-lisciano-niccone-und.json"
+  },
+  "ece-assisi-und": {
+   "nome": "ECE · Assisi",
+   "gestore": "ECE",
+   "ecocentri": "ecocentri/ece-assisi-und.json"
+  },
+  "ece-valfabbrica-und": {
+   "nome": "ECE · Valfabbrica",
+   "gestore": "ECE",
+   "ecocentri": "ecocentri/ece-valfabbrica-und.json"
   }
  }
 }

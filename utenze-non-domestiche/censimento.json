@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1448,
+ "totale": 1450,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -15403,6 +15403,28 @@
    "verificato": "2026-11-29",
    "zone_und": 1,
    "nota": "Turni dedicati e recuperi festivi delle attività da confermare."
+  },
+  {
+   "id": "assisi",
+   "nome": "Assisi",
+   "provincia": "PG",
+   "gestore": "ECE",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.ece-ambiente.com/assisi",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "ECE indica che il centro è riservato alle famiglie. Circuiti e turni UND da confermare."
+  },
+  {
+   "id": "valfabbrica",
+   "nome": "Valfabbrica",
+   "provincia": "PG",
+   "gestore": "ECE",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.ece-ambiente.com/valfabbrica",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "ECE indica che il centro è riservato alle famiglie. Circuiti e turni UND da confermare."
   }
  ]
 }

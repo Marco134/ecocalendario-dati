@@ -29945,6 +29945,42 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "assisi",
+      "nome": "Assisi",
+      "provincia": "PG",
+      "gestore": "ECE",
+      "consorzio": "ece-assisi",
+      "lat": 43.0701,
+      "lon": 12.6174,
+      "zone_url": "https://www.ece-ambiente.com/assisi",
+      "zone": [
+        {
+          "id": "servizi",
+          "nome": "Schemi per zona · Ritiro da confermare",
+          "file": "comuni/assisi/zona-servizi.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "valfabbrica",
+      "nome": "Valfabbrica",
+      "provincia": "PG",
+      "gestore": "ECE",
+      "consorzio": "ece-valfabbrica",
+      "lat": 43.1602,
+      "lon": 12.604,
+      "zone_url": "https://www.ece-ambiente.com/valfabbrica",
+      "zone": [
+        {
+          "id": "servizi",
+          "nome": "Schema di esposizione · Ritiro da confermare",
+          "file": "comuni/valfabbrica/zona-servizi.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -30744,6 +30780,18 @@
       "gestore": "GESENU per conto di Sogeco",
       "ecocentri": "ecocentri/gesenu-lisciano-niccone.json",
       "regole": "regole/gesenu-lisciano-niccone.json"
+    },
+    "ece-assisi": {
+      "nome": "ECE · Assisi",
+      "gestore": "ECE",
+      "ecocentri": "ecocentri/ece-assisi.json",
+      "regole": "regole/ece-assisi.json"
+    },
+    "ece-valfabbrica": {
+      "nome": "ECE · Valfabbrica",
+      "gestore": "ECE",
+      "ecocentri": "ecocentri/ece-valfabbrica.json",
+      "regole": "regole/ece-valfabbrica.json"
     }
   },
   "tipi_en": {

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "nome": "ECE · Assisi",
+  "fonte": "https://www.ece-ambiente.com/assisi",
+  "voci": {
+    "giornali e riviste": {
+      "dove": "carta"
+    },
+    "scatole di cartone": {
+      "dove": "carta"
+    },
+    "bottiglie di plastica": {
+      "dove": "plastica"
+    },
+    "avanzi di cibo": {
+      "dove": "organico"
+    },
+    "bottiglie e vasetti di vetro": {
+      "dove": "vetro",
+      "nota": "Senza tappo. Verificare la modalità di conferimento per la propria zona."
+    },
+    "scontrini fiscali": {
+      "dove": "indifferenziato"
+    },
+    "ingombranti": {
+      "dove": "centro",
+      "nota": "Centro domestico o ritiro su richiesta."
+    },
+    "lattine di alluminio": {
+      "dove": "centro",
+      "nota": "Centro di raccolta o giro dedicato se previsto dal proprio prospetto."
+    },
+    "pile esauste": {
+      "dove": "centro"
+    },
+    "olio vegetale esausto": {
+      "dove": "centro"
+    }
+  }
+}
