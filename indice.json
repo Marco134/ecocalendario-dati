@@ -45,6 +45,29 @@
       ]
     },
     {
+      "id": "abbadia-san-salvatore",
+      "nome": "Abbadia San Salvatore",
+      "provincia": "SI",
+      "gestore": "Sei Toscana",
+      "lat": 42.881,
+      "lon": 11.6775,
+      "zone": [
+        {
+          "id": "fuori-dal-centro-storico",
+          "nome": "Fuori dal centro storico",
+          "file": "comuni/abbadia-san-salvatore/zona-fuori-dal-centro-storico.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "centro-storico",
+          "nome": "Centro storico",
+          "file": "comuni/abbadia-san-salvatore/zona-centro-storico.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://seitoscana.it/comuni/abbadia-san-salvatore/raccolta-rifiuti"
+    },
+    {
       "id": "acquapendente",
       "nome": "Acquapendente",
       "provincia": "VT",
@@ -797,6 +820,29 @@
       ]
     },
     {
+      "id": "arcidosso",
+      "nome": "Arcidosso",
+      "provincia": "GR",
+      "gestore": "Sei Toscana",
+      "lat": 42.8715,
+      "lon": 11.5388,
+      "zone": [
+        {
+          "id": "zona-1-centro-storico-e-montelaterone",
+          "nome": "Zona 1 – Centro storico e Montelaterone",
+          "file": "comuni/arcidosso/zona-zona-1-centro-storico-e-montelaterone.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-2-fornaci-pino-e-grappolini",
+          "nome": "Zona 2 – Fornaci, Pino e Grappolini",
+          "file": "comuni/arcidosso/zona-zona-2-fornaci-pino-e-grappolini.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://seitoscana.it/comuni/arcidosso/raccolta-rifiuti"
+    },
+    {
       "id": "arcore",
       "nome": "Arcore",
       "provincia": "MB",
@@ -836,6 +882,77 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "arezzo",
+      "nome": "Arezzo",
+      "provincia": "AR",
+      "gestore": "Sei Toscana",
+      "lat": 43.4664,
+      "lon": 11.8823,
+      "zone": [
+        {
+          "id": "centro-storico",
+          "nome": "Centro storico",
+          "file": "comuni/arezzo/zona-centro-storico.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-1",
+          "nome": "Zona 1",
+          "file": "comuni/arezzo/zona-zona-1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-2",
+          "nome": "Zona 2",
+          "file": "comuni/arezzo/zona-zona-2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-3",
+          "nome": "Zona 3",
+          "file": "comuni/arezzo/zona-zona-3.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-4",
+          "nome": "Zona 4",
+          "file": "comuni/arezzo/zona-zona-4.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-5",
+          "nome": "Zona 5",
+          "file": "comuni/arezzo/zona-zona-5.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-6",
+          "nome": "Zona 6",
+          "file": "comuni/arezzo/zona-zona-6.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-7",
+          "nome": "Zona 7",
+          "file": "comuni/arezzo/zona-zona-7.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-8",
+          "nome": "Zona 8",
+          "file": "comuni/arezzo/zona-zona-8.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-9",
+          "nome": "Zona 9",
+          "file": "comuni/arezzo/zona-zona-9.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://seitoscana.it/comuni/arezzo/raccolta-rifiuti"
     },
     {
       "id": "arignano",
@@ -968,6 +1085,35 @@
           "valido_al": "2027-01-31"
         }
       ]
+    },
+    {
+      "id": "asciano",
+      "nome": "Asciano",
+      "provincia": "SI",
+      "gestore": "Sei Toscana",
+      "lat": 43.2349,
+      "lon": 11.5594,
+      "zone": [
+        {
+          "id": "capoluogo",
+          "nome": "Capoluogo",
+          "file": "comuni/asciano/zona-capoluogo.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "arbia-e-poderi-limitrofi",
+          "nome": "Arbia e poderi limitrofi",
+          "file": "comuni/asciano/zona-arbia-e-poderi-limitrofi.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "chiusure-monte-oliveto-e-case-sparse",
+          "nome": "Chiusure, Monte Oliveto e case sparse",
+          "file": "comuni/asciano/zona-chiusure-monte-oliveto-e-case-sparse.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://seitoscana.it/comuni/asciano/raccolta-rifiuti"
     },
     {
       "id": "asolo",
@@ -4101,6 +4247,35 @@
       ]
     },
     {
+      "id": "campiglia-marittima",
+      "nome": "Campiglia Marittima",
+      "provincia": "LI",
+      "gestore": "Sei Toscana",
+      "lat": 43.059,
+      "lon": 10.6169,
+      "zone": [
+        {
+          "id": "zona-1",
+          "nome": "Zona 1",
+          "file": "comuni/campiglia-marittima/zona-zona-1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-2",
+          "nome": "Zona 2",
+          "file": "comuni/campiglia-marittima/zona-zona-2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-3-aree-artigianali",
+          "nome": "Zona 3 – aree artigianali",
+          "file": "comuni/campiglia-marittima/zona-zona-3-aree-artigianali.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://seitoscana.it/comuni/campiglia-marittima/raccolta-rifiuti"
+    },
+    {
       "id": "campiglione-fenile",
       "nome": "Campiglione Fenile",
       "provincia": "TO",
@@ -5483,6 +5658,29 @@
       ]
     },
     {
+      "id": "casole-d-elsa",
+      "nome": "Casole d'Elsa",
+      "provincia": "SI",
+      "gestore": "Sei Toscana",
+      "lat": 43.3405,
+      "lon": 11.0431,
+      "zone": [
+        {
+          "id": "nord",
+          "nome": "Nord",
+          "file": "comuni/casole-d-elsa/zona-nord.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "sud",
+          "nome": "Sud",
+          "file": "comuni/casole-d-elsa/zona-sud.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://seitoscana.it/comuni/casole-delsa/raccolta-rifiuti"
+    },
+    {
       "id": "caspoggio",
       "nome": "Caspoggio",
       "provincia": "SO",
@@ -5628,6 +5826,35 @@
       "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
+      "id": "castagneto-carducci",
+      "nome": "Castagneto Carducci",
+      "provincia": "LI",
+      "gestore": "Sei Toscana",
+      "lat": 43.1607,
+      "lon": 10.61,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/castagneto-carducci/zona-zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/castagneto-carducci/zona-zona-b.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-c",
+          "nome": "Zona C",
+          "file": "comuni/castagneto-carducci/zona-zona-c.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://seitoscana.it/comuni/castagneto-carducci/raccolta-rifiuti"
+    },
+    {
       "id": "castagneto-po",
       "nome": "Castagneto Po",
       "provincia": "TO",
@@ -5703,6 +5930,22 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/castegnato/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "castel-del-piano",
+      "nome": "Castel del Piano",
+      "provincia": "GR",
+      "gestore": "Sei Toscana",
+      "lat": 42.8931,
+      "lon": 11.5377,
+      "zone": [
+        {
+          "id": "porta-a-porta",
+          "nome": "Porta a porta",
+          "file": "comuni/castel-del-piano/zona-porta-a-porta.json",
           "valido_al": "2026-12-31"
         }
       ]
@@ -5838,6 +6081,22 @@
         }
       ],
       "zone_url": "https://www.apricaspa.it/it/castelgerundo"
+    },
+    {
+      "id": "castell-azzara",
+      "nome": "Castell'Azzara",
+      "provincia": "GR",
+      "gestore": "Sei Toscana",
+      "lat": 42.7735,
+      "lon": 11.6978,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/castell-azzara/zona-zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     },
     {
       "id": "castellamonte",
@@ -6965,6 +7224,29 @@
       ]
     },
     {
+      "id": "cetona",
+      "nome": "Cetona",
+      "provincia": "SI",
+      "gestore": "Sei Toscana",
+      "lat": 42.9629,
+      "lon": 11.9006,
+      "zone": [
+        {
+          "id": "centro-storico",
+          "nome": "Centro storico",
+          "file": "comuni/cetona/zona-centro-storico.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "territorio-aperto",
+          "nome": "Territorio aperto",
+          "file": "comuni/cetona/zona-territorio-aperto.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://seitoscana.it/comuni/cetona/raccolta-rifiuti"
+    },
+    {
       "id": "cevo",
       "nome": "Cevo",
       "provincia": "BS",
@@ -7314,6 +7596,29 @@
       ]
     },
     {
+      "id": "chiusdino",
+      "nome": "Chiusdino",
+      "provincia": "SI",
+      "gestore": "Sei Toscana",
+      "lat": 43.1551,
+      "lon": 11.0881,
+      "zone": [
+        {
+          "id": "porta-a-porta",
+          "nome": "Porta a porta",
+          "file": "comuni/chiusdino/zona-porta-a-porta.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "luriano",
+          "nome": "Luriano",
+          "file": "comuni/chiusdino/zona-luriano.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://seitoscana.it/comuni/chiusdino/raccolta-rifiuti"
+    },
+    {
       "id": "chivasso",
       "nome": "Chivasso",
       "provincia": "TO",
@@ -7614,6 +7919,22 @@
       ]
     },
     {
+      "id": "civitella-paganico",
+      "nome": "Civitella Paganico",
+      "provincia": "GR",
+      "gestore": "Sei Toscana",
+      "lat": 42.994,
+      "lon": 11.2816,
+      "zone": [
+        {
+          "id": "porta-a-porta",
+          "nome": "Porta a porta",
+          "file": "comuni/civitella-paganico/zona-porta-a-porta.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
       "id": "claviere",
       "nome": "Claviere",
       "provincia": "TO",
@@ -7809,6 +8130,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "colle-di-val-d-elsa",
+      "nome": "Colle di Val d'Elsa",
+      "provincia": "SI",
+      "gestore": "Sei Toscana",
+      "lat": 43.4212,
+      "lon": 11.1178,
+      "zone": [
+        {
+          "id": "capoluogo",
+          "nome": "Capoluogo",
+          "file": "comuni/colle-di-val-d-elsa/zona-capoluogo.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "gracciano",
+          "nome": "Gracciano",
+          "file": "comuni/colle-di-val-d-elsa/zona-gracciano.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://seitoscana.it/comuni/colle-di-val-delsa/raccolta-rifiuti"
     },
     {
       "id": "colle-santa-lucia",
@@ -10725,6 +11069,29 @@
       ]
     },
     {
+      "id": "gavorrano",
+      "nome": "Gavorrano",
+      "provincia": "GR",
+      "gestore": "Sei Toscana",
+      "lat": 42.9252,
+      "lon": 10.9057,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/gavorrano/zona-zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/gavorrano/zona-zona-b.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://seitoscana.it/comuni/gavorrano/raccolta-rifiuti"
+    },
+    {
       "id": "gazzo",
       "nome": "Gazzo",
       "provincia": "PD",
@@ -13346,6 +13713,22 @@
       ]
     },
     {
+      "id": "magliano-in-toscana",
+      "nome": "Magliano in Toscana",
+      "provincia": "GR",
+      "gestore": "Sei Toscana",
+      "lat": 42.5986,
+      "lon": 11.2935,
+      "zone": [
+        {
+          "id": "aree-urbane",
+          "nome": "Aree urbane",
+          "file": "comuni/magliano-in-toscana/zona-aree-urbane.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
       "id": "maglione",
       "nome": "Maglione",
       "provincia": "TO",
@@ -14903,6 +15286,22 @@
       ]
     },
     {
+      "id": "montalcino",
+      "nome": "Montalcino",
+      "provincia": "SI",
+      "gestore": "Sei Toscana",
+      "lat": 43.0592,
+      "lon": 11.4906,
+      "zone": [
+        {
+          "id": "porta-a-porta",
+          "nome": "Porta a porta",
+          "file": "comuni/montalcino/zona-porta-a-porta.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
       "id": "montaldo-roero",
       "nome": "Montaldo Roero",
       "provincia": "CN",
@@ -15376,6 +15775,22 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/monta/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "monticiano",
+      "nome": "Monticiano",
+      "provincia": "SI",
+      "gestore": "Sei Toscana",
+      "lat": 43.1394,
+      "lon": 11.1797,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/monticiano/zona-zona-unica.json",
           "valido_al": "2026-12-31"
         }
       ]
@@ -17460,6 +17875,22 @@
       ]
     },
     {
+      "id": "piancastagnaio",
+      "nome": "Piancastagnaio",
+      "provincia": "SI",
+      "gestore": "Sei Toscana",
+      "lat": 42.8494,
+      "lon": 11.6918,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/piancastagnaio/zona-zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
       "id": "piancogno",
       "nome": "Piancogno",
       "provincia": "BS",
@@ -17877,6 +18308,35 @@
       ]
     },
     {
+      "id": "piombino",
+      "nome": "Piombino",
+      "provincia": "LI",
+      "gestore": "Sei Toscana",
+      "lat": 42.922,
+      "lon": 10.5274,
+      "zone": [
+        {
+          "id": "centro-storico",
+          "nome": "Centro storico",
+          "file": "comuni/piombino/zona-centro-storico.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "montegemoli",
+          "nome": "Montegemoli",
+          "file": "comuni/piombino/zona-montegemoli.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "populonia-alta",
+          "nome": "Populonia Alta",
+          "file": "comuni/piombino/zona-populonia-alta.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://seitoscana.it/comuni/piombino/raccolta-rifiuti"
+    },
+    {
       "id": "piombino-dese",
       "nome": "Piombino Dese",
       "provincia": "PD",
@@ -18018,6 +18478,41 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "poggibonsi",
+      "nome": "Poggibonsi",
+      "provincia": "SI",
+      "gestore": "Sei Toscana",
+      "lat": 43.4669,
+      "lon": 11.1466,
+      "zone": [
+        {
+          "id": "zona-1",
+          "nome": "Zona 1",
+          "file": "comuni/poggibonsi/zona-zona-1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-2",
+          "nome": "Zona 2",
+          "file": "comuni/poggibonsi/zona-zona-2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-3",
+          "nome": "Zona 3",
+          "file": "comuni/poggibonsi/zona-zona-3.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-4",
+          "nome": "Zona 4",
+          "file": "comuni/poggibonsi/zona-zona-4.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://seitoscana.it/comuni/poggibonsi/raccolta-rifiuti"
     },
     {
       "id": "poggiridenti",
@@ -19034,6 +19529,38 @@
       "zone_url": "https://gialambiente.it/comune-di-raddusa/"
     },
     {
+      "id": "radicofani",
+      "nome": "Radicofani",
+      "provincia": "SI",
+      "gestore": "Sei Toscana",
+      "lat": 42.897,
+      "lon": 11.7664,
+      "zone": [
+        {
+          "id": "porta-a-porta",
+          "nome": "Porta a porta",
+          "file": "comuni/radicofani/zona-porta-a-porta.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "radicondoli",
+      "nome": "Radicondoli",
+      "provincia": "SI",
+      "gestore": "Sei Toscana",
+      "lat": 43.2611,
+      "lon": 11.0413,
+      "zone": [
+        {
+          "id": "belforte",
+          "nome": "Belforte",
+          "file": "comuni/radicondoli/zona-belforte.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
       "id": "ramacca",
       "nome": "Ramacca",
       "provincia": "CT",
@@ -19088,6 +19615,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "rapolano-terme",
+      "nome": "Rapolano Terme",
+      "provincia": "SI",
+      "gestore": "Sei Toscana",
+      "lat": 43.2865,
+      "lon": 11.6042,
+      "zone": [
+        {
+          "id": "serre-di-rapolano",
+          "nome": "Serre di Rapolano",
+          "file": "comuni/rapolano-terme/zona-serre-di-rapolano.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "rapolano-terme-e-armaiolo",
+          "nome": "Rapolano Terme e Armaiolo",
+          "file": "comuni/rapolano-terme/zona-rapolano-terme-e-armaiolo.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://seitoscana.it/comuni/rapolano-terme/raccolta-rifiuti"
     },
     {
       "id": "rasura",
@@ -20727,6 +21277,22 @@
       ]
     },
     {
+      "id": "san-gimignano",
+      "nome": "San Gimignano",
+      "provincia": "SI",
+      "gestore": "Sei Toscana",
+      "lat": 43.4678,
+      "lon": 11.0432,
+      "zone": [
+        {
+          "id": "badia-a-elmi-e-san-benedetto-basso",
+          "nome": "Badia a Elmi e San Benedetto Basso",
+          "file": "comuni/san-gimignano/zona-badia-a-elmi-e-san-benedetto-basso.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
       "id": "san-giorgio-canavese",
       "nome": "San Giorgio Canavese",
       "provincia": "TO",
@@ -21252,6 +21818,22 @@
       "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
     },
     {
+      "id": "san-vincenzo",
+      "nome": "San Vincenzo",
+      "provincia": "LI",
+      "gestore": "Sei Toscana",
+      "lat": 43.1008,
+      "lon": 10.5382,
+      "zone": [
+        {
+          "id": "porta-a-porta",
+          "nome": "Porta a porta",
+          "file": "comuni/san-vincenzo/zona-porta-a-porta.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
       "id": "san-vito-di-cadore",
       "nome": "San Vito di Cadore",
       "provincia": "BL",
@@ -21335,6 +21917,35 @@
           "valido_al": "2027-02-28"
         }
       ]
+    },
+    {
+      "id": "sansepolcro",
+      "nome": "Sansepolcro",
+      "provincia": "AR",
+      "gestore": "Sei Toscana",
+      "lat": 43.5701,
+      "lon": 12.1413,
+      "zone": [
+        {
+          "id": "centro-storico",
+          "nome": "Centro storico",
+          "file": "comuni/sansepolcro/zona-centro-storico.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-collina-rosa",
+          "nome": "Zona Collina rosa",
+          "file": "comuni/sansepolcro/zona-zona-collina-rosa.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-collina-arancione",
+          "nome": "Zona Collina arancione",
+          "file": "comuni/sansepolcro/zona-zona-collina-arancione.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://seitoscana.it/comuni/sansepolcro/raccolta-rifiuti"
     },
     {
       "id": "sant-ambrogio-di-torino",
@@ -21608,6 +22219,22 @@
       "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
     },
     {
+      "id": "sassetta",
+      "nome": "Sassetta",
+      "provincia": "LI",
+      "gestore": "Sei Toscana",
+      "lat": 43.1284,
+      "lon": 10.644,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/sassetta/zona-zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
       "id": "sauze-d-oulx",
       "nome": "Sauze d'Oulx",
       "provincia": "TO",
@@ -21672,6 +22299,22 @@
           "nome": "Raccolta stradale (Eco-Punti)",
           "file": "comuni/scalenghe/zona-unica.json",
           "valido_al": "2099-12-31"
+        }
+      ]
+    },
+    {
+      "id": "scarlino",
+      "nome": "Scarlino",
+      "provincia": "GR",
+      "gestore": "Sei Toscana",
+      "lat": 42.9073,
+      "lon": 10.8519,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/scarlino/zona-zona-unica.json",
+          "valido_al": "2026-12-31"
         }
       ]
     },
@@ -22089,6 +22732,41 @@
       "zone_url": "https://www.gelsiambiente.it/servizi/calendario-dei-servizi/"
     },
     {
+      "id": "siena",
+      "nome": "Siena",
+      "provincia": "SI",
+      "gestore": "Sei Toscana",
+      "lat": 43.3182,
+      "lon": 11.3319,
+      "zone": [
+        {
+          "id": "via-delle-luglie",
+          "nome": "Via delle Luglie",
+          "file": "comuni/siena/zona-via-delle-luglie.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "fuori-porta-pispini",
+          "nome": "Fuori Porta Pispini",
+          "file": "comuni/siena/zona-fuori-porta-pispini.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "via-esterna-fontebranda",
+          "nome": "Via esterna Fontebranda",
+          "file": "comuni/siena/zona-via-esterna-fontebranda.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "confine-volte-basse",
+          "nome": "Confine Volte Basse",
+          "file": "comuni/siena/zona-confine-volte-basse.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://seitoscana.it/comuni/siena/raccolta-rifiuti"
+    },
+    {
       "id": "silea",
       "nome": "Silea",
       "provincia": "TV",
@@ -22325,6 +23003,29 @@
           "valido_al": "2027-02-28"
         }
       ]
+    },
+    {
+      "id": "sovicille",
+      "nome": "Sovicille",
+      "provincia": "SI",
+      "gestore": "Sei Toscana",
+      "lat": 43.2802,
+      "lon": 11.2283,
+      "zone": [
+        {
+          "id": "zona-1",
+          "nome": "Zona 1",
+          "file": "comuni/sovicille/zona-zona-1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-2",
+          "nome": "Zona 2",
+          "file": "comuni/sovicille/zona-zona-2.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://seitoscana.it/comuni/sovicille/raccolta-rifiuti"
     },
     {
       "id": "sovico",
@@ -22652,6 +23353,35 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "suvereto",
+      "nome": "Suvereto",
+      "provincia": "LI",
+      "gestore": "Sei Toscana",
+      "lat": 43.0793,
+      "lon": 10.6791,
+      "zone": [
+        {
+          "id": "zona-1",
+          "nome": "Zona 1",
+          "file": "comuni/suvereto/zona-zona-1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-2",
+          "nome": "Zona 2",
+          "file": "comuni/suvereto/zona-zona-2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-2-casetta",
+          "nome": "Zona 2 – Casetta",
+          "file": "comuni/suvereto/zona-zona-2-casetta.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://seitoscana.it/comuni/suvereto/raccolta-rifiuti"
     },
     {
       "id": "taceno",

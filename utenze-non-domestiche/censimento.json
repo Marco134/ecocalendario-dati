@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1576,
+ "totale": 1607,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -16685,6 +16685,316 @@
    "fonte": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari",
    "verificato": "2026-11-29",
    "nota": "Calendario domestico 2026 pubblicato; per le utenze non domestiche verificare sul sito del gestore."
+  },
+  {
+   "id": "abbadia-san-salvatore",
+   "nome": "Abbadia San Salvatore",
+   "provincia": "SI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/abbadia-san-salvatore/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "asciano",
+   "nome": "Asciano",
+   "provincia": "SI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/asciano/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "montalcino",
+   "nome": "Montalcino",
+   "provincia": "SI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/montalcino/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "casole-d-elsa",
+   "nome": "Casole d'Elsa",
+   "provincia": "SI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/casole-delsa/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "arezzo",
+   "nome": "Arezzo",
+   "provincia": "AR",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/arezzo/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "castel-del-piano",
+   "nome": "Castel del Piano",
+   "provincia": "GR",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/castel-del-piano/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "gavorrano",
+   "nome": "Gavorrano",
+   "provincia": "GR",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/gavorrano/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "castagneto-carducci",
+   "nome": "Castagneto Carducci",
+   "provincia": "LI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/castagneto-carducci/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "chiusdino",
+   "nome": "Chiusdino",
+   "provincia": "SI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/chiusdino/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "magliano-in-toscana",
+   "nome": "Magliano in Toscana",
+   "provincia": "GR",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/magliano-in-toscana/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "colle-di-val-d-elsa",
+   "nome": "Colle di Val d'Elsa",
+   "provincia": "SI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/colle-di-val-delsa/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "arcidosso",
+   "nome": "Arcidosso",
+   "provincia": "GR",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/arcidosso/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "sansepolcro",
+   "nome": "Sansepolcro",
+   "provincia": "AR",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/sansepolcro/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "suvereto",
+   "nome": "Suvereto",
+   "provincia": "LI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/suvereto/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "piancastagnaio",
+   "nome": "Piancastagnaio",
+   "provincia": "SI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/piancastagnaio/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "campiglia-marittima",
+   "nome": "Campiglia Marittima",
+   "provincia": "LI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/campiglia-marittima/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "piombino",
+   "nome": "Piombino",
+   "provincia": "LI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/piombino/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "castell-azzara",
+   "nome": "Castell'Azzara",
+   "provincia": "GR",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/castellazzara/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "civitella-paganico",
+   "nome": "Civitella Paganico",
+   "provincia": "GR",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/civitella-paganico/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "radicondoli",
+   "nome": "Radicondoli",
+   "provincia": "SI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/radicondoli/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "san-gimignano",
+   "nome": "San Gimignano",
+   "provincia": "SI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/san-gimignano/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "cetona",
+   "nome": "Cetona",
+   "provincia": "SI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/cetona/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "monticiano",
+   "nome": "Monticiano",
+   "provincia": "SI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/monticiano/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "sovicille",
+   "nome": "Sovicille",
+   "provincia": "SI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/sovicille/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "siena",
+   "nome": "Siena",
+   "provincia": "SI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/siena/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "radicofani",
+   "nome": "Radicofani",
+   "provincia": "SI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/radicofani/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "san-vincenzo",
+   "nome": "San Vincenzo",
+   "provincia": "LI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/san-vincenzo/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "rapolano-terme",
+   "nome": "Rapolano Terme",
+   "provincia": "SI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/rapolano-terme/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "scarlino",
+   "nome": "Scarlino",
+   "provincia": "GR",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/scarlino/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "poggibonsi",
+   "nome": "Poggibonsi",
+   "provincia": "SI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/poggibonsi/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "sassetta",
+   "nome": "Sassetta",
+   "provincia": "LI",
+   "gestore": "Sei Toscana",
+   "stato": "fonte_individuata",
+   "fonte": "https://seitoscana.it/comuni/sassetta/raccolta-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
   }
  ]
 }

@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "comune": "Arezzo",
+ "provincia": "AR",
+ "gestore": "Sei Toscana",
+ "zona": "Zona 6",
+ "valido_dal": "2026-11-29",
+ "valido_al": "2026-12-31",
+ "esposizione": "Esporre i rifiuti dalle 21:00 del giorno precedente alle 6:00 del mattino.",
+ "fonte": "Pieghevole raccolta differenziata Sei Toscana – https://static.seitoscana.it/gestionerifiuti/425/nuova%20PIEGHEVOLE%20-%20Arezzo%20ZONA%206_KbKJZ.pdf",
+ "raccolte": {
+  "2026-12-01": [
+   "carta",
+   "plastica",
+   "organico"
+  ],
+  "2026-12-05": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2026-12-12": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2026-12-15": [
+   "carta",
+   "plastica",
+   "organico"
+  ],
+  "2026-12-19": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2026-12-22": [
+   "carta",
+   "plastica",
+   "organico"
+  ],
+  "2026-12-29": [
+   "carta",
+   "plastica",
+   "organico"
+  ]
+ },
+ "note": [
+  "Schema settimanale del pieghevole Sei Toscana, ripetuto ogni settimana (modello confermato da Marco il 29/11/2026).",
+  "Zona 6: Puliciano, Rigutino, Vitiano, Frassineto, Ottavo e Poggio Ciliegio.",
+  "Festivi dell’8, 25 e 26 dicembre esclusi: verificare sul sito del gestore.",
+  "Per sapere la propria zona: verificare sul sito del gestore."
+ ]
+}
