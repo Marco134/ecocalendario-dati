@@ -6465,6 +6465,25 @@
       "regole_en": [
         "Call TSA to book. Collection of up to three medium-sized items at street level on public land."
       ]
+    },
+    {
+      "id": "tsa-citta-della-pieve",
+      "nome": "TSA Trasimeno Servizi Ambientali · Città della Pieve",
+      "gestori": [],
+      "comuni": [
+        "citta-della-pieve"
+      ],
+      "telefono": "800 23 91 95",
+      "fonte": "https://www.tsaweb.it/pagine/ritiro-ingombranti-citta-della-pieve",
+      "prenotazione": false,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "Chiamare TSA per un appuntamento. Massimo tre pezzi di media dimensione, su area pubblica a piano strada."
+      ],
+      "regole_en": [
+        "Call TSA to book collection of up to three medium-size items."
+      ]
     }
   ]
 }

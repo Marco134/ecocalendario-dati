@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "aggiornato": "2026-11-29",
+  "gestore": "TSA Trasimeno Servizi Ambientali",
+  "numero_verde": "800 23 91 95",
+  "fonte": "https://www.tsaweb.it/pagine/ricicleria-citta-della-pieve",
+  "accesso": "Utenze domestiche con tessera sanitaria dell’intestatario TARI.",
+  "avviso": "Chiuse l’8, il 25 e il 26 dicembre. Verificare gli orari stagionali.",
+  "centri": [
+    {
+      "id": "tsa-pieve-canale",
+      "tipo": "raccolta",
+      "comune": "Città della Pieve",
+      "indirizzo": "Ricicleria di località Canale",
+      "per": "domestiche",
+      "orari": {
+        "3": [
+          [
+            "09:00",
+            "12:00"
+          ]
+        ],
+        "5": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ],
+        "7": [
+          [
+            "09:00",
+            "12:00"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "fonte": "https://www.tsaweb.it/pagine/ricicleria-citta-della-pieve",
+      "lat": 42.9624971,
+      "lon": 11.9995899,
+      "avviso": "Da aprile a settembre le aperture pomeridiane passano a 15:30–18:30. Chiusura l’8, il 25 e il 26 dicembre."
+    },
+    {
+      "id": "tsa-pieve-moiano",
+      "tipo": "raccolta",
+      "comune": "Città della Pieve",
+      "indirizzo": "Ricicleria di località Moiano",
+      "per": "domestiche",
+      "orari": {
+        "2": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ],
+        "4": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ],
+        "6": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "fonte": "https://www.tsaweb.it/pagine/ricicleria-citta-della-pieve",
+      "lat": 43.010598,
+      "lon": 12.0083009,
+      "avviso": "Da aprile a settembre le aperture pomeridiane passano a 15:30–18:30. Chiusura l’8, il 25 e il 26 dicembre."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "comune": "Città della Pieve",
+  "provincia": "PG",
+  "gestore": "TSA Trasimeno Servizi Ambientali",
+  "zona": "UnD 2 F2 · PM · Moiano · Capozucca e Maranzano",
+  "valido_dal": "2026-11-29",
+  "valido_al": "2026-12-31",
+  "esposizione": "Esporre su suolo pubblico la sera precedente.",
+  "fonte": "https://www.tsaweb.it/MC-API/Risorse/StreamAttributoMediaOriginale.ashx?guid=7F50608A-40DA-45BA-91F5-B8B5AC806AFD",
+  "note": [
+    "Abbinamento verificato per gli indirizzi indicati. Per altre vie e civici consultare la ricerca ufficiale TSA.",
+    "I turni settimanali dell’8, 25 e 26 dicembre sono da confermare con TSA. Nei dati sono riportate le date esplicite del PDF e i turni ordinari degli altri giorni.",
+    "Il PDF riporta una fascia spuntata per l’indirizzo. Chiedere a TSA i giri di vetro e metalli."
+  ],
+  "raccolte": {
+    "2026-12-01": [
+      "carta",
+      "organico"
+    ],
+    "2026-12-03": [
+      "indifferenziato"
+    ],
+    "2026-12-04": [
+      "plastica",
+      "organico"
+    ],
+    "2026-12-10": [
+      "indifferenziato"
+    ],
+    "2026-12-11": [
+      "plastica",
+      "organico"
+    ],
+    "2026-12-15": [
+      "carta",
+      "organico"
+    ],
+    "2026-12-17": [
+      "indifferenziato"
+    ],
+    "2026-12-18": [
+      "plastica",
+      "organico"
+    ],
+    "2026-12-22": [
+      "carta",
+      "organico"
+    ],
+    "2026-12-24": [
+      "indifferenziato"
+    ],
+    "2026-12-29": [
+      "carta",
+      "organico"
+    ],
+    "2026-12-31": [
+      "indifferenziato"
+    ]
+  }
+}

@@ -27109,6 +27109,48 @@
      "valido_al": "2026-12-31"
     }
    ]
+  },
+  {
+   "id": "citta-della-pieve",
+   "nome": "Città della Pieve",
+   "provincia": "PG",
+   "gestore": "TSA Trasimeno Servizi Ambientali",
+   "consorzio": "tsa-citta-della-pieve-und",
+   "lat": 42.9549,
+   "lon": 12.0058,
+   "zone_url": "https://www.tsaweb.it/pagine/calendari-citta-della-pieve",
+   "zone": [
+    {
+     "id": "und-1-f2",
+     "nome": "UnD 1 F2 · AM · Via Roma e via P. Vannucci",
+     "file": "comuni/citta-della-pieve/zona-und-1-f2.json",
+     "valido_al": "2026-12-31"
+    },
+    {
+     "id": "und-2-f3",
+     "nome": "UnD 2 F3 · PM · Moiano · S.S. 71 Umbro Casentinese",
+     "file": "comuni/citta-della-pieve/zona-und-2-f3.json",
+     "valido_al": "2026-12-31"
+    },
+    {
+     "id": "und-1-f3",
+     "nome": "UnD 1 F3 · AM · Ponticelli · S.P. 308 Fondovalle",
+     "file": "comuni/citta-della-pieve/zona-und-1-f3.json",
+     "valido_al": "2026-12-31"
+    },
+    {
+     "id": "und-2-f2",
+     "nome": "UnD 2 F2 · PM · Moiano · Capozucca e Maranzano",
+     "file": "comuni/citta-della-pieve/zona-und-2-f2.json",
+     "valido_al": "2026-12-31"
+    },
+    {
+     "id": "und-2-f1",
+     "nome": "UnD 2 F1 · PM · Po’ Bandino · S.V. del Tresaccio",
+     "file": "comuni/citta-della-pieve/zona-und-2-f1.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
   }
  ],
  "consorzi": {
@@ -28048,6 +28090,12 @@
    "gestore": "TSA Trasimeno Servizi Ambientali",
    "ecocentri": "ecocentri/tsa-passignano-und.json",
    "regole": "regole/tsa-passignano-und.json"
+  },
+  "tsa-citta-della-pieve-und": {
+   "nome": "TSA Trasimeno Servizi Ambientali · Città della Pieve",
+   "gestore": "TSA Trasimeno Servizi Ambientali",
+   "ecocentri": "ecocentri/tsa-citta-della-pieve-und.json",
+   "regole": "regole/tsa-citta-della-pieve-und.json"
   }
  }
 }

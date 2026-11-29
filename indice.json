@@ -29237,6 +29237,48 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "citta-della-pieve",
+      "nome": "Città della Pieve",
+      "provincia": "PG",
+      "gestore": "TSA Trasimeno Servizi Ambientali",
+      "consorzio": "tsa-citta-della-pieve",
+      "lat": 42.9549,
+      "lon": 12.0058,
+      "zone_url": "https://www.tsaweb.it/pagine/calendari-citta-della-pieve",
+      "zone": [
+        {
+          "id": "ad-ud-m1",
+          "nome": "AD_UD_M1 · Via Roma e via P. Vannucci",
+          "file": "comuni/citta-della-pieve/zona-ad-ud-m1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "bd-ud-zona2-a",
+          "nome": "BD_UD_ZONA2_a · Moiano · S.S. 71 Umbro Casentinese",
+          "file": "comuni/citta-della-pieve/zona-bd-ud-zona2-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "bd-ud-zona6",
+          "nome": "BD_UD_ZONA6 · Ponticelli · S.P. 308 Fondovalle",
+          "file": "comuni/citta-della-pieve/zona-bd-ud-zona6.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "bd-ud-zona5-a",
+          "nome": "BD_UD_ZONA5_a · Moiano · Capozucca e Maranzano",
+          "file": "comuni/citta-della-pieve/zona-bd-ud-zona5-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "bd-ud-zona1",
+          "nome": "BD_UD_ZONA1 · Po’ Bandino · S.V. del Tresaccio",
+          "file": "comuni/citta-della-pieve/zona-bd-ud-zona1.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -29988,6 +30030,12 @@
       "gestore": "TSA Trasimeno Servizi Ambientali",
       "ecocentri": "ecocentri/tsa-piegaro.json",
       "regole": "regole/tsa-piegaro.json"
+    },
+    "tsa-citta-della-pieve": {
+      "nome": "TSA Trasimeno Servizi Ambientali · Città della Pieve",
+      "gestore": "TSA Trasimeno Servizi Ambientali",
+      "ecocentri": "ecocentri/tsa-citta-della-pieve.json",
+      "regole": "regole/tsa-citta-della-pieve.json"
     }
   },
   "tipi_en": {
