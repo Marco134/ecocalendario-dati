@@ -6537,7 +6537,8 @@
         "trevi",
         "spoleto",
         "nocera-umbra",
-        "valtopina"
+        "valtopina",
+        "sellano"
       ],
       "telefono": "800 280 328",
       "fonte": "https://www.valleumbraservizi.it/ingombranti",
@@ -6587,6 +6588,177 @@
       ],
       "regole_en": [
         "Contact VUS to book and confirm accepted items, limits and collection date."
+      ]
+    },
+    {
+      "id": "vus-cascia",
+      "nome": "Valle Umbra Servizi · Cascia",
+      "gestori": [],
+      "comuni": [
+        "cascia"
+      ],
+      "telefono": "800 280 328",
+      "fonte": "https://www.valleumbraservizi.it/public/vus/Trasparenza%20Arera/Carte%20della%20qualit%C3%A0%20del%20servizio%20integrato%20di%20gestione%20dei%20rifiuti%20urbani/cdscomunedicascia071223.pdf | https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798=",
+      "prenotazione": false,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "Contattare VUS per il ritiro su chiamata. Concordare i materiali, le quantità e il giorno di esposizione."
+      ],
+      "regole_en": [
+        "Contact VUS to confirm accepted items, limits and collection day."
+      ]
+    },
+    {
+      "id": "vus-norcia",
+      "nome": "Valle Umbra Servizi · Norcia",
+      "gestori": [],
+      "comuni": [
+        "norcia"
+      ],
+      "telefono": "800 280 328",
+      "fonte": "https://www.valleumbraservizi.it/public/vus/Trasparenza%20Arera/Carte%20della%20qualit%C3%A0%20del%20servizio%20integrato%20di%20gestione%20dei%20rifiuti%20urbani/cdscomunedinorcia071223.pdf | https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798=",
+      "prenotazione": false,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "Contattare VUS per il ritiro su chiamata. Concordare i materiali, le quantità e il giorno di esposizione."
+      ],
+      "regole_en": [
+        "Contact VUS to confirm accepted items, limits and collection day."
+      ]
+    },
+    {
+      "id": "vus-cerreto-di-spoleto",
+      "nome": "Valle Umbra Servizi · Cerreto di Spoleto",
+      "gestori": [],
+      "comuni": [
+        "cerreto-di-spoleto"
+      ],
+      "telefono": "800 280 328",
+      "fonte": "https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798= | https://www.valleumbraservizi.it/public/vus/Trasparenza%20Arera/Carte%20della%20qualit%C3%A0%20del%20servizio%20integrato%20di%20gestione%20dei%20rifiuti%20urbani/cdscomunedicerretodispoleto071223.pdf",
+      "prenotazione": false,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "AURI indica il ritiro a domicilio per le grandi attività. Per le famiglie e le altre attività verificare il centro di raccolta e i materiali ammessi."
+      ],
+      "regole_en": [
+        "Ask VUS about bulky waste drop-off and any eligible collection service."
+      ]
+    },
+    {
+      "id": "vus-monteleone-di-spoleto",
+      "nome": "Valle Umbra Servizi · Monteleone di Spoleto",
+      "gestori": [],
+      "comuni": [
+        "monteleone-di-spoleto"
+      ],
+      "telefono": "800 280 328",
+      "fonte": "https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798= | https://www.valleumbraservizi.it/public/vus/Trasparenza%20Arera/Carte%20della%20qualit%C3%A0%20del%20servizio%20integrato%20di%20gestione%20dei%20rifiuti%20urbani/cdscomunedimonteleonedispoleto071223.pdf",
+      "prenotazione": false,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "AURI indica il ritiro a domicilio per le grandi attività. Per le famiglie e le altre attività verificare il centro di raccolta e i materiali ammessi."
+      ],
+      "regole_en": [
+        "Ask VUS about bulky waste drop-off and any eligible collection service."
+      ]
+    },
+    {
+      "id": "vus-poggiodomo",
+      "nome": "Valle Umbra Servizi · Poggiodomo",
+      "gestori": [],
+      "comuni": [
+        "poggiodomo"
+      ],
+      "telefono": "800 280 328",
+      "fonte": "https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798= | https://www.valleumbraservizi.it/public/vus/Trasparenza%20Arera/Carte%20della%20qualit%C3%A0%20del%20servizio%20integrato%20di%20gestione%20dei%20rifiuti%20urbani/cdscomunedipoggiodomo071223.pdf",
+      "prenotazione": false,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "AURI indica il ritiro a domicilio per le grandi attività. Per le famiglie e le altre attività verificare il centro di raccolta e i materiali ammessi."
+      ],
+      "regole_en": [
+        "Ask VUS about bulky waste drop-off and any eligible collection service."
+      ]
+    },
+    {
+      "id": "vus-preci",
+      "nome": "Valle Umbra Servizi · Preci",
+      "gestori": [],
+      "comuni": [
+        "preci"
+      ],
+      "telefono": "800 280 328",
+      "fonte": "https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798= | https://www.valleumbraservizi.it/public/vus/Trasparenza%20Arera/Carte%20della%20qualit%C3%A0%20del%20servizio%20integrato%20di%20gestione%20dei%20rifiuti%20urbani/cdscomunedipreci071223.pdf",
+      "prenotazione": false,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "AURI indica il conferimento stradale degli ingombranti. Chiedere a VUS dove e quando conferire."
+      ],
+      "regole_en": [
+        "Ask VUS about bulky waste drop-off and any eligible collection service."
+      ]
+    },
+    {
+      "id": "vus-sant-anatolia-di-narco",
+      "nome": "Valle Umbra Servizi · Sant’Anatolia di Narco",
+      "gestori": [],
+      "comuni": [
+        "sant-anatolia-di-narco"
+      ],
+      "telefono": "800 280 328",
+      "fonte": "https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798= | https://www.valleumbraservizi.it/public/vus/Trasparenza%20Arera/Carte%20della%20qualit%C3%A0%20del%20servizio%20integrato%20di%20gestione%20dei%20rifiuti%20urbani/cdscomunedisantanatoliadinarco071223.pdf",
+      "prenotazione": false,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "AURI indica il ritiro a domicilio per le grandi attività. Per le famiglie e le altre attività verificare il centro di raccolta e i materiali ammessi."
+      ],
+      "regole_en": [
+        "Ask VUS about bulky waste drop-off and any eligible collection service."
+      ]
+    },
+    {
+      "id": "vus-scheggino",
+      "nome": "Valle Umbra Servizi · Scheggino",
+      "gestori": [],
+      "comuni": [
+        "scheggino"
+      ],
+      "telefono": "800 280 328",
+      "fonte": "https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798= | https://www.valleumbraservizi.it/public/vus/Trasparenza%20Arera/Carte%20della%20qualit%C3%A0%20del%20servizio%20integrato%20di%20gestione%20dei%20rifiuti%20urbani/cdscomunedischeggino071223.pdf",
+      "prenotazione": false,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "AURI indica il ritiro a domicilio per le grandi attività. Per le famiglie e le altre attività verificare il centro di raccolta e i materiali ammessi."
+      ],
+      "regole_en": [
+        "Ask VUS about bulky waste drop-off and any eligible collection service."
+      ]
+    },
+    {
+      "id": "vus-vallo-di-nera",
+      "nome": "Valle Umbra Servizi · Vallo di Nera",
+      "gestori": [],
+      "comuni": [
+        "vallo-di-nera"
+      ],
+      "telefono": "800 280 328",
+      "fonte": "https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798= | https://www.valleumbraservizi.it/public/vus/Trasparenza%20Arera/Carte%20della%20qualit%C3%A0%20del%20servizio%20integrato%20di%20gestione%20dei%20rifiuti%20urbani/cdscomunedivallodinera071223.pdf",
+      "prenotazione": false,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "AURI indica il ritiro a domicilio per le grandi attività. Per le famiglie e le altre attività verificare il centro di raccolta e i materiali ammessi."
+      ],
+      "regole_en": [
+        "Ask VUS about bulky waste drop-off and any eligible collection service."
       ]
     }
   ]

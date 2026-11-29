@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1435,
+ "totale": 1445,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -15260,6 +15260,116 @@
    "verificato": "2026-11-29",
    "zone_und": 1,
    "nota": "Verificato l’accesso ai centri. Turni e recuperi delle attività da confermare per civico e categoria."
+  },
+  {
+   "id": "cascia",
+   "nome": "Cascia",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798= | https://www.valleumbraservizi.it/centri-di-raccolta",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Turni per civico, categorie e circuiti dedicati alle attività da confermare con VUS."
+  },
+  {
+   "id": "cerreto-di-spoleto",
+   "nome": "Cerreto di Spoleto",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798= | https://www.valleumbraservizi.it/centri-di-raccolta",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Turni per civico, categorie e circuiti dedicati alle attività da confermare con VUS."
+  },
+  {
+   "id": "monteleone-di-spoleto",
+   "nome": "Monteleone di Spoleto",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798= | https://www.valleumbraservizi.it/centri-di-raccolta",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Turni per civico, categorie e circuiti dedicati alle attività da confermare con VUS."
+  },
+  {
+   "id": "norcia",
+   "nome": "Norcia",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798= | https://www.valleumbraservizi.it/centri-di-raccolta",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Turni per civico, categorie e circuiti dedicati alle attività da confermare con VUS."
+  },
+  {
+   "id": "poggiodomo",
+   "nome": "Poggiodomo",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798= | https://www.valleumbraservizi.it/centri-di-raccolta",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Turni per civico, categorie e circuiti dedicati alle attività da confermare con VUS."
+  },
+  {
+   "id": "preci",
+   "nome": "Preci",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798= | https://www.valleumbraservizi.it/centri-di-raccolta",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Turni per civico, categorie e circuiti dedicati alle attività da confermare con VUS."
+  },
+  {
+   "id": "sant-anatolia-di-narco",
+   "nome": "Sant’Anatolia di Narco",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798= | https://www.valleumbraservizi.it/centri-di-raccolta",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Turni per civico, categorie e circuiti dedicati alle attività da confermare con VUS."
+  },
+  {
+   "id": "scheggino",
+   "nome": "Scheggino",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798= | https://www.valleumbraservizi.it/centri-di-raccolta",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Turni per civico, categorie e circuiti dedicati alle attività da confermare con VUS."
+  },
+  {
+   "id": "sellano",
+   "nome": "Sellano",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798= | https://www.valleumbraservizi.it/centri-di-raccolta",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Turni per civico, categorie e circuiti dedicati alle attività da confermare con VUS."
+  },
+  {
+   "id": "vallo-di-nera",
+   "nome": "Vallo di Nera",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.auriumbria.it/wp-content/uploads/2026/05/controllo-rifiuti-2025_relazione_sub3.pdf?x48798= | https://www.valleumbraservizi.it/centri-di-raccolta",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Turni per civico, categorie e circuiti dedicati alle attività da confermare con VUS."
   }
  ]
 }

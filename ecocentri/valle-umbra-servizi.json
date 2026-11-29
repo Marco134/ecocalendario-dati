@@ -350,6 +350,90 @@
       "lat": 42.7480647,
       "lon": 12.7112979,
       "avviso": "Orari invernali in vigore fino al 27 giugno 2027. Consultare gli avvisi VUS sulle chiusure."
+    },
+    {
+      "id": "vus-cascia-palmaiolo",
+      "tipo": "raccolta",
+      "comune": "Cascia",
+      "indirizzo": "Località Palmaiolo",
+      "lat": 42.7263829,
+      "lon": 13.0443591,
+      "per": "tutte",
+      "orari": {
+        "1": [
+          [
+            "15:30",
+            "18:00"
+          ]
+        ],
+        "3": [
+          [
+            "09:30",
+            "12:00"
+          ]
+        ],
+        "5": [
+          [
+            "09:30",
+            "12:00"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "fonte": "https://www.valleumbraservizi.it/public/vus/Ambiente/centri%20di%20raccolta/cdr-orari_inverno-2026_agg.to-15-10-26.pdf",
+      "avviso": "Orari invernali fino al 27 giugno 2027. Verificare gli avvisi sulle chiusure."
+    },
+    {
+      "id": "vus-norcia-via-del-lavoro",
+      "tipo": "raccolta",
+      "comune": "Norcia",
+      "indirizzo": "Zona industriale, via del Lavoro",
+      "lat": 42.7804847,
+      "lon": 13.0974074,
+      "per": "tutte",
+      "orari": {
+        "2": [
+          [
+            "07:30",
+            "12:30"
+          ]
+        ],
+        "4": [
+          [
+            "07:30",
+            "12:30"
+          ]
+        ],
+        "6": [
+          [
+            "07:30",
+            "12:30"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "fonte": "https://www.valleumbraservizi.it/public/vus/Ambiente/centri%20di%20raccolta/cdr-orari_inverno-2026_agg.to-15-10-26.pdf",
+      "avviso": "Orari invernali fino al 27 giugno 2027. Verificare gli avvisi sulle chiusure."
+    },
+    {
+      "id": "vus-sant-anatolia-castel-san-felice",
+      "tipo": "raccolta",
+      "comune": "Sant’Anatolia di Narco",
+      "indirizzo": "Località Castel San Felice",
+      "lat": 42.7423611,
+      "lon": 12.8366111,
+      "per": "tutte",
+      "orari": {
+        "1": [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "fonte": "https://www.valleumbraservizi.it/public/vus/Ambiente/centri%20di%20raccolta/cdr-orari_inverno-2026_agg.to-15-10-26.pdf",
+      "avviso": "Orari invernali fino al 27 giugno 2027. Verificare gli avvisi sulle chiusure."
     }
   ]
 }
