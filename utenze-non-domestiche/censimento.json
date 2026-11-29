@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1413,
+ "totale": 1415,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -15013,6 +15013,30 @@
    "fonte": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=86183&codice_round=85741",
    "verificato": "2026-11-29",
    "nota": "Aggiudicazione transitoria a Ciclat con determina 145 del 19 maggio 2026. Da acquisire decorrenza effettiva e calendario UD/UND associato. Il prospetto Ecotecnica del 2023 riguarda il servizio precedente."
+  },
+  {
+   "id": "sassoferrato",
+   "nome": "Sassoferrato",
+   "provincia": "AN",
+   "gestore": "AnconAmbiente",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.comune.sassoferrato.an.it/novita/comunicati_stampa/novita_218.html",
+   "verificato": "2026-11-29",
+   "nota": "Il Comune indica l’applicazione alle attività dell’area ad alta densità abitativa. Consultare il gestore per gli orari di esposizione e le altre zone.",
+   "valido_al": "2026-12-31",
+   "zone_und": 1
+  },
+  {
+   "id": "paciano",
+   "nome": "Paciano",
+   "provincia": "PG",
+   "gestore": "TSA Trasimeno Servizi Ambientali",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.tsaweb.it/MC-API/Risorse/StreamRisorsa.ashx?guid=bed3606a-0e13-4952-93de-e3aff4565c5f | https://www.tsaweb.it/articolo/a-paciano-cambia-la-frequenza-di-raccolta-del-secco-residuo",
+   "verificato": "2026-11-29",
+   "nota": "TSA conferma il passaggio a frequenza quindicinale anche per le attività. La frequenza settimanale per le attività ricettive termina il 30 settembre. Verificare con TSA carta, plastica e accesso alla ricicleria.",
+   "valido_al": "2026-12-31",
+   "zone_und": 1
   }
  ]
 }

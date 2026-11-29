@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "comune": "Paciano",
+  "provincia": "PG",
+  "gestore": "TSA Trasimeno Servizi Ambientali",
+  "zona": "Famiglie",
+  "valido_dal": "2026-11-29",
+  "valido_al": "2026-12-31",
+  "fonte": "https://www.tsaweb.it/MC-API/Risorse/StreamRisorsa.ashx?guid=bed3606a-0e13-4952-93de-e3aff4565c5f",
+  "raccolte": {
+    "2026-12-01": [
+      "indifferenziato"
+    ],
+    "2026-12-03": [
+      "carta"
+    ],
+    "2026-12-10": [
+      "plastica"
+    ],
+    "2026-12-15": [
+      "indifferenziato"
+    ],
+    "2026-12-17": [
+      "carta"
+    ],
+    "2026-12-24": [
+      "plastica"
+    ],
+    "2026-12-29": [
+      "indifferenziato"
+    ],
+    "2026-12-31": [
+      "carta"
+    ]
+  },
+  "note": [
+    "Date lette nel calendario ufficiale 2026."
+  ],
+  "info": "Esporre la sera precedente. Organico nei contenitori stradali, vetro nelle campane, latta e alluminio alla ricicleria.",
+  "info_en": "Dates from the official 2026 collection schedule."
+}

@@ -6332,6 +6332,44 @@
       "regole_en": [
         "Contact the operator to book bulky waste pickup and confirm the conditions."
       ]
+    },
+    {
+      "id": "anconambiente-sassoferrato",
+      "nome": "AnconAmbiente · Sassoferrato",
+      "gestori": [],
+      "comuni": [
+        "sassoferrato"
+      ],
+      "telefono": "800 680 800",
+      "fonte": "https://www.anconambiente.it/ritiro-gratuito-ingombranti-sfalci/",
+      "prenotazione": true,
+      "prenota_url": "https://www.anconambiente.it/invia-una-segnalazione-o-prenota-il-tuo-ritiro-gratuito/",
+      "verificato": "2026-11-29",
+      "regole": [
+        "AnconAmbiente indica un servizio gratuito per ingombranti, sfalci e potature. Prenotare online o chiedere al numero verde le condizioni per la propria utenza."
+      ],
+      "regole_en": [
+        "Contact the operator to book bulky waste collection."
+      ]
+    },
+    {
+      "id": "tsa-paciano",
+      "nome": "TSA Trasimeno Servizi Ambientali · Paciano",
+      "gestori": [],
+      "comuni": [
+        "paciano"
+      ],
+      "telefono": "800 23 91 95",
+      "fonte": "https://www.tsaweb.it/pagine/comune-di-paciano",
+      "prenotazione": true,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "Per le famiglie, ritiro su appuntamento di massimo tre pezzi di media dimensione. Esporre a piano strada nel luogo concordato. Contattare TSA."
+      ],
+      "regole_en": [
+        "Contact the operator to book bulky waste collection."
+      ]
     }
   ]
 }

@@ -26995,6 +26995,42 @@
      "valido_al": "2026-12-31"
     }
    ]
+  },
+  {
+   "id": "sassoferrato",
+   "nome": "Sassoferrato",
+   "provincia": "AN",
+   "gestore": "AnconAmbiente",
+   "consorzio": "anconambiente-sassoferrato-und",
+   "lat": 43.436,
+   "lon": 12.857,
+   "zone_url": "https://www.comune.sassoferrato.an.it/novita/comunicati_stampa/novita_216.html",
+   "zone": [
+    {
+     "id": "alta-densita",
+     "nome": "Attività · Alta densità abitativa",
+     "file": "comuni/sassoferrato/zona-alta-densita.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "paciano",
+   "nome": "Paciano",
+   "provincia": "PG",
+   "gestore": "TSA Trasimeno Servizi Ambientali",
+   "consorzio": "tsa-paciano-und",
+   "lat": 43.023,
+   "lon": 12.072,
+   "zone_url": "https://www.tsaweb.it/pagine/calendari-raccolta-paciano",
+   "zone": [
+    {
+     "id": "secco-residuo",
+     "nome": "Attività · Secco residuo",
+     "file": "comuni/paciano/zona-secco-residuo.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
   }
  ],
  "consorzi": {
@@ -27910,6 +27946,18 @@
    "gestore": "Ciclat · Teknowaste",
    "ecocentri": "ecocentri/teknowaste-torchiarolo-und.json",
    "regole": "regole/teknowaste-torchiarolo-und.json"
+  },
+  "anconambiente-sassoferrato-und": {
+   "nome": "AnconAmbiente · Sassoferrato",
+   "gestore": "AnconAmbiente",
+   "ecocentri": "ecocentri/anconambiente-sassoferrato-und.json",
+   "regole": "regole/anconambiente-sassoferrato-und.json"
+  },
+  "tsa-paciano-und": {
+   "nome": "TSA Trasimeno Servizi Ambientali · Paciano",
+   "gestore": "TSA Trasimeno Servizi Ambientali",
+   "ecocentri": "ecocentri/tsa-paciano-und.json",
+   "regole": "regole/tsa-paciano-und.json"
   }
  }
 }

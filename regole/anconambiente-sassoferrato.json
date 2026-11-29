@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "nome": "AnconAmbiente · Sassoferrato",
+  "fonte": "https://www.comune.sassoferrato.an.it/novita/comunicati_stampa/novita_216.html",
+  "voci": {
+    "organico": {
+      "dove": "organico"
+    },
+    "imballaggi in carta e cartone": {
+      "dove": "carta"
+    },
+    "imballaggi in plastica": {
+      "dove": "plastica"
+    },
+    "imballaggi in vetro": {
+      "dove": "vetro"
+    },
+    "secco residuo": {
+      "dove": "indifferenziato"
+    },
+    "imballaggi metallici": {
+      "dove": "plastica",
+      "nota": "Plastica e metalli nello stesso circuito del prospetto."
+    }
+  }
+}
