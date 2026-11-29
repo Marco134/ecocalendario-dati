@@ -6779,6 +6779,44 @@
       "regole_en": [
         "Book a free collection of up to three medium-sized items."
       ]
+    },
+    {
+      "id": "gesenu-bettona",
+      "nome": "GESENU · Bettona",
+      "gestori": [],
+      "comuni": [
+        "bettona"
+      ],
+      "telefono": "800 66 70 36",
+      "fonte": "https://www.gesenu.it/pagina/ritiro-ingombranti-bettona",
+      "prenotazione": false,
+      "prenota_url": "https://bettona.gesenu.it/it/bettona/ritiro-ingombranti",
+      "verificato": "2026-11-29",
+      "regole": [
+        "Ritiro su prenotazione fino a tre pezzi di media dimensione. Esporre la sera precedente."
+      ],
+      "regole_en": [
+        "Book collection of up to three medium-sized items."
+      ]
+    },
+    {
+      "id": "gesenu-lisciano-niccone",
+      "nome": "GESENU per conto di Sogeco · Lisciano Niccone",
+      "gestori": [],
+      "comuni": [
+        "lisciano-niccone"
+      ],
+      "telefono": "075 844132",
+      "fonte": "https://www.gesenu.it/pagine/ritiro-ingombranti-005",
+      "prenotazione": false,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "Prenotare con gli uffici comunali. Massimo tre pezzi di media dimensione."
+      ],
+      "regole_en": [
+        "Book collection of up to three medium-sized items."
+      ]
     }
   ]
 }

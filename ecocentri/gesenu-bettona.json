@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "aggiornato": "2026-11-29",
+  "gestore": "GESENU",
+  "numero_verde": "800 66 70 36",
+  "fonte": "https://www.gesenu.it/pagine/centri-di-raccolta-comunali-bettona",
+  "accesso": "Tessera sanitaria dell’intestatario TARI e attivazione dell’accesso.",
+  "centri": [
+    {
+      "id": "gesenu-passaggio-bettona",
+      "tipo": "raccolta",
+      "comune": "Bettona",
+      "indirizzo": "Via Col di Mezzo, presso CODEP, Passaggio di Bettona",
+      "lat": 43.03096157,
+      "lon": 12.48335547,
+      "per": "domestiche",
+      "orari": {
+        "3": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ],
+        "5": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ],
+        "6": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ],
+        "7": [
+          [
+            "09:00",
+            "12:00"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "fonte": "https://www.gesenu.it/pagine/centri-di-raccolta-comunali-bettona",
+      "avviso": "Chiuso l’8, il 25 e il 26 dicembre."
+    }
+  ]
+}

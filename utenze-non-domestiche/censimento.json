@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1446,
+ "totale": 1448,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -15381,6 +15381,28 @@
    "verificato": "2026-11-29",
    "zone_und": 1,
    "nota": "Ecoisole documentate per attività del capoluogo e del Borgo di Costano. Turni e ulteriori categorie da confermare."
+  },
+  {
+   "id": "bettona",
+   "nome": "Bettona",
+   "provincia": "PG",
+   "gestore": "GESENU",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.gesenu.it/pagina/utenze-non-domestiche-000",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Turni dedicati e recuperi festivi delle attività da confermare."
+  },
+  {
+   "id": "lisciano-niccone",
+   "nome": "Lisciano Niccone",
+   "provincia": "PG",
+   "gestore": "GESENU per conto di Sogeco",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.gesenu.it/pagine/raccolta-differenziata-005",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Turni dedicati e recuperi festivi delle attività da confermare."
   }
  ]
 }

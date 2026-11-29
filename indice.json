@@ -29885,6 +29885,66 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "bettona",
+      "nome": "Bettona",
+      "provincia": "PG",
+      "gestore": "GESENU",
+      "consorzio": "gesenu-bettona",
+      "lat": 43.0136,
+      "lon": 12.4864,
+      "zone_url": "https://www.gesenu.it/pagina/calendari-bettona",
+      "zone": [
+        {
+          "id": "centro-storico",
+          "nome": "Centro storico",
+          "file": "comuni/bettona/zona-centro-storico.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "organico-1",
+          "nome": "Organico frazioni · Zona 1",
+          "file": "comuni/bettona/zona-organico-1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "organico-2",
+          "nome": "Organico frazioni · Zona 2",
+          "file": "comuni/bettona/zona-organico-2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "organico-3",
+          "nome": "Organico frazioni · Zona 3",
+          "file": "comuni/bettona/zona-organico-3.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "organico-porter",
+          "nome": "Organico frazioni · Zona Porter",
+          "file": "comuni/bettona/zona-organico-porter.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "lisciano-niccone",
+      "nome": "Lisciano Niccone",
+      "provincia": "PG",
+      "gestore": "GESENU per conto di Sogeco",
+      "consorzio": "gesenu-lisciano-niccone",
+      "lat": 43.2478,
+      "lon": 12.144,
+      "zone_url": "https://www.lisciano.org/",
+      "zone": [
+        {
+          "id": "lz1",
+          "nome": "LZ1 · Calendario comunale",
+          "file": "comuni/lisciano-niccone/zona-lz1.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -30672,6 +30732,18 @@
       "gestore": "GESENU",
       "ecocentri": "ecocentri/gesenu-bastia-umbra.json",
       "regole": "regole/gesenu-bastia-umbra.json"
+    },
+    "gesenu-bettona": {
+      "nome": "GESENU · Bettona",
+      "gestore": "GESENU",
+      "ecocentri": "ecocentri/gesenu-bettona.json",
+      "regole": "regole/gesenu-bettona.json"
+    },
+    "gesenu-lisciano-niccone": {
+      "nome": "GESENU per conto di Sogeco · Lisciano Niccone",
+      "gestore": "GESENU per conto di Sogeco",
+      "ecocentri": "ecocentri/gesenu-lisciano-niccone.json",
+      "regole": "regole/gesenu-lisciano-niccone.json"
     }
   },
   "tipi_en": {

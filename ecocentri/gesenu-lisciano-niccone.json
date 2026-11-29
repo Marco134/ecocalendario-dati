@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "aggiornato": "2026-11-29",
+  "gestore": "GESENU per conto di Sogeco",
+  "numero_verde": "800 66 70 36",
+  "fonte": "https://www.gesenu.it/pagine/centri-comunali-di-raccolta",
+  "accesso": "Conferimento presso il centro di Umbertide per i cittadini di Lisciano Niccone.",
+  "centri": [
+    {
+      "id": "gesenu-umbertide-madonna-del-moro",
+      "tipo": "raccolta",
+      "comune": "Umbertide",
+      "indirizzo": "Zona industriale Madonna del Moro",
+      "lat": 43.29388368,
+      "lon": 12.34462085,
+      "per": "domestiche",
+      "orari": {
+        "1": [
+          [
+            "14:00",
+            "17:00"
+          ]
+        ],
+        "2": [
+          [
+            "14:00",
+            "17:00"
+          ]
+        ],
+        "3": [
+          [
+            "08:00",
+            "12:00"
+          ],
+          [
+            "14:00",
+            "17:00"
+          ]
+        ],
+        "5": [
+          [
+            "14:00",
+            "17:00"
+          ]
+        ],
+        "6": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "7": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "fonte": "https://www.gesenu.it/pagine/centri-comunali-di-raccolta",
+      "avviso": "Aperto alle utenze domestiche di Lisciano Niccone. Dal 31 ottobre al 27 marzo si applica l’orario pomeridiano 14:00–17:00. Negli altri mesi è 15:00–18:00."
+    }
+  ]
+}
