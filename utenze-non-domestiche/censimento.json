@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1418,
+ "totale": 1420,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -15071,6 +15071,26 @@
    "nota": "Corrispondenza verificata solo per gli indirizzi elencati nella zona. Per le altre vie consultare la ricerca ufficiale TSA. Verificare i circuiti per attività non associati agli indirizzi campionati e le edizioni 2027.",
    "valido_al": "2026-12-31",
    "zone_und": 3
+  },
+  {
+   "id": "panicale",
+   "nome": "Panicale",
+   "provincia": "PG",
+   "gestore": "TSA Trasimeno Servizi Ambientali",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.tsaweb.it/pagine/calendari-panicale | https://www.tsaweb.it/pagine/ufficio-utenti-panicale",
+   "verificato": "2026-11-29",
+   "nota": "Il calendario 2026 pubblicato per zone non identifica i circuiti per le attività. Chiedere a TSA conferma di categorie, calendari, recuperi festivi e accesso alle riciclerie prima di usare le date per UND."
+  },
+  {
+   "id": "piegaro",
+   "nome": "Piegaro",
+   "provincia": "PG",
+   "gestore": "TSA Trasimeno Servizi Ambientali",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.tsaweb.it/pagine/calendari-raccolta-piegaro | https://www.tsaweb.it/pagine/ufficio-utenti-piegaro",
+   "verificato": "2026-11-29",
+   "nota": "Il calendario 2026 pubblicato per zone non identifica i circuiti per le attività. Chiedere a TSA conferma di categorie, calendari, recuperi festivi e accesso alle riciclerie prima di usare le date per UND."
   }
  ]
 }

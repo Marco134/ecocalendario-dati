@@ -6427,6 +6427,44 @@
       "regole_en": [
         "Contact TSA to book collection of up to three medium-size items."
       ]
+    },
+    {
+      "id": "tsa-panicale",
+      "nome": "TSA Trasimeno Servizi Ambientali · Panicale",
+      "gestori": [],
+      "comuni": [
+        "panicale"
+      ],
+      "telefono": "800 23 91 95",
+      "fonte": "https://www.tsaweb.it/pagine/ritiro-ingombranti-panicale",
+      "prenotazione": false,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "Prenotare il ritiro tramite il numero verde TSA. Massimo tre pezzi di media dimensione, a piano strada su area pubblica."
+      ],
+      "regole_en": [
+        "Call TSA to book. Collection of up to three medium-sized items at street level on public land."
+      ]
+    },
+    {
+      "id": "tsa-piegaro",
+      "nome": "TSA Trasimeno Servizi Ambientali · Piegaro",
+      "gestori": [],
+      "comuni": [
+        "piegaro"
+      ],
+      "telefono": "800 23 91 95",
+      "fonte": "https://www.tsaweb.it/pagine/ritiro-ingombranti-piegaro",
+      "prenotazione": false,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "Prenotare il ritiro tramite il numero verde TSA. Massimo tre pezzi di media dimensione, a piano strada su area pubblica."
+      ],
+      "regole_en": [
+        "Call TSA to book. Collection of up to three medium-sized items at street level on public land."
+      ]
     }
   ]
 }

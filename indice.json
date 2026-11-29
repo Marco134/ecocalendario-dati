@@ -29183,6 +29183,60 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "panicale",
+      "nome": "Panicale",
+      "provincia": "PG",
+      "gestore": "TSA Trasimeno Servizi Ambientali",
+      "consorzio": "tsa-panicale",
+      "lat": 43.0305,
+      "lon": 12.1003,
+      "zone_url": "https://www.tsaweb.it/pagine/calendari-panicale",
+      "zone": [
+        {
+          "id": "023",
+          "nome": "023 · Capoluogo e Casa Paolinami",
+          "file": "comuni/panicale/zona-023.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "024",
+          "nome": "024 · Macereto, Missiano, Casalini e altre località",
+          "file": "comuni/panicale/zona-024.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "025",
+          "nome": "025 · Tavernelle 2, Colle San Paolo e Mongiovino",
+          "file": "comuni/panicale/zona-025.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "piegaro",
+      "nome": "Piegaro",
+      "provincia": "PG",
+      "gestore": "TSA Trasimeno Servizi Ambientali",
+      "consorzio": "tsa-piegaro",
+      "lat": 42.9679,
+      "lon": 12.0844,
+      "zone_url": "https://www.tsaweb.it/pagine/calendari-raccolta-piegaro",
+      "zone": [
+        {
+          "id": "029",
+          "nome": "029 · Pietrafitta, Castiglion Fosco e altre località",
+          "file": "comuni/piegaro/zona-029.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "030",
+          "nome": "030 · Capoluogo",
+          "file": "comuni/piegaro/zona-030.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -29922,6 +29976,18 @@
       "gestore": "TSA Trasimeno Servizi Ambientali",
       "ecocentri": "ecocentri/tsa-passignano.json",
       "regole": "regole/tsa-passignano.json"
+    },
+    "tsa-panicale": {
+      "nome": "TSA Trasimeno Servizi Ambientali · Panicale",
+      "gestore": "TSA Trasimeno Servizi Ambientali",
+      "ecocentri": "ecocentri/tsa-panicale.json",
+      "regole": "regole/tsa-panicale.json"
+    },
+    "tsa-piegaro": {
+      "nome": "TSA Trasimeno Servizi Ambientali · Piegaro",
+      "gestore": "TSA Trasimeno Servizi Ambientali",
+      "ecocentri": "ecocentri/tsa-piegaro.json",
+      "regole": "regole/tsa-piegaro.json"
     }
   },
   "tipi_en": {
