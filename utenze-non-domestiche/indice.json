@@ -27031,6 +27031,54 @@
      "valido_al": "2026-12-31"
     }
    ]
+  },
+  {
+   "id": "corciano",
+   "nome": "Corciano",
+   "provincia": "PG",
+   "gestore": "TSA Trasimeno Servizi Ambientali",
+   "consorzio": "tsa-corciano-und",
+   "lat": 43.129,
+   "lon": 12.289,
+   "zone_url": "https://www.tsaweb.it/pagine/calendari-raccolta-corciano",
+   "zone": [
+    {
+     "id": "011",
+     "nome": "011 · San Mariano, Solomeo e Castelvieto",
+     "file": "comuni/corciano/zona-011.json",
+     "valido_al": "2026-12-31"
+    },
+    {
+     "id": "012",
+     "nome": "012 · Mantignana, Migiana e Capocavallo",
+     "file": "comuni/corciano/zona-012.json",
+     "valido_al": "2026-12-31"
+    },
+    {
+     "id": "013",
+     "nome": "013 · Conca del Sole, Colle della Trinità, Cipresso, Chiugiana e Rigo",
+     "file": "comuni/corciano/zona-013.json",
+     "valido_al": "2026-12-31"
+    },
+    {
+     "id": "014",
+     "nome": "014 · San Mariano, Girasole e Strozzacapponi",
+     "file": "comuni/corciano/zona-014.json",
+     "valido_al": "2026-12-31"
+    },
+    {
+     "id": "015",
+     "nome": "015 · Ellera",
+     "file": "comuni/corciano/zona-015.json",
+     "valido_al": "2026-12-31"
+    },
+    {
+     "id": "016",
+     "nome": "016 · Capoluogo, Taverne, Valmarino, Terrioli e Valpinza",
+     "file": "comuni/corciano/zona-016.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
   }
  ],
  "consorzi": {
@@ -27958,6 +28006,12 @@
    "gestore": "TSA Trasimeno Servizi Ambientali",
    "ecocentri": "ecocentri/tsa-paciano-und.json",
    "regole": "regole/tsa-paciano-und.json"
+  },
+  "tsa-corciano-und": {
+   "nome": "TSA Trasimeno Servizi Ambientali · Corciano",
+   "gestore": "TSA Trasimeno Servizi Ambientali",
+   "ecocentri": "ecocentri/tsa-corciano-und.json",
+   "regole": "regole/tsa-corciano-und.json"
   }
  }
 }

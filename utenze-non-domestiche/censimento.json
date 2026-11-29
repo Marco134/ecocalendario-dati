@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1415,
+ "totale": 1417,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -15037,6 +15037,28 @@
    "nota": "TSA conferma il passaggio a frequenza quindicinale anche per le attività. La frequenza settimanale per le attività ricettive termina il 30 settembre. Verificare con TSA carta, plastica e accesso alla ricicleria.",
    "valido_al": "2026-12-31",
    "zone_und": 1
+  },
+  {
+   "id": "corciano",
+   "nome": "Corciano",
+   "provincia": "PG",
+   "gestore": "TSA Trasimeno Servizi Ambientali",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.tsaweb.it/pagine/calendari-raccolta-corciano",
+   "verificato": "2026-11-29",
+   "nota": "Sei zone generali per tutte le utenze. Prospetti condominiali pubblicati solo nel catalogo domestico.",
+   "valido_al": "2026-12-31",
+   "zone_und": 6
+  },
+  {
+   "id": "tuoro-sul-trasimeno",
+   "nome": "Tuoro sul Trasimeno",
+   "provincia": "PG",
+   "gestore": "TSA Trasimeno Servizi Ambientali",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.tsaweb.it/pagine/calendari-raccolta-tuoro",
+   "verificato": "2026-11-29",
+   "nota": "Prospetto territoriale 2026 senza conferma esplicita dell’applicabilità alle attività. Acquisire i turni UND."
   }
  ]
 }

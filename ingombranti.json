@@ -6370,6 +6370,44 @@
       "regole_en": [
         "Contact the operator to book bulky waste collection."
       ]
+    },
+    {
+      "id": "tsa-corciano",
+      "nome": "TSA Trasimeno Servizi Ambientali · Corciano",
+      "gestori": [],
+      "comuni": [
+        "corciano"
+      ],
+      "telefono": "800 23 91 95",
+      "fonte": "https://www.tsaweb.it/pagine/ritiro-ingombranti-corciano",
+      "prenotazione": true,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "Concordare con TSA il ritiro a domicilio degli ingombranti e verificare pezzi, ubicazione e modalità per la propria utenza."
+      ],
+      "regole_en": [
+        "Contact TSA to book bulky waste collection."
+      ]
+    },
+    {
+      "id": "tsa-tuoro",
+      "nome": "TSA Trasimeno Servizi Ambientali · Tuoro sul Trasimeno",
+      "gestori": [],
+      "comuni": [
+        "tuoro-sul-trasimeno"
+      ],
+      "telefono": "800 23 91 95",
+      "fonte": "https://www.tsaweb.it/pagine/comune-di-tuoro-sul-trasimeno",
+      "prenotazione": true,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "Concordare con TSA il ritiro a domicilio degli ingombranti e verificare pezzi, ubicazione e modalità per la propria utenza."
+      ],
+      "regole_en": [
+        "Contact TSA to book bulky waste collection."
+      ]
     }
   ]
 }
