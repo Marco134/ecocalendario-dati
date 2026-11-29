@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-11-28",
+  "aggiornato": "2026-11-29",
   "gestori": [
     {
       "id": "seta",
@@ -6274,6 +6274,63 @@
       ],
       "regole_en": [
         "Contact Cogeir to book bulky waste collection."
+      ]
+    },
+    {
+      "id": "cogeir-cellino-san-marco",
+      "nome": "Cogeir · Cellino San Marco",
+      "gestori": [],
+      "comuni": [
+        "cellino-san-marco"
+      ],
+      "telefono": "800 405 633",
+      "fonte": "https://play.google.com/store/apps/details?id=it.smartcity.cogeir",
+      "prenotazione": true,
+      "prenota_url": "https://play.google.com/store/apps/details?id=it.smartcity.cogeir",
+      "verificato": "2026-11-29",
+      "regole": [
+        "Il regolamento comunale prevede il ritiro domestico a richiesta. Usare l’app Cogeir Servizi o contattare il gestore per modalità e limiti."
+      ],
+      "regole_en": [
+        "Contact the operator to book bulky waste pickup and confirm the conditions."
+      ]
+    },
+    {
+      "id": "impregico-san-pietro-vernotico",
+      "nome": "Impregico · San Pietro Vernotico",
+      "gestori": [],
+      "comuni": [
+        "san-pietro-vernotico"
+      ],
+      "telefono": "800 195 314",
+      "fonte": "https://www.impregico.it/wp-content/uploads/2026/11/calendario-UTENZE-DOMESTICHE.pdf",
+      "prenotazione": true,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "Per le famiglie prenotazione di ingombranti, sfalci, potature e RAEE fino a cinque pezzi. Esporre nel luogo e nel giorno concordato. Per le attività verificare condizioni applicabili."
+      ],
+      "regole_en": [
+        "Contact the operator to book bulky waste pickup and confirm the conditions."
+      ]
+    },
+    {
+      "id": "teknowaste-torchiarolo",
+      "nome": "Ciclat · Teknowaste · Torchiarolo",
+      "gestori": [],
+      "comuni": [
+        "torchiarolo"
+      ],
+      "telefono": "800 419 595",
+      "fonte": "https://www.teknowaste.it/wp-content/uploads/2023/04/Torchiarolo.-Carta_Servizi_RTSL_-_teknowaste_-_15_12_2022-17_32_32.pdf | https://www.comune.torchiarolo.br.it/wp-content/uploads/2024/07/opuscolo-teknowate-sett.-2025_compressed.pdf",
+      "prenotazione": true,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "L’opuscolo prevede il ritiro a domicilio su prenotazione di ingombranti, sfalci e olio. Verificare limiti e condizioni al numero verde indicato nella Carta del gestore."
+      ],
+      "regole_en": [
+        "Contact the operator to book bulky waste pickup and confirm the conditions."
       ]
     }
   ]

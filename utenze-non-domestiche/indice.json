@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "aggiornato": "2026-11-28",
+ "aggiornato": "2026-11-29",
  "tipi": {
   "organico": "Organico",
   "carta": "Carta",
@@ -26953,6 +26953,48 @@
      "valido_al": "2026-12-31"
     }
    ]
+  },
+  {
+   "id": "san-pietro-vernotico",
+   "nome": "San Pietro Vernotico",
+   "provincia": "BR",
+   "gestore": "Impregico",
+   "consorzio": "impregico-san-pietro-vernotico-und",
+   "lat": 40.49,
+   "lon": 17.998,
+   "zone_url": "https://www.impregico.it/san-pietro-vernotico/",
+   "zone": [
+    {
+     "id": "food",
+     "nome": "Attività alimentari",
+     "file": "comuni/san-pietro-vernotico/zona-food.json",
+     "valido_al": "2026-12-31"
+    },
+    {
+     "id": "altre-attivita",
+     "nome": "Altre attività",
+     "file": "comuni/san-pietro-vernotico/zona-altre-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "torchiarolo",
+   "nome": "Torchiarolo",
+   "provincia": "BR",
+   "gestore": "Ciclat · Teknowaste",
+   "consorzio": "teknowaste-torchiarolo-und",
+   "lat": 40.483,
+   "lon": 18.051,
+   "zone_url": "https://www.comune.torchiarolo.br.it/novita/gestione-rifiuti/",
+   "zone": [
+    {
+     "id": "horeca",
+     "nome": "Attività di ristorazione · HO.RE.CA.",
+     "file": "comuni/torchiarolo/zona-horeca.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
   }
  ],
  "consorzi": {
@@ -27856,6 +27898,18 @@
    "gestore": "Monteco",
    "ecocentri": "ecocentri/monteco-erchie-und.json",
    "regole": "regole/monteco-erchie-und.json"
+  },
+  "impregico-san-pietro-vernotico-und": {
+   "nome": "Impregico · San Pietro Vernotico",
+   "gestore": "Impregico",
+   "ecocentri": "ecocentri/impregico-san-pietro-vernotico-und.json",
+   "regole": "regole/impregico-san-pietro-vernotico-und.json"
+  },
+  "teknowaste-torchiarolo-und": {
+   "nome": "Ciclat · Teknowaste · Torchiarolo",
+   "gestore": "Ciclat · Teknowaste",
+   "ecocentri": "ecocentri/teknowaste-torchiarolo-und.json",
+   "regole": "regole/teknowaste-torchiarolo-und.json"
   }
  }
 }

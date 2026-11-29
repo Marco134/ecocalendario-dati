@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-11-28",
+  "aggiornato": "2026-11-29",
   "tipi": {
     "organico": "Organico",
     "carta": "Carta",
@@ -28973,6 +28973,60 @@
           "valido_al": "2027-03-31"
         }
       ]
+    },
+    {
+      "id": "cellino-san-marco",
+      "nome": "Cellino San Marco",
+      "provincia": "BR",
+      "gestore": "Cogeir",
+      "consorzio": "cogeir-cellino-san-marco",
+      "lat": 40.474,
+      "lon": 17.964,
+      "zone_url": "https://www.cogeircostruzioniegestioni.it/comune-di-cellino-san-marco",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Famiglie · Servizi",
+          "file": "comuni/cellino-san-marco/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "san-pietro-vernotico",
+      "nome": "San Pietro Vernotico",
+      "provincia": "BR",
+      "gestore": "Impregico",
+      "consorzio": "impregico-san-pietro-vernotico",
+      "lat": 40.49,
+      "lon": 17.998,
+      "zone_url": "https://www.impregico.it/san-pietro-vernotico/",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Famiglie",
+          "file": "comuni/san-pietro-vernotico/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "torchiarolo",
+      "nome": "Torchiarolo",
+      "provincia": "BR",
+      "gestore": "Ciclat · Teknowaste",
+      "consorzio": "teknowaste-torchiarolo",
+      "lat": 40.483,
+      "lon": 18.051,
+      "zone_url": "https://www.comune.torchiarolo.br.it/novita/gestione-rifiuti/",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Famiglie",
+          "file": "comuni/torchiarolo/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -29664,6 +29718,24 @@
       "gestore": "Cogeir",
       "ecocentri": "ecocentri/cogeir-ceglie-messapica.json",
       "regole": "regole/cogeir-ceglie-messapica.json"
+    },
+    "cogeir-cellino-san-marco": {
+      "nome": "Cogeir · Cellino San Marco",
+      "gestore": "Cogeir",
+      "ecocentri": "ecocentri/cogeir-cellino-san-marco.json",
+      "regole": "regole/cogeir-cellino-san-marco.json"
+    },
+    "impregico-san-pietro-vernotico": {
+      "nome": "Impregico · San Pietro Vernotico",
+      "gestore": "Impregico",
+      "ecocentri": "ecocentri/impregico-san-pietro-vernotico.json",
+      "regole": "regole/impregico-san-pietro-vernotico.json"
+    },
+    "teknowaste-torchiarolo": {
+      "nome": "Ciclat · Teknowaste · Torchiarolo",
+      "gestore": "Ciclat · Teknowaste",
+      "ecocentri": "ecocentri/teknowaste-torchiarolo.json",
+      "regole": "regole/teknowaste-torchiarolo.json"
     }
   },
   "tipi_en": {

@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "aggiornato": "2026-11-28",
+ "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1409,
+ "totale": 1413,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -14969,6 +14969,50 @@
    "fonte": "https://www.comune.ceglie-messapica.br.it/Novita/Avvisi/Igiene-urbana-2026-calendario-degli-interventi-ambientali-e-servizio-estivo-aggiuntivo-nel-centro-storico",
    "verificato": "2026-11-28",
    "nota": "Acquisito l’avviso del servizio estivo aggiuntivo 2026 per le attività del centro storico e ottocentesco. Restano da verificare i turni commerciali ordinari e il prospetto del centro abitato."
+  },
+  {
+   "id": "cellino-san-marco",
+   "nome": "Cellino San Marco",
+   "provincia": "BR",
+   "gestore": "Cogeir",
+   "stato": "fonte_individuata",
+   "fonte": "https://play.google.com/store/apps/details?id=it.smartcity.cogeir",
+   "verificato": "2026-11-29",
+   "nota": "Il portale comunale rimanda a un prospetto precedente con link inattivo. Il gestore conferma la disponibilità di calendario e guida nell’app Cogeir Servizi. Confermare turni correnti per entrambe le utenze."
+  },
+  {
+   "id": "san-pietro-vernotico",
+   "nome": "San Pietro Vernotico",
+   "provincia": "BR",
+   "gestore": "Impregico",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.impregico.it/wp-content/uploads/2026/11/18-11-26-calendario-UTENZE-NON-DOMESTICHE-FOOD.pdf",
+   "verificato": "2026-11-29",
+   "nota": "Prospetti pubblicati a novembre 2026. Seguire le istruzioni del gestore per categoria, indirizzo e servizi a prenotazione.",
+   "valido_al": "2026-12-31",
+   "zone_und": 2
+  },
+  {
+   "id": "torchiarolo",
+   "nome": "Torchiarolo",
+   "provincia": "BR",
+   "gestore": "Ciclat · Teknowaste",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.comune.torchiarolo.br.it/wp-content/uploads/2024/07/opuscolo-teknowate-sett.-2025_compressed.pdf",
+   "verificato": "2026-11-29",
+   "nota": "Verificare con il gestore le date di passaggio stagionale e le istruzioni per le attività fuori dal circuito della ristorazione.",
+   "valido_al": "2026-12-31",
+   "zone_und": 1
+  },
+  {
+   "id": "san-donaci",
+   "nome": "San Donaci",
+   "provincia": "BR",
+   "gestore": "Ciclat (aggiudicazione)",
+   "stato": "fonte_individuata",
+   "fonte": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=86183&codice_round=85741",
+   "verificato": "2026-11-29",
+   "nota": "Aggiudicazione transitoria a Ciclat con determina 145 del 19 maggio 2026. Da acquisire decorrenza effettiva e calendario UD/UND associato. Il prospetto Ecotecnica del 2023 riguarda il servizio precedente."
   }
  ]
 }
