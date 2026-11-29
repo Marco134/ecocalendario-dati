@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "comune": "Giano dell’Umbria",
+  "provincia": "PG",
+  "gestore": "Valle Umbra Servizi",
+  "zona": "Zona 4",
+  "valido_dal": "2026-11-29",
+  "valido_al": "2026-12-31",
+  "fonte": "https://www.valleumbraservizi.it/public/vus/News/Allegati/Calendari%20di%20raccolta%202026/gia.z4.pdf",
+  "raccolte": {
+    "2026-12-01": [
+      "organico"
+    ],
+    "2026-12-05": [
+      "organico"
+    ],
+    "2026-12-08": [
+      "organico"
+    ],
+    "2026-12-12": [
+      "organico"
+    ],
+    "2026-12-15": [
+      "organico"
+    ],
+    "2026-12-19": [
+      "organico"
+    ],
+    "2026-12-21": [
+      "carta"
+    ],
+    "2026-12-22": [
+      "organico"
+    ],
+    "2026-12-23": [
+      "plastica"
+    ],
+    "2026-12-26": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2026-12-29": [
+      "organico"
+    ]
+  },
+  "esposizione": "Dalle 20:00 della vigilia alle 06:00.",
+  "esposizione_entro": "06:00",
+  "note": [
+    "Verificare la zona del proprio civico con VUS. Lo stradario disponibile è del 2023.",
+    "Vetro a domicilio nei giorni indicati. Imballaggi in acciaio e alluminio insieme al secco residuo."
+  ],
+  "eccezioni": [
+    {
+      "data": "2026-12-26",
+      "tipo": "spostato",
+      "raccolta": "indifferenziato",
+      "da": "2026-12-25"
+    }
+  ]
+}

@@ -6543,6 +6543,44 @@
       "regole_en": [
         "Free booked collection of up to six items. Place them outside on the agreed day."
       ]
+    },
+    {
+      "id": "vus-gualdo-cattaneo",
+      "nome": "Valle Umbra Servizi · Gualdo Cattaneo",
+      "gestori": [],
+      "comuni": [
+        "gualdo-cattaneo"
+      ],
+      "telefono": "800 280 328",
+      "fonte": "https://www.valleumbraservizi.it/public/vus/Trasparenza%20Arera/Carte%20della%20qualit%C3%A0%20del%20servizio%20integrato%20di%20gestione%20dei%20rifiuti%20urbani/cdscomunedigualdocattaneo071223.pdf",
+      "prenotazione": false,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "Richiedere il ritiro su chiamata al numero verde VUS o a igieneurbana@valleumbraservizi.it. Concordare materiali, quantità e giorno con il gestore."
+      ],
+      "regole_en": [
+        "Contact VUS to book and confirm accepted items, limits and collection date."
+      ]
+    },
+    {
+      "id": "vus-giano-dell-umbria",
+      "nome": "Valle Umbra Servizi · Giano dell’Umbria",
+      "gestori": [],
+      "comuni": [
+        "giano-dell-umbria"
+      ],
+      "telefono": "800 280 328",
+      "fonte": "https://www.valleumbraservizi.it/public/vus/Trasparenza%20Arera/Carte%20della%20qualit%C3%A0%20del%20servizio%20integrato%20di%20gestione%20dei%20rifiuti%20urbani/cdscomunedigianodellumbria071223.pdf",
+      "prenotazione": false,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "Richiedere il ritiro su chiamata al numero verde VUS o a igieneurbana@valleumbraservizi.it. Concordare materiali, quantità e giorno con il gestore."
+      ],
+      "regole_en": [
+        "Contact VUS to book and confirm accepted items, limits and collection date."
+      ]
     }
   ]
 }

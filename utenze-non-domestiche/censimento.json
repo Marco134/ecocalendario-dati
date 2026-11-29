@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1426,
+ "totale": 1428,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -15161,6 +15161,28 @@
    "zone_und": 1,
    "stato": "scheda_informativa",
    "nota": "Accesso ai centri VUS verificato. Calendari commerciali per civico, categorie e variazioni ancora da confermare."
+  },
+  {
+   "id": "gualdo-cattaneo",
+   "nome": "Gualdo Cattaneo",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.valleumbraservizi.it/centri-di-raccolta | https://www.valleumbraservizi.it/public/vus/Trasparenza%20Arera/Carte%20della%20qualit%C3%A0%20del%20servizio%20integrato%20di%20gestione%20dei%20rifiuti%20urbani/cdscomunedigualdocattaneo071223.pdf",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Accesso ai centri documentato. Richiedere a VUS i turni di raccolta al civico, le categorie di attività e le variazioni."
+  },
+  {
+   "id": "giano-dell-umbria",
+   "nome": "Giano dell’Umbria",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.valleumbraservizi.it/centri-di-raccolta | https://www.valleumbraservizi.it/public/vus/Trasparenza%20Arera/Carte%20della%20qualit%C3%A0%20del%20servizio%20integrato%20di%20gestione%20dei%20rifiuti%20urbani/cdscomunedigianodellumbria071223.pdf",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Accesso ai centri documentato. Richiedere a VUS i turni di raccolta al civico, le categorie di attività e le variazioni."
   }
  ]
 }

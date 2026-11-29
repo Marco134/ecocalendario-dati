@@ -5,7 +5,7 @@
   "numero_verde": "800 280 328",
   "fonte": "https://www.valleumbraservizi.it/centri-di-raccolta | https://www.valleumbraservizi.it/public/vus/Ambiente/centri%20di%20raccolta/cdr-orari_inverno-2026_agg.to-15-10-26.pdf",
   "accesso": "Copia della TARI, badge, codice fiscale associato alla TARI o autodichiarazione presso il centro.",
-  "avviso": "Per i comuni serviti da VUS. Qui sono indicati i due centri di Foligno. Consultare la pagina VUS per gli altri centri.",
+  "avviso": "Per i comuni serviti da VUS. Qui sono indicati i centri di Foligno e Fonte Cupa. Consultare la pagina VUS per le altre sedi.",
   "centri": [
     {
       "id": "vus-foligno-campagnola",
@@ -136,6 +136,44 @@
       "lat": 42.9634341,
       "lon": 12.6782219,
       "avviso": "Orari invernali in vigore fino al 27 giugno 2027. Consultare gli avvisi del gestore per le chiusure."
+    },
+    {
+      "id": "vus-gualdo-cattaneo-fonte-cupa",
+      "tipo": "raccolta",
+      "comune": "Gualdo Cattaneo",
+      "indirizzo": "Zona industriale Fonte Cupa",
+      "per": "tutte",
+      "orari": {
+        "1": [
+          [
+            "14:00",
+            "18:00"
+          ]
+        ],
+        "3": [
+          [
+            "08:30",
+            "12:30"
+          ]
+        ],
+        "5": [
+          [
+            "08:30",
+            "12:30"
+          ]
+        ],
+        "6": [
+          [
+            "08:30",
+            "12:30"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "fonte": "https://www.valleumbraservizi.it/public/vus/Ambiente/centri%20di%20raccolta/cdr-orari_inverno-2026_agg.to-15-10-26.pdf",
+      "lat": 42.8942437,
+      "lon": 12.5548843,
+      "avviso": "Orari invernali in vigore fino al 27 giugno 2027. Consultare VUS per le chiusure."
     }
   ]
 }

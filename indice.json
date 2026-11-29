@@ -29447,6 +29447,78 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "gualdo-cattaneo",
+      "nome": "Gualdo Cattaneo",
+      "provincia": "PG",
+      "gestore": "Valle Umbra Servizi",
+      "consorzio": "valle-umbra-servizi",
+      "lat": 42.9128,
+      "lon": 12.5567,
+      "zone_url": "https://www.valleumbraservizi.it/comunicazione/news/distribuzione-dei-calendari-di-raccolta-differenziata-2026",
+      "zone": [
+        {
+          "id": "1",
+          "nome": "Zona 1",
+          "file": "comuni/gualdo-cattaneo/zona-1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "2",
+          "nome": "Zona 2",
+          "file": "comuni/gualdo-cattaneo/zona-2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "3",
+          "nome": "Zona 3",
+          "file": "comuni/gualdo-cattaneo/zona-3.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "4",
+          "nome": "Zona 4",
+          "file": "comuni/gualdo-cattaneo/zona-4.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "giano-dell-umbria",
+      "nome": "Giano dell’Umbria",
+      "provincia": "PG",
+      "gestore": "Valle Umbra Servizi",
+      "consorzio": "valle-umbra-servizi",
+      "lat": 42.8348,
+      "lon": 12.5787,
+      "zone_url": "https://www.valleumbraservizi.it/comunicazione/news/distribuzione-dei-calendari-di-raccolta-differenziata-2026",
+      "zone": [
+        {
+          "id": "1",
+          "nome": "Zona 1",
+          "file": "comuni/giano-dell-umbria/zona-1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "2",
+          "nome": "Zona 2",
+          "file": "comuni/giano-dell-umbria/zona-2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "3",
+          "nome": "Zona 3",
+          "file": "comuni/giano-dell-umbria/zona-3.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "4",
+          "nome": "Zona 4",
+          "file": "comuni/giano-dell-umbria/zona-4.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {

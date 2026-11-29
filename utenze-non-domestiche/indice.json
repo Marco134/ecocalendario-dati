@@ -27277,6 +27277,42 @@
      "valido_al": "2026-12-31"
     }
    ]
+  },
+  {
+   "id": "gualdo-cattaneo",
+   "nome": "Gualdo Cattaneo",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "consorzio": "valle-umbra-servizi-und",
+   "lat": 42.9128,
+   "lon": 12.5567,
+   "zone_url": "https://www.valleumbraservizi.it/centri-di-raccolta",
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività · Turni da confermare",
+     "file": "comuni/gualdo-cattaneo/zona-servizi-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "giano-dell-umbria",
+   "nome": "Giano dell’Umbria",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "consorzio": "valle-umbra-servizi-und",
+   "lat": 42.8348,
+   "lon": 12.5787,
+   "zone_url": "https://www.valleumbraservizi.it/centri-di-raccolta",
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività · Turni da confermare",
+     "file": "comuni/giano-dell-umbria/zona-servizi-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
   }
  ],
  "consorzi": {
