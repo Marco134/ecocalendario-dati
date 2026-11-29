@@ -971,6 +971,101 @@
       "zone_url": "https://www.contarina.it"
     },
     {
+      "id": "asti",
+      "nome": "Asti",
+      "provincia": "AT",
+      "gestore": "ASP – Asti Servizi Pubblici",
+      "lat": 44.8991,
+      "lon": 8.2041,
+      "zone_url": "https://asp.asti.it/igiene-urbana/raccolta-differenziata/il-servizio-in-citta-2/",
+      "zone": [
+        {
+          "id": "frazioni-zona-1",
+          "nome": "Frazioni · zona 1",
+          "file": "comuni/asti/zona-frazioni-zona-1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "frazioni-zona-2",
+          "nome": "Frazioni · zona 2",
+          "file": "comuni/asti/zona-frazioni-zona-2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "frazioni-zona-3",
+          "nome": "Frazioni · zona 3",
+          "file": "comuni/asti/zona-frazioni-zona-3.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "frazioni-zona-4",
+          "nome": "Frazioni · zona 4",
+          "file": "comuni/asti/zona-frazioni-zona-4.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "frazioni-zona-4bis",
+          "nome": "Frazioni · zona 4-bis",
+          "file": "comuni/asti/zona-frazioni-zona-4bis.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "frazioni-zona-5",
+          "nome": "Frazioni · zona 5",
+          "file": "comuni/asti/zona-frazioni-zona-5.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "frazioni-zona-6",
+          "nome": "Frazioni · zona 6",
+          "file": "comuni/asti/zona-frazioni-zona-6.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "centro",
+          "nome": "Città · zona Centro",
+          "file": "comuni/asti/zona-centro.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-1",
+          "nome": "Città · zona 1",
+          "file": "comuni/asti/zona-zona-1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-2",
+          "nome": "Città · zona 2",
+          "file": "comuni/asti/zona-zona-2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-3",
+          "nome": "Città · zona 3",
+          "file": "comuni/asti/zona-zona-3.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-4",
+          "nome": "Città · zona 4",
+          "file": "comuni/asti/zona-zona-4.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-5",
+          "nome": "Città · zona 5",
+          "file": "comuni/asti/zona-zona-5.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-6",
+          "nome": "Città · zona 6",
+          "file": "comuni/asti/zona-zona-6.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
       "id": "attigliano",
       "nome": "Attigliano",
       "provincia": "TR",

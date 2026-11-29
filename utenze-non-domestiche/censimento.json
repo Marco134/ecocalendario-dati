@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1450,
+ "totale": 1451,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -15425,6 +15425,16 @@
    "verificato": "2026-11-29",
    "zone_und": 1,
    "nota": "ECE indica che il centro è riservato alle famiglie. Circuiti e turni UND da confermare."
+  },
+  {
+   "id": "asti",
+   "nome": "Asti",
+   "provincia": "AT",
+   "gestore": "ASP – Asti Servizi Pubblici",
+   "stato": "fonte_individuata",
+   "fonte": "https://asp.asti.it/igiene-urbana/raccolta-differenziata/il-servizio-in-citta-2/",
+   "verificato": "2026-11-29",
+   "nota": "Calendari domestici pubblicati; le pagine ASP valgono per «utenze domestiche, attività commerciali e artigiane, uffici» ma i turni dedicati alle attività sono da verificare."
   }
  ]
 }
