@@ -706,6 +706,29 @@
       ]
     },
     {
+      "id": "annone-veneto",
+      "nome": "Annone Veneto",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.7944,
+      "lon": 12.683,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/annone-veneto/zona-zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/annone-veneto/zona-zona-b.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/annone-veneto/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
       "id": "antrona-schieranco",
       "nome": "Antrona Schieranco",
       "provincia": "VB",
@@ -3970,6 +3993,22 @@
       "zone_url": "https://www.apricaspa.it/it/camisano"
     },
     {
+      "id": "campagna-lupia",
+      "nome": "Campagna Lupia",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.3534,
+      "lon": 12.0981,
+      "zone": [
+        {
+          "id": "zona-bianca",
+          "nome": "Zona bianca",
+          "file": "comuni/campagna-lupia/zona-zona-bianca.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
       "id": "campagnola-cremasca",
       "nome": "Campagnola Cremasca",
       "provincia": "CR",
@@ -4019,6 +4058,52 @@
           "valido_al": "2099-12-31"
         }
       ]
+    },
+    {
+      "id": "campolongo-maggiore",
+      "nome": "Campolongo Maggiore",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.3314,
+      "lon": 12.0481,
+      "zone": [
+        {
+          "id": "zona-bianca",
+          "nome": "Zona bianca",
+          "file": "comuni/campolongo-maggiore/zona-zona-bianca.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-grigia",
+          "nome": "Zona grigia",
+          "file": "comuni/campolongo-maggiore/zona-zona-grigia.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/campolongo-maggiore/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
+      "id": "camponogara",
+      "nome": "Camponogara",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.3851,
+      "lon": 12.0726,
+      "zone": [
+        {
+          "id": "zona-azzurra",
+          "nome": "Zona azzurra",
+          "file": "comuni/camponogara/zona-zona-azzurra.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-grigia",
+          "nome": "Zona grigia",
+          "file": "comuni/camponogara/zona-zona-grigia.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/camponogara/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
     },
     {
       "id": "canale",
@@ -4257,6 +4342,59 @@
         }
       ],
       "zone_url": "https://www.cisaweb.info/it-it/comune/cantoira/servizi-/servizi/calendari-di-raccolta"
+    },
+    {
+      "id": "caorle",
+      "nome": "Caorle",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.598,
+      "lon": 12.8876,
+      "zone": [
+        {
+          "id": "centro-storico",
+          "nome": "Centro storico",
+          "file": "comuni/caorle/zona-centro-storico.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "frazioni-zona-a",
+          "nome": "Frazioni · zona A",
+          "file": "comuni/caorle/zona-frazioni-zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "frazioni-zona-b",
+          "nome": "Frazioni · zona B",
+          "file": "comuni/caorle/zona-frazioni-zona-b.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "ponente-e-levante-zona-a",
+          "nome": "Ponente e Levante · zona A",
+          "file": "comuni/caorle/zona-ponente-e-levante-zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "ponente-e-levante-zona-b",
+          "nome": "Ponente e Levante · zona B",
+          "file": "comuni/caorle/zona-ponente-e-levante-zona-b.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "porto-santa-margherita",
+          "nome": "Porto Santa Margherita",
+          "file": "comuni/caorle/zona-porto-santa-margherita.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "duna-verde",
+          "nome": "Duna Verde",
+          "file": "comuni/caorle/zona-duna-verde.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/caorle/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
     },
     {
       "id": "capergnanica",
@@ -5934,6 +6072,29 @@
       ]
     },
     {
+      "id": "cavallino-treporti",
+      "nome": "Cavallino-Treporti",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.4535,
+      "lon": 12.4537,
+      "zone": [
+        {
+          "id": "zona-blu",
+          "nome": "Zona Blu",
+          "file": "comuni/cavallino-treporti/zona-zona-blu.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-verde",
+          "nome": "Zona Verde",
+          "file": "comuni/cavallino-treporti/zona-zona-verde.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/cavallino-treporti/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
       "id": "cavallirio",
       "nome": "Cavallirio",
       "provincia": "NO",
@@ -6101,6 +6262,29 @@
           "valido_al": "2027-01-31"
         }
       ]
+    },
+    {
+      "id": "ceggia",
+      "nome": "Ceggia",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.6863,
+      "lon": 12.6374,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/ceggia/zona-zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/ceggia/zona-zona-b.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/ceggia/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
     },
     {
       "id": "cella-dati",
@@ -6991,6 +7175,29 @@
       "zone_url": "https://www.teknoserviceitalia.com/piemonte/torino/cintano/"
     },
     {
+      "id": "cinto-caomaggiore",
+      "nome": "Cinto Caomaggiore",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.8258,
+      "lon": 12.7856,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/cinto-caomaggiore/zona-zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/cinto-caomaggiore/zona-zona-b.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/cinto-caomaggiore/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
       "id": "cinzano",
       "nome": "Cinzano",
       "provincia": "TO",
@@ -7578,6 +7785,22 @@
       "zone_url": "https://www.apricaspa.it/it/bergamo"
     },
     {
+      "id": "cona",
+      "nome": "Cona",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.193,
+      "lon": 12.0391,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/cona/zona-zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
       "id": "concesio",
       "nome": "Concesio",
       "provincia": "BS",
@@ -7592,6 +7815,35 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "concordia-sagittaria",
+      "nome": "Concordia Sagittaria",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.7558,
+      "lon": 12.846,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/concordia-sagittaria/zona-zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/concordia-sagittaria/zona-zona-b.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-c",
+          "nome": "Zona C",
+          "file": "comuni/concordia-sagittaria/zona-zona-c.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/concordia-sagittaria/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
     },
     {
       "id": "concorezzo",
@@ -8586,6 +8838,59 @@
       ]
     },
     {
+      "id": "dolo",
+      "nome": "Dolo",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.426,
+      "lon": 12.0743,
+      "zone": [
+        {
+          "id": "zona-arancione",
+          "nome": "Zona arancione",
+          "file": "comuni/dolo/zona-zona-arancione.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-azzurra",
+          "nome": "Zona azzurra",
+          "file": "comuni/dolo/zona-zona-azzurra.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-bianca",
+          "nome": "Zona bianca",
+          "file": "comuni/dolo/zona-zona-bianca.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-fucsia",
+          "nome": "Zona fucsia",
+          "file": "comuni/dolo/zona-zona-fucsia.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-grigia",
+          "nome": "Zona grigia",
+          "file": "comuni/dolo/zona-zona-grigia.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-rossa",
+          "nome": "Zona rossa",
+          "file": "comuni/dolo/zona-zona-rossa.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-verde",
+          "nome": "Zona verde",
+          "file": "comuni/dolo/zona-zona-verde.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/dolo/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
       "id": "dolzago",
       "nome": "Dolzago",
       "provincia": "LC",
@@ -8871,6 +9176,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "eraclea",
+      "nome": "Eraclea",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.5755,
+      "lon": 12.6735,
+      "zone": [
+        {
+          "id": "eraclea-ponte-crepaldo-eraclea-mare-matt",
+          "nome": "Eraclea, Ponte Crepaldo, Eraclea Mare (mattino)",
+          "file": "comuni/eraclea/zona-eraclea-ponte-crepaldo-eraclea-mare-matt.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "stretti-brian-ca-turcata-valcasoni-torre",
+          "nome": "Stretti, Brian, Ca’ Turcata, Valcasoni, Torre di Fine (pomeriggio)",
+          "file": "comuni/eraclea/zona-stretti-brian-ca-turcata-valcasoni-torre.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/eraclea/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
     },
     {
       "id": "erbusco",
@@ -9175,6 +9503,29 @@
       "zone_url": "https://www.apricaspa.it/it/fiesco"
     },
     {
+      "id": "fiesso-d-artico",
+      "nome": "Fiesso d'Artico",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.4166,
+      "lon": 12.0308,
+      "zone": [
+        {
+          "id": "zona-arancione",
+          "nome": "Zona arancione",
+          "file": "comuni/fiesso-d-artico/zona-zona-arancione.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-rossa",
+          "nome": "Zona rossa",
+          "file": "comuni/fiesso-d-artico/zona-zona-rossa.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/fiesso-dartico/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
       "id": "fiorano-canavese",
       "nome": "Fiorano Canavese",
       "provincia": "TO",
@@ -9326,6 +9677,68 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "fossalta-di-piave",
+      "nome": "Fossalta di Piave",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.6458,
+      "lon": 12.5112,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/fossalta-di-piave/zona-zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "fossalta-di-portogruaro",
+      "nome": "Fossalta di Portogruaro",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.7929,
+      "lon": 12.9075,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/fossalta-di-portogruaro/zona-zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/fossalta-di-portogruaro/zona-zona-b.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/fossalta-di-portogruaro/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
+      "id": "fosso",
+      "nome": "Fossò",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.3859,
+      "lon": 12.048,
+      "zone": [
+        {
+          "id": "zona-azzurra",
+          "nome": "Zona azzurra",
+          "file": "comuni/fosso/zona-zona-azzurra.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-grigia",
+          "nome": "Zona grigia",
+          "file": "comuni/fosso/zona-zona-grigia.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/fosso/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
     },
     {
       "id": "frassinetto",
@@ -10348,6 +10761,22 @@
       ]
     },
     {
+      "id": "gruaro",
+      "nome": "Gruaro",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.8307,
+      "lon": 12.84,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/gruaro/zona-zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
       "id": "grugliasco",
       "nome": "Grugliasco",
       "provincia": "TO",
@@ -10926,6 +11355,22 @@
           "nome": "Gruppo Gamma",
           "file": "comuni/jerago-con-orago/zona-unica.json",
           "valido_al": "2027-05-31"
+        }
+      ]
+    },
+    {
+      "id": "jesolo",
+      "nome": "Jesolo",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.5335,
+      "lon": 12.6365,
+      "zone": [
+        {
+          "id": "porta-a-porta",
+          "nome": "Porta a porta",
+          "file": "comuni/jesolo/zona-porta-a-porta.json",
+          "valido_al": "2026-12-31"
         }
       ]
     },
@@ -13064,6 +13509,35 @@
       "zone_url": "https://gialambiente.it/comune-di-mineo/"
     },
     {
+      "id": "mira",
+      "nome": "Mira",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.4329,
+      "lon": 12.1234,
+      "zone": [
+        {
+          "id": "zona-fucsia",
+          "nome": "Zona fucsia",
+          "file": "comuni/mira/zona-zona-fucsia.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-gialla",
+          "nome": "Zona gialla",
+          "file": "comuni/mira/zona-zona-gialla.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-verde",
+          "nome": "Zona verde",
+          "file": "comuni/mira/zona-zona-verde.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/mira/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
       "id": "mirabella-imbaccari",
       "nome": "Mirabella Imbaccari",
       "provincia": "CT",
@@ -13136,6 +13610,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "mogliano-veneto",
+      "nome": "Mogliano Veneto",
+      "provincia": "TV",
+      "gestore": "Veritas",
+      "lat": 45.5616,
+      "lon": 12.2365,
+      "zone": [
+        {
+          "id": "zona-centro",
+          "nome": "Zona Centro",
+          "file": "comuni/mogliano-veneto/zona-zona-centro.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-periferia",
+          "nome": "Zona Periferia",
+          "file": "comuni/mogliano-veneto/zona-zona-periferia.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/mogliano-veneto/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
     },
     {
       "id": "molteno",
@@ -14030,6 +14527,29 @@
       ]
     },
     {
+      "id": "musile-di-piave",
+      "nome": "Musile di Piave",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.6223,
+      "lon": 12.5633,
+      "zone": [
+        {
+          "id": "zona-centro",
+          "nome": "Zona Centro",
+          "file": "comuni/musile-di-piave/zona-zona-centro.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-frazioni",
+          "nome": "Zona Frazioni",
+          "file": "comuni/musile-di-piave/zona-zona-frazioni.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/musile-di-piave/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
       "id": "narzole",
       "nome": "Narzole",
       "provincia": "CN",
@@ -14395,6 +14915,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "noventa-di-piave",
+      "nome": "Noventa di Piave",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.6629,
+      "lon": 12.5297,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/noventa-di-piave/zona-zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/noventa-di-piave/zona-zona-b.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/noventa-di-piave/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
     },
     {
       "id": "offanengo",
@@ -15874,6 +16417,29 @@
       ]
     },
     {
+      "id": "pianiga",
+      "nome": "Pianiga",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.4556,
+      "lon": 12.03,
+      "zone": [
+        {
+          "id": "zona-rossa",
+          "nome": "Zona rossa",
+          "file": "comuni/pianiga/zona-zona-rossa.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-verde",
+          "nome": "Zona verde",
+          "file": "comuni/pianiga/zona-zona-verde.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/pianiga/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
       "id": "piansano",
       "nome": "Piansano",
       "provincia": "VT",
@@ -16521,6 +17087,71 @@
       ]
     },
     {
+      "id": "portogruaro",
+      "nome": "Portogruaro",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.7758,
+      "lon": 12.8374,
+      "zone": [
+        {
+          "id": "centro-storico",
+          "nome": "Centro storico",
+          "file": "comuni/portogruaro/zona-centro-storico.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "frati-zona-a",
+          "nome": "Frati · zona A",
+          "file": "comuni/portogruaro/zona-frati-zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "frati-zona-b",
+          "nome": "Frati · zona B",
+          "file": "comuni/portogruaro/zona-frati-zona-b.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "frati-zona-c",
+          "nome": "Frati · zona C",
+          "file": "comuni/portogruaro/zona-frati-zona-c.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "frati-zona-d",
+          "nome": "Frati · zona D",
+          "file": "comuni/portogruaro/zona-frati-zona-d.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "santa-rita-zona-a",
+          "nome": "Santa Rita · zona A",
+          "file": "comuni/portogruaro/zona-santa-rita-zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "santa-rita-zona-b",
+          "nome": "Santa Rita · zona B",
+          "file": "comuni/portogruaro/zona-santa-rita-zona-b.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "santa-rita-zona-c",
+          "nome": "Santa Rita · zona C",
+          "file": "comuni/portogruaro/zona-santa-rita-zona-c.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "santa-rita-zona-d",
+          "nome": "Santa Rita · zona D",
+          "file": "comuni/portogruaro/zona-santa-rita-zona-d.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/portogruaro/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
       "id": "possagno",
       "nome": "Possagno",
       "provincia": "TV",
@@ -16671,6 +17302,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "pramaggiore",
+      "nome": "Pramaggiore",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.8122,
+      "lon": 12.7346,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/pramaggiore/zona-zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/pramaggiore/zona-zona-b.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/pramaggiore/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
     },
     {
       "id": "pramollo",
@@ -18308,6 +18962,22 @@
       "zone_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/eco-calendari-2026"
     },
     {
+      "id": "salzano",
+      "nome": "Salzano",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.5213,
+      "lon": 12.0977,
+      "zone": [
+        {
+          "id": "zona-gialla",
+          "nome": "Zona gialla",
+          "file": "comuni/salzano/zona-zona-gialla.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
       "id": "samolaco",
       "nome": "Samolaco",
       "provincia": "SO",
@@ -18740,6 +19410,59 @@
       ]
     },
     {
+      "id": "san-michele-al-tagliamento",
+      "nome": "San Michele al Tagliamento",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.7639,
+      "lon": 12.9949,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/san-michele-al-tagliamento/zona-zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/san-michele-al-tagliamento/zona-zona-b.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-c",
+          "nome": "Zona C",
+          "file": "comuni/san-michele-al-tagliamento/zona-zona-c.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "bibione-zona-quadrilatero-a",
+          "nome": "Bibione · zona Quadrilatero A",
+          "file": "comuni/san-michele-al-tagliamento/zona-bibione-zona-quadrilatero-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "bibione-zona-quadrilatero-b",
+          "nome": "Bibione · zona Quadrilatero B",
+          "file": "comuni/san-michele-al-tagliamento/zona-bibione-zona-quadrilatero-b.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "bibione-pineda",
+          "nome": "Bibione Pineda",
+          "file": "comuni/san-michele-al-tagliamento/zona-bibione-pineda.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "lido-del-sole",
+          "nome": "Lido del Sole",
+          "file": "comuni/san-michele-al-tagliamento/zona-lido-del-sole.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/san-michele-al-tagliamento/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
       "id": "san-michele-di-ganzaria",
       "nome": "San Michele di Ganzaria",
       "provincia": "CT",
@@ -18868,6 +19591,35 @@
           "valido_al": "2099-12-31"
         }
       ]
+    },
+    {
+      "id": "san-stino-di-livenza",
+      "nome": "San Stino di Livenza",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.7305,
+      "lon": 12.6796,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/san-stino-di-livenza/zona-zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/san-stino-di-livenza/zona-zona-b.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-c",
+          "nome": "Zona C",
+          "file": "comuni/san-stino-di-livenza/zona-zona-c.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/san-stino-di-livenza/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
     },
     {
       "id": "san-tomaso-agordino",
@@ -19880,6 +20632,22 @@
       ]
     },
     {
+      "id": "stra",
+      "nome": "Stra",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.4099,
+      "lon": 12.0049,
+      "zone": [
+        {
+          "id": "zona-arancione",
+          "nome": "Zona arancione",
+          "file": "comuni/stra/zona-zona-arancione.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
       "id": "strambinello",
       "nome": "Strambinello",
       "provincia": "TO",
@@ -20213,6 +20981,22 @@
       ]
     },
     {
+      "id": "teglio-veneto",
+      "nome": "Teglio Veneto",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.816,
+      "lon": 12.8843,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/teglio-veneto/zona-zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
       "id": "tignale",
       "nome": "Tignale",
       "provincia": "BS",
@@ -20303,6 +21087,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "torre-di-mosto",
+      "nome": "Torre di Mosto",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.6907,
+      "lon": 12.7106,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/torre-di-mosto/zona-zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/torre-di-mosto/zona-zona-b.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/torre-di-mosto/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
     },
     {
       "id": "torre-pellice",
@@ -21990,6 +22797,29 @@
           "valido_al": "2099-12-31"
         }
       ]
+    },
+    {
+      "id": "vigonovo",
+      "nome": "Vigonovo",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.3854,
+      "lon": 12.0077,
+      "zone": [
+        {
+          "id": "zona-arancione",
+          "nome": "Zona arancione",
+          "file": "comuni/vigonovo/zona-zona-arancione.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-azzurra",
+          "nome": "Zona azzurra",
+          "file": "comuni/vigonovo/zona-zona-azzurra.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/vigonovo/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
     },
     {
       "id": "villa-carcina",

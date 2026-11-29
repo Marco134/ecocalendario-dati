@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1451,
+ "totale": 1483,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -15435,6 +15435,326 @@
    "fonte": "https://asp.asti.it/igiene-urbana/raccolta-differenziata/il-servizio-in-citta-2/",
    "verificato": "2026-11-29",
    "nota": "Calendari domestici pubblicati; le pagine ASP valgono per «utenze domestiche, attività commerciali e artigiane, uffici» ma i turni dedicati alle attività sono da verificare."
+  },
+  {
+   "id": "annone-veneto",
+   "nome": "Annone Veneto",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/annone-veneto/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "cinto-caomaggiore",
+   "nome": "Cinto Caomaggiore",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/cinto-caomaggiore/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "pramaggiore",
+   "nome": "Pramaggiore",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/pramaggiore/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "caorle",
+   "nome": "Caorle",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/caorle/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "san-michele-al-tagliamento",
+   "nome": "San Michele al Tagliamento",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/san-michele-al-tagliamento/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "concordia-sagittaria",
+   "nome": "Concordia Sagittaria",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/concordia-sagittaria/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "san-stino-di-livenza",
+   "nome": "San Stino di Livenza",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/san-stino-di-livenza/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "fossalta-di-portogruaro",
+   "nome": "Fossalta di Portogruaro",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/fossalta-di-portogruaro/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "ceggia",
+   "nome": "Ceggia",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/ceggia/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "torre-di-mosto",
+   "nome": "Torre di Mosto",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/torre-di-mosto/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "noventa-di-piave",
+   "nome": "Noventa di Piave",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/noventa-di-piave/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "musile-di-piave",
+   "nome": "Musile di Piave",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/musile-di-piave/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "cavallino-treporti",
+   "nome": "Cavallino-Treporti",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/cavallino-treporti/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "mogliano-veneto",
+   "nome": "Mogliano Veneto",
+   "provincia": "TV",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/mogliano-veneto/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "eraclea",
+   "nome": "Eraclea",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/eraclea/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "portogruaro",
+   "nome": "Portogruaro",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/portogruaro/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "gruaro",
+   "nome": "Gruaro",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/gruaro_calendario_raccolta_differenziata_2026.pdf",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "teglio-veneto",
+   "nome": "Teglio Veneto",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/teglio_veneto_calendario_raccolta_differenziata_2026.pdf",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "jesolo",
+   "nome": "Jesolo",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/jesolo_calendario_raccolta_differenziata_2026.pdf",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "cona",
+   "nome": "Cona",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cona_calendario_raccolta_differenziata_2026.pdf",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "fossalta-di-piave",
+   "nome": "Fossalta di Piave",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/fossalta_di_piave_calendario_raccolta_differenziata_2026.pdf",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "campagna-lupia",
+   "nome": "Campagna Lupia",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/zona_bianca_calendario_raccolta_differenziata_2026.pdf",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "campolongo-maggiore",
+   "nome": "Campolongo Maggiore",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/campolongo-maggiore/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "camponogara",
+   "nome": "Camponogara",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/camponogara/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "dolo",
+   "nome": "Dolo",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/dolo/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "fiesso-d-artico",
+   "nome": "Fiesso d'Artico",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/fiesso-dartico/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "fosso",
+   "nome": "Fossò",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/fosso/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "mira",
+   "nome": "Mira",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/mira/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "pianiga",
+   "nome": "Pianiga",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/pianiga/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "salzano",
+   "nome": "Salzano",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/zona_gialla_calendario_raccolta_differenziata_2026.pdf",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "stra",
+   "nome": "Stra",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/zona_arancione_calendario_raccolta_differenziata_2026.pdf",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "vigonovo",
+   "nome": "Vigonovo",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/vigonovo/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
   }
  ]
 }
