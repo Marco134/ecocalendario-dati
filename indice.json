@@ -1765,6 +1765,41 @@
       ]
     },
     {
+      "id": "bassano-del-grappa",
+      "nome": "Bassano del Grappa",
+      "provincia": "VI",
+      "gestore": "Etra",
+      "lat": 45.7671,
+      "lon": 11.7342,
+      "zone": [
+        {
+          "id": "zona-b1",
+          "nome": "Zona B1",
+          "file": "comuni/bassano-del-grappa/zona-zona-b1.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b2",
+          "nome": "Zona B2",
+          "file": "comuni/bassano-del-grappa/zona-zona-b2.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-c",
+          "nome": "Zona C",
+          "file": "comuni/bassano-del-grappa/zona-zona-c.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-d",
+          "nome": "Zona D",
+          "file": "comuni/bassano-del-grappa/zona-zona-d.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "baveno",
       "nome": "Baveno",
       "provincia": "VB",
@@ -2850,6 +2885,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "borgoricco",
+      "nome": "Borgoricco",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.5328,
+      "lon": 11.9685,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/borgoricco/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/borgoricco/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "borgosatollo",
@@ -4060,6 +4118,52 @@
       ]
     },
     {
+      "id": "campo-san-martino",
+      "nome": "Campo San Martino",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.5479,
+      "lon": 11.8119,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/campo-san-martino/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/campo-san-martino/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
+      "id": "campodarsego",
+      "nome": "Campodarsego",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.5023,
+      "lon": 11.9073,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/campodarsego/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/campodarsego/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "campolongo-maggiore",
       "nome": "Campolongo Maggiore",
       "provincia": "VE",
@@ -4104,6 +4208,35 @@
         }
       ],
       "zone_url": "https://www.gruppoveritas.it/comune/camponogara/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
+      "id": "camposampiero",
+      "nome": "Camposampiero",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.5718,
+      "lon": 11.932,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/camposampiero/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/camposampiero/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-c",
+          "nome": "Zona C",
+          "file": "comuni/camposampiero/zona-zona-c.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "canale",
@@ -4833,6 +4966,29 @@
       "zone_url": "https://www.ccs.to.it/calendari-raccolta"
     },
     {
+      "id": "carmignano-di-brenta",
+      "nome": "Carmignano di Brenta",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.6288,
+      "lon": 11.7002,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/carmignano-di-brenta/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/carmignano-di-brenta/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "carnate",
       "nome": "Carnate",
       "provincia": "MB",
@@ -4880,6 +5036,22 @@
           "nome": "Zona unica",
           "file": "comuni/carpignano-sesia/zona-unica.json",
           "valido_al": "2027-02-28"
+        }
+      ]
+    },
+    {
+      "id": "cartigliano",
+      "nome": "Cartigliano",
+      "provincia": "VI",
+      "gestore": "Etra",
+      "lat": 45.7135,
+      "lon": 11.6941,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/cartigliano/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
         }
       ]
     },
@@ -5408,6 +5580,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "cassola",
+      "nome": "Cassola",
+      "provincia": "VI",
+      "gestore": "Etra",
+      "lat": 45.7326,
+      "lon": 11.7989,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/cassola/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/cassola/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "castagneto-po",
@@ -7245,6 +7440,35 @@
       "zone_url": "https://www.cisaweb.info/it-it/comune/cirie/servizi-/servizi/calendari-di-raccolta"
     },
     {
+      "id": "cittadella",
+      "nome": "Cittadella",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.6486,
+      "lon": 11.7837,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/cittadella/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/cittadella/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-c",
+          "nome": "Zona C",
+          "file": "comuni/cittadella/zona-zona-c.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "cittiglio",
       "nome": "Cittiglio",
       "provincia": "VA",
@@ -7416,6 +7640,22 @@
           "nome": "Zona unica",
           "file": "comuni/colazza/zona-unica.json",
           "valido_al": "2027-02-28"
+        }
+      ]
+    },
+    {
+      "id": "colceresa",
+      "nome": "Colceresa",
+      "provincia": "VI",
+      "gestore": "Etra",
+      "lat": 45.7444,
+      "lon": 11.6153,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/colceresa/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
         }
       ]
     },
@@ -8549,6 +8789,29 @@
       ]
     },
     {
+      "id": "curtarolo",
+      "nome": "Curtarolo",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.5221,
+      "lon": 11.8322,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/curtarolo/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/curtarolo/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "cusano-milanino",
       "nome": "Cusano Milanino",
       "provincia": "MI",
@@ -9594,6 +9857,29 @@
       ]
     },
     {
+      "id": "fontaniva",
+      "nome": "Fontaniva",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.6364,
+      "lon": 11.7529,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/fontaniva/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/fontaniva/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "fonte",
       "nome": "Fonte",
       "provincia": "TV",
@@ -9866,6 +10152,29 @@
       ]
     },
     {
+      "id": "galzignano-terme",
+      "nome": "Galzignano Terme",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.3086,
+      "lon": 11.7283,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/galzignano-terme/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/galzignano-terme/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "gambolo",
       "nome": "Gambolò",
       "provincia": "PV",
@@ -10056,6 +10365,29 @@
           "valido_al": "2027-12-31"
         }
       ]
+    },
+    {
+      "id": "gazzo",
+      "nome": "Gazzo",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.5823,
+      "lon": 11.7073,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/gazzo/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/gazzo/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "genivolta",
@@ -10566,6 +10898,29 @@
           "valido_al": "2027-12-31"
         }
       ]
+    },
+    {
+      "id": "grantorto",
+      "nome": "Grantorto",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.5993,
+      "lon": 11.7311,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/grantorto/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/grantorto/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "grassobbio",
@@ -11919,6 +12274,29 @@
       "zone_url": "https://www.gelsiambiente.it/servizi/calendario-dei-servizi/"
     },
     {
+      "id": "limena",
+      "nome": "Limena",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.4789,
+      "lon": 11.8437,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/limena/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/limena/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "liscate",
       "nome": "Liscate",
       "provincia": "MI",
@@ -12161,6 +12539,29 @@
       ]
     },
     {
+      "id": "loreggia",
+      "nome": "Loreggia",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.5882,
+      "lon": 11.944,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/loreggia/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/loreggia/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "loreglia",
       "nome": "Loreglia",
       "provincia": "VB",
@@ -12320,6 +12721,29 @@
           "valido_al": "2099-12-31"
         }
       ]
+    },
+    {
+      "id": "lusiana-conco",
+      "nome": "Lusiana Conco",
+      "provincia": "VI",
+      "gestore": "Etra",
+      "lat": 45.7861,
+      "lon": 11.5786,
+      "zone": [
+        {
+          "id": "lusiana",
+          "nome": "Lusiana",
+          "file": "comuni/lusiana-conco/zona-lusiana.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "conco",
+          "nome": "Conco",
+          "file": "comuni/lusiana-conco/zona-conco.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "lusiglie",
@@ -12889,6 +13313,35 @@
       ]
     },
     {
+      "id": "marostica",
+      "nome": "Marostica",
+      "provincia": "VI",
+      "gestore": "Etra",
+      "lat": 45.7474,
+      "lon": 11.6559,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/marostica/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/marostica/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-c",
+          "nome": "Zona C",
+          "file": "comuni/marostica/zona-zona-c.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "marta",
       "nome": "Marta",
       "provincia": "VT",
@@ -13023,6 +13476,29 @@
           "valido_al": "2027-01-31"
         }
       ]
+    },
+    {
+      "id": "massanzago",
+      "nome": "Massanzago",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.5553,
+      "lon": 12.0043,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/massanzago/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/massanzago/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "massello",
@@ -13386,6 +13862,29 @@
           "valido_al": "2027-12-31"
         }
       ]
+    },
+    {
+      "id": "mestrino",
+      "nome": "Mestrino",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.4435,
+      "lon": 11.7588,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/mestrino/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/mestrino/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "mezzago",
@@ -14231,6 +14730,29 @@
       ]
     },
     {
+      "id": "montegrotto-terme",
+      "nome": "Montegrotto Terme",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.3317,
+      "lon": 11.7836,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/montegrotto-terme/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/montegrotto-terme/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "monteleone-d-orvieto",
       "nome": "Monteleone d'Orvieto",
       "provincia": "TR",
@@ -14548,6 +15070,29 @@
         }
       ],
       "zone_url": "https://www.gruppoveritas.it/comune/musile-di-piave/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
+      "id": "mussolente",
+      "nome": "Mussolente",
+      "provincia": "VI",
+      "gestore": "Etra",
+      "lat": 45.779,
+      "lon": 11.8012,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/mussolente/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/mussolente/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "narzole",
@@ -14898,6 +15443,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "nove",
+      "nome": "Nove",
+      "provincia": "VI",
+      "gestore": "Etra",
+      "lat": 45.7246,
+      "lon": 11.6793,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/nove/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/nove/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "novello",
@@ -16474,6 +17042,29 @@
       ]
     },
     {
+      "id": "piazzola-sul-brenta",
+      "nome": "Piazzola sul Brenta",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.5417,
+      "lon": 11.7865,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/piazzola-sul-brenta/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/piazzola-sul-brenta/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "piedimulera",
       "nome": "Piedimulera",
       "provincia": "VB",
@@ -16687,6 +17278,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "piombino-dese",
+      "nome": "Piombino Dese",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.6076,
+      "lon": 11.9985,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/piombino-dese/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/piombino-dese/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "piossasco",
@@ -18556,6 +19170,29 @@
       "zone_url": "https://www.apricaspa.it/it/romanengo"
     },
     {
+      "id": "romano-d-ezzelino",
+      "nome": "Romano d'Ezzelino",
+      "provincia": "VI",
+      "gestore": "Etra",
+      "lat": 45.7746,
+      "lon": 11.7707,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/romano-d-ezzelino/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/romano-d-ezzelino/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "roncade",
       "nome": "Roncade",
       "provincia": "TV",
@@ -18681,6 +19318,52 @@
       ]
     },
     {
+      "id": "rosa",
+      "nome": "Rosà",
+      "provincia": "VI",
+      "gestore": "Etra",
+      "lat": 45.7248,
+      "lon": 11.7615,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/rosa/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/rosa/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
+      "id": "rossano-veneto",
+      "nome": "Rossano Veneto",
+      "provincia": "VI",
+      "gestore": "Etra",
+      "lat": 45.7051,
+      "lon": 11.7999,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/rossano-veneto/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/rossano-veneto/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "rosta",
       "nome": "Rosta",
       "provincia": "TO",
@@ -18763,6 +19446,52 @@
       ]
     },
     {
+      "id": "rovolon",
+      "nome": "Rovolon",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.3858,
+      "lon": 11.6522,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/rovolon/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/rovolon/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
+      "id": "rubano",
+      "nome": "Rubano",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.4267,
+      "lon": 11.7866,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/rubano/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/rubano/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "rubiana",
       "nome": "Rubiana",
       "provincia": "TO",
@@ -18795,6 +19524,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "saccolongo",
+      "nome": "Saccolongo",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.4057,
+      "lon": 11.7436,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/saccolongo/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/saccolongo/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "salassa",
@@ -19285,6 +20037,52 @@
       ]
     },
     {
+      "id": "san-giorgio-delle-pertiche",
+      "nome": "San Giorgio delle Pertiche",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.542,
+      "lon": 11.9099,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/san-giorgio-delle-pertiche/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/san-giorgio-delle-pertiche/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
+      "id": "san-giorgio-in-bosco",
+      "nome": "San Giorgio in Bosco",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.5932,
+      "lon": 11.8066,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/san-giorgio-in-bosco/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/san-giorgio-in-bosco/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "san-giorio-di-susa",
       "nome": "San Giorio di Susa",
       "provincia": "TO",
@@ -19351,6 +20149,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "san-martino-di-lupari",
+      "nome": "San Martino di Lupari",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.6507,
+      "lon": 11.8533,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/san-martino-di-lupari/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/san-martino-di-lupari/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "san-maurizio-canavese",
@@ -19500,6 +20321,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "san-pietro-in-gu",
+      "nome": "San Pietro in Gu",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.6135,
+      "lon": 11.6692,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/san-pietro-in-gu/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/san-pietro-in-gu/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "san-pietro-val-lemina",
@@ -19796,6 +20640,29 @@
       ]
     },
     {
+      "id": "santa-giustina-in-colle",
+      "nome": "Santa Giustina in Colle",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.5636,
+      "lon": 11.9062,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/santa-giustina-in-colle/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/santa-giustina-in-colle/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "santa-maria-hoe",
       "nome": "Santa Maria Hoè",
       "provincia": "LC",
@@ -19892,6 +20759,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "saonara",
+      "nome": "Saonara",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.372,
+      "lon": 11.9849,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/saonara/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/saonara/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "sarezzo",
@@ -19993,6 +20883,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "schiavon",
+      "nome": "Schiavon",
+      "provincia": "VI",
+      "gestore": "Etra",
+      "lat": 45.6977,
+      "lon": 11.6443,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/schiavon/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/schiavon/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "sciolze",
@@ -20097,6 +21010,35 @@
         }
       ],
       "zone_url": "https://valpeambiente.it"
+    },
+    {
+      "id": "selvazzano-dentro",
+      "nome": "Selvazzano Dentro",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.3945,
+      "lon": 11.781,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/selvazzano-dentro/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/selvazzano-dentro/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-c",
+          "nome": "Zona C",
+          "file": "comuni/selvazzano-dentro/zona-zona-c.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "seregno",
@@ -20997,6 +21939,52 @@
       ]
     },
     {
+      "id": "teolo",
+      "nome": "Teolo",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.3668,
+      "lon": 11.7086,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/teolo/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/teolo/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
+      "id": "tezze-sul-brenta",
+      "nome": "Tezze sul Brenta",
+      "provincia": "VI",
+      "gestore": "Etra",
+      "lat": 45.6874,
+      "lon": 11.7044,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/tezze-sul-brenta/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/tezze-sul-brenta/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "tignale",
       "nome": "Tignale",
       "provincia": "BS",
@@ -21053,6 +22041,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "tombolo",
+      "nome": "Tombolo",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.6472,
+      "lon": 11.8253,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/tombolo/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/tombolo/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "torrazza-piemonte",
@@ -21311,6 +22322,29 @@
         }
       ],
       "zone_url": "https://www.cisaweb.info/it-it/comune/traves/servizi-/servizi/calendari-di-raccolta"
+    },
+    {
+      "id": "trebaseleghe",
+      "nome": "Trebaseleghe",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.5916,
+      "lon": 12.0514,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/trebaseleghe/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/trebaseleghe/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "treiso",
@@ -22307,6 +23341,29 @@
       ]
     },
     {
+      "id": "veggiano",
+      "nome": "Veggiano",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.4479,
+      "lon": 11.7137,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/veggiano/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/veggiano/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "venaria-reale",
       "nome": "Venaria Reale",
       "provincia": "TO",
@@ -22782,6 +23839,29 @@
       ]
     },
     {
+      "id": "vigodarzere",
+      "nome": "Vigodarzere",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.4606,
+      "lon": 11.8788,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/vigodarzere/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/vigodarzere/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "vigone",
       "nome": "Vigone",
       "provincia": "TO",
@@ -22836,6 +23916,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "villa-del-conte",
+      "nome": "Villa del Conte",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.5835,
+      "lon": 11.8593,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/villa-del-conte/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/villa-del-conte/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "villa-di-serio",
@@ -22961,6 +24064,29 @@
       ]
     },
     {
+      "id": "villafranca-padovana",
+      "nome": "Villafranca Padovana",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.495,
+      "lon": 11.7972,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/villafranca-padovana/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/villafranca-padovana/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "villafranca-piemonte",
       "nome": "Villafranca Piemonte",
       "provincia": "TO",
@@ -22993,6 +24119,29 @@
           "valido_al": "2028-02-29"
         }
       ]
+    },
+    {
+      "id": "villanova-di-camposampiero",
+      "nome": "Villanova di Camposampiero",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.4896,
+      "lon": 11.9728,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/villanova-di-camposampiero/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/villanova-di-camposampiero/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "villar-dora",

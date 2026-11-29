@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1483,
+ "totale": 1532,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -15755,6 +15755,496 @@
    "fonte": "https://www.gruppoveritas.it/comune/vigonovo/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
    "verificato": "2026-11-29",
    "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+  },
+  {
+   "id": "bassano-del-grappa",
+   "nome": "Bassano del Grappa",
+   "provincia": "VI",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "borgoricco",
+   "nome": "Borgoricco",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "campodarsego",
+   "nome": "Campodarsego",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "camposampiero",
+   "nome": "Camposampiero",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "campo-san-martino",
+   "nome": "Campo San Martino",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "carmignano-di-brenta",
+   "nome": "Carmignano di Brenta",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "cartigliano",
+   "nome": "Cartigliano",
+   "provincia": "VI",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "cassola",
+   "nome": "Cassola",
+   "provincia": "VI",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "cittadella",
+   "nome": "Cittadella",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "colceresa",
+   "nome": "Colceresa",
+   "provincia": "VI",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "curtarolo",
+   "nome": "Curtarolo",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "fontaniva",
+   "nome": "Fontaniva",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "galzignano-terme",
+   "nome": "Galzignano Terme",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "gazzo",
+   "nome": "Gazzo",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "grantorto",
+   "nome": "Grantorto",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "limena",
+   "nome": "Limena",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "loreggia",
+   "nome": "Loreggia",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "lusiana-conco",
+   "nome": "Lusiana Conco",
+   "provincia": "VI",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "marostica",
+   "nome": "Marostica",
+   "provincia": "VI",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "massanzago",
+   "nome": "Massanzago",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "mestrino",
+   "nome": "Mestrino",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "montegrotto-terme",
+   "nome": "Montegrotto Terme",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "mussolente",
+   "nome": "Mussolente",
+   "provincia": "VI",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "nove",
+   "nome": "Nove",
+   "provincia": "VI",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "piazzola-sul-brenta",
+   "nome": "Piazzola sul Brenta",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "piombino-dese",
+   "nome": "Piombino Dese",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "romano-d-ezzelino",
+   "nome": "Romano d'Ezzelino",
+   "provincia": "VI",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "rosa",
+   "nome": "Rosà",
+   "provincia": "VI",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "rossano-veneto",
+   "nome": "Rossano Veneto",
+   "provincia": "VI",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "rovolon",
+   "nome": "Rovolon",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "rubano",
+   "nome": "Rubano",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "saccolongo",
+   "nome": "Saccolongo",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "san-giorgio-delle-pertiche",
+   "nome": "San Giorgio delle Pertiche",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "san-giorgio-in-bosco",
+   "nome": "San Giorgio in Bosco",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "san-martino-di-lupari",
+   "nome": "San Martino di Lupari",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "santa-giustina-in-colle",
+   "nome": "Santa Giustina in Colle",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "san-pietro-in-gu",
+   "nome": "San Pietro in Gu",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "saonara",
+   "nome": "Saonara",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "schiavon",
+   "nome": "Schiavon",
+   "provincia": "VI",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "selvazzano-dentro",
+   "nome": "Selvazzano Dentro",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "teolo",
+   "nome": "Teolo",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "tezze-sul-brenta",
+   "nome": "Tezze sul Brenta",
+   "provincia": "VI",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "tombolo",
+   "nome": "Tombolo",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "trebaseleghe",
+   "nome": "Trebaseleghe",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "veggiano",
+   "nome": "Veggiano",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "vigodarzere",
+   "nome": "Vigodarzere",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "villa-del-conte",
+   "nome": "Villa del Conte",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "villafranca-padovana",
+   "nome": "Villafranca Padovana",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "villanova-di-camposampiero",
+   "nome": "Villanova di Camposampiero",
+   "provincia": "PD",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-29",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
   }
  ]
 }
