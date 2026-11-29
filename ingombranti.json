@@ -6522,6 +6522,27 @@
       "regole_en": [
         "Call TSA to book collection of up to three medium-sized items."
       ]
+    },
+    {
+      "id": "valle-umbra-servizi",
+      "nome": "Valle Umbra Servizi",
+      "gestori": [],
+      "comuni": [
+        "foligno",
+        "bevagna",
+        "spello"
+      ],
+      "telefono": "800 280 328",
+      "fonte": "https://www.valleumbraservizi.it/ingombranti",
+      "prenotazione": false,
+      "prenota_url": "https://www.valleumbraservizi.it/segnalazioni-e-reclami",
+      "verificato": "2026-11-29",
+      "regole": [
+        "Ritiro gratuito su appuntamento. Massimo sei pezzi per richiesta. Esporre il giorno concordato."
+      ],
+      "regole_en": [
+        "Free booked collection of up to six items. Place them outside on the agreed day."
+      ]
     }
   ]
 }

@@ -27205,6 +27205,78 @@
      "valido_al": "2026-12-31"
     }
    ]
+  },
+  {
+   "id": "foligno",
+   "nome": "Foligno",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "consorzio": "valle-umbra-servizi-und",
+   "lat": 42.945,
+   "lon": 12.702,
+   "zone_url": "https://www.valleumbraservizi.it/utenze-non-domestiche-centro-storico-di-foligno-utenze-non-domestiche-centro-storico-di-foligno",
+   "zone": [
+    {
+     "id": "cs1-uffici",
+     "nome": "Centro storico · CS1 · Uffici e studi",
+     "file": "comuni/foligno/zona-cs1-uffici.json",
+     "valido_al": "2026-12-31"
+    },
+    {
+     "id": "cs2-negozi",
+     "nome": "Centro storico · CS2 · Negozi",
+     "file": "comuni/foligno/zona-cs2-negozi.json",
+     "valido_al": "2026-12-31"
+    },
+    {
+     "id": "cs3-ristorazione",
+     "nome": "Centro storico · CS3 · Attività alimentari",
+     "file": "comuni/foligno/zona-cs3-ristorazione.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "bevagna",
+   "nome": "Bevagna",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "consorzio": "valle-umbra-servizi-und",
+   "lat": 42.9347,
+   "lon": 12.6093,
+   "zone_url": "https://www.valleumbraservizi.it/utenze-non-domestiche-centro-storico-di-bevagna-utenze-non-domestiche-centro-storico-di-bevagna",
+   "zone": [
+    {
+     "id": "cs1-uffici",
+     "nome": "Centro storico · CS1 · Uffici e studi",
+     "file": "comuni/bevagna/zona-cs1-uffici.json",
+     "valido_al": "2026-12-31"
+    },
+    {
+     "id": "cs2-negozi-e-alimentari",
+     "nome": "Centro storico · CS2 · Negozi e attività alimentari",
+     "file": "comuni/bevagna/zona-cs2-negozi-e-alimentari.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "spello",
+   "nome": "Spello",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "consorzio": "valle-umbra-servizi-und",
+   "lat": 42.9952,
+   "lon": 12.6664,
+   "zone_url": "https://www.valleumbraservizi.it/centri-di-raccolta",
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività · Turni da confermare",
+     "file": "comuni/spello/zona-servizi-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
   }
  ],
  "consorzi": {
@@ -28162,6 +28234,12 @@
    "gestore": "TSA Trasimeno Servizi Ambientali",
    "ecocentri": "ecocentri/tsa-castiglione-del-lago-und.json",
    "regole": "regole/tsa-castiglione-del-lago-und.json"
+  },
+  "valle-umbra-servizi-und": {
+   "nome": "Valle Umbra Servizi",
+   "gestore": "Valle Umbra Servizi",
+   "ecocentri": "ecocentri/valle-umbra-servizi-und.json",
+   "regole": "regole/valle-umbra-servizi-und.json"
   }
  }
 }

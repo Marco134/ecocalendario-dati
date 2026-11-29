@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "nome": "Valle Umbra Servizi",
+  "fonte": "https://www.valleumbraservizi.it/centri-di-raccolta | https://www.valleumbraservizi.it/comunicazione/news/guida-alla-raccolta",
+  "voci": {
+    "bottiglie di plastica": {
+      "dove": "plastica"
+    },
+    "flaconi di detergenti": {
+      "dove": "plastica"
+    },
+    "scatole di cartone": {
+      "dove": "carta"
+    },
+    "giornali e riviste": {
+      "dove": "carta"
+    },
+    "tetra pak": {
+      "dove": "carta"
+    },
+    "avanzi di cibo": {
+      "dove": "organico",
+      "nota": "Seguire le modalità previste per la propria categoria e zona."
+    },
+    "bottiglie di vetro": {
+      "dove": "vetro",
+      "nota": "Verificare la raccolta in base alla propria zona."
+    },
+    "vasetti di vetro": {
+      "dove": "vetro",
+      "nota": "Verificare la raccolta in base alla propria zona."
+    },
+    "ingombranti": {
+      "dove": "centro"
+    },
+    "oggetti in acciaio": {
+      "dove": "centro",
+      "nota": "Verificare le regole per la propria attività."
+    },
+    "oggetti in alluminio": {
+      "dove": "centro",
+      "nota": "Verificare le regole per la propria attività."
+    }
+  }
+}

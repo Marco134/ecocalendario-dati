@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "nome": "Valle Umbra Servizi",
+  "fonte": "https://www.valleumbraservizi.it/comunicazione/news/distribuzione-dei-calendari-di-raccolta-differenziata-2026 | https://www.valleumbraservizi.it/comunicazione/news/guida-alla-raccolta",
+  "voci": {
+    "bottiglie di plastica": {
+      "dove": "plastica"
+    },
+    "flaconi di detergenti": {
+      "dove": "plastica"
+    },
+    "scatole di cartone": {
+      "dove": "carta"
+    },
+    "giornali e riviste": {
+      "dove": "carta"
+    },
+    "tetra pak": {
+      "dove": "carta"
+    },
+    "avanzi di cibo": {
+      "dove": "organico",
+      "nota": "Usare sacchetti compostabili o carta."
+    },
+    "bottiglie di vetro": {
+      "dove": "vetro",
+      "nota": "Verificare la raccolta in base alla propria zona."
+    },
+    "vasetti di vetro": {
+      "dove": "vetro",
+      "nota": "Verificare la raccolta in base alla propria zona."
+    },
+    "ingombranti": {
+      "dove": "centro"
+    },
+    "lattine di alluminio": {
+      "dove": "indifferenziato",
+      "nota": "Con gli imballaggi metallici secondo i calendari domestici 2026."
+    },
+    "barattoli in acciaio": {
+      "dove": "indifferenziato",
+      "nota": "Con gli imballaggi metallici secondo i calendari domestici 2026."
+    },
+    "olio alimentare esausto": {
+      "dove": "centro",
+      "nota": "Massimo 10 litri al mese presso i centri VUS."
+    },
+    "pile esauste": {
+      "dove": "centro"
+    },
+    "inerti domestici": {
+      "dove": "centro",
+      "nota": "Al massimo 0,5 m³ e tre conferimenti all’anno."
+    }
+  }
+}

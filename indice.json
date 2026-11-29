@@ -29369,6 +29369,84 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "foligno",
+      "nome": "Foligno",
+      "provincia": "PG",
+      "gestore": "Valle Umbra Servizi",
+      "consorzio": "valle-umbra-servizi",
+      "lat": 42.945,
+      "lon": 12.702,
+      "zone_url": "https://www.valleumbraservizi.it/comunicazione/news/distribuzione-dei-calendari-di-raccolta-differenziata-2026",
+      "zone": [
+        {
+          "id": "a",
+          "nome": "Zona A",
+          "file": "comuni/foligno/zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "b",
+          "nome": "Zona B",
+          "file": "comuni/foligno/zona-b.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "centro-storico",
+          "nome": "Centro storico",
+          "file": "comuni/foligno/zona-centro-storico.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "bevagna",
+      "nome": "Bevagna",
+      "provincia": "PG",
+      "gestore": "Valle Umbra Servizi",
+      "consorzio": "valle-umbra-servizi",
+      "lat": 42.9347,
+      "lon": 12.6093,
+      "zone_url": "https://www.valleumbraservizi.it/comunicazione/news/distribuzione-dei-calendari-di-raccolta-differenziata-2026",
+      "zone": [
+        {
+          "id": "fuori-centro-storico",
+          "nome": "Fuori dal centro storico",
+          "file": "comuni/bevagna/zona-fuori-centro-storico.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "centro-storico",
+          "nome": "Centro storico",
+          "file": "comuni/bevagna/zona-centro-storico.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "spello",
+      "nome": "Spello",
+      "provincia": "PG",
+      "gestore": "Valle Umbra Servizi",
+      "consorzio": "valle-umbra-servizi",
+      "lat": 42.9952,
+      "lon": 12.6664,
+      "zone_url": "https://www.valleumbraservizi.it/comunicazione/news/distribuzione-dei-calendari-di-raccolta-differenziata-2026",
+      "zone": [
+        {
+          "id": "fuori-centro-storico",
+          "nome": "Fuori dal centro storico",
+          "file": "comuni/spello/zona-fuori-centro-storico.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "centro-storico",
+          "nome": "Centro storico",
+          "file": "comuni/spello/zona-centro-storico.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -30138,6 +30216,12 @@
       "gestore": "TSA Trasimeno Servizi Ambientali",
       "ecocentri": "ecocentri/tsa-castiglione-del-lago.json",
       "regole": "regole/tsa-castiglione-del-lago.json"
+    },
+    "valle-umbra-servizi": {
+      "nome": "Valle Umbra Servizi",
+      "gestore": "Valle Umbra Servizi",
+      "ecocentri": "ecocentri/valle-umbra-servizi.json",
+      "regole": "regole/valle-umbra-servizi.json"
     }
   },
   "tipi_en": {

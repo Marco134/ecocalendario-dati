@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1423,
+ "totale": 1426,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -15126,6 +15126,41 @@
    "verificato": "2026-11-29",
    "zone_und": 1,
    "nota": "Ecoisole e modalità per le attività documentate. Restano da verificare applicabilità dei calendari per via e per categoria, turni e recuperi festivi."
+  },
+  {
+   "id": "foligno",
+   "nome": "Foligno",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "fonte": "https://www.valleumbraservizi.it/utenze-non-domestiche-centro-storico-di-foligno-utenze-non-domestiche-centro-storico-di-foligno",
+   "verificato": "2026-11-29",
+   "zone_und": 3,
+   "stato": "calendario_settimanale_da_verificare",
+   "nota": "Circoscritto al centro storico. Verificare fuori centro, turni festivi e aggiornamenti 2027.",
+   "valido_al": "2026-12-31"
+  },
+  {
+   "id": "bevagna",
+   "nome": "Bevagna",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "fonte": "https://www.valleumbraservizi.it/utenze-non-domestiche-centro-storico-di-bevagna-utenze-non-domestiche-centro-storico-di-bevagna",
+   "verificato": "2026-11-29",
+   "zone_und": 2,
+   "stato": "calendario_settimanale_da_verificare",
+   "nota": "Circoscritto al centro storico. Verificare fuori centro, turni festivi e aggiornamenti 2027.",
+   "valido_al": "2026-12-31"
+  },
+  {
+   "id": "spello",
+   "nome": "Spello",
+   "provincia": "PG",
+   "gestore": "Valle Umbra Servizi",
+   "fonte": "https://www.valleumbraservizi.it/centri-di-raccolta",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "stato": "scheda_informativa",
+   "nota": "Accesso ai centri VUS verificato. Calendari commerciali per civico, categorie e variazioni ancora da confermare."
   }
  ]
 }
