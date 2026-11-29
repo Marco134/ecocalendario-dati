@@ -4614,6 +4614,29 @@
       ]
     },
     {
+      "id": "cappella-maggiore",
+      "nome": "Cappella Maggiore",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.969,
+      "lon": 12.3626,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/cappella-maggiore/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/cappella-maggiore/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+    },
+    {
       "id": "capralba",
       "nome": "Capralba",
       "provincia": "CR",
@@ -6909,6 +6932,22 @@
       ]
     },
     {
+      "id": "cessalto",
+      "nome": "Cessalto",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.7128,
+      "lon": 12.6138,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/cessalto/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
       "id": "ceto",
       "nome": "Ceto",
       "provincia": "BS",
@@ -7004,6 +7043,22 @@
           "nome": "Zona unica (porta a porta solo indifferenziato, ogni due settimane)",
           "file": "comuni/chianocco/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "chiarano",
+      "nome": "Chiarano",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.7284,
+      "lon": 12.5821,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/chiarano/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
         }
       ]
     },
@@ -7346,6 +7401,22 @@
       ]
     },
     {
+      "id": "cimadolmo",
+      "nome": "Cimadolmo",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.7877,
+      "lon": 12.3613,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/cimadolmo/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
       "id": "cintano",
       "nome": "Cintano",
       "provincia": "TO",
@@ -7438,6 +7509,29 @@
         }
       ],
       "zone_url": "https://www.cisaweb.info/it-it/comune/cirie/servizi-/servizi/calendari-di-raccolta"
+    },
+    {
+      "id": "cison-di-valmarino",
+      "nome": "Cison di Valmarino",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.97,
+      "lon": 12.1432,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/cison-di-valmarino/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/cison-di-valmarino/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
     },
     {
       "id": "cittadella",
@@ -7597,6 +7691,29 @@
       "zone_url": "https://cidiu.it/cidiu/comune-di-coazze/"
     },
     {
+      "id": "codogne",
+      "nome": "Codognè",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.8703,
+      "lon": 12.4296,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/codogne/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/codogne/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+    },
+    {
       "id": "cogliate",
       "nome": "Cogliate",
       "provincia": "MB",
@@ -7716,6 +7833,29 @@
         }
       ],
       "zone_url": "https://valpeambiente.it"
+    },
+    {
+      "id": "colle-umberto",
+      "nome": "Colle Umberto",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.9405,
+      "lon": 12.3415,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/colle-umberto/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/colle-umberto/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
     },
     {
       "id": "collegno",
@@ -8118,6 +8258,130 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "conegliano",
+      "nome": "Conegliano",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.8872,
+      "lon": 12.2977,
+      "zone": [
+        {
+          "id": "zona-lilla-vetro-1",
+          "nome": "Zona Lilla · vetro 1",
+          "file": "comuni/conegliano/zona-zona-lilla-vetro-1.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-lilla-vetro-2",
+          "nome": "Zona Lilla · vetro 2",
+          "file": "comuni/conegliano/zona-zona-lilla-vetro-2.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-marrone-vetro-1",
+          "nome": "Zona Marrone · vetro 1",
+          "file": "comuni/conegliano/zona-zona-marrone-vetro-1.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-marrone-vetro-2",
+          "nome": "Zona Marrone · vetro 2",
+          "file": "comuni/conegliano/zona-zona-marrone-vetro-2.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-rossa-1",
+          "nome": "Zona Rossa 1",
+          "file": "comuni/conegliano/zona-zona-rossa-1.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-rossa-2",
+          "nome": "Zona Rossa 2",
+          "file": "comuni/conegliano/zona-zona-rossa-2.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-verde-vetro-1",
+          "nome": "Zona Verde · vetro 1",
+          "file": "comuni/conegliano/zona-zona-verde-vetro-1.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-verde-vetro-2",
+          "nome": "Zona Verde · vetro 2",
+          "file": "comuni/conegliano/zona-zona-verde-vetro-2.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-blu-vetro-1",
+          "nome": "Zona Blu · vetro 1",
+          "file": "comuni/conegliano/zona-zona-blu-vetro-1.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-blu-vetro-2",
+          "nome": "Zona Blu · vetro 2",
+          "file": "comuni/conegliano/zona-zona-blu-vetro-2.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-celeste-vetro-1",
+          "nome": "Zona Celeste · vetro 1",
+          "file": "comuni/conegliano/zona-zona-celeste-vetro-1.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-celeste-vetro-2",
+          "nome": "Zona Celeste · vetro 2",
+          "file": "comuni/conegliano/zona-zona-celeste-vetro-2.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-gialla-vetro-1",
+          "nome": "Zona Gialla · vetro 1",
+          "file": "comuni/conegliano/zona-zona-gialla-vetro-1.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-gialla-vetro-2",
+          "nome": "Zona Gialla · vetro 2",
+          "file": "comuni/conegliano/zona-zona-gialla-vetro-2.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-arancio",
+          "nome": "Zona Arancio",
+          "file": "comuni/conegliano/zona-zona-arancio.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+    },
+    {
+      "id": "cordignano",
+      "nome": "Cordignano",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.949,
+      "lon": 12.4155,
+      "zone": [
+        {
+          "id": "zona-1",
+          "nome": "Zona 1",
+          "file": "comuni/cordignano/zona-zona-1.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-2",
+          "nome": "Zona 2",
+          "file": "comuni/cordignano/zona-zona-2.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
     },
     {
       "id": "corio",
@@ -9640,6 +9904,22 @@
       ]
     },
     {
+      "id": "farra-di-soligo",
+      "nome": "Farra di Soligo",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.9054,
+      "lon": 12.1266,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/farra-di-soligo/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
       "id": "favria",
       "nome": "Favria",
       "provincia": "TO",
@@ -9823,6 +10103,29 @@
       ]
     },
     {
+      "id": "follina",
+      "nome": "Follina",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.9528,
+      "lon": 12.1189,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/follina/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/follina/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+    },
+    {
       "id": "fombio",
       "nome": "Fombio",
       "provincia": "LO",
@@ -9838,6 +10141,22 @@
         }
       ],
       "zone_url": "https://www.apricaspa.it/it/fombio"
+    },
+    {
+      "id": "fontanelle",
+      "nome": "Fontanelle",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.8309,
+      "lon": 12.4682,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/fontanelle/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
     },
     {
       "id": "fontaneto-d-agogna",
@@ -10044,6 +10363,29 @@
       ]
     },
     {
+      "id": "fregona",
+      "nome": "Fregona",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 46.0075,
+      "lon": 12.3394,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/fregona/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/fregona/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+    },
+    {
       "id": "front",
       "nome": "Front",
       "provincia": "TO",
@@ -10090,6 +10432,22 @@
           "nome": "Zona unica",
           "file": "comuni/gabbioneta-binanuova/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "gaiarine",
+      "nome": "Gaiarine",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.8805,
+      "lon": 12.4817,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/gaiarine/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
         }
       ]
     },
@@ -10683,6 +11041,29 @@
       ]
     },
     {
+      "id": "godega-di-sant-urbano",
+      "nome": "Godega di Sant'Urbano",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.9317,
+      "lon": 12.3978,
+      "zone": [
+        {
+          "id": "zona-nord",
+          "nome": "Zona Nord",
+          "file": "comuni/godega-di-sant-urbano/zona-zona-nord.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-sud",
+          "nome": "Zona Sud",
+          "file": "comuni/godega-di-sant-urbano/zona-zona-sud.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+    },
+    {
       "id": "gombito",
       "nome": "Gombito",
       "provincia": "CR",
@@ -10698,6 +11079,22 @@
         }
       ],
       "zone_url": "https://www.apricaspa.it/it/gombito"
+    },
+    {
+      "id": "gorgo-al-monticano",
+      "nome": "Gorgo al Monticano",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.7855,
+      "lon": 12.5543,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/gorgo-al-monticano/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
     },
     {
       "id": "gorgonzola",
@@ -13165,6 +13562,22 @@
       ]
     },
     {
+      "id": "mansue",
+      "nome": "Mansuè",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.8221,
+      "lon": 12.5376,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/mansue/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
       "id": "mantello",
       "nome": "Mantello",
       "provincia": "SO",
@@ -13244,6 +13657,29 @@
         }
       ],
       "zone_url": "https://coabser.it/pdf/calendari_raccolte/marene.pdf"
+    },
+    {
+      "id": "mareno-di-piave",
+      "nome": "Mareno di Piave",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.8409,
+      "lon": 12.3522,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/mareno-di-piave/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/mareno-di-piave/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
     },
     {
       "id": "marentino",
@@ -13684,6 +14120,22 @@
       "zone_url": "https://www.cemambiente.it/cemfacile/?citta=Mediglia"
     },
     {
+      "id": "meduna-di-livenza",
+      "nome": "Meduna di Livenza",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.8052,
+      "lon": 12.6135,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/meduna-di-livenza/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
       "id": "meina",
       "nome": "Meina",
       "provincia": "NO",
@@ -13926,6 +14378,22 @@
         }
       ],
       "zone_url": "https://www.cisaweb.info/it-it/comune/mezzenile/servizi-/servizi/calendari-di-raccolta"
+    },
+    {
+      "id": "miane",
+      "nome": "Miane",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.9429,
+      "lon": 12.091,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/miane/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
     },
     {
       "id": "miasino",
@@ -14964,6 +15432,22 @@
       ]
     },
     {
+      "id": "moriago-della-battaglia",
+      "nome": "Moriago della Battaglia",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.8669,
+      "lon": 12.1066,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/moriago-della-battaglia/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
       "id": "moriondo-torinese",
       "nome": "Moriondo Torinese",
       "provincia": "TO",
@@ -15030,6 +15514,22 @@
         }
       ],
       "zone_url": "https://www.apricaspa.it/it/moscazzano"
+    },
+    {
+      "id": "motta-di-livenza",
+      "nome": "Motta di Livenza",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.7766,
+      "lon": 12.6103,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/motta-di-livenza/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
     },
     {
       "id": "mulazzano",
@@ -15508,6 +16008,35 @@
       "zone_url": "https://www.gruppoveritas.it/comune/noventa-di-piave/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
     },
     {
+      "id": "oderzo",
+      "nome": "Oderzo",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.7809,
+      "lon": 12.4931,
+      "zone": [
+        {
+          "id": "zona-1",
+          "nome": "Zona 1",
+          "file": "comuni/oderzo/zona-zona-1.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-2",
+          "nome": "Zona 2",
+          "file": "comuni/oderzo/zona-zona-2.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-3",
+          "nome": "Zona 3",
+          "file": "comuni/oderzo/zona-zona-3.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+    },
+    {
       "id": "offanengo",
       "nome": "Offanengo",
       "provincia": "CR",
@@ -15908,6 +16437,22 @@
       ]
     },
     {
+      "id": "ormelle",
+      "nome": "Ormelle",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.7787,
+      "lon": 12.4201,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/ormelle/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
       "id": "ornago",
       "nome": "Ornago",
       "provincia": "MB",
@@ -15940,6 +16485,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "orsago",
+      "nome": "Orsago",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.9309,
+      "lon": 12.4236,
+      "zone": [
+        {
+          "id": "zona-1",
+          "nome": "Zona 1",
+          "file": "comuni/orsago/zona-zona-1.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-2",
+          "nome": "Zona 2",
+          "file": "comuni/orsago/zona-zona-2.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
     },
     {
       "id": "orta-san-giulio",
@@ -17099,6 +17667,35 @@
       "zone_url": "https://www.apricaspa.it/it/pieranica"
     },
     {
+      "id": "pieve-di-soligo",
+      "nome": "Pieve di Soligo",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.9,
+      "lon": 12.1747,
+      "zone": [
+        {
+          "id": "vetro-barbisano",
+          "nome": "Vetro Barbisano",
+          "file": "comuni/pieve-di-soligo/zona-vetro-barbisano.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "vetro-pieve",
+          "nome": "Vetro Pieve",
+          "file": "comuni/pieve-di-soligo/zona-vetro-pieve.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "vetro-solighetto",
+          "nome": "Vetro Solighetto",
+          "file": "comuni/pieve-di-soligo/zona-vetro-solighetto.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+    },
+    {
       "id": "pieve-vergonte",
       "nome": "Pieve Vergonte",
       "provincia": "VB",
@@ -17592,6 +18189,22 @@
       "zone_url": "https://www.teknoserviceitalia.com/piemonte/torino/pont-canavese/"
     },
     {
+      "id": "ponte-di-piave",
+      "nome": "Ponte di Piave",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.716,
+      "lon": 12.464,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/ponte-di-piave/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
       "id": "ponte-in-valtellina",
       "nome": "Ponte in Valtellina",
       "provincia": "SO",
@@ -17697,6 +18310,22 @@
           "nome": "Zona unica",
           "file": "comuni/porto-valtravaglia/zona-unica.json",
           "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "portobuffole",
+      "nome": "Portobuffolè",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.8539,
+      "lon": 12.5384,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/portobuffole/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
         }
       ]
     },
@@ -18512,6 +19141,22 @@
       ]
     },
     {
+      "id": "refrontolo",
+      "nome": "Refrontolo",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.9251,
+      "lon": 12.2079,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/refrontolo/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
       "id": "renate",
       "nome": "Renate",
       "provincia": "MB",
@@ -18543,6 +19188,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "revine-lago",
+      "nome": "Revine Lago",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.9921,
+      "lon": 12.2317,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/revine-lago/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/revine-lago/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
     },
     {
       "id": "ribordone",
@@ -19633,6 +20301,22 @@
       ]
     },
     {
+      "id": "salgareda",
+      "nome": "Salgareda",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.7034,
+      "lon": 12.4947,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/salgareda/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
       "id": "salmour",
       "nome": "Salmour",
       "provincia": "CN",
@@ -19926,6 +20610,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "san-fior",
+      "nome": "San Fior",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.9208,
+      "lon": 12.3584,
+      "zone": [
+        {
+          "id": "zona-nord",
+          "nome": "Zona Nord",
+          "file": "comuni/san-fior/zona-zona-nord.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-sud",
+          "nome": "Zona Sud",
+          "file": "comuni/san-fior/zona-zona-sud.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
     },
     {
       "id": "san-francesco-al-campo",
@@ -20323,6 +21030,22 @@
       ]
     },
     {
+      "id": "san-pietro-di-feletto",
+      "nome": "San Pietro di Feletto",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.913,
+      "lon": 12.2516,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/san-pietro-di-feletto/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
       "id": "san-pietro-in-gu",
       "nome": "San Pietro in Gu",
       "provincia": "PD",
@@ -20359,6 +21082,22 @@
           "nome": "Raccolta stradale (Eco-Punti)",
           "file": "comuni/san-pietro-val-lemina/zona-unica.json",
           "valido_al": "2099-12-31"
+        }
+      ]
+    },
+    {
+      "id": "san-polo-di-piave",
+      "nome": "San Polo di Piave",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.7912,
+      "lon": 12.3942,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/san-polo-di-piave/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
         }
       ]
     },
@@ -20488,6 +21227,29 @@
         }
       ],
       "zone_url": "https://valpeambiente.it"
+    },
+    {
+      "id": "san-vendemiano",
+      "nome": "San Vendemiano",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.8913,
+      "lon": 12.339,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/san-vendemiano/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/san-vendemiano/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
     },
     {
       "id": "san-vito-di-cadore",
@@ -20663,6 +21425,29 @@
       "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
+      "id": "santa-lucia-di-piave",
+      "nome": "Santa Lucia di Piave",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.8492,
+      "lon": 12.2843,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/santa-lucia-di-piave/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/santa-lucia-di-piave/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+    },
+    {
       "id": "santa-maria-hoe",
       "nome": "Santa Maria Hoè",
       "provincia": "LC",
@@ -20798,6 +21583,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "sarmede",
+      "nome": "Sarmede",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.9785,
+      "lon": 12.3864,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/sarmede/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/sarmede/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
     },
     {
       "id": "sauze-d-oulx",
@@ -20971,6 +21779,22 @@
       ]
     },
     {
+      "id": "segusino",
+      "nome": "Segusino",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.9167,
+      "lon": 11.9541,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/segusino/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
       "id": "sellero",
       "nome": "Sellero",
       "provincia": "BS",
@@ -21086,6 +21910,22 @@
         }
       ],
       "zone_url": "https://www.gelsiambiente.it/servizi/calendario-dei-servizi/"
+    },
+    {
+      "id": "sernaglia-della-battaglia",
+      "nome": "Sernaglia della Battaglia",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.8728,
+      "lon": 12.1318,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/sernaglia-della-battaglia/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
     },
     {
       "id": "serralunga-d-alba",
@@ -21887,6 +22727,29 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "tarzo",
+      "nome": "Tarzo",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.973,
+      "lon": 12.2322,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/tarzo/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/tarzo/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
     },
     {
       "id": "tavagnasco",
@@ -22834,6 +23697,35 @@
       ]
     },
     {
+      "id": "valdobbiadene",
+      "nome": "Valdobbiadene",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.9013,
+      "lon": 11.9952,
+      "zone": [
+        {
+          "id": "vetro-a",
+          "nome": "Vetro A",
+          "file": "comuni/valdobbiadene/zona-vetro-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "vetro-b",
+          "nome": "Vetro B",
+          "file": "comuni/valdobbiadene/zona-vetro-b.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "vetro-c",
+          "nome": "Vetro C",
+          "file": "comuni/valdobbiadene/zona-vetro-c.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+    },
+    {
       "id": "valentano",
       "nome": "Valentano",
       "provincia": "VT",
@@ -23270,6 +24162,22 @@
           "nome": "Zona unica",
           "file": "comuni/vauda-canavese/zona-unica.json",
           "valido_al": "2028-02-25"
+        }
+      ]
+    },
+    {
+      "id": "vazzola",
+      "nome": "Vazzola",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.8378,
+      "lon": 12.3792,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/vazzola/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
         }
       ]
     },
@@ -23733,6 +24641,22 @@
           "nome": "Zona unica",
           "file": "comuni/vialfre/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "vidor",
+      "nome": "Vidor",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.8635,
+      "lon": 12.0388,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/vidor/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
         }
       ]
     },
@@ -24400,6 +25324,53 @@
         }
       ],
       "zone_url": "https://www.teknoserviceitalia.com/piemonte/torino/vistrorio/"
+    },
+    {
+      "id": "vittorio-veneto",
+      "nome": "Vittorio Veneto",
+      "provincia": "TV",
+      "gestore": "Savno",
+      "lat": 45.9899,
+      "lon": 12.2961,
+      "zone": [
+        {
+          "id": "zona-arancio",
+          "nome": "Zona Arancio",
+          "file": "comuni/vittorio-veneto/zona-zona-arancio.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-azzurra",
+          "nome": "Zona Azzurra",
+          "file": "comuni/vittorio-veneto/zona-zona-azzurra.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-gialla",
+          "nome": "Zona Gialla",
+          "file": "comuni/vittorio-veneto/zona-zona-gialla.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-marrone",
+          "nome": "Zona Marrone",
+          "file": "comuni/vittorio-veneto/zona-zona-marrone.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-rosa",
+          "nome": "Zona Rosa",
+          "file": "comuni/vittorio-veneto/zona-zona-rosa.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-verde",
+          "nome": "Zona Verde",
+          "file": "comuni/vittorio-veneto/zona-zona-verde.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
     },
     {
       "id": "vizzini",
