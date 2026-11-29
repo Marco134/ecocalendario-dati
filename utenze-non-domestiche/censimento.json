@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1445,
+ "totale": 1446,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -15370,6 +15370,17 @@
    "verificato": "2026-11-29",
    "zone_und": 1,
    "nota": "Turni per civico, categorie e circuiti dedicati alle attività da confermare con VUS."
+  },
+  {
+   "id": "bastia-umbra",
+   "nome": "Bastia Umbra",
+   "provincia": "PG",
+   "gestore": "GESENU",
+   "stato": "scheda_informativa",
+   "fonte": "https://www.gesenu.it/pagine/ecoisole-informatizzate-bastia-umbra",
+   "verificato": "2026-11-29",
+   "zone_und": 1,
+   "nota": "Ecoisole documentate per attività del capoluogo e del Borgo di Costano. Turni e ulteriori categorie da confermare."
   }
  ]
 }

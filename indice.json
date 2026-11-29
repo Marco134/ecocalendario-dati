@@ -29855,6 +29855,36 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "bastia-umbra",
+      "nome": "Bastia Umbra",
+      "provincia": "PG",
+      "gestore": "GESENU",
+      "consorzio": "gesenu-bastia-umbra",
+      "lat": 43.0689,
+      "lon": 12.5465,
+      "zone_url": "https://www.gesenu.it/pagine/calendari-raccolta-bastia-umbra",
+      "zone": [
+        {
+          "id": "organico-lun-gio",
+          "nome": "Organico · Campiglione, Bastiola e vie indicate dal gestore",
+          "file": "comuni/bastia-umbra/zona-organico-lun-gio.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "organico-mar-ven",
+          "nome": "Organico · Santa Lucia, Ospedalicchio e vie indicate dal gestore",
+          "file": "comuni/bastia-umbra/zona-organico-mar-ven.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "organico-mer-sab",
+          "nome": "Organico · Cipresso, San Lorenzo, Costano e vie indicate dal gestore",
+          "file": "comuni/bastia-umbra/zona-organico-mer-sab.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -30636,6 +30666,12 @@
       "gestore": "Valle Umbra Servizi",
       "ecocentri": "ecocentri/valle-umbra-servizi.json",
       "regole": "regole/valle-umbra-servizi-valnerina.json"
+    },
+    "gesenu-bastia-umbra": {
+      "nome": "GESENU · Bastia Umbra",
+      "gestore": "GESENU",
+      "ecocentri": "ecocentri/gesenu-bastia-umbra.json",
+      "regole": "regole/gesenu-bastia-umbra.json"
     }
   },
   "tipi_en": {

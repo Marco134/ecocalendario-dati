@@ -27619,6 +27619,24 @@
      "valido_al": "2026-12-31"
     }
    ]
+  },
+  {
+   "id": "bastia-umbra",
+   "nome": "Bastia Umbra",
+   "provincia": "PG",
+   "gestore": "GESENU",
+   "consorzio": "gesenu-bastia-umbra-und",
+   "lat": 43.0689,
+   "lon": 12.5465,
+   "zone_url": "https://www.gesenu.it/pagine/ecoisole-informatizzate-bastia-umbra",
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività · Turni da confermare",
+     "file": "comuni/bastia-umbra/zona-servizi-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
   }
  ],
  "consorzi": {
@@ -28588,6 +28606,12 @@
    "gestore": "Valle Umbra Servizi",
    "ecocentri": "ecocentri/valle-umbra-servizi-und.json",
    "regole": "regole/valle-umbra-servizi-und-valnerina.json"
+  },
+  "gesenu-bastia-umbra-und": {
+   "nome": "GESENU · Bastia Umbra",
+   "gestore": "GESENU",
+   "ecocentri": "ecocentri/gesenu-bastia-umbra-und.json",
+   "regole": "regole/gesenu-bastia-umbra-und.json"
   }
  }
 }

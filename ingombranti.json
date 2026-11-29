@@ -6760,6 +6760,25 @@
       "regole_en": [
         "Ask VUS about bulky waste drop-off and any eligible collection service."
       ]
+    },
+    {
+      "id": "gesenu-bastia-umbra",
+      "nome": "GESENU · Bastia Umbra",
+      "gestori": [],
+      "comuni": [
+        "bastia-umbra"
+      ],
+      "telefono": "800 66 70 36",
+      "fonte": "https://www.gesenu.it/pagine/ritiro-ingombranti-bastia-umbra",
+      "prenotazione": false,
+      "prenota_url": "https://bastia-umbra.gesenu.it/it/bastia-umbra/ritiro-ingombranti",
+      "verificato": "2026-11-29",
+      "regole": [
+        "Ritiro su prenotazione fino a tre pezzi di media dimensione. Esporre su suolo pubblico la sera precedente."
+      ],
+      "regole_en": [
+        "Book a free collection of up to three medium-sized items."
+      ]
     }
   ]
 }
