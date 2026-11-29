@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1421,
+ "totale": 1422,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -15103,6 +15103,18 @@
    "valido_al": "2026-12-31",
    "zone_und": 5,
    "nota": "Abbinamento verificato per gli indirizzi indicati. Per altre vie e civici consultare la ricerca ufficiale TSA. Cinque fasce verificate. Restano aperte le altre assegnazioni, i recuperi festivi e i giri commerciali di vetro e metalli."
+  },
+  {
+   "id": "magione",
+   "nome": "Magione",
+   "provincia": "PG",
+   "gestore": "TSA Trasimeno Servizi Ambientali",
+   "stato": "calendario_settimanale_da_verificare",
+   "fonte": "https://www.tsaweb.it/pagine/calendari-raccolta-magione | https://www.tsaweb.it/pagina/f-a-q-nuovo-servizio-di-raccolta-magione",
+   "verificato": "2026-11-29",
+   "valido_al": "2026-12-31",
+   "zone_und": 4,
+   "nota": "Due prospetti commerciali per tre civici, ciascuno con variante per la ristorazione. Da confermare turni festivi, altri civici e circuiti delle frazioni."
   }
  ]
 }

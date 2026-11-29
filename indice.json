@@ -29279,6 +29279,60 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "magione",
+      "nome": "Magione",
+      "provincia": "PG",
+      "gestore": "TSA Trasimeno Servizi Ambientali",
+      "consorzio": "tsa-magione",
+      "lat": 43.1449,
+      "lon": 12.2078,
+      "zone_url": "https://www.tsaweb.it/pagine/calendari-raccolta-magione",
+      "zone": [
+        {
+          "id": "m2",
+          "nome": "M2 · Famiglie · Via Roma e via XX Settembre · alta densità",
+          "file": "comuni/magione/zona-m2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "tris-1-m",
+          "nome": "Tris 1 M · Famiglie · Sant’Arcangelo · voci verificate",
+          "file": "comuni/magione/zona-tris-1-m.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "tris-2-m",
+          "nome": "Tris 2 M · Famiglie · Via Guglielmo di Agello",
+          "file": "comuni/magione/zona-tris-2-m.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "tris-6-m",
+          "nome": "Tris 6 M · Famiglie · Case sparse – Agello",
+          "file": "comuni/magione/zona-tris-6-m.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "tris-8-m",
+          "nome": "Tris 8 M · Famiglie · Case sparse – Soccorso",
+          "file": "comuni/magione/zona-tris-8-m.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "mund3fme-condomini",
+          "nome": "MUnD3FME · Condomìni · Via Roma 1 e 54",
+          "file": "comuni/magione/zona-mund3fme-condomini.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "mund1fme-condomini",
+          "nome": "MUnD1FME · Condomìni · Via XX Settembre 28",
+          "file": "comuni/magione/zona-mund1fme-condomini.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -30036,6 +30090,12 @@
       "gestore": "TSA Trasimeno Servizi Ambientali",
       "ecocentri": "ecocentri/tsa-citta-della-pieve.json",
       "regole": "regole/tsa-citta-della-pieve.json"
+    },
+    "tsa-magione": {
+      "nome": "TSA Trasimeno Servizi Ambientali · Magione",
+      "gestore": "TSA Trasimeno Servizi Ambientali",
+      "ecocentri": "ecocentri/tsa-magione.json",
+      "regole": "regole/tsa-magione.json"
     }
   },
   "tipi_en": {

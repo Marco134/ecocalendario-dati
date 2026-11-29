@@ -27151,6 +27151,42 @@
      "valido_al": "2026-12-31"
     }
    ]
+  },
+  {
+   "id": "magione",
+   "nome": "Magione",
+   "provincia": "PG",
+   "gestore": "TSA Trasimeno Servizi Ambientali",
+   "consorzio": "tsa-magione-und",
+   "lat": 43.1449,
+   "lon": 12.2078,
+   "zone_url": "https://www.tsaweb.it/pagine/calendari-raccolta-magione",
+   "zone": [
+    {
+     "id": "mund3fme",
+     "nome": "MUnD3FME · Attività · Via Roma 1 e 54",
+     "file": "comuni/magione/zona-mund3fme.json",
+     "valido_al": "2026-12-31"
+    },
+    {
+     "id": "mund3fme-ristorazione",
+     "nome": "MUnD3FME · Ristoranti, bar e mense · Via Roma 1 e 54",
+     "file": "comuni/magione/zona-mund3fme-ristorazione.json",
+     "valido_al": "2026-12-31"
+    },
+    {
+     "id": "mund1fme",
+     "nome": "MUnD1FME · Attività · Via XX Settembre 28",
+     "file": "comuni/magione/zona-mund1fme.json",
+     "valido_al": "2026-12-31"
+    },
+    {
+     "id": "mund1fme-ristorazione",
+     "nome": "MUnD1FME · Ristoranti, bar e mense · Via XX Settembre 28",
+     "file": "comuni/magione/zona-mund1fme-ristorazione.json",
+     "valido_al": "2026-12-31"
+    }
+   ]
   }
  ],
  "consorzi": {
@@ -28096,6 +28132,12 @@
    "gestore": "TSA Trasimeno Servizi Ambientali",
    "ecocentri": "ecocentri/tsa-citta-della-pieve-und.json",
    "regole": "regole/tsa-citta-della-pieve-und.json"
+  },
+  "tsa-magione-und": {
+   "nome": "TSA Trasimeno Servizi Ambientali · Magione",
+   "gestore": "TSA Trasimeno Servizi Ambientali",
+   "ecocentri": "ecocentri/tsa-magione-und.json",
+   "regole": "regole/tsa-magione-und.json"
   }
  }
 }

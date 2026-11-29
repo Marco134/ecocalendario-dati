@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "nome": "TSA Trasimeno Servizi Ambientali · Magione",
+  "fonte": "https://www.tsaweb.it/MC-API/Risorse/StreamAttributoMediaOriginale.ashx?guid=CF64D0C2-CD16-4F53-B639-AA985144418F | https://www.tsaweb.it/MC-API/Risorse/StreamAttributoMediaOriginale.ashx?guid=795A9FDD-2334-4AF3-A765-80B04367E5A1 | https://www.tsaweb.it/pagina/f-a-q-nuovo-servizio-di-raccolta-magione | https://www.tsaweb.it/pagine/ecoisole-informatizzate-magione",
+  "voci": {
+    "bottiglie di plastica": {
+      "dove": "plastica"
+    },
+    "flaconi in plastica": {
+      "dove": "plastica"
+    },
+    "carta e cartone": {
+      "dove": "carta"
+    },
+    "giornali e riviste": {
+      "dove": "carta"
+    },
+    "organico": {
+      "dove": "organico"
+    },
+    "scarti di cucina": {
+      "dove": "organico"
+    },
+    "secco residuo": {
+      "dove": "indifferenziato"
+    },
+    "bottiglie di vetro": {
+      "dove": "vetro",
+      "nota": "Campana stradale. Ristoranti, bar e mense usano il contenitore assegnato se serviti."
+    },
+    "vasetti di vetro": {
+      "dove": "vetro",
+      "nota": "Campana stradale. Ristoranti, bar e mense usano il contenitore assegnato se serviti."
+    },
+    "lattine di alluminio": {
+      "dove": "lattine",
+      "nota": "Contenitore assegnato solo a ristoranti, bar e mense. Per le altre attività verificare l’ecoisola abilitata."
+    },
+    "barattoli in acciaio": {
+      "dove": "lattine",
+      "nota": "Contenitore assegnato solo a ristoranti, bar e mense. Per le altre attività verificare l’ecoisola abilitata."
+    }
+  }
+}

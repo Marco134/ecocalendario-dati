@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "comune": "Magione",
+  "provincia": "PG",
+  "gestore": "TSA Trasimeno Servizi Ambientali",
+  "zona": "Tris 8 M · Famiglie · Case sparse – Soccorso",
+  "valido_dal": "2026-11-29",
+  "valido_al": "2026-12-31",
+  "esposizione": "Esporre su suolo pubblico la sera precedente.",
+  "fonte": "https://www.tsaweb.it/MC-API/Risorse/StreamAttributoMediaOriginale.ashx?guid=051BDBF5-0B3A-41A1-B75B-1B8AE67212AB",
+  "note": [
+    "Abbinamento circoscritto agli indirizzi e civici verificati. Per altri indirizzi consultare la ricerca TSA.",
+    "I turni settimanali dell’8, del 25 e del 26 dicembre restano da confermare con TSA.",
+    "Vetro nelle campane stradali e metalli alla ricicleria o all’ecoisola abilitata."
+  ],
+  "raccolte": {
+    "2026-12-02": [
+      "organico"
+    ],
+    "2026-12-05": [
+      "organico"
+    ],
+    "2026-12-09": [
+      "organico"
+    ],
+    "2026-12-10": [
+      "indifferenziato"
+    ],
+    "2026-12-11": [
+      "carta"
+    ],
+    "2026-12-12": [
+      "organico",
+      "plastica"
+    ],
+    "2026-12-16": [
+      "organico"
+    ],
+    "2026-12-19": [
+      "organico"
+    ],
+    "2026-12-23": [
+      "organico"
+    ],
+    "2026-12-30": [
+      "organico"
+    ]
+  }
+}

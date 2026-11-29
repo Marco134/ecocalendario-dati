@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "comune": "Magione",
+  "provincia": "PG",
+  "gestore": "TSA Trasimeno Servizi Ambientali",
+  "zona": "Tris 2 M · Famiglie · Via Guglielmo di Agello",
+  "valido_dal": "2026-11-29",
+  "valido_al": "2026-12-31",
+  "esposizione": "Esporre su suolo pubblico la sera precedente.",
+  "fonte": "https://www.tsaweb.it/MC-API/Risorse/StreamAttributoMediaOriginale.ashx?guid=2BC7F172-DB4B-441B-B2A3-210056691975",
+  "note": [
+    "Abbinamento circoscritto agli indirizzi e civici verificati. Per altri indirizzi consultare la ricerca TSA.",
+    "I turni settimanali dell’8, del 25 e del 26 dicembre restano da confermare con TSA.",
+    "Vetro nelle campane stradali e metalli alla ricicleria o all’ecoisola abilitata."
+  ],
+  "raccolte": {
+    "2026-12-01": [
+      "organico"
+    ],
+    "2026-12-04": [
+      "organico"
+    ],
+    "2026-12-11": [
+      "organico"
+    ],
+    "2026-12-15": [
+      "organico"
+    ],
+    "2026-12-18": [
+      "organico"
+    ],
+    "2026-12-21": [
+      "indifferenziato"
+    ],
+    "2026-12-22": [
+      "organico",
+      "carta"
+    ],
+    "2026-12-23": [
+      "plastica"
+    ],
+    "2026-12-29": [
+      "organico"
+    ]
+  }
+}

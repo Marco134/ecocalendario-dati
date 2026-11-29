@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "nome": "TSA Trasimeno Servizi Ambientali · Magione",
+  "fonte": "https://www.tsaweb.it/pagine/raccolta-differenziata-magione | https://www.tsaweb.it/pagine/ricicleria-magione | https://www.tsaweb.it/pagine/ecoisole-informatizzate-magione",
+  "voci": {
+    "bottiglie di plastica": {
+      "dove": "plastica"
+    },
+    "flaconi in plastica": {
+      "dove": "plastica"
+    },
+    "carta e cartone": {
+      "dove": "carta"
+    },
+    "giornali e riviste": {
+      "dove": "carta"
+    },
+    "organico": {
+      "dove": "organico"
+    },
+    "scarti di cucina": {
+      "dove": "organico"
+    },
+    "secco residuo": {
+      "dove": "indifferenziato"
+    },
+    "bottiglie di vetro": {
+      "dove": "vetro",
+      "nota": "Campana stradale."
+    },
+    "vasetti di vetro": {
+      "dove": "vetro",
+      "nota": "Campana stradale."
+    },
+    "lattine di alluminio": {
+      "dove": "centro",
+      "nota": "Ricicleria o ecoisola abilitata."
+    },
+    "barattoli in acciaio": {
+      "dove": "centro",
+      "nota": "Ricicleria o ecoisola abilitata."
+    },
+    "ingombranti": {
+      "dove": "centro",
+      "nota": "Ricicleria oppure ritiro su appuntamento."
+    },
+    "pile esauste": {
+      "dove": "centro"
+    },
+    "olio vegetale esausto": {
+      "dove": "centro"
+    },
+    "apparecchi elettrici": {
+      "dove": "centro"
+    }
+  }
+}
