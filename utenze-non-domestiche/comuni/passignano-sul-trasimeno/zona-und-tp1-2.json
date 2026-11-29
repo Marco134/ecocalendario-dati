@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "comune": "Passignano sul Trasimeno",
+  "provincia": "PG",
+  "gestore": "TSA Trasimeno Servizi Ambientali",
+  "zona": "UND_TP1_2 · Piazza Rigone, Castel Rigone Campagna e Trecine",
+  "valido_dal": "2026-11-29",
+  "valido_al": "2026-12-31",
+  "fonte": "https://www.tsaweb.it/MC-API/Risorse/StreamAttributoMediaOriginale.ashx?guid=B068BD14-E824-4FB2-B343-81787AE23347",
+  "raccolte": {
+    "2026-12-02": [
+      "indifferenziato"
+    ],
+    "2026-12-03": [
+      "plastica"
+    ],
+    "2026-12-05": [
+      "carta"
+    ],
+    "2026-12-10": [
+      "plastica"
+    ],
+    "2026-12-12": [
+      "carta"
+    ],
+    "2026-12-16": [
+      "indifferenziato"
+    ],
+    "2026-12-17": [
+      "plastica"
+    ],
+    "2026-12-19": [
+      "carta"
+    ],
+    "2026-12-24": [
+      "plastica"
+    ],
+    "2026-12-26": [
+      "carta"
+    ],
+    "2026-12-30": [
+      "indifferenziato"
+    ],
+    "2026-12-31": [
+      "plastica"
+    ]
+  },
+  "note": [
+    "Corrispondenza verificata solo per gli indirizzi elencati nella zona. Per le altre vie consultare la ricerca ufficiale TSA."
+  ],
+  "info": "Carta e cartone, imballaggi in plastica e secco residuo secondo il prospetto commerciale. Le ecoisole sono disponibili anche alle attività.",
+  "info_en": "See the official TSA address lookup for your street."
+}

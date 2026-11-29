@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1417,
+ "totale": 1418,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -15059,6 +15059,18 @@
    "fonte": "https://www.tsaweb.it/pagine/calendari-raccolta-tuoro",
    "verificato": "2026-11-29",
    "nota": "Prospetto territoriale 2026 senza conferma esplicita dell’applicabilità alle attività. Acquisire i turni UND."
+  },
+  {
+   "id": "passignano-sul-trasimeno",
+   "nome": "Passignano sul Trasimeno",
+   "provincia": "PG",
+   "gestore": "TSA Trasimeno Servizi Ambientali",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.tsaweb.it/pagine/calendari-passignano | https://www.tsaweb.it/pagina/ecoisole-informatizzate-passignano",
+   "verificato": "2026-11-29",
+   "nota": "Corrispondenza verificata solo per gli indirizzi elencati nella zona. Per le altre vie consultare la ricerca ufficiale TSA. Verificare i circuiti per attività non associati agli indirizzi campionati e le edizioni 2027.",
+   "valido_al": "2026-12-31",
+   "zone_und": 3
   }
  ]
 }

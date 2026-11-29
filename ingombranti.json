@@ -6408,6 +6408,25 @@
       "regole_en": [
         "Contact TSA to book bulky waste collection."
       ]
+    },
+    {
+      "id": "tsa-passignano",
+      "nome": "TSA Trasimeno Servizi Ambientali · Passignano sul Trasimeno",
+      "gestori": [],
+      "comuni": [
+        "passignano-sul-trasimeno"
+      ],
+      "telefono": "800 23 91 95",
+      "fonte": "https://www.tsaweb.it/pagine/ritiro-ingombranti-passignano",
+      "prenotazione": true,
+      "prenota_url": null,
+      "verificato": "2026-11-29",
+      "regole": [
+        "Contattare TSA per prenotare il ritiro di un massimo di tre pezzi di media dimensione. Esporre su area pubblica a piano strada nel luogo concordato."
+      ],
+      "regole_en": [
+        "Contact TSA to book collection of up to three medium-size items."
+      ]
     }
   ]
 }

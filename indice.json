@@ -29153,6 +29153,36 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "passignano-sul-trasimeno",
+      "nome": "Passignano sul Trasimeno",
+      "provincia": "PG",
+      "gestore": "TSA Trasimeno Servizi Ambientali",
+      "consorzio": "tsa-passignano",
+      "lat": 43.187,
+      "lon": 12.132,
+      "zone_url": "https://www.tsaweb.it/pagine/calendari-passignano",
+      "zone": [
+        {
+          "id": "ud-c1",
+          "nome": "UD_C1 · Piazza Rigone, Castel Rigone Campagna e Trecine",
+          "file": "comuni/passignano-sul-trasimeno/zona-ud-c1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "ud-c2",
+          "nome": "UD_C2 · Viale Roma",
+          "file": "comuni/passignano-sul-trasimeno/zona-ud-c2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "ud-c3",
+          "nome": "UD_C3 · Località Pischiello e via di Valle Romana",
+          "file": "comuni/passignano-sul-trasimeno/zona-ud-c3.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -29886,6 +29916,12 @@
       "gestore": "TSA Trasimeno Servizi Ambientali",
       "ecocentri": "ecocentri/tsa-tuoro.json",
       "regole": "regole/tsa-tuoro.json"
+    },
+    "tsa-passignano": {
+      "nome": "TSA Trasimeno Servizi Ambientali · Passignano sul Trasimeno",
+      "gestore": "TSA Trasimeno Servizi Ambientali",
+      "ecocentri": "ecocentri/tsa-passignano.json",
+      "regole": "regole/tsa-passignano.json"
     }
   },
   "tipi_en": {

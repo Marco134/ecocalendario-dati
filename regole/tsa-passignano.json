@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "nome": "TSA Trasimeno Servizi Ambientali · Passignano sul Trasimeno",
+  "fonte": "https://www.tsaweb.it/pagine/raccolta-differenziata-passignano | https://www.tsaweb.it/pagine/ricicleria-passignano",
+  "voci": {
+    "carta e cartone": {
+      "dove": "carta"
+    },
+    "giornali e riviste": {
+      "dove": "carta"
+    },
+    "scatole di cartone": {
+      "dove": "carta"
+    },
+    "imballaggi in plastica": {
+      "dove": "plastica"
+    },
+    "bottiglie di plastica": {
+      "dove": "plastica"
+    },
+    "flaconi di plastica": {
+      "dove": "plastica"
+    },
+    "secco residuo": {
+      "dove": "indifferenziato"
+    },
+    "organico": {
+      "dove": "organico",
+      "nota": "Mastello marrone."
+    },
+    "lattine di alluminio": {
+      "dove": "centro",
+      "nota": "Ricicleria o ecoisola."
+    },
+    "barattoli di acciaio": {
+      "dove": "centro",
+      "nota": "Ricicleria o ecoisola."
+    },
+    "bottiglie di vetro": {
+      "dove": "vetro",
+      "nota": "Campana stradale verde."
+    },
+    "vasetti di vetro": {
+      "dove": "vetro",
+      "nota": "Campana stradale verde."
+    },
+    "ingombranti": {
+      "dove": "centro",
+      "nota": "Ricicleria oppure ritiro su appuntamento."
+    }
+  }
+}
