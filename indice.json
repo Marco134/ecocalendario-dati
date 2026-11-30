@@ -3894,6 +3894,41 @@
       ]
     },
     {
+      "id": "cadoneghe",
+      "nome": "Cadoneghe",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.4478,
+      "lon": 11.9101,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/cadoneghe/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/cadoneghe/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "isole-ecologiche-zona-a",
+          "nome": "Isole ecologiche · zona A",
+          "file": "comuni/cadoneghe/zona-isole-ecologiche-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "isole-ecologiche-zona-b",
+          "nome": "Isole ecologiche · zona B",
+          "file": "comuni/cadoneghe/zona-isole-ecologiche-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "caerano-di-san-marco",
       "nome": "Caerano di San Marco",
       "provincia": "TV",
@@ -4333,6 +4368,29 @@
           "id": "zona-b",
           "nome": "Zona B",
           "file": "comuni/campodarsego/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
+      "id": "campodoro",
+      "nome": "Campodoro",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.4932,
+      "lon": 11.7517,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/campodoro/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/campodoro/zona-zona-b.json",
           "valido_al": "2027-01-31"
         }
       ],
@@ -7064,6 +7122,29 @@
           "valido_al": "2027-01-31"
         }
       ]
+    },
+    {
+      "id": "cervarese-santa-croce",
+      "nome": "Cervarese Santa Croce",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.4029,
+      "lon": 11.6919,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/cervarese-santa-croce/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/cervarese-santa-croce/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "cervasca",
@@ -10875,6 +10956,29 @@
           "valido_al": "2027-05-31"
         }
       ]
+    },
+    {
+      "id": "galliera-veneta",
+      "nome": "Galliera Veneta",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.6628,
+      "lon": 11.8294,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/galliera-veneta/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/galliera-veneta/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "galzignano-terme",
@@ -18108,6 +18212,22 @@
       "zone_url": "https://cidiu.it/cidiu/comune-di-pianezza/"
     },
     {
+      "id": "pianezze",
+      "nome": "Pianezze",
+      "provincia": "VI",
+      "gestore": "Etra",
+      "lat": 45.7387,
+      "lon": 11.6249,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/pianezze/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
       "id": "pianfei",
       "nome": "Pianfei",
       "provincia": "CN",
@@ -24039,6 +24159,29 @@
       ]
     },
     {
+      "id": "torreglia",
+      "nome": "Torreglia",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.336,
+      "lon": 11.7247,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/torreglia/zona-zona-a.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/torreglia/zona-zona-b.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
       "id": "torrevecchia-pia",
       "nome": "Torrevecchia Pia",
       "provincia": "PV",
@@ -25842,6 +25985,65 @@
         }
       ],
       "zone_url": "https://www.gruppoveritas.it/comune/vigonovo/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
+      "id": "vigonza",
+      "nome": "Vigonza",
+      "provincia": "PD",
+      "gestore": "Etra",
+      "lat": 45.4436,
+      "lon": 11.9831,
+      "zone": [
+        {
+          "id": "zona-a-vetro-zona-1",
+          "nome": "Zona A · vetro zona 1",
+          "file": "comuni/vigonza/zona-zona-a-vetro-zona-1.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-a-vetro-zona-2",
+          "nome": "Zona A · vetro zona 2",
+          "file": "comuni/vigonza/zona-zona-a-vetro-zona-2.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-a-vetro-zona-3",
+          "nome": "Zona A · vetro zona 3",
+          "file": "comuni/vigonza/zona-zona-a-vetro-zona-3.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-a-vetro-zona-4",
+          "nome": "Zona A · vetro zona 4",
+          "file": "comuni/vigonza/zona-zona-a-vetro-zona-4.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b-vetro-zona-1",
+          "nome": "Zona B · vetro zona 1",
+          "file": "comuni/vigonza/zona-zona-b-vetro-zona-1.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b-vetro-zona-2",
+          "nome": "Zona B · vetro zona 2",
+          "file": "comuni/vigonza/zona-zona-b-vetro-zona-2.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b-vetro-zona-3",
+          "nome": "Zona B · vetro zona 3",
+          "file": "comuni/vigonza/zona-zona-b-vetro-zona-3.json",
+          "valido_al": "2027-01-31"
+        },
+        {
+          "id": "zona-b-vetro-zona-4",
+          "nome": "Zona B · vetro zona 4",
+          "file": "comuni/vigonza/zona-zona-b-vetro-zona-4.json",
+          "valido_al": "2027-01-31"
+        }
+      ],
+      "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
       "id": "villa-carcina",
