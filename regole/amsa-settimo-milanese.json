@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "nome": "Settimo Milanese",
-  "fonte": "https://www.amsa.it/it/settimo-milanese/servizi/dove-lo-butto | https://content.amsa.it/sites/default/files/2024-05/settimo-milanese-guida-raccolta-differenziata.pdf",
+  "fonte": "https://www.amsa.it/it/settimo-milanese/servizi/dove-lo-butto | https://content.amsa.it/sites/default/files/2024-05/settimo-milanese-guida-raccolta-differenziata.pdf | https://comune.settimomilanese.mi.it/novita/notizia/smaltimento-cialde/",
   "tipi": {
     "plastica": {
       "nome": "Imballaggi in plastica e metallo",
@@ -56,9 +56,18 @@
     "fondi di caffè": {
       "dove": "organico",
       "nota": "Conferire nella frazione organica."
+    },
+    "capsule del caffè in plastica o metallo": {
+      "dove": "plastica",
+      "nota": "Conferire con gli imballaggi in plastica e metallo nel contenitore blu. Non occorre svuotare i residui di caffè. In ricicleria sono disponibili contenitori dedicati."
+    },
+    "cialde del caffè compostabili": {
+      "dove": "organico",
+      "nota": "Nell’organico se certificate compostabili. In ricicleria sono disponibili contenitori dedicati."
     }
   },
   "verificato": {
-    "voci": "2026-11-23, AMSA e guida locale"
+    "voci": "2026-11-23, AMSA e guida locale",
+    "capsule": "2026-11-30, Comune di Settimo Milanese"
   }
 }

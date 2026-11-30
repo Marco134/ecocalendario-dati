@@ -1,10 +1,57 @@
 {
   "schema": 1,
-  "aggiornato": "2026-11-23",
-  "gestore": "AMSA",
+  "aggiornato": "2026-11-30",
+  "gestore": "Mantova Ambiente S.r.l. e AMSA S.p.A.",
   "numero_verde": "800 332 299",
   "accesso": "Per i residenti abilitare la CRS/CNS allo sportello Mantova Ambiente di via Ciniselli 1. Verificare le condizioni di ingresso.",
-  "avviso": "Via Keplero, Settimo Milanese. Domestiche, ott–mar: lu 13:00–17:30, ma/gio/ve 08:00–12:00, sa 09:00–12:00 e 14:00–17:00. Apr–set: lu 13:30–18:00, ma/gio/ve 08:00–12:00, sa 09:00–12:00 e 15:00–17:00. Il CAM itinerante pubblica le date su AMSA.",
-  "fonte": "https://www.amsa.it/it/settimo-milanese/servizi/centro-raccolta-rifiuti | https://comune.settimomilanese.mi.it/servizio/p13-vorrei-richiedere-lattivazione-della-crs-cns-per-laccesso-alla-ricicleria/",
-  "centri": []
+  "avviso": "Ottobre–marzo: orari indicati nella scheda. Aprile–settembre: lun 13:30–18:00, mar/gio/ven 08:00–12:00, sab 09:00–12:00 e dalle 15:00; AMSA indica chiusura alle 17:00 e il Comune alle 18:00. Verificare l’orario estivo sul sito ufficiale. Ultimo ingresso 15 minuti prima della chiusura.",
+  "fonte": "https://www.amsa.it/it/settimo-milanese/servizi/centro-raccolta-rifiuti | https://comune.settimomilanese.mi.it/servizio/p13-vorrei-richiedere-lattivazione-della-crs-cns-per-laccesso-alla-ricicleria/ | https://comune.settimomilanese.mi.it/luogo/ricicleria/",
+  "centri": [
+    {
+      "id": "ricicleria-via-keplero",
+      "tipo": "raccolta",
+      "comune": "Settimo Milanese",
+      "indirizzo": "Via Keplero, Settimo Milanese",
+      "lat": 45.46627091868821,
+      "lon": 9.055781352336282,
+      "chiuso": false,
+      "per": "domestiche",
+      "orari": {
+        "1": [
+          [
+            "13:00",
+            "17:30"
+          ]
+        ],
+        "2": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "4": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "5": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "6": [
+          [
+            "09:00",
+            "12:00"
+          ],
+          [
+            "14:00",
+            "17:00"
+          ]
+        ]
+      }
+    }
+  ]
 }

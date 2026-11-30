@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "aggiornato": "2026-11-30",
+ "gestore": "Mantova Ambiente S.r.l. e AMSA S.p.A.",
+ "numero_verde": "800 332 299",
+ "accesso": "Per le imprese iscritte alla tariffa rifiuti di Settimo Milanese, con tessera aziendale, iscrizione all’Albo, autorizzazione al trasporto e documenti previsti. Per oltre 2 m³ inviare il modulo al fax 02 33576998 secondo AMSA. Procedure specifiche per RAEE 1 contro 1 e 1 contro 0 sul sito del Comune.",
+ "avviso": "Ottobre–marzo: lun e mer 08:00–12:00. Aprile–settembre: lun 08:30–12:30, mer 08:00–12:00. Chiusa nei festivi. Ultimo ingresso 15 minuti prima della chiusura.",
+ "fonte": "https://www.amsa.it/it/settimo-milanese/servizi/imprese/centro-raccolta-rifiuti | https://comune.settimomilanese.mi.it/servizio/p13-vorrei-richiedere-la-tessera-magnetica-accesso-alla-ricicleria-solo-per-ditte/",
+ "centri": [
+  {
+   "id": "ricicleria-via-keplero",
+   "tipo": "raccolta",
+   "comune": "Settimo Milanese",
+   "indirizzo": "Via Keplero, Settimo Milanese",
+   "lat": 45.46627091868821,
+   "lon": 9.055781352336282,
+   "chiuso": false,
+   "per": "non domestiche",
+   "orari": {
+    "1": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ],
+    "3": [
+     [
+      "08:00",
+      "12:00"
+     ]
+    ]
+   }
+  }
+ ]
+}
