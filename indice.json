@@ -32874,24 +32874,6 @@
       ]
     },
     {
-      "id": "minervino-murge",
-      "nome": "Minervino Murge",
-      "provincia": "BT",
-      "gestore": "Raccolgo S.r.l.",
-      "consorzio": "raccolgo-minervino-murge",
-      "lat": 41.0833,
-      "lon": 16.0833,
-      "zone_url": "https://www.raccolgosrl.it/centri-raccolta/",
-      "zone": [
-        {
-          "id": "unica",
-          "nome": "Famiglie",
-          "file": "comuni/minervino-murge/zona-unica.json",
-          "valido_al": "2026-12-31"
-        }
-      ]
-    },
-    {
       "id": "spinazzola",
       "nome": "Spinazzola",
       "provincia": "BT",
@@ -34801,12 +34783,6 @@
       "gestore": "Velia Ambiente",
       "ecocentri": "ecocentri/velia-spinazzola.json",
       "regole": "regole/velia-spinazzola.json"
-    },
-    "raccolgo-minervino-murge": {
-      "nome": "Raccolgo S.r.l. · Minervino Murge",
-      "gestore": "Raccolgo S.r.l.",
-      "ecocentri": "ecocentri/raccolgo-minervino-murge.json",
-      "regole": "regole/raccolgo-minervino-murge.json"
     },
     "teknoservice-brindisi": {
       "nome": "Teknoservice · Brindisi",
