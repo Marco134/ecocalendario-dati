@@ -14879,10 +14879,11 @@
    "nome": "Gambolò",
    "provincia": "PV",
    "gestore": "Teknoservice S.r.l.",
-   "stato": "scheda_informativa",
-   "fonte": "https://www.comune.gambolo.pv.it/s3/3031/allegati/calendario-raccolta-rifiuti-2027.pdf",
-   "verificato": "2026-11-28",
-   "nota": "Il calendario 2027 è dichiaratamente per le utenze domestiche. Verificare sul sito del gestore."
+   "stato": "fonte_individuata",
+   "fonte": "https://www.teknoserviceitalia.com/lombardia/pavia/gambolo/ | https://www.comune.gambolo.pv.it/s3/3031/allegati/avviso-cassoni-ecomobile-p-le-olimpia.pdf | https://www.comune.gambolo.pv.it/s3/3031/allegati/calendario-raccolta-rifiuti-2027.pdf",
+   "verificato": "2026-11-30",
+   "nota": "Cassone UND in piazzale Olimpia il secondo giovedì, 08:00–12:00. I calendari 2026 e 2027 sono esplicitamente domestici. Calendario ordinario e festivi delle attività da verificare sulle fonti ufficiali.",
+   "zone_und": 0
   },
   {
    "id": "rovellasca",

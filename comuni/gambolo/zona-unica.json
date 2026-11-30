@@ -4,12 +4,87 @@
  "provincia": "PV",
  "gestore": "Teknoservice S.r.l.",
  "zona": "Zona unica",
- "valido_dal": "2027-01-01",
+ "valido_dal": "2026-11-30",
  "valido_al": "2027-12-31",
- "esposizione": "Posizionare il rifiuto a bordo strada, nei sacchetti o mastelli in dotazione, dalle ore 20.00 del giorno precedente alle ore 06.00 del giorno della raccolta.",
+ "esposizione": "Fino al 31 dicembre 2026 dalle 22:00 della sera prima. Dal 1° gennaio 2027 dalle 20:00 della sera prima. In entrambi i periodi esporre a bordo strada entro le 06:00 del giorno di raccolta.",
  "esposizione_entro": "06:00",
- "fonte": "Calendario raccolta rifiuti 2027 – utenze domestiche, Comune di Gambolò – https://www.comune.gambolo.pv.it/s3/3031/allegati/calendario-raccolta-rifiuti-2027.pdf",
+ "fonte": "https://teknoserviceitalia.b-cdn.net/wp-content/uploads/2025/10/Calendario-raccolta-rifiuti-2026-GAMBOLO-2.pdf | https://www.comune.gambolo.pv.it/s3/3031/allegati/calendario-raccolta-rifiuti-2027.pdf",
  "raccolte": {
+  "2026-11-30": [
+   "organico"
+  ],
+  "2026-12-01": [
+   "plastica"
+  ],
+  "2026-12-02": [
+   "indifferenziato"
+  ],
+  "2026-12-03": [
+   "carta"
+  ],
+  "2026-12-04": [
+   "organico",
+   "vetro"
+  ],
+  "2026-12-07": [
+   "organico"
+  ],
+  "2026-12-08": [
+   "plastica"
+  ],
+  "2026-12-09": [
+   "indifferenziato"
+  ],
+  "2026-12-10": [
+   "carta"
+  ],
+  "2026-12-11": [
+   "organico",
+   "sfalci"
+  ],
+  "2026-12-14": [
+   "organico"
+  ],
+  "2026-12-15": [
+   "plastica"
+  ],
+  "2026-12-16": [
+   "indifferenziato"
+  ],
+  "2026-12-17": [
+   "carta"
+  ],
+  "2026-12-18": [
+   "organico",
+   "vetro"
+  ],
+  "2026-12-21": [
+   "organico"
+  ],
+  "2026-12-22": [
+   "plastica"
+  ],
+  "2026-12-23": [
+   "indifferenziato"
+  ],
+  "2026-12-24": [
+   "carta"
+  ],
+  "2026-12-26": [
+   "organico"
+  ],
+  "2026-12-28": [
+   "organico"
+  ],
+  "2026-12-29": [
+   "plastica"
+  ],
+  "2026-12-30": [
+   "indifferenziato"
+  ],
+  "2026-12-31": [
+   "carta"
+  ],
   "2027-01-02": [
    "organico",
    "vetro"
@@ -845,7 +920,7 @@
   ]
  },
  "note": [
-  "Calendario comunale in vigore dal 1° gennaio 2027: fino ad allora vale il servizio attuale, da verificare sul sito del gestore.",
+  "Il calendario comprende i turni di dicembre 2026 e l’edizione 2027. Il verde è raccolto a domicilio nelle date stampate.",
   "Plastica in sacchi semi-trasparenti rossi o di altro colore purché semi-trasparenti; vetro e lattine nel mastello verde; umido nel mastello marrone; secco nel mastello nero.",
   "Ecomobile e cassoni scarrabili (ingombranti, legno, sfalci) in piazzale Olimpia, nei giorni indicati dal Comune.",
   "Informazioni, prenotazioni e segnalazioni: numero verde Teknoservice 800 681 650 (lunedì–venerdì 8.30–16.30, sabato 8–12)."
