@@ -3,6 +3,25 @@
  "aggiornato": "2026-11-28",
  "gestori": [
   {
+   "id": "anconambiente-sassoferrato-und",
+   "nome": "AnconAmbiente",
+   "gestori": [],
+   "comuni": [
+    "sassoferrato"
+   ],
+   "telefono": "800 680 800",
+   "orari": "Lun–ven 08:45–12:45",
+   "prenotazione": false,
+   "regole": [
+    "Le attività di Sassoferrato possono conferire ingombranti ammessi al CentrAmbiente intercomunale, secondo le tipologie e i limiti pubblicati dal gestore."
+   ],
+   "regole_en": [
+    "Businesses in Sassoferrato can take eligible bulky waste to the shared recycling centre, within the operator’s published waste types and limits."
+   ],
+   "fonte": "https://www.anconambiente.it/centrambiente-comunale/",
+   "verificato": "2026-11-30"
+  },
+  {
    "id": "cosp-orvietano",
    "nome": "COSP Tecno Service",
    "gestori": [],

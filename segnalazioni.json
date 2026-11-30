@@ -4,6 +4,14 @@
  "nota": "Canali per segnalare un mancato ritiro. Il telefono è quello del gestore in ingombranti.json (numero verde, obbligatorio per ARERA); qui il modulo online ufficiale e gli orari del servizio clienti, dove li abbiamo trovati sul sito del gestore. Le voci sono legate per id a ingombranti.json.",
  "gestori": [
   {
+   "id": "anconambiente-sassoferrato",
+   "telefono": "800 680 800",
+   "orari": "Lun–ven 08:45–12:45",
+   "modulo_url": "https://www.anconambiente.it/invia-una-segnalazione-o-prenota-il-tuo-ritiro-gratuito/",
+   "fonte": "https://www.anconambiente.it/contact-center/",
+   "verificato": "2026-11-30"
+  },
+  {
    "id": "seta",
    "modulo_url": "https://www.setaspa.com/richieste-segnalazioni-e-disservizi",
    "fonte": "https://www.setaspa.com/",
