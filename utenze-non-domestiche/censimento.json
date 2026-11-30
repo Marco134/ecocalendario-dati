@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1611,
+ "totale": 1615,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -17035,6 +17035,46 @@
    "fonte": "https://www.gruppoveritas.it/comune/cavarzere/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
    "verificato": "2026-11-30",
    "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle colonne UND del calendario Veritas."
+  },
+  {
+   "id": "pove-del-grappa",
+   "nome": "Pove del Grappa",
+   "provincia": "VI",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-30",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "solagna",
+   "nome": "Solagna",
+   "provincia": "VI",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-30",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "valbrenta",
+   "nome": "Valbrenta",
+   "provincia": "VI",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-30",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
+  },
+  {
+   "id": "pozzoleone",
+   "nome": "Pozzoleone",
+   "provincia": "VI",
+   "gestore": "Etra",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
+   "verificato": "2026-11-30",
+   "nota": "Calendario domestico 2026 pubblicato; Etra pubblica a parte i servizi aggiuntivi per le aziende."
   }
  ]
 }

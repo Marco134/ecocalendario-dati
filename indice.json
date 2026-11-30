@@ -19072,6 +19072,22 @@
       ]
     },
     {
+      "id": "pove-del-grappa",
+      "nome": "Pove del Grappa",
+      "provincia": "VI",
+      "gestore": "Etra",
+      "lat": 45.7989,
+      "lon": 11.7291,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/pove-del-grappa/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
       "id": "povegliano",
       "nome": "Povegliano",
       "provincia": "TV",
@@ -19119,6 +19135,22 @@
           "nome": "Zona unica",
           "file": "comuni/pozzolengo/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "pozzoleone",
+      "nome": "Pozzoleone",
+      "provincia": "VI",
+      "gestore": "Etra",
+      "lat": 45.6491,
+      "lon": 11.6793,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/pozzoleone/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
         }
       ]
     },
@@ -23093,6 +23125,22 @@
       ]
     },
     {
+      "id": "solagna",
+      "nome": "Solagna",
+      "provincia": "VI",
+      "gestore": "Etra",
+      "lat": 45.8169,
+      "lon": 11.718,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/solagna/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
       "id": "solbiate-arno",
       "nome": "Solbiate Arno",
       "provincia": "VA",
@@ -24608,6 +24656,22 @@
         }
       ],
       "zone_url": "https://www.teknoserviceitalia.com/piemonte/torino/val-di-chy/"
+    },
+    {
+      "id": "valbrenta",
+      "nome": "Valbrenta",
+      "provincia": "VI",
+      "gestore": "Etra",
+      "lat": 45.837,
+      "lon": 11.683,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/valbrenta/zona-zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
     },
     {
       "id": "valchiusa",
