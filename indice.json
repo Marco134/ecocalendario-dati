@@ -9997,58 +9997,59 @@
           "id": "centro",
           "nome": "Centro (carta zona A)",
           "file": "comuni/druento/zona-centro.json",
-          "valido_al": "2027-02-28"
+          "valido_al": "2027-01-12"
         },
         {
           "id": "periferia-1-a",
           "nome": "Periferia 1 · carta zona A (ovest)",
           "file": "comuni/druento/zona-periferia-1-a.json",
-          "valido_al": "2027-02-28"
+          "valido_al": "2027-01-12"
         },
         {
           "id": "periferia-1-b",
           "nome": "Periferia 1 · carta zona B (est e sud)",
           "file": "comuni/druento/zona-periferia-1-b.json",
-          "valido_al": "2027-02-28"
+          "valido_al": "2027-01-12"
         },
         {
           "id": "periferia-2-a",
           "nome": "Periferia 2 · carta zona A (ovest)",
           "file": "comuni/druento/zona-periferia-2-a.json",
-          "valido_al": "2027-02-28"
+          "valido_al": "2027-01-12"
         },
         {
           "id": "periferia-2-b",
           "nome": "Periferia 2 · carta zona B (est e sud)",
           "file": "comuni/druento/zona-periferia-2-b.json",
-          "valido_al": "2027-02-28"
+          "valido_al": "2027-01-12"
         },
         {
           "id": "periferia-3-a",
           "nome": "Periferia 3 · carta zona A (ovest)",
           "file": "comuni/druento/zona-periferia-3-a.json",
-          "valido_al": "2027-02-28"
+          "valido_al": "2027-01-12"
         },
         {
           "id": "periferia-3-b",
           "nome": "Periferia 3 · carta zona B (est e sud)",
           "file": "comuni/druento/zona-periferia-3-b.json",
-          "valido_al": "2027-02-28"
+          "valido_al": "2027-01-12"
         },
         {
           "id": "periferia-4-a",
           "nome": "Periferia 4 · carta zona A (ovest)",
           "file": "comuni/druento/zona-periferia-4-a.json",
-          "valido_al": "2027-02-28"
+          "valido_al": "2027-01-12"
         },
         {
           "id": "periferia-4-b",
           "nome": "Periferia 4 · carta zona B (est e sud)",
           "file": "comuni/druento/zona-periferia-4-b.json",
-          "valido_al": "2027-02-28"
+          "valido_al": "2027-01-12"
         }
       ],
-      "zone_url": "https://differenziata.junkerapp.it/druento"
+      "zone_url": "https://cidiu.it/cidiu/comune-di-druento/",
+      "regole": "regole/cidiu-druento.json"
     },
     {
       "id": "druogno",

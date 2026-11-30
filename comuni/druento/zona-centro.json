@@ -5,10 +5,10 @@
  "gestore": "Cidiu S.p.A.",
  "zona": "Centro (carta zona A)",
  "valido_dal": "2026-11-20",
- "valido_al": "2027-02-28",
+ "valido_al": "2027-01-12",
  "esposizione": "La sera prima (non prima delle 20) oppure entro le 6 del giorno di raccolta. A raccolta avvenuta ritira i contenitori.",
  "esposizione_entro": "06:00",
- "fonte": "Sito Cidiu (calendario settimanale, calendari quindicinali e festivi 2026) – cidiu.it/cidiu/comune-di-druento/",
+ "fonte": "https://cidiu.it/cidiu/comune-di-druento/ | https://cidiu.it/cidiu/wp-content/uploads/2025/12/Druento_carta_2026.pdf | https://cidiu.it/cidiu/wp-content/uploads/2026/08/Druento_festivi_2026_ver2.pdf",
  "raccolte": {
   "2026-11-20": [
    "organico"
@@ -77,60 +77,6 @@
   "2027-01-11": [
    "indifferenziato",
    "organico"
-  ],
-  "2027-01-15": [
-   "organico"
-  ],
-  "2027-01-18": [
-   "indifferenziato",
-   "organico"
-  ],
-  "2027-01-19": [
-   "carta"
-  ],
-  "2027-01-22": [
-   "organico"
-  ],
-  "2027-01-25": [
-   "indifferenziato",
-   "organico"
-  ],
-  "2027-01-29": [
-   "organico"
-  ],
-  "2027-02-01": [
-   "indifferenziato",
-   "organico"
-  ],
-  "2027-02-02": [
-   "carta"
-  ],
-  "2027-02-05": [
-   "organico"
-  ],
-  "2027-02-08": [
-   "indifferenziato",
-   "organico"
-  ],
-  "2027-02-12": [
-   "organico"
-  ],
-  "2027-02-15": [
-   "indifferenziato",
-   "organico"
-  ],
-  "2027-02-16": [
-   "carta"
-  ],
-  "2027-02-19": [
-   "organico"
-  ],
-  "2027-02-22": [
-   "indifferenziato",
-   "organico"
-  ],
-  "2027-02-26": [
-   "organico"
   ]
  },
  "eccezioni": [
@@ -146,5 +92,10 @@
    "raccolta": "organico",
    "da": "2027-01-01"
   }
+ ],
+ "note": [
+  "Organico e residuo seguono la tabella settimanale ufficiale. La carta è quindicinale: valgono le date stampate dal gestore per la zona A o B.",
+  "Plastica e vetro con lattine si conferiscono nei contenitori stradali.",
+  "Per vie, civici e calendari sfalci di ciascun abbonamento consultare la pagina Cidiu."
  ]
 }
