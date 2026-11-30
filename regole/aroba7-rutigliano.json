@@ -1,15 +1,31 @@
 {
  "schema": 1,
  "nome": "Rutigliano · Materiali",
- "fonte": "https://www.trasparenzatari.it/trasparenzatari/?COMUNE=H643 | https://rutigliano.comune.digital/centro-di-raccolta",
+ "fonte": "https://halleyweb.com/rutigliano/po/attachment_news.php?id=1701 | https://rutigliano.comune.digital/centro-di-raccolta | https://www.trasparenzatari.it/trasparenzatari/?COMUNE=H643",
  "voci": {
   "olio vegetale esausto": {
    "dove": "varia",
-   "nota": "Il portale TARI indica un ritiro dedicato per le utenze domestiche. Chiedere frequenza e modalità."
+   "nota": "Il portale TARI indica un servizio domestico. Verificare frequenza e modalità sul sito ufficiale."
   },
   "ingombranti": {
    "dove": "varia",
    "nota": "Ritiro su prenotazione. Accesso al CCR secondo l’utenza."
+  },
+  "cartone per bevande": {
+   "dove": "carta",
+   "nota": "L’art. 5 cita i brick per alimenti nel flusso domestico."
+  },
+  "imballaggi in acciaio e alluminio": {
+   "dove": "plastica",
+   "nota": "L’art. 5 li include nel multimateriale leggero."
+  },
+  "pile esauste": {
+   "dove": "varia",
+   "nota": "Contenitori dedicati presso rivenditori o centro comunale."
+  },
+  "farmaci scaduti": {
+   "dove": "varia",
+   "nota": "Contenitori dedicati presso rivenditori o centro comunale."
   }
  }
 }

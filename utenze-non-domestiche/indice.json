@@ -21156,24 +21156,6 @@
    ]
   },
   {
-   "id": "rutigliano",
-   "nome": "Rutigliano",
-   "provincia": "BA",
-   "gestore": "Vito Gassi",
-   "consorzio": "aroba7-rutigliano-und",
-   "lat": 41.011159,
-   "lon": 17.005479,
-   "zone_url": "https://www.trasparenzatari.it/trasparenzatari/?COMUNE=H643",
-   "zone": [
-    {
-     "id": "servizi",
-     "nome": "Servizi per le attività",
-     "file": "comuni/rutigliano/zona-servizi.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "ruvo-di-puglia",
    "nome": "Ruvo di Puglia",
    "provincia": "BA",
@@ -28344,12 +28326,6 @@
    "gestore": "Raccolgo S.r.l.",
    "ecocentri": "ecocentri/aroba7-noicattaro-und.json",
    "regole": "regole/aroba7-noicattaro.json"
-  },
-  "aroba7-rutigliano-und": {
-   "nome": "ARO BA/7 · Rutigliano",
-   "gestore": "Vito Gassi",
-   "ecocentri": "ecocentri/aroba7-rutigliano-und.json",
-   "regole": "regole/aroba7-rutigliano.json"
   },
   "aroba7-triggiano-und": {
    "nome": "ARO BA/7 · Triggiano",
