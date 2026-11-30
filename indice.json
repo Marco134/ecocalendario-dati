@@ -6607,6 +6607,29 @@
       "regole": "regole/cavaria-con-premezzo.json"
     },
     {
+      "id": "cavarzere",
+      "nome": "Cavarzere",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.1368,
+      "lon": 12.0837,
+      "zone": [
+        {
+          "id": "zona-a-nord",
+          "nome": "Zona A Nord",
+          "file": "comuni/cavarzere/zona-zona-a-nord.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-b-sud",
+          "nome": "Zona B Sud",
+          "file": "comuni/cavarzere/zona-zona-b-sud.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/cavarzere/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
       "id": "cavaso-del-tomba",
       "nome": "Cavaso del Tomba",
       "provincia": "TV",
@@ -14018,6 +14041,65 @@
       ]
     },
     {
+      "id": "marcon",
+      "nome": "Marcon",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.5545,
+      "lon": 12.2994,
+      "zone": [
+        {
+          "id": "zona-rossa-vetro-zona-1",
+          "nome": "Zona rossa · vetro zona 1",
+          "file": "comuni/marcon/zona-zona-rossa-vetro-zona-1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-rossa-vetro-zona-2",
+          "nome": "Zona rossa · vetro zona 2",
+          "file": "comuni/marcon/zona-zona-rossa-vetro-zona-2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-rossa-vetro-zona-3",
+          "nome": "Zona rossa · vetro zona 3",
+          "file": "comuni/marcon/zona-zona-rossa-vetro-zona-3.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-rossa-vetro-zona-4",
+          "nome": "Zona rossa · vetro zona 4",
+          "file": "comuni/marcon/zona-zona-rossa-vetro-zona-4.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-verde-vetro-zona-1",
+          "nome": "Zona verde · vetro zona 1",
+          "file": "comuni/marcon/zona-zona-verde-vetro-zona-1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-verde-vetro-zona-2",
+          "nome": "Zona verde · vetro zona 2",
+          "file": "comuni/marcon/zona-zona-verde-vetro-zona-2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-verde-vetro-zona-3",
+          "nome": "Zona verde · vetro zona 3",
+          "file": "comuni/marcon/zona-zona-verde-vetro-zona-3.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-verde-vetro-zona-4",
+          "nome": "Zona verde · vetro zona 4",
+          "file": "comuni/marcon/zona-zona-verde-vetro-zona-4.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/marcon/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
       "id": "marene",
       "nome": "Marene",
       "provincia": "CN",
@@ -14605,6 +14687,65 @@
         }
       ],
       "zone_url": "https://www.cemambiente.it/cemfacile/?citta=Melzo"
+    },
+    {
+      "id": "meolo",
+      "nome": "Meolo",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.619,
+      "lon": 12.4527,
+      "zone": [
+        {
+          "id": "zona-rossa-vetro-zona-1",
+          "nome": "Zona rossa · vetro zona 1",
+          "file": "comuni/meolo/zona-zona-rossa-vetro-zona-1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-rossa-vetro-zona-2",
+          "nome": "Zona rossa · vetro zona 2",
+          "file": "comuni/meolo/zona-zona-rossa-vetro-zona-2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-rossa-vetro-zona-3",
+          "nome": "Zona rossa · vetro zona 3",
+          "file": "comuni/meolo/zona-zona-rossa-vetro-zona-3.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-rossa-vetro-zona-4",
+          "nome": "Zona rossa · vetro zona 4",
+          "file": "comuni/meolo/zona-zona-rossa-vetro-zona-4.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-verde-vetro-zona-1",
+          "nome": "Zona verde · vetro zona 1",
+          "file": "comuni/meolo/zona-zona-verde-vetro-zona-1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-verde-vetro-zona-2",
+          "nome": "Zona verde · vetro zona 2",
+          "file": "comuni/meolo/zona-zona-verde-vetro-zona-2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-verde-vetro-zona-3",
+          "nome": "Zona verde · vetro zona 3",
+          "file": "comuni/meolo/zona-zona-verde-vetro-zona-3.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-verde-vetro-zona-4",
+          "nome": "Zona verde · vetro zona 4",
+          "file": "comuni/meolo/zona-zona-verde-vetro-zona-4.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/meolo/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
     },
     {
       "id": "merate",
@@ -18885,6 +19026,30 @@
           "nome": "Santa Rita · zona D",
           "file": "comuni/portogruaro/zona-santa-rita-zona-d.json",
           "valido_al": "2026-12-31"
+        },
+        {
+          "id": "summaga-zona-a",
+          "nome": "Summaga · zona A",
+          "file": "comuni/portogruaro/zona-summaga-zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "summaga-zona-b",
+          "nome": "Summaga · zona B",
+          "file": "comuni/portogruaro/zona-summaga-zona-b.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "summaga-zona-c",
+          "nome": "Summaga · zona C",
+          "file": "comuni/portogruaro/zona-summaga-zona-c.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "summaga-zona-d",
+          "nome": "Summaga · zona D",
+          "file": "comuni/portogruaro/zona-summaga-zona-d.json",
+          "valido_al": "2026-12-31"
         }
       ],
       "zone_url": "https://www.gruppoveritas.it/comune/portogruaro/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
@@ -19436,6 +19601,65 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "quarto-d-altino",
+      "nome": "Quarto d'Altino",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.5816,
+      "lon": 12.3714,
+      "zone": [
+        {
+          "id": "zona-rossa-vetro-zona-1",
+          "nome": "Zona rossa · vetro zona 1",
+          "file": "comuni/quarto-d-altino/zona-zona-rossa-vetro-zona-1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-rossa-vetro-zona-2",
+          "nome": "Zona rossa · vetro zona 2",
+          "file": "comuni/quarto-d-altino/zona-zona-rossa-vetro-zona-2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-rossa-vetro-zona-3",
+          "nome": "Zona rossa · vetro zona 3",
+          "file": "comuni/quarto-d-altino/zona-zona-rossa-vetro-zona-3.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-rossa-vetro-zona-4",
+          "nome": "Zona rossa · vetro zona 4",
+          "file": "comuni/quarto-d-altino/zona-zona-rossa-vetro-zona-4.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-verde-vetro-zona-1",
+          "nome": "Zona verde · vetro zona 1",
+          "file": "comuni/quarto-d-altino/zona-zona-verde-vetro-zona-1.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-verde-vetro-zona-2",
+          "nome": "Zona verde · vetro zona 2",
+          "file": "comuni/quarto-d-altino/zona-zona-verde-vetro-zona-2.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-verde-vetro-zona-3",
+          "nome": "Zona verde · vetro zona 3",
+          "file": "comuni/quarto-d-altino/zona-zona-verde-vetro-zona-3.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "zona-verde-vetro-zona-4",
+          "nome": "Zona verde · vetro zona 4",
+          "file": "comuni/quarto-d-altino/zona-zona-verde-vetro-zona-4.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/comune/quarto-daltino/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
     },
     {
       "id": "quassolo",

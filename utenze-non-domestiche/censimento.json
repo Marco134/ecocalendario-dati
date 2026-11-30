@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1607,
+ "totale": 1611,
  "comuni": [
   {
    "id": "abbadia-lariana",
@@ -16995,6 +16995,46 @@
    "fonte": "https://seitoscana.it/comuni/sassetta/raccolta-rifiuti",
    "verificato": "2026-11-29",
    "nota": "Schema domestico porta a porta pubblicato; per le attività verificare sul sito del gestore."
+  },
+  {
+   "id": "meolo",
+   "nome": "Meolo",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/meolo/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-30",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle colonne UND del calendario Veritas."
+  },
+  {
+   "id": "marcon",
+   "nome": "Marcon",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/marcon/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-30",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle colonne UND del calendario Veritas."
+  },
+  {
+   "id": "quarto-d-altino",
+   "nome": "Quarto d'Altino",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/quarto-daltino/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-30",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle colonne UND del calendario Veritas."
+  },
+  {
+   "id": "cavarzere",
+   "nome": "Cavarzere",
+   "provincia": "VE",
+   "gestore": "Veritas",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.gruppoveritas.it/comune/cavarzere/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+   "verificato": "2026-11-30",
+   "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle colonne UND del calendario Veritas."
   }
  ]
 }
