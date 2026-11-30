@@ -21416,24 +21416,6 @@
    "ecocentri": "ecocentri/garda-und-salo.json"
   },
   {
-   "id": "sammichele-di-bari",
-   "nome": "Sammichele di Bari",
-   "provincia": "BA",
-   "gestore": "Gestore da confermare",
-   "consorzio": "aroba5-sammichele-di-bari-und",
-   "lat": 40.887987,
-   "lon": 16.949456,
-   "zone_url": "https://differenziata.junker.app/sammichele-di-bari",
-   "zone": [
-    {
-     "id": "servizio",
-     "nome": "Attività · informazioni",
-     "file": "comuni/sammichele-di-bari/zona-servizio.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "samolaco",
    "nome": "Samolaco",
    "provincia": "SO",
@@ -28502,10 +28484,6 @@
    "nome": "ARO BA/5 · Gioia del Colle",
    "gestore": "Navita S.r.l.",
    "ecocentri": "ecocentri/aroba5-gioia-del-colle-und.json"
-  },
-  "aroba5-sammichele-di-bari-und": {
-   "nome": "ARO BA/5 · Sammichele di Bari",
-   "gestore": "Gestore da confermare"
   },
   "aroba5-turi-und": {
    "nome": "ARO BA/5 · Turi",
