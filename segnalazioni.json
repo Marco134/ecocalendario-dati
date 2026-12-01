@@ -4,6 +4,38 @@
  "nota": "Canali per segnalare un mancato ritiro. Il telefono è quello del gestore in ingombranti.json (numero verde, obbligatorio per ARERA); qui il modulo online ufficiale e gli orari del servizio clienti, dove li abbiamo trovati sul sito del gestore. Le voci sono legate per id a ingombranti.json.",
  "gestori": [
   {
+   "id": "tsa-corciano",
+   "telefono": "800 23 91 95",
+   "orari": "Lun–ven 08:30–13:00 e 15:00–17:00; sab 08:30–12:30",
+   "modulo_url": "https://www.tsaweb.it/pagine/invio-reclami",
+   "fonte": "https://www.tsaweb.it/pagine/contatti-tsa-000",
+   "verificato": "2026-12-01"
+  },
+  {
+   "id": "tsa-paciano",
+   "telefono": "800 23 91 95",
+   "orari": "Lun–ven 08:30–13:00 e 15:00–17:00; sab 08:30–12:30",
+   "modulo_url": "https://www.tsaweb.it/pagine/invio-reclami",
+   "fonte": "https://www.tsaweb.it/pagine/contatti-tsa-000",
+   "verificato": "2026-12-01"
+  },
+  {
+   "id": "tsa-passignano",
+   "telefono": "800 23 91 95",
+   "orari": "Lun–ven 08:30–13:00 e 15:00–17:00; sab 08:30–12:30",
+   "modulo_url": "https://www.tsaweb.it/pagine/invio-reclami",
+   "fonte": "https://www.tsaweb.it/pagine/contatti-tsa-000",
+   "verificato": "2026-12-01"
+  },
+  {
+   "id": "tsa-tuoro",
+   "telefono": "800 23 91 95",
+   "orari": "Lun–ven 08:30–13:00 e 15:00–17:00; sab 08:30–12:30",
+   "modulo_url": "https://www.tsaweb.it/pagine/invio-reclami",
+   "fonte": "https://www.tsaweb.it/pagine/contatti-tsa-000",
+   "verificato": "2026-12-01"
+  },
+  {
    "id": "anconambiente-sassoferrato",
    "telefono": "800 680 800",
    "orari": "Lun–ven 08:45–12:45",
