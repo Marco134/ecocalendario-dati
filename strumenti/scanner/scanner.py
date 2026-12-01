@@ -65,8 +65,9 @@ def varianti(u):
     """Lo stesso indirizzo con l'anno nuovo al posto del vecchio (2026->2027, _26->_27)."""
     vs = set()
     if str(PREC) in u: vs.add(u.replace(str(PREC), str(ANNO)))
-    m = re.sub(r'(?<![0-9])%02d(?![0-9])' % (PREC % 100), '%02d' % (ANNO % 100), u)
-    if m != u and e_pdf(u): vs.add(m)
+    nome = u.rsplit('/', 1)[-1]                       # solo nel nome del file, tra separatori (es. _26.pdf, -26-)
+    m = re.sub(r'(?<=[_\-])%02d(?=[_\-.])' % (PREC % 100), '%02d' % (ANNO % 100), nome)
+    if m != nome and e_pdf(u): vs.add(u[:len(u) - len(nome)] + m)
     vs.discard(u); return vs
 
 def link_pagina(base, corpo):
