@@ -116,6 +116,8 @@ def scansiona_gestore(nome, g, stato):
             for link, ancora in link_pagina(fin, corpo):
                 chiave = link
                 testo = link + ' ' + ancora
+                # i link di navigazione dei calendari online (?year=2027&month=1) non sono calendari nuovi
+                if re.search(r'[?&](year|anno|y)=%d' % ANNO, link) and str(ANNO) not in ancora: continue
                 if str(ANNO) in testo and (PAROLE.search(testo) or e_pdf(link)):
                     if e_pdf(link) and not pdf_del_nuovo_anno(link): continue
                     if not any(t['url'] == link for t in trovati):
