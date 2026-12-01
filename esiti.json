@@ -12,7 +12,7 @@
     "modificati": [],
     "controllati": 7,
     "errori": 1,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    }
   ]
  },
@@ -29,7 +29,7 @@
     "modificati": [],
     "controllati": 57,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    }
   ]
  },
@@ -46,7 +46,7 @@
     "modificati": [],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Massimi Eco Soluzioni",
@@ -58,7 +58,7 @@
     "modificati": [],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "COSP Tecno Service",
@@ -70,7 +70,7 @@
     "modificati": [],
     "controllati": 0,
     "errori": 0,
-    "quando": "2026-12-01 12:12 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Ambiente Energia Territorio S.p.A. (AET)",
@@ -82,13 +82,13 @@
      {
       "url": "https://comune.anzio.roma.it/sites/comune.anzio.roma.it/files/2026-11/Calendari%20verde%20invernali%202026-2027_compressed.pdf",
       "motivo": "Calendari verde invernali 2026-2027_compressed.pdf (PDF, 244 KB) : PUNTI DI RACC",
-      "nuovo": true
+      "nuovo": false
      }
     ],
     "modificati": [],
     "controllati": 22,
     "errori": 0,
-    "quando": "2026-12-01 12:14 UTC",
+    "quando": "2026-12-01 12:48 UTC",
     "dal": "2026-12-01"
    }
   ]
@@ -101,18 +101,12 @@
     "comuni": 127,
     "zone": 178,
     "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://cloud.municipiumapp.it/s3/4785/allegati/calendario-rifiuti-anno-2027.pdf",
-      "motivo": "stesso indirizzo con 2027"
-     }
-    ],
+    "stato": "non ancora",
+    "trovati": [],
     "modificati": [],
     "controllati": 240,
     "errori": 5,
-    "quando": "2026-12-01 12:17 UTC",
-    "dal": "2026-12-01"
+    "quando": "2026-12-01 12:51 UTC"
    },
    {
     "gestore": "Silea S.p.A.",
@@ -124,7 +118,7 @@
     "modificati": [],
     "controllati": 101,
     "errori": 1,
-    "quando": "2026-12-01 12:14 UTC"
+    "quando": "2026-12-01 12:48 UTC"
    },
    {
     "gestore": "Gelsia Ambiente",
@@ -136,7 +130,7 @@
     "modificati": [],
     "controllati": 37,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:48 UTC"
    },
    {
     "gestore": "SECAM S.p.A.",
@@ -148,25 +142,19 @@
     "modificati": [],
     "controllati": 49,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Servizi Comunali S.p.A.",
     "comuni": 8,
     "zone": 8,
     "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://www.comune.martinengo.bg.it/s3/3897/allegati/documenti-pubblici/2027_raccolte_2semestre.pdf",
-      "motivo": "stesso indirizzo con 2027"
-     }
-    ],
+    "stato": "non ancora",
+    "trovati": [],
     "modificati": [],
     "controllati": 8,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC",
-    "dal": "2026-12-01"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Garda Uno",
@@ -178,7 +166,7 @@
     "modificati": [],
     "controllati": 24,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Teknoservice S.r.l.",
@@ -190,7 +178,7 @@
     "modificati": [],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Mantova Ambiente",
@@ -200,42 +188,6 @@
     "stato": "uscito",
     "trovati": [
      {
-      "url": "https://comune.mantova.it/s3/3824/allegati/ambiente/rifiuti/mantovaquartieri_ma-calendario2027_multi_21x21_04-web-1.pdf",
-      "motivo": "stesso indirizzo con 2027"
-     },
-     {
-      "url": "https://comune.marmirolo.mn.it/s3/3876/allegati/marmirolo_ma-calendario2027-25_mono_02-web.pdf",
-      "motivo": "stesso indirizzo con 2027"
-     },
-     {
-      "url": "https://gonzaga-api.municipiumapp.it/s3/3188/allegati/gonzaga_ma-calendario2027_mono_04-web.pdf",
-      "motivo": "stesso indirizzo con 2027"
-     },
-     {
-      "url": "https://porto-mantovano-api.municipiumapp.it/s3/5450/allegati/ufficio-tecnico/porto-mantovano_ma-calendario2027_multi_04-web.pdf",
-      "motivo": "stesso indirizzo con 2027"
-     },
-     {
-      "url": "https://www.comune.bagnolosanvito.mn.it/s3/468/allegati/bagnolo-san-vito_ma-calendario2027_mono_00-web.pdf",
-      "motivo": "stesso indirizzo con 2027"
-     },
-     {
-      "url": "https://www.comune.bozzolo.mn.it/s3/873/allegati/bozzolo_ma-calendario2027_mono_02-web.pdf",
-      "motivo": "stesso indirizzo con 2027"
-     },
-     {
-      "url": "https://www.comune.castelbelforte.mn.it/s3/1632/allegati/castelbelforte_ma-calendario2027_mono_02.pdf",
-      "motivo": "stesso indirizzo con 2027"
-     },
-     {
-      "url": "https://www.comune.castelgoffredo.mn.it/s3/1610/allegati/novit/avvisi/ecocalendario-2027.pdf",
-      "motivo": "stesso indirizzo con 2027"
-     },
-     {
-      "url": "https://www.comune.gazzuolo.mn.it/s3/3076/allegati/gazzuolo_ma-calendario2027_mono_01-web.pdf",
-      "motivo": "stesso indirizzo con 2027"
-     },
-     {
       "url": "https://www.comune.roverbella.mn.it/dam/jcr%3Acad63371-664e-4423-8b82-a66449c466bd/Roverbella_MA-calendario2027_mono_01-WEB.pdf",
       "motivo": "stesso indirizzo con 2027"
      }
@@ -243,7 +195,7 @@
     "modificati": [],
     "controllati": 50,
     "errori": 11,
-    "quando": "2026-12-01 12:14 UTC",
+    "quando": "2026-12-01 12:49 UTC",
     "dal": "2026-12-01"
    },
    {
@@ -256,7 +208,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Val Cavallina Servizi",
@@ -268,7 +220,7 @@
     "modificati": [],
     "controllati": 39,
     "errori": 0,
-    "quando": "2026-12-01 12:14 UTC"
+    "quando": "2026-12-01 12:48 UTC"
    }
   ]
  },
@@ -285,7 +237,7 @@
     "modificati": [],
     "controllati": 32,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "AnconAmbiente",
@@ -297,7 +249,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    }
   ]
  },
@@ -314,7 +266,7 @@
     "modificati": [],
     "controllati": 56,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:48 UTC"
    },
    {
     "gestore": "STR – Verde Gufo (CoAbSeR)",
@@ -326,7 +278,7 @@
     "modificati": [],
     "controllati": 53,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Acsel S.p.A.",
@@ -338,7 +290,7 @@
     "modificati": [],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Teknoservice (Consorzio Canavesano Ambiente)",
@@ -350,7 +302,7 @@
     "modificati": [],
     "controllati": 15,
     "errori": 0,
-    "quando": "2026-12-01 12:14 UTC"
+    "quando": "2026-12-01 12:48 UTC"
    },
    {
     "gestore": "CCS – Consorzio Chierese per i Servizi",
@@ -362,7 +314,7 @@
     "modificati": [],
     "controllati": 1,
     "errori": 1,
-    "quando": "2026-12-01 12:12 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "ConSer VCO",
@@ -374,7 +326,7 @@
     "modificati": [],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "ASP – Asti Servizi Pubblici",
@@ -386,13 +338,13 @@
      {
       "url": "https://asp.asti.it/wp-content/uploads/2026/11/cartello-raccolta-verde-inverno-2026-2027.pdf",
       "motivo": "Raccolta di potature e ramaglie nel periodo invernale",
-      "nuovo": true
+      "nuovo": false
      }
     ],
     "modificati": [],
     "controllati": 8,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC",
+    "quando": "2026-12-01 12:47 UTC",
     "dal": "2026-12-01"
    },
    {
@@ -405,7 +357,7 @@
     "modificati": [],
     "controllati": 6,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "CEC – San Germano / Iren Ambiente",
@@ -417,7 +369,7 @@
     "modificati": [],
     "controllati": 24,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Cidiu S.p.A.",
@@ -434,12 +386,12 @@
      {
       "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf",
       "motivo": "Calendario sfalci abbonamento intero – 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_ridotto_sfalci2027.pdf",
       "motivo": "Calendario sfalci abbonamento ridotto – 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf",
@@ -449,18 +401,18 @@
      {
       "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf",
       "motivo": "Calendario sfalci abbonamento intero – 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_ridotto_sfalci2027.pdf",
       "motivo": "Calendario sfalci abbonamento ridotto – 2027",
-      "nuovo": true
+      "nuovo": false
      }
     ],
     "modificati": [],
     "controllati": 4,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC",
+    "quando": "2026-12-01 12:47 UTC",
     "dal": "2026-12-01"
    }
   ]
@@ -478,7 +430,7 @@
     "modificati": [],
     "controllati": 18,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "ARO BA/2",
@@ -490,25 +442,19 @@
     "modificati": [],
     "controllati": 6,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Navita",
     "comuni": 9,
     "zone": 31,
     "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://www.comune.monopoli.ba.it/ocmultibinary/download/3191/48472/1/6e3387a1dd027a8488774f5d0b9477ca.pdf/file/Ordinanza%252Bn.%252B706%252Bdel%252B27.11.2021.pdf",
-      "motivo": "stesso indirizzo con 2027"
-     }
-    ],
+    "stato": "non ancora",
+    "trovati": [],
     "modificati": [],
     "controllati": 24,
-    "errori": 0,
-    "quando": "2026-12-01 12:13 UTC",
-    "dal": "2026-12-01"
+    "errori": 1,
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Impregico",
@@ -520,7 +466,7 @@
     "modificati": [],
     "controllati": 4,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "AVR per l’Ambiente",
@@ -532,7 +478,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "TeknoService",
@@ -544,7 +490,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Raccolgo S.r.l.",
@@ -556,7 +502,7 @@
     "modificati": [],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Omnitech · Ciclat",
@@ -567,8 +513,8 @@
     "trovati": [],
     "modificati": [],
     "controllati": 3,
-    "errori": 2,
-    "quando": "2026-12-01 12:13 UTC"
+    "errori": 0,
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "SI.ECO",
@@ -579,8 +525,8 @@
     "trovati": [],
     "modificati": [],
     "controllati": 7,
-    "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "errori": 1,
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Monteco",
@@ -592,7 +538,7 @@
     "modificati": [],
     "controllati": 25,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Multiservizi",
@@ -604,7 +550,7 @@
     "modificati": [],
     "controllati": 7,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Teknoservice S.r.l. · ARO BA/4",
@@ -616,7 +562,7 @@
     "modificati": [],
     "controllati": 17,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:48 UTC"
    },
    {
     "gestore": "Si.Eco S.p.A.",
@@ -628,7 +574,7 @@
     "modificati": [],
     "controllati": 4,
     "errori": 1,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Teknoservice S.r.l.",
@@ -640,7 +586,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "AMIU Puglia S.p.A.",
@@ -652,7 +598,7 @@
     "modificati": [],
     "controllati": 9,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "ASM Molfetta S.r.l.",
@@ -664,7 +610,7 @@
     "modificati": [],
     "controllati": 4,
     "errori": 4,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Impresa Sangalli",
@@ -676,7 +622,7 @@
     "modificati": [],
     "controllati": 15,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Gial Ambiente",
@@ -709,7 +655,7 @@
     "modificati": [],
     "controllati": 15,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC",
+    "quando": "2026-12-01 12:47 UTC",
     "dal": "2026-12-01"
    },
    {
@@ -722,7 +668,7 @@
     "modificati": [],
     "controllati": 5,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "AMIU Trani",
@@ -734,7 +680,7 @@
     "modificati": [],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Bar.S.A.",
@@ -746,7 +692,7 @@
     "modificati": [],
     "controllati": 4,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Velia Ambiente",
@@ -758,7 +704,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Cogeir",
@@ -770,7 +716,7 @@
     "modificati": [],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Ciclat · Teknowaste",
@@ -782,7 +728,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 2,
-    "quando": "2026-12-01 12:14 UTC"
+    "quando": "2026-12-01 12:48 UTC"
    }
   ]
  },
@@ -799,7 +745,7 @@
     "modificati": [],
     "controllati": 9,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Gial Ambiente",
@@ -811,7 +757,7 @@
     "modificati": [],
     "controllati": 10,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    }
   ]
  },
@@ -823,19 +769,12 @@
     "comuni": 31,
     "zone": 67,
     "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://static.seitoscana.it/gestionerifiuti/727/variazione organico territorio aperto_TZafi.pdf",
-      "motivo": "Materiale informativo VALIDO DAL 27 OTTOBRE 2026 AL 31 MARZO 2027",
-      "nuovo": true
-     }
-    ],
+    "stato": "non ancora",
+    "trovati": [],
     "modificati": [],
     "controllati": 85,
     "errori": 1,
-    "quando": "2026-12-01 12:13 UTC",
-    "dal": "2026-12-01"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Geofor S.p.A.",
@@ -847,7 +786,7 @@
     "modificati": [],
     "controllati": 57,
     "errori": 0,
-    "quando": "2026-12-01 12:14 UTC"
+    "quando": "2026-12-01 12:48 UTC"
    }
   ]
  },
@@ -857,65 +796,65 @@
    {
     "gestore": "Dolomiti Ambiente S.r.l.",
     "comuni": 21,
-    "zone": 37,
+    "zone": 25,
     "scadenza": "2026-12-31",
     "stato": "uscito",
     "trovati": [
      {
       "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_RAVINA.pdf",
       "motivo": "Ravina - Romagnano 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_POVO.pdf",
       "motivo": "Povo - Villazzano 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_ARGENTARIO.pdf",
       "motivo": "Argentario 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_BONDONE.pdf",
       "motivo": "Bondone e Sardagna 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_MATTARELLO.pdf",
       "motivo": "Mattarello 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_SAN_GIUSEPPE.pdf",
       "motivo": "S. Giuseppe - S. Chiara 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_CENTRO_STORICO_CRISTORE.pdf",
       "motivo": "Cristo Re - San Martino 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_CENTRO_STORICO_VELA.pdf",
       "motivo": "Piedicastello - Solteri - Vela - Campotrentino 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_VIA_KOFLER.pdf",
       "motivo": "Via Kofler - Casteller 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_GARDOLO.pdf",
       "motivo": "Gardolo 2027",
-      "nuovo": true
+      "nuovo": false
      }
     ],
     "modificati": [],
-    "controllati": 60,
+    "controllati": 47,
     "errori": 0,
-    "quando": "2026-12-01 12:14 UTC",
+    "quando": "2026-12-01 12:48 UTC",
     "dal": "2026-12-01"
    }
   ]
@@ -933,7 +872,7 @@
     "modificati": [],
     "controllati": 19,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "TSA Trasimeno Servizi Ambientali",
@@ -945,7 +884,7 @@
     "modificati": [],
     "controllati": 35,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Valle Umbra Servizi",
@@ -957,7 +896,7 @@
     "modificati": [],
     "controllati": 33,
     "errori": 1,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "GESENU",
@@ -969,7 +908,7 @@
     "modificati": [],
     "controllati": 5,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "GESENU per conto di Sogeco",
@@ -981,7 +920,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "ECE",
@@ -993,7 +932,7 @@
     "modificati": [],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    }
   ]
  },
@@ -1010,7 +949,7 @@
     "modificati": [],
     "controllati": 37,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:47 UTC"
    },
    {
     "gestore": "Veritas",
@@ -1022,7 +961,7 @@
     "modificati": [],
     "controllati": 69,
     "errori": 0,
-    "quando": "2026-12-01 12:13 UTC"
+    "quando": "2026-12-01 12:48 UTC"
    }
   ]
  }

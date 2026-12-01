@@ -1,12 +1,12 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2026-12-01 12:13 UTC. Gestori con zone in scadenza entro 60 giorni: **65**.
+Ultimo giro: 2026-12-01 12:47 UTC. Gestori con zone in scadenza entro 60 giorni: **65**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
-| 🟢 uscito | 10 | 241 |
+| 🟢 uscito | 6 | 66 |
 | 🟡 modificato | 0 | 0 |
-| ⚪ non ancora | 52 | 756 |
+| ⚪ non ancora | 56 | 931 |
 | 🔴 irraggiungibile | 3 | 21 |
 
 🟢 uscito: trovato un link o un PDF con l'anno nuovo, **da verificare a mano** prima di trascrivere. 🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). 🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.
@@ -14,17 +14,17 @@ Ultimo giro: 2026-12-01 12:13 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Regione | Gestore | Comuni | Zone | Scadenza | Stato | Cosa ha trovato |
 |---|---|---|---|---|---|---|
 | Puglia | ASM Molfetta S.r.l. | 1 | 2 | 2026-12-22 | 🔴 irraggiungibile | 4/4 fonti senza risposta |
-| Lombardia | Aprica | 127 | 178 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [stesso indirizzo con 2027](https://cloud.municipiumapp.it/s3/4785/allegati/calendario-rifiuti-anno-2027.pdf) |
+| Lombardia | Aprica | 127 | 178 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Silea S.p.A. | 90 | 103 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | ConSer VCO | 71 | 74 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | SCS – Società Canavesana Servizi | 56 | 84 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | STR – Verde Gufo (CoAbSeR) | 53 | 61 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | SECAM S.p.A. | 51 | 53 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | Teknoservice (Consorzio Canavesano Ambiente) | 47 | 62 | 2026-12-31 | ⚪ non ancora |  |
-| Lombardia | Mantova Ambiente | 39 | 58 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [stesso indirizzo con 2027](https://comune.mantova.it/s3/3824/allegati/ambiente/rifiuti/mantovaquartieri_ma-calendario2027_multi_21x21_04-web-1.pdf)<br>[stesso indirizzo con 2027](https://comune.marmirolo.mn.it/s3/3876/allegati/marmirolo_ma-calendario2027-25_mono_02-web.pdf)<br>[stesso indirizzo con 2027](https://gonzaga-api.municipiumapp.it/s3/3188/allegati/gonzaga_ma-calendario2027_mono_04-web.pdf)<br>[stesso indirizzo con 2027](https://porto-mantovano-api.municipiumapp.it/s3/5450/allegati/ufficio-tecnico/porto-mantovano_ma-calendario2027_multi_04-web.pdf) |
+| Lombardia | Mantova Ambiente | 39 | 58 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [stesso indirizzo con 2027](https://www.comune.roverbella.mn.it/dam/jcr%3Acad63371-664e-4423-8b82-a66449c466bd/Roverbella_MA-calendario2027_mono_01-WEB.pdf) |
 | Veneto | Veritas | 36 | 111 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Val Cavallina Servizi | 35 | 37 | 2026-12-31 | ⚪ non ancora |  |
-| Toscana | Sei Toscana | 31 | 67 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [Materiale informativo VALIDO DAL 27 OTTOBRE 2026 AL 31 MARZO](https://static.seitoscana.it/gestionerifiuti/727/variazione organico territorio aperto_TZafi.pdf) |
+| Toscana | Sei Toscana | 31 | 67 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Gelsia Ambiente | 27 | 82 | 2026-12-31 | ⚪ non ancora |  |
 | Lazio | Idealservice | 25 | 26 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | COSP Tecno Service | 24 | 45 | 2026-12-31 | ⚪ non ancora |  |
@@ -32,16 +32,16 @@ Ultimo giro: 2026-12-01 12:13 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Umbria | Valle Umbra Servizi | 22 | 37 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | CEC – San Germano / Iren Ambiente | 21 | 23 | 2026-12-31 | ⚪ non ancora |  |
 | Toscana | Geofor S.p.A. | 21 | 53 | 2026-12-31 | ⚪ non ancora |  |
-| Trentino-Alto Adige | Dolomiti Ambiente S.r.l. | 21 | 37 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [Ravina - Romagnano 2027](https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_RAVINA.pdf)<br>[Povo - Villazzano 2027](https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_POVO.pdf)<br>[Argentario 2027](https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_ARGENTARIO.pdf)<br>[Bondone e Sardagna 2027](https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_BONDONE.pdf) |
+| Trentino-Alto Adige | Dolomiti Ambiente S.r.l. | 21 | 25 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [Ravina - Romagnano 2027](https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_RAVINA.pdf)<br>[Povo - Villazzano 2027](https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_POVO.pdf)<br>[Argentario 2027](https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_ARGENTARIO.pdf)<br>[Bondone e Sardagna 2027](https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_BONDONE.pdf) |
 | Veneto | Valpe Ambiente | 21 | 36 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | CCS – Consorzio Chierese per i Servizi | 19 | 51 | 2026-12-31 | 🔴 irraggiungibile | 1/1 fonti senza risposta |
 | Piemonte | Acsel S.p.A. | 18 | 21 | 2026-12-31 | ⚪ non ancora |  |
 | Emilia-Romagna | Alea Ambiente | 13 | 56 | 2026-12-31 | ⚪ non ancora |  |
 | Marche | ASET | 11 | 36 | 2026-12-31 | ⚪ non ancora |  |
-| Puglia | Navita | 9 | 31 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [stesso indirizzo con 2027](https://www.comune.monopoli.ba.it/ocmultibinary/download/3191/48472/1/6e3387a1dd027a8488774f5d0b9477ca.pdf/file/Ordinanza%252Bn.%252B706%252Bdel%252B27.11.2021.pdf) |
+| Puglia | Navita | 9 | 31 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Monteco | 9 | 24 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | TSA Trasimeno Servizi Ambientali | 9 | 35 | 2026-12-31 | ⚪ non ancora |  |
-| Lombardia | Servizi Comunali S.p.A. | 8 | 8 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [stesso indirizzo con 2027](https://www.comune.martinengo.bg.it/s3/3897/allegati/documenti-pubblici/2027_raccolte_2semestre.pdf) |
+| Lombardia | Servizi Comunali S.p.A. | 8 | 8 | 2026-12-31 | ⚪ non ancora |  |
 | Sicilia | Gial Ambiente | 8 | 15 | 2026-12-31 | ⚪ non ancora |  |
 | Basilicata | Ecotrash Company S.r.l. | 7 | 7 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Teknoservice S.r.l. · ARO BA/4 | 7 | 10 | 2026-12-31 | ⚪ non ancora |  |
