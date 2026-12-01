@@ -1,0 +1,109 @@
+name: Scanner rinnovi calendari
+
+# Controlla ogni giorno le pagine ufficiali dei gestori con zone in scadenza entro 60 giorni
+# e segnala quando esce il calendario nuovo. Non pubblica niente: la trascrizione resta a Claude e Codex.
+# Un job per regione in parallelo; stato e tabella sul ramo scanner-stato e nella issue «Rinnovi — stato dello scanner».
+on:
+  schedule:
+    - cron: '17 5 * * *'    # 6:17 ora italiana
+    - cron: '17 12 * * *'   # 13:17 ora italiana
+  workflow_dispatch:
+
+concurrency:
+  group: scanner-rinnovi
+  cancel-in-progress: false
+
+jobs:
+  regioni:
+    runs-on: ubuntu-latest
+    outputs:
+      elenco: ${{ steps.r.outputs.elenco }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: r
+        run: echo "elenco=$(python3 strumenti/scanner/scanner.py regioni)" >> "$GITHUB_OUTPUT"
+
+  scansiona:
+    needs: regioni
+    if: needs.regioni.outputs.elenco != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        regione: ${{ fromJSON(needs.regioni.outputs.elenco) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stato precedente della regione
+        env:
+          REG: ${{ matrix.regione }}
+        run: |
+          mkdir -p out
+          S=$(echo "$REG" | tr 'A-Z' 'a-z' | sed "s/[^a-z0-9]\+/-/g")
+          echo "S=$S" >> "$GITHUB_ENV"
+          git fetch -q --depth=1 origin scanner-stato 2>/dev/null && git show "FETCH_HEAD:stato/$S.json" > "out/stato-$S.json" 2>/dev/null || rm -f "out/stato-$S.json"
+      - name: Scansione
+        env:
+          REG: ${{ matrix.regione }}
+        run: python3 strumenti/scanner/scanner.py scansiona "$REG" "out/stato-$S.json" "out/esito-$S.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scanner-${{ env.S }}
+          path: out/
+          retention-days: 1
+
+  riepilogo:
+    needs: scansiona
+    if: always() && needs.scansiona.result != 'skipped'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: scanner-*
+          merge-multiple: true
+          path: out
+      - name: Ramo scanner-stato
+        run: |
+          if git fetch -q origin scanner-stato 2>/dev/null; then
+            git worktree add -q st FETCH_HEAD
+          else
+            git worktree add -q --detach st && (cd st && git checkout -q --orphan scanner-stato && git rm -rq . )
+          fi
+          mkdir -p st/stato esiti
+          for f in out/stato-*.json; do [ -f "$f" ] && cp "$f" "st/stato/${f#out/stato-}"; done
+          for f in out/esito-*.json; do [ -f "$f" ] && cp "$f" esiti/; done
+          python3 strumenti/scanner/scanner.py riepilogo esiti st st/RINNOVI.md
+      - name: Salva stato
+        working-directory: st
+        run: |
+          git config user.name "Scanner rinnovi"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Scanner rinnovi: giro del $(date -u '+%Y-%m-%d %H:%M') UTC" || exit 0
+          git push -q origin HEAD:scanner-stato
+      - name: Aggiorna la issue
+        run: |
+          T="Rinnovi — stato dello scanner"
+          N=$(gh issue list --state open --limit 300 --json number,title --jq ".[]|select(.title==\"$T\")|.number" | head -1)
+          { cat st/RINNOVI.md; echo; echo "_Tabella aggiornata dallo scanner due volte al giorno (6:17 e 13:17). Storico e stato sul ramo [scanner-stato](../tree/scanner-stato)._"; } > corpo.md
+          if [ -z "$N" ]; then gh issue create --title "$T" --body-file corpo.md; else gh issue edit "$N" --body-file corpo.md; fi
+          N=$(gh issue list --state open --limit 300 --json number,title --jq ".[]|select(.title==\"$T\")|.number" | head -1)
+          python3 - "$N" <<'PY'
+          import json,sys,subprocess
+          nuovi=json.load(open('st/nuovi.json'))
+          if not nuovi: sys.exit()
+          r=['**Nuovi calendari trovati** (da verificare a mano prima di trascrivere):','']
+          for n in nuovi:
+              ls=', '.join(f"[{t['motivo'][:50]}]({t['url']})" for t in n['trovati'])
+              r.append(f"- **{n['gestore']}** ({n['regione']}, {n['comuni']} comuni): {ls}")
+          open('commento.md','w').write('\n'.join(r)+'\n')
+          subprocess.run(['gh','issue','comment',sys.argv[1],'--body-file','commento.md'],check=True)
+          PY
