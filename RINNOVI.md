@@ -1,13 +1,13 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2026-12-01 12:52 UTC. Gestori con zone in scadenza entro 60 giorni: **65**.
+Ultimo giro: 2026-12-01 13:26 UTC. Gestori con zone in scadenza entro 60 giorni: **65**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
-| 🟢 uscito | 4 | 26 |
+| 🟢 uscito | 3 | 24 |
 | 🟡 modificato | 0 | 0 |
-| ⚪ non ancora | 57 | 936 |
-| 🔴 irraggiungibile | 4 | 56 |
+| ⚪ non ancora | 59 | 973 |
+| 🔴 irraggiungibile | 3 | 21 |
 
 🟢 uscito: trovato un link o un PDF con l'anno nuovo, **da verificare a mano** prima di trascrivere. 🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). 🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.
 
@@ -23,7 +23,7 @@ Ultimo giro: 2026-12-01 12:52 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Piemonte | Teknoservice (Consorzio Canavesano Ambiente) | 47 | 62 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Mantova Ambiente | 39 | 58 | 2026-12-31 | ⚪ non ancora |  |
 | Veneto | Veritas | 36 | 111 | 2026-12-31 | ⚪ non ancora |  |
-| Lombardia | Val Cavallina Servizi | 35 | 37 | 2026-12-31 | 🔴 irraggiungibile | 39/39 fonti senza risposta |
+| Lombardia | Val Cavallina Servizi | 35 | 37 | 2026-12-31 | ⚪ non ancora |  |
 | Toscana | Sei Toscana | 31 | 67 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Gelsia Ambiente | 27 | 82 | 2026-12-31 | ⚪ non ancora |  |
 | Lazio | Idealservice | 25 | 26 | 2026-12-31 | ⚪ non ancora |  |
@@ -49,11 +49,11 @@ Ultimo giro: 2026-12-01 12:52 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Piemonte | Aprica | 6 | 6 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | SANB S.p.A. | 4 | 14 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | ARO BA/2 | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento ridotto – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_ridotto_sfalci2027.pdf)<br>[Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf) |
+| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf) |
 | Puglia | Impregico | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | SI.ECO | 2 | 3 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Si.Eco S.p.A. | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
-| Puglia | Gial Ambiente | 2 | 5 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [link con 2027](https://www.comune.andria.bt.it/it/garbage-calendar/11272?year=2027&month=1)<br>[link con 2027](https://www.comune.andria.bt.it/it/garbage-calendar/11273?year=2027&month=1)<br>[link con 2027](https://www.comune.andria.bt.it/it/garbage-calendar/11274?year=2027&month=1)<br>[link con 2027](https://www.comune.andria.bt.it/it/garbage-calendar/11275?year=2027&month=1) |
+| Puglia | Gial Ambiente | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Teknoservice | 2 | 4 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Cogeir | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | GESENU | 2 | 8 | 2026-12-31 | ⚪ non ancora |  |
