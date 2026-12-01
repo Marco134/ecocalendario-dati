@@ -12,7 +12,7 @@
     "modificati": [],
     "controllati": 7,
     "errori": 1,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    }
   ]
  },
@@ -29,7 +29,7 @@
     "modificati": [],
     "controllati": 57,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    }
   ]
  },
@@ -46,7 +46,7 @@
     "modificati": [],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Massimi Eco Soluzioni",
@@ -58,7 +58,7 @@
     "modificati": [],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "COSP Tecno Service",
@@ -70,26 +70,19 @@
     "modificati": [],
     "controllati": 0,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Ambiente Energia Territorio S.p.A. (AET)",
     "comuni": 1,
     "zone": 17,
     "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://comune.anzio.roma.it/sites/comune.anzio.roma.it/files/2026-11/Calendari%20verde%20invernali%202026-2027_compressed.pdf",
-      "motivo": "Calendari verde invernali 2026-2027_compressed.pdf (PDF, 244 KB) : PUNTI DI RACC",
-      "nuovo": false
-     }
-    ],
+    "stato": "non ancora",
+    "trovati": [],
     "modificati": [],
     "controllati": 22,
     "errori": 0,
-    "quando": "2026-12-01 12:48 UTC",
-    "dal": "2026-12-01"
+    "quando": "2026-12-01 12:53 UTC"
    }
   ]
  },
@@ -106,7 +99,7 @@
     "modificati": [],
     "controllati": 240,
     "errori": 5,
-    "quando": "2026-12-01 12:51 UTC"
+    "quando": "2026-12-01 12:58 UTC"
    },
    {
     "gestore": "Silea S.p.A.",
@@ -118,7 +111,7 @@
     "modificati": [],
     "controllati": 101,
     "errori": 1,
-    "quando": "2026-12-01 12:48 UTC"
+    "quando": "2026-12-01 12:53 UTC"
    },
    {
     "gestore": "Gelsia Ambiente",
@@ -130,7 +123,7 @@
     "modificati": [],
     "controllati": 37,
     "errori": 0,
-    "quando": "2026-12-01 12:48 UTC"
+    "quando": "2026-12-01 12:53 UTC"
    },
    {
     "gestore": "SECAM S.p.A.",
@@ -142,7 +135,7 @@
     "modificati": [],
     "controllati": 49,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Servizi Comunali S.p.A.",
@@ -154,7 +147,7 @@
     "modificati": [],
     "controllati": 8,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Garda Uno",
@@ -166,7 +159,7 @@
     "modificati": [],
     "controllati": 24,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Teknoservice S.r.l.",
@@ -178,25 +171,19 @@
     "modificati": [],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Mantova Ambiente",
     "comuni": 39,
     "zone": 58,
     "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://www.comune.roverbella.mn.it/dam/jcr%3Acad63371-664e-4423-8b82-a66449c466bd/Roverbella_MA-calendario2027_mono_01-WEB.pdf",
-      "motivo": "stesso indirizzo con 2027"
-     }
-    ],
+    "stato": "non ancora",
+    "trovati": [],
     "modificati": [],
     "controllati": 50,
     "errori": 11,
-    "quando": "2026-12-01 12:49 UTC",
-    "dal": "2026-12-01"
+    "quando": "2026-12-01 12:54 UTC"
    },
    {
     "gestore": "Mantova Ambiente S.r.l. e AMSA S.p.A.",
@@ -208,19 +195,19 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Val Cavallina Servizi",
     "comuni": 35,
     "zone": 37,
     "scadenza": "2026-12-31",
-    "stato": "non ancora",
+    "stato": "irraggiungibile",
     "trovati": [],
     "modificati": [],
     "controllati": 39,
-    "errori": 0,
-    "quando": "2026-12-01 12:48 UTC"
+    "errori": 39,
+    "quando": "2026-12-01 13:23 UTC"
    }
   ]
  },
@@ -237,7 +224,7 @@
     "modificati": [],
     "controllati": 32,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:53 UTC"
    },
    {
     "gestore": "AnconAmbiente",
@@ -249,7 +236,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    }
   ]
  },
@@ -266,7 +253,7 @@
     "modificati": [],
     "controllati": 56,
     "errori": 0,
-    "quando": "2026-12-01 12:48 UTC"
+    "quando": "2026-12-01 12:54 UTC"
    },
    {
     "gestore": "STR – Verde Gufo (CoAbSeR)",
@@ -278,7 +265,7 @@
     "modificati": [],
     "controllati": 53,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:53 UTC"
    },
    {
     "gestore": "Acsel S.p.A.",
@@ -290,7 +277,7 @@
     "modificati": [],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:53 UTC"
    },
    {
     "gestore": "Teknoservice (Consorzio Canavesano Ambiente)",
@@ -302,7 +289,7 @@
     "modificati": [],
     "controllati": 15,
     "errori": 0,
-    "quando": "2026-12-01 12:48 UTC"
+    "quando": "2026-12-01 12:54 UTC"
    },
    {
     "gestore": "CCS – Consorzio Chierese per i Servizi",
@@ -314,7 +301,7 @@
     "modificati": [],
     "controllati": 1,
     "errori": 1,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:53 UTC"
    },
    {
     "gestore": "ConSer VCO",
@@ -326,7 +313,7 @@
     "modificati": [],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:53 UTC"
    },
    {
     "gestore": "ASP – Asti Servizi Pubblici",
@@ -344,7 +331,7 @@
     "modificati": [],
     "controllati": 8,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC",
+    "quando": "2026-12-01 12:53 UTC",
     "dal": "2026-12-01"
    },
    {
@@ -357,7 +344,7 @@
     "modificati": [],
     "controllati": 6,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:53 UTC"
    },
    {
     "gestore": "CEC – San Germano / Iren Ambiente",
@@ -369,7 +356,7 @@
     "modificati": [],
     "controllati": 24,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:53 UTC"
    },
    {
     "gestore": "Cidiu S.p.A.",
@@ -412,7 +399,7 @@
     "modificati": [],
     "controllati": 4,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC",
+    "quando": "2026-12-01 12:53 UTC",
     "dal": "2026-12-01"
    }
   ]
@@ -430,7 +417,7 @@
     "modificati": [],
     "controllati": 18,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "ARO BA/2",
@@ -442,7 +429,7 @@
     "modificati": [],
     "controllati": 6,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Navita",
@@ -454,7 +441,7 @@
     "modificati": [],
     "controllati": 24,
     "errori": 1,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:53 UTC"
    },
    {
     "gestore": "Impregico",
@@ -466,7 +453,7 @@
     "modificati": [],
     "controllati": 4,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "AVR per l’Ambiente",
@@ -478,7 +465,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "TeknoService",
@@ -490,7 +477,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Raccolgo S.r.l.",
@@ -502,7 +489,7 @@
     "modificati": [],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Omnitech · Ciclat",
@@ -514,7 +501,7 @@
     "modificati": [],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "SI.ECO",
@@ -526,7 +513,7 @@
     "modificati": [],
     "controllati": 7,
     "errori": 1,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Monteco",
@@ -538,7 +525,7 @@
     "modificati": [],
     "controllati": 25,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:53 UTC"
    },
    {
     "gestore": "Multiservizi",
@@ -550,7 +537,7 @@
     "modificati": [],
     "controllati": 7,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Teknoservice S.r.l. · ARO BA/4",
@@ -561,8 +548,8 @@
     "trovati": [],
     "modificati": [],
     "controllati": 17,
-    "errori": 0,
-    "quando": "2026-12-01 12:48 UTC"
+    "errori": 3,
+    "quando": "2026-12-01 12:54 UTC"
    },
    {
     "gestore": "Si.Eco S.p.A.",
@@ -574,7 +561,7 @@
     "modificati": [],
     "controllati": 4,
     "errori": 1,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Teknoservice S.r.l.",
@@ -586,7 +573,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "AMIU Puglia S.p.A.",
@@ -598,7 +585,7 @@
     "modificati": [],
     "controllati": 9,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "ASM Molfetta S.r.l.",
@@ -610,7 +597,7 @@
     "modificati": [],
     "controllati": 4,
     "errori": 4,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Impresa Sangalli",
@@ -622,7 +609,7 @@
     "modificati": [],
     "controllati": 15,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Gial Ambiente",
@@ -655,7 +642,7 @@
     "modificati": [],
     "controllati": 15,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC",
+    "quando": "2026-12-01 12:52 UTC",
     "dal": "2026-12-01"
    },
    {
@@ -668,7 +655,7 @@
     "modificati": [],
     "controllati": 5,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "AMIU Trani",
@@ -680,7 +667,7 @@
     "modificati": [],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Bar.S.A.",
@@ -692,7 +679,7 @@
     "modificati": [],
     "controllati": 4,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Velia Ambiente",
@@ -704,7 +691,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Cogeir",
@@ -716,7 +703,7 @@
     "modificati": [],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:53 UTC"
    },
    {
     "gestore": "Ciclat · Teknowaste",
@@ -728,7 +715,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 2,
-    "quando": "2026-12-01 12:48 UTC"
+    "quando": "2026-12-01 12:53 UTC"
    }
   ]
  },
@@ -745,7 +732,7 @@
     "modificati": [],
     "controllati": 9,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Gial Ambiente",
@@ -757,7 +744,7 @@
     "modificati": [],
     "controllati": 10,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    }
   ]
  },
@@ -774,7 +761,7 @@
     "modificati": [],
     "controllati": 85,
     "errori": 1,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:53 UTC"
    },
    {
     "gestore": "Geofor S.p.A.",
@@ -786,7 +773,7 @@
     "modificati": [],
     "controllati": 57,
     "errori": 0,
-    "quando": "2026-12-01 12:48 UTC"
+    "quando": "2026-12-01 12:54 UTC"
    }
   ]
  },
@@ -854,7 +841,7 @@
     "modificati": [],
     "controllati": 47,
     "errori": 0,
-    "quando": "2026-12-01 12:48 UTC",
+    "quando": "2026-12-01 12:53 UTC",
     "dal": "2026-12-01"
    }
   ]
@@ -872,7 +859,7 @@
     "modificati": [],
     "controllati": 19,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "TSA Trasimeno Servizi Ambientali",
@@ -884,7 +871,7 @@
     "modificati": [],
     "controllati": 35,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:53 UTC"
    },
    {
     "gestore": "Valle Umbra Servizi",
@@ -896,7 +883,7 @@
     "modificati": [],
     "controllati": 33,
     "errori": 1,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:53 UTC"
    },
    {
     "gestore": "GESENU",
@@ -908,7 +895,7 @@
     "modificati": [],
     "controllati": 5,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "GESENU per conto di Sogeco",
@@ -920,7 +907,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "ECE",
@@ -932,7 +919,7 @@
     "modificati": [],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    }
   ]
  },
@@ -949,7 +936,7 @@
     "modificati": [],
     "controllati": 37,
     "errori": 0,
-    "quando": "2026-12-01 12:47 UTC"
+    "quando": "2026-12-01 12:52 UTC"
    },
    {
     "gestore": "Veritas",
@@ -961,7 +948,7 @@
     "modificati": [],
     "controllati": 69,
     "errori": 0,
-    "quando": "2026-12-01 12:48 UTC"
+    "quando": "2026-12-01 12:53 UTC"
    }
   ]
  }

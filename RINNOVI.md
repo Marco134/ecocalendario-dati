@@ -1,13 +1,13 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2026-12-01 12:47 UTC. Gestori con zone in scadenza entro 60 giorni: **65**.
+Ultimo giro: 2026-12-01 12:52 UTC. Gestori con zone in scadenza entro 60 giorni: **65**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
-| 🟢 uscito | 6 | 66 |
+| 🟢 uscito | 4 | 26 |
 | 🟡 modificato | 0 | 0 |
-| ⚪ non ancora | 56 | 931 |
-| 🔴 irraggiungibile | 3 | 21 |
+| ⚪ non ancora | 57 | 936 |
+| 🔴 irraggiungibile | 4 | 56 |
 
 🟢 uscito: trovato un link o un PDF con l'anno nuovo, **da verificare a mano** prima di trascrivere. 🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). 🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.
 
@@ -21,9 +21,9 @@ Ultimo giro: 2026-12-01 12:47 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Piemonte | STR – Verde Gufo (CoAbSeR) | 53 | 61 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | SECAM S.p.A. | 51 | 53 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | Teknoservice (Consorzio Canavesano Ambiente) | 47 | 62 | 2026-12-31 | ⚪ non ancora |  |
-| Lombardia | Mantova Ambiente | 39 | 58 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [stesso indirizzo con 2027](https://www.comune.roverbella.mn.it/dam/jcr%3Acad63371-664e-4423-8b82-a66449c466bd/Roverbella_MA-calendario2027_mono_01-WEB.pdf) |
+| Lombardia | Mantova Ambiente | 39 | 58 | 2026-12-31 | ⚪ non ancora |  |
 | Veneto | Veritas | 36 | 111 | 2026-12-31 | ⚪ non ancora |  |
-| Lombardia | Val Cavallina Servizi | 35 | 37 | 2026-12-31 | ⚪ non ancora |  |
+| Lombardia | Val Cavallina Servizi | 35 | 37 | 2026-12-31 | 🔴 irraggiungibile | 39/39 fonti senza risposta |
 | Toscana | Sei Toscana | 31 | 67 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Gelsia Ambiente | 27 | 82 | 2026-12-31 | ⚪ non ancora |  |
 | Lazio | Idealservice | 25 | 26 | 2026-12-31 | ⚪ non ancora |  |
@@ -60,7 +60,7 @@ Ultimo giro: 2026-12-01 12:47 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Umbria | ECE | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Lazio | Massimi Eco Soluzioni | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Lazio | COSP Tecno Service | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
-| Lazio | Ambiente Energia Territorio S.p.A. (AET) | 1 | 17 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [Calendari verde invernali 2026-2027_compressed.pdf (PDF, 244](https://comune.anzio.roma.it/sites/comune.anzio.roma.it/files/2026-11/Calendari%20verde%20invernali%202026-2027_compressed.pdf) |
+| Lazio | Ambiente Energia Territorio S.p.A. (AET) | 1 | 17 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Teknoservice S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Mantova Ambiente S.r.l. e AMSA S.p.A. | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Marche | AnconAmbiente | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
