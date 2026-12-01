@@ -86,9 +86,9 @@ def scansiona_gestore(nome, g, stato):
         controllati += 1
         if e_pdf(u):
             for v in varianti(u):
-                s, h, _, fin = scarica(v, 'HEAD')
-                if s == 405 or s == 403: s, h, _, fin = scarica(v, 'GET', 2048)
-                if s == 200 and ('pdf' in h.get('Content-Type', '').lower() or e_pdf(fin)):
+                # solo un PDF vero: alcuni server rispondono 200 con 0 byte o con una pagina d'errore
+                s, h, corpo, fin = scarica(v, 'GET', 2048)
+                if s == 200 and corpo[:1024].lstrip().startswith(b'%PDF'):
                     trovati.append({'url': v, 'motivo': f'stesso indirizzo con {ANNO}'})
             s, h, corpo, _ = scarica(u, 'HEAD')
             if s in (403, 405): s, h, corpo, _ = scarica(u, 'GET', 1)
@@ -105,6 +105,9 @@ def scansiona_gestore(nome, g, stato):
                 chiave = link
                 testo = link + ' ' + ancora
                 if str(ANNO) in testo and (PAROLE.search(testo) or e_pdf(link)):
+                    if e_pdf(link):
+                        s2, _, c2, _ = scarica(link, 'GET', 2048)
+                        if not (s2 == 200 and c2[:1024].lstrip().startswith(b'%PDF')): continue
                     if not any(t['url'] == link for t in trovati):
                         trovati.append({'url': link, 'motivo': (ancora[:80] or 'link con ' + str(ANNO)), 'nuovo': chiave not in visti})
                 if e_pdf(link) and PAROLE.search(testo): visti.add(chiave)
