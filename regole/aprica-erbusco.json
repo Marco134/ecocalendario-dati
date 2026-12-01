@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "nome": "Erbusco",
+  "fonte": "https://www.comune.erbusco.bs.it/aree-tematiche/ambiente-verde-e-rifiuti/rifiuti/ | https://www.comune.erbusco.bs.it/wp-content/uploads/2026/11/Erbusco_calendario-raccolta-2027_versione-del-2026.10.20.pdf",
+  "tipi": {
+    "vetro": {
+      "nome": "Vetro e metalli",
+      "nome_en": "Glass and metal"
+    }
+  },
+  "voci": {
+    "lattine": {
+      "dove": "vetro",
+      "nota": "Con vetro e metalli nel contenitore verde."
+    },
+    "scarti di cucina": {
+      "dove": "organico",
+      "nota": "Nel contenitore marrone."
+    },
+    "imballaggi in plastica": {
+      "dove": "plastica",
+      "nota": "Nel sacco semitrasparente."
+    },
+    "ramaglie": {
+      "dove": "sfalci",
+      "nota": "Sacco semitrasparente, massimo 1 m³ per il giro porta a porta."
+    }
+  },
+  "verificato": {
+    "voci": "2026-12-01"
+  }
+}

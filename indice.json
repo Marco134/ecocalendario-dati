@@ -10181,6 +10181,7 @@
       "nome": "Erbusco",
       "provincia": "BS",
       "gestore": "Aprica",
+      "consorzio": "aprica-erbusco",
       "lat": 45.5995,
       "lon": 9.9732,
       "zone": [
@@ -10188,7 +10189,7 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/erbusco/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -34180,6 +34181,12 @@
     }
   ],
   "consorzi": {
+    "aprica-erbusco": {
+      "nome": "Erbusco",
+      "gestore": "Aprica",
+      "ecocentri": "ecocentri/aprica-erbusco.json",
+      "regole": "regole/aprica-erbusco.json"
+    },
     "cb16": {
       "nome": "Consorzio di Area Vasta CB16",
       "gestore": "SETA S.p.A.",
