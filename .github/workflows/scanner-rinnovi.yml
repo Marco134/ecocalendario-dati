@@ -75,7 +75,7 @@ jobs:
           if git fetch -q origin scanner-stato 2>/dev/null; then
             git worktree add -q st FETCH_HEAD
           else
-            git worktree add -q --detach st && (cd st && git checkout -q --orphan scanner-stato && git rm -rq . )
+            git worktree add -q --orphan -b scanner-stato st
           fi
           mkdir -p st/stato esiti
           for f in out/stato-*.json; do [ -f "$f" ] && cp "$f" "st/stato/${f#out/stato-}"; done
