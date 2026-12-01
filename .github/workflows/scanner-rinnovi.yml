@@ -43,6 +43,8 @@ jobs:
           S=$(echo "$REG" | tr 'A-Z' 'a-z' | sed "s/[^a-z0-9]\+/-/g")
           echo "S=$S" >> "$GITHUB_ENV"
           git fetch -q --depth=1 origin scanner-stato 2>/dev/null && git show "FETCH_HEAD:stato/$S.json" > "out/stato-$S.json" 2>/dev/null || rm -f "out/stato-$S.json"
+      - name: Lettore PDF
+        run: command -v pdftotext || (sudo apt-get -qq update && sudo apt-get -qq install -y poppler-utils)
       - name: Scansione
         env:
           REG: ${{ matrix.regione }}

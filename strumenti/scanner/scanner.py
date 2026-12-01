@@ -6,7 +6,7 @@ Uso:
   python3 scanner.py riepilogo <cartella esiti> <cartella stato> <RINNOVI.md>
 """
 import json, re, sys, os, hashlib, datetime as dt, collections, concurrent.futures as cf
-import urllib.request, urllib.error, urllib.parse, ssl, html
+import urllib.request, urllib.error, urllib.parse, ssl, html, shutil, subprocess, tempfile
 
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OGGI = dt.date.today()
@@ -78,6 +78,19 @@ def link_pagina(base, corpo):
         ancora = re.sub(r'<[^>]+>', ' ', m.group(2)); ancora = html.unescape(re.sub(r'\s+', ' ', ancora)).strip()
         yield urllib.parse.urljoin(base, href), ancora
 
+def pdf_del_nuovo_anno(u):
+    """True se il PDF esiste e il testo parla dell'anno nuovo (non solo il nome del file).
+    Senza testo estraibile (PDF immagine) resta candidato: lo verifica una persona."""
+    s, _, corpo, _ = scarica(u, 'GET', 40_000_000)
+    if s != 200 or not corpo[:1024].lstrip().startswith(b'%PDF'): return False
+    if not shutil.which('pdftotext'): return True
+    with tempfile.NamedTemporaryFile(suffix='.pdf') as t:
+        t.write(corpo); t.flush()
+        try: testo = subprocess.run(['pdftotext', '-l', '6', t.name, '-'], capture_output=True, timeout=60).stdout.decode('utf-8', 'replace')
+        except Exception: return True
+    if len(testo.strip()) < 200: return True
+    return str(ANNO) in testo
+
 def scansiona_gestore(nome, g, stato):
     """Restituisce l'esito del gestore e aggiorna lo stato (impronte dei PDF, link già visti)."""
     st = stato.setdefault(slug(nome), {'pdf': {}, 'link': []})
@@ -87,8 +100,7 @@ def scansiona_gestore(nome, g, stato):
         if e_pdf(u):
             for v in varianti(u):
                 # solo un PDF vero: alcuni server rispondono 200 con 0 byte o con una pagina d'errore
-                s, h, corpo, fin = scarica(v, 'GET', 2048)
-                if s == 200 and corpo[:1024].lstrip().startswith(b'%PDF'):
+                if pdf_del_nuovo_anno(v):
                     trovati.append({'url': v, 'motivo': f'stesso indirizzo con {ANNO}'})
             s, h, corpo, _ = scarica(u, 'HEAD')
             if s in (403, 405): s, h, corpo, _ = scarica(u, 'GET', 1)
@@ -105,9 +117,7 @@ def scansiona_gestore(nome, g, stato):
                 chiave = link
                 testo = link + ' ' + ancora
                 if str(ANNO) in testo and (PAROLE.search(testo) or e_pdf(link)):
-                    if e_pdf(link):
-                        s2, _, c2, _ = scarica(link, 'GET', 2048)
-                        if not (s2 == 200 and c2[:1024].lstrip().startswith(b'%PDF')): continue
+                    if e_pdf(link) and not pdf_del_nuovo_anno(link): continue
                     if not any(t['url'] == link for t in trovati):
                         trovati.append({'url': link, 'motivo': (ancora[:80] or 'link con ' + str(ANNO)), 'nuovo': chiave not in visti})
                 if e_pdf(link) and PAROLE.search(testo): visti.add(chiave)
