@@ -1,0 +1,1029 @@
+[
+ {
+  "regione": "Basilicata",
+  "esiti": [
+   {
+    "gestore": "Ecotrash Company S.r.l.",
+    "comuni": 7,
+    "zone": 7,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 7,
+    "errori": 1,
+    "quando": "2026-12-01 12:13 UTC"
+   }
+  ]
+ },
+ {
+  "regione": "Emilia-Romagna",
+  "esiti": [
+   {
+    "gestore": "Alea Ambiente",
+    "comuni": 13,
+    "zone": 56,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 57,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   }
+  ]
+ },
+ {
+  "regione": "Lazio",
+  "esiti": [
+   {
+    "gestore": "Idealservice",
+    "comuni": 25,
+    "zone": 26,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 1,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Massimi Eco Soluzioni",
+    "comuni": 1,
+    "zone": 2,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 1,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "COSP Tecno Service",
+    "comuni": 1,
+    "zone": 1,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 0,
+    "errori": 0,
+    "quando": "2026-12-01 12:12 UTC"
+   },
+   {
+    "gestore": "Ambiente Energia Territorio S.p.A. (AET)",
+    "comuni": 1,
+    "zone": 17,
+    "scadenza": "2026-12-31",
+    "stato": "uscito",
+    "trovati": [
+     {
+      "url": "https://comune.anzio.roma.it/sites/comune.anzio.roma.it/files/2026-11/Calendari%20verde%20invernali%202026-2027_compressed.pdf",
+      "motivo": "Calendari verde invernali 2026-2027_compressed.pdf (PDF, 244 KB) : PUNTI DI RACC",
+      "nuovo": true
+     }
+    ],
+    "modificati": [],
+    "controllati": 22,
+    "errori": 0,
+    "quando": "2026-12-01 12:14 UTC",
+    "dal": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "regione": "Lombardia",
+  "esiti": [
+   {
+    "gestore": "Aprica",
+    "comuni": 127,
+    "zone": 178,
+    "scadenza": "2026-12-31",
+    "stato": "uscito",
+    "trovati": [
+     {
+      "url": "https://cloud.municipiumapp.it/s3/4785/allegati/calendario-rifiuti-anno-2027.pdf",
+      "motivo": "stesso indirizzo con 2027"
+     }
+    ],
+    "modificati": [],
+    "controllati": 240,
+    "errori": 5,
+    "quando": "2026-12-01 12:17 UTC",
+    "dal": "2026-12-01"
+   },
+   {
+    "gestore": "Silea S.p.A.",
+    "comuni": 90,
+    "zone": 103,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 101,
+    "errori": 1,
+    "quando": "2026-12-01 12:14 UTC"
+   },
+   {
+    "gestore": "Gelsia Ambiente",
+    "comuni": 27,
+    "zone": 82,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 37,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "SECAM S.p.A.",
+    "comuni": 51,
+    "zone": 53,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 49,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Servizi Comunali S.p.A.",
+    "comuni": 8,
+    "zone": 8,
+    "scadenza": "2026-12-31",
+    "stato": "uscito",
+    "trovati": [
+     {
+      "url": "https://www.comune.martinengo.bg.it/s3/3897/allegati/documenti-pubblici/2027_raccolte_2semestre.pdf",
+      "motivo": "stesso indirizzo con 2027"
+     }
+    ],
+    "modificati": [],
+    "controllati": 8,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC",
+    "dal": "2026-12-01"
+   },
+   {
+    "gestore": "Garda Uno",
+    "comuni": 23,
+    "zone": 36,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 24,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Teknoservice S.r.l.",
+    "comuni": 1,
+    "zone": 1,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 1,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Mantova Ambiente",
+    "comuni": 39,
+    "zone": 58,
+    "scadenza": "2026-12-31",
+    "stato": "uscito",
+    "trovati": [
+     {
+      "url": "https://comune.mantova.it/s3/3824/allegati/ambiente/rifiuti/mantovaquartieri_ma-calendario2027_multi_21x21_04-web-1.pdf",
+      "motivo": "stesso indirizzo con 2027"
+     },
+     {
+      "url": "https://comune.marmirolo.mn.it/s3/3876/allegati/marmirolo_ma-calendario2027-25_mono_02-web.pdf",
+      "motivo": "stesso indirizzo con 2027"
+     },
+     {
+      "url": "https://gonzaga-api.municipiumapp.it/s3/3188/allegati/gonzaga_ma-calendario2027_mono_04-web.pdf",
+      "motivo": "stesso indirizzo con 2027"
+     },
+     {
+      "url": "https://porto-mantovano-api.municipiumapp.it/s3/5450/allegati/ufficio-tecnico/porto-mantovano_ma-calendario2027_multi_04-web.pdf",
+      "motivo": "stesso indirizzo con 2027"
+     },
+     {
+      "url": "https://www.comune.bagnolosanvito.mn.it/s3/468/allegati/bagnolo-san-vito_ma-calendario2027_mono_00-web.pdf",
+      "motivo": "stesso indirizzo con 2027"
+     },
+     {
+      "url": "https://www.comune.bozzolo.mn.it/s3/873/allegati/bozzolo_ma-calendario2027_mono_02-web.pdf",
+      "motivo": "stesso indirizzo con 2027"
+     },
+     {
+      "url": "https://www.comune.castelbelforte.mn.it/s3/1632/allegati/castelbelforte_ma-calendario2027_mono_02.pdf",
+      "motivo": "stesso indirizzo con 2027"
+     },
+     {
+      "url": "https://www.comune.castelgoffredo.mn.it/s3/1610/allegati/novit/avvisi/ecocalendario-2027.pdf",
+      "motivo": "stesso indirizzo con 2027"
+     },
+     {
+      "url": "https://www.comune.gazzuolo.mn.it/s3/3076/allegati/gazzuolo_ma-calendario2027_mono_01-web.pdf",
+      "motivo": "stesso indirizzo con 2027"
+     },
+     {
+      "url": "https://www.comune.roverbella.mn.it/dam/jcr%3Acad63371-664e-4423-8b82-a66449c466bd/Roverbella_MA-calendario2027_mono_01-WEB.pdf",
+      "motivo": "stesso indirizzo con 2027"
+     }
+    ],
+    "modificati": [],
+    "controllati": 50,
+    "errori": 11,
+    "quando": "2026-12-01 12:14 UTC",
+    "dal": "2026-12-01"
+   },
+   {
+    "gestore": "Mantova Ambiente S.r.l. e AMSA S.p.A.",
+    "comuni": 1,
+    "zone": 2,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 2,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Val Cavallina Servizi",
+    "comuni": 35,
+    "zone": 37,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 39,
+    "errori": 0,
+    "quando": "2026-12-01 12:14 UTC"
+   }
+  ]
+ },
+ {
+  "regione": "Marche",
+  "esiti": [
+   {
+    "gestore": "ASET",
+    "comuni": 11,
+    "zone": 36,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 32,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "AnconAmbiente",
+    "comuni": 1,
+    "zone": 2,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 2,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   }
+  ]
+ },
+ {
+  "regione": "Piemonte",
+  "esiti": [
+   {
+    "gestore": "SCS – Società Canavesana Servizi",
+    "comuni": 56,
+    "zone": 84,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 56,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "STR – Verde Gufo (CoAbSeR)",
+    "comuni": 53,
+    "zone": 61,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 53,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Acsel S.p.A.",
+    "comuni": 18,
+    "zone": 21,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 1,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Teknoservice (Consorzio Canavesano Ambiente)",
+    "comuni": 47,
+    "zone": 62,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 15,
+    "errori": 0,
+    "quando": "2026-12-01 12:14 UTC"
+   },
+   {
+    "gestore": "CCS – Consorzio Chierese per i Servizi",
+    "comuni": 19,
+    "zone": 51,
+    "scadenza": "2026-12-31",
+    "stato": "irraggiungibile",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 1,
+    "errori": 1,
+    "quando": "2026-12-01 12:12 UTC"
+   },
+   {
+    "gestore": "ConSer VCO",
+    "comuni": 71,
+    "zone": 74,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 1,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "ASP – Asti Servizi Pubblici",
+    "comuni": 1,
+    "zone": 14,
+    "scadenza": "2026-12-31",
+    "stato": "uscito",
+    "trovati": [
+     {
+      "url": "https://asp.asti.it/wp-content/uploads/2026/11/cartello-raccolta-verde-inverno-2026-2027.pdf",
+      "motivo": "Raccolta di potature e ramaglie nel periodo invernale",
+      "nuovo": true
+     }
+    ],
+    "modificati": [],
+    "controllati": 8,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC",
+    "dal": "2026-12-01"
+   },
+   {
+    "gestore": "Aprica",
+    "comuni": 6,
+    "zone": 6,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 6,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "CEC – San Germano / Iren Ambiente",
+    "comuni": 21,
+    "zone": 23,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 24,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Cidiu S.p.A.",
+    "comuni": 2,
+    "zone": 13,
+    "scadenza": "2026-12-31",
+    "stato": "uscito",
+    "trovati": [
+     {
+      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf",
+      "motivo": "Costi e modalità di adesione, variazione o disdetta",
+      "nuovo": true
+     },
+     {
+      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf",
+      "motivo": "Calendario sfalci abbonamento intero – 2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_ridotto_sfalci2027.pdf",
+      "motivo": "Calendario sfalci abbonamento ridotto – 2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf",
+      "motivo": "Costi e modalità di adesione, variazione e disdetta",
+      "nuovo": true
+     },
+     {
+      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf",
+      "motivo": "Calendario sfalci abbonamento intero – 2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_ridotto_sfalci2027.pdf",
+      "motivo": "Calendario sfalci abbonamento ridotto – 2027",
+      "nuovo": true
+     }
+    ],
+    "modificati": [],
+    "controllati": 4,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC",
+    "dal": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "regione": "Puglia",
+  "esiti": [
+   {
+    "gestore": "SANB S.p.A.",
+    "comuni": 4,
+    "zone": 14,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 18,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "ARO BA/2",
+    "comuni": 3,
+    "zone": 3,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 6,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Navita",
+    "comuni": 9,
+    "zone": 31,
+    "scadenza": "2026-12-31",
+    "stato": "uscito",
+    "trovati": [
+     {
+      "url": "https://www.comune.monopoli.ba.it/ocmultibinary/download/3191/48472/1/6e3387a1dd027a8488774f5d0b9477ca.pdf/file/Ordinanza%252Bn.%252B706%252Bdel%252B27.11.2021.pdf",
+      "motivo": "stesso indirizzo con 2027"
+     }
+    ],
+    "modificati": [],
+    "controllati": 24,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC",
+    "dal": "2026-12-01"
+   },
+   {
+    "gestore": "Impregico",
+    "comuni": 2,
+    "zone": 5,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 4,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "AVR per l’Ambiente",
+    "comuni": 1,
+    "zone": 1,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 2,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "TeknoService",
+    "comuni": 1,
+    "zone": 1,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 2,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Raccolgo S.r.l.",
+    "comuni": 1,
+    "zone": 1,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 3,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Omnitech · Ciclat",
+    "comuni": 1,
+    "zone": 1,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 3,
+    "errori": 2,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "SI.ECO",
+    "comuni": 2,
+    "zone": 3,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 7,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Monteco",
+    "comuni": 9,
+    "zone": 24,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 25,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Multiservizi",
+    "comuni": 1,
+    "zone": 5,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 7,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Teknoservice S.r.l. · ARO BA/4",
+    "comuni": 7,
+    "zone": 10,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 17,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Si.Eco S.p.A.",
+    "comuni": 2,
+    "zone": 2,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 4,
+    "errori": 1,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Teknoservice S.r.l.",
+    "comuni": 1,
+    "zone": 2,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 2,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "AMIU Puglia S.p.A.",
+    "comuni": 1,
+    "zone": 7,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 9,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "ASM Molfetta S.r.l.",
+    "comuni": 1,
+    "zone": 2,
+    "scadenza": "2026-12-22",
+    "stato": "irraggiungibile",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 4,
+    "errori": 4,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Impresa Sangalli",
+    "comuni": 1,
+    "zone": 7,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 15,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Gial Ambiente",
+    "comuni": 2,
+    "zone": 5,
+    "scadenza": "2026-12-31",
+    "stato": "uscito",
+    "trovati": [
+     {
+      "url": "https://www.comune.andria.bt.it/it/garbage-calendar/11272?year=2027&month=1",
+      "motivo": "link con 2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://www.comune.andria.bt.it/it/garbage-calendar/11273?year=2027&month=1",
+      "motivo": "link con 2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://www.comune.andria.bt.it/it/garbage-calendar/11274?year=2027&month=1",
+      "motivo": "link con 2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://www.comune.andria.bt.it/it/garbage-calendar/11275?year=2027&month=1",
+      "motivo": "link con 2027",
+      "nuovo": true
+     }
+    ],
+    "modificati": [],
+    "controllati": 15,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC",
+    "dal": "2026-12-01"
+   },
+   {
+    "gestore": "Teknoservice",
+    "comuni": 2,
+    "zone": 4,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 5,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "AMIU Trani",
+    "comuni": 1,
+    "zone": 1,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 3,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Bar.S.A.",
+    "comuni": 1,
+    "zone": 3,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 4,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Velia Ambiente",
+    "comuni": 1,
+    "zone": 1,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 2,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Cogeir",
+    "comuni": 2,
+    "zone": 5,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 3,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Ciclat · Teknowaste",
+    "comuni": 1,
+    "zone": 1,
+    "scadenza": "2026-12-31",
+    "stato": "irraggiungibile",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 2,
+    "errori": 2,
+    "quando": "2026-12-01 12:14 UTC"
+   }
+  ]
+ },
+ {
+  "regione": "Sicilia",
+  "esiti": [
+   {
+    "gestore": "Impregico",
+    "comuni": 7,
+    "zone": 13,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 9,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Gial Ambiente",
+    "comuni": 8,
+    "zone": 15,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 10,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   }
+  ]
+ },
+ {
+  "regione": "Toscana",
+  "esiti": [
+   {
+    "gestore": "Sei Toscana",
+    "comuni": 31,
+    "zone": 67,
+    "scadenza": "2026-12-31",
+    "stato": "uscito",
+    "trovati": [
+     {
+      "url": "https://static.seitoscana.it/gestionerifiuti/727/variazione organico territorio aperto_TZafi.pdf",
+      "motivo": "Materiale informativo VALIDO DAL 27 OTTOBRE 2026 AL 31 MARZO 2027",
+      "nuovo": true
+     }
+    ],
+    "modificati": [],
+    "controllati": 85,
+    "errori": 1,
+    "quando": "2026-12-01 12:13 UTC",
+    "dal": "2026-12-01"
+   },
+   {
+    "gestore": "Geofor S.p.A.",
+    "comuni": 21,
+    "zone": 53,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 57,
+    "errori": 0,
+    "quando": "2026-12-01 12:14 UTC"
+   }
+  ]
+ },
+ {
+  "regione": "Trentino-Alto Adige",
+  "esiti": [
+   {
+    "gestore": "Dolomiti Ambiente S.r.l.",
+    "comuni": 21,
+    "zone": 37,
+    "scadenza": "2026-12-31",
+    "stato": "uscito",
+    "trovati": [
+     {
+      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_RAVINA.pdf",
+      "motivo": "Ravina - Romagnano 2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_POVO.pdf",
+      "motivo": "Povo - Villazzano 2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_ARGENTARIO.pdf",
+      "motivo": "Argentario 2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_BONDONE.pdf",
+      "motivo": "Bondone e Sardagna 2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_MATTARELLO.pdf",
+      "motivo": "Mattarello 2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_SAN_GIUSEPPE.pdf",
+      "motivo": "S. Giuseppe - S. Chiara 2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_CENTRO_STORICO_CRISTORE.pdf",
+      "motivo": "Cristo Re - San Martino 2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_CENTRO_STORICO_VELA.pdf",
+      "motivo": "Piedicastello - Solteri - Vela - Campotrentino 2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_VIA_KOFLER.pdf",
+      "motivo": "Via Kofler - Casteller 2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_GARDOLO.pdf",
+      "motivo": "Gardolo 2027",
+      "nuovo": true
+     }
+    ],
+    "modificati": [],
+    "controllati": 60,
+    "errori": 0,
+    "quando": "2026-12-01 12:14 UTC",
+    "dal": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "regione": "Umbria",
+  "esiti": [
+   {
+    "gestore": "COSP Tecno Service",
+    "comuni": 24,
+    "zone": 45,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 19,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "TSA Trasimeno Servizi Ambientali",
+    "comuni": 9,
+    "zone": 35,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 35,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Valle Umbra Servizi",
+    "comuni": 22,
+    "zone": 37,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 33,
+    "errori": 1,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "GESENU",
+    "comuni": 2,
+    "zone": 8,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 5,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "GESENU per conto di Sogeco",
+    "comuni": 1,
+    "zone": 1,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 2,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "ECE",
+    "comuni": 2,
+    "zone": 2,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 3,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   }
+  ]
+ },
+ {
+  "regione": "Veneto",
+  "esiti": [
+   {
+    "gestore": "Valpe Ambiente",
+    "comuni": 21,
+    "zone": 36,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 37,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   },
+   {
+    "gestore": "Veritas",
+    "comuni": 36,
+    "zone": 111,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 69,
+    "errori": 0,
+    "quando": "2026-12-01 12:13 UTC"
+   }
+  ]
+ }
+]
