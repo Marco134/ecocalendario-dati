@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "nome": "Acquaviva Collecroce",
+  "fonte": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/37/allegati/carta-dei-servizi.pdf | https://comune.acquavivacollecroce.cb.it/s3/37/allegati/ecocalendario-2027.pdf",
+  "voci": {
+    "lattine": {
+      "dove": "plastica",
+      "nota": "Con gli imballaggi in plastica e metallo."
+    },
+    "scatole di cartone": {
+      "dove": "carta",
+      "nota": "Nel circuito carta e cartone."
+    },
+    "bottiglie di vetro": {
+      "dove": "vetro",
+      "nota": "Nel circuito del vetro."
+    },
+    "avanzi di cucina": {
+      "dove": "organico",
+      "nota": "Con i rifiuti organici."
+    }
+  },
+  "verificato": {
+    "voci": "2026-12-01"
+  }
+}

@@ -4,6 +4,14 @@
  "nota": "Canali per segnalare un mancato ritiro. Il telefono è quello del gestore in ingombranti.json (numero verde, obbligatorio per ARERA); qui il modulo online ufficiale e gli orari del servizio clienti, dove li abbiamo trovati sul sito del gestore. Le voci sono legate per id a ingombranti.json.",
  "gestori": [
   {
+   "id": "zuwa-acquaviva-collecroce",
+   "telefono": "347 2193694",
+   "orari": "Lun–ven 08:30–17:00",
+   "modulo_url": "https://comune.acquavivacollecroce.cb.it/it/topics/gestione-rifiuti",
+   "fonte": "https://comune.acquavivacollecroce.cb.it/it/topics/gestione-rifiuti | https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/37/allegati/carta-dei-servizi.pdf | https://comune.acquavivacollecroce.cb.it/s3/37/allegati/ecocalendario-2027.pdf",
+   "verificato": "2026-12-01"
+  },
+  {
    "id": "aprica-erbusco",
    "telefono": "800 437678",
    "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",

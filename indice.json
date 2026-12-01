@@ -11,6 +11,23 @@
   },
   "comuni": [
     {
+      "id": "acquaviva-collecroce",
+      "nome": "Acquaviva Collecroce",
+      "provincia": "CB",
+      "gestore": "ZuWa Servizi Ecologici",
+      "consorzio": "zuwa-acquaviva-collecroce",
+      "lat": 41.8678748,
+      "lon": 14.7465927,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Intero comune",
+          "file": "comuni/acquaviva-collecroce/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "abbadia-cerreto",
       "nome": "Abbadia Cerreto",
       "provincia": "LO",
@@ -34181,6 +34198,12 @@
     }
   ],
   "consorzi": {
+    "zuwa-acquaviva-collecroce": {
+      "nome": "Acquaviva Collecroce",
+      "gestore": "ZuWa Servizi Ecologici",
+      "ecocentri": "ecocentri/zuwa-acquaviva-collecroce.json",
+      "regole": "regole/zuwa-acquaviva-collecroce.json"
+    },
     "aprica-erbusco": {
       "nome": "Erbusco",
       "gestore": "Aprica",

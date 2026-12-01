@@ -2,8 +2,18 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1622,
+ "totale": 1623,
  "comuni": [
+  {
+   "id": "acquaviva-collecroce",
+   "nome": "Acquaviva Collecroce",
+   "provincia": "CB",
+   "gestore": "ZuWa Servizi Ecologici",
+   "stato": "fonte_individuata",
+   "fonte": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/37/allegati/carta-dei-servizi.pdf | https://comune.acquavivacollecroce.cb.it/s3/37/allegati/ecocalendario-2027.pdf | https://comune.acquavivacollecroce.cb.it/it/vivere/isola-ecologica",
+   "nota": "La Carta dei servizi documenta carta e imballaggi per le attività e un servizio dedicato di cartone (§ 4.4.8). Il calendario 2027 è espressamente domestico. Per il centro valgono autorizzazione nominativa e limiti indicati nella Carta. Restano da verificare giorni e perimetro dei giri UND.",
+   "verificato": "2026-12-01"
+  },
   {
    "id": "abbadia-lariana",
    "nome": "Abbadia Lariana",

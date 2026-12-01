@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "aggiornato": "2026-12-01",
+  "gestore": "ZuWa Servizi Ecologici",
+  "numero_verde": "0875 970005",
+  "tipo_numero": "telefono",
+  "accesso": "Centro comunale presso via Indipendenza 62. La Carta indica per le famiglie 1 m³ al giorno per materiale e fino a due ingombranti. Verificare regole e orari festivi sul sito del Comune.",
+  "avviso": "Sabato 14:00–16:30 da novembre a maggio e 15:30–18:00 da giugno a settembre. Per ottobre verificare la data di cambio orario sul prospetto.",
+  "fonte": "https://comune.acquavivacollecroce.cb.it/it/vivere/isola-ecologica | https://acquaviva-collecroce-api.municipiumapp.it/s3/37/allegati/ecocalendario-2026-acquaviva.pdf | https://comune.acquavivacollecroce.cb.it/s3/37/allegati/ecocalendario-2027.pdf",
+  "centri": [
+    {
+      "id": "isola-ecologica-acquaviva-collecroce",
+      "tipo": "raccolta",
+      "comune": "Acquaviva Collecroce",
+      "indirizzo": "Via Indipendenza 62",
+      "per": "domestiche",
+      "orari": {
+        "1": [
+          [
+            "10:00",
+            "12:30"
+          ]
+        ],
+        "3": [
+          [
+            "10:00",
+            "12:30"
+          ]
+        ],
+        "5": [
+          [
+            "10:00",
+            "12:30"
+          ]
+        ],
+        "6": [
+          [
+            "14:00",
+            "16:30"
+          ]
+        ]
+      },
+      "lat": 41.8664878,
+      "lon": 14.7464768,
+      "chiuso": false
+    }
+  ]
+}

@@ -3,6 +3,26 @@
   "aggiornato": "2026-11-29",
   "gestori": [
     {
+      "id": "zuwa-acquaviva-collecroce",
+      "nome": "ZuWa Servizi Ecologici",
+      "gestori": [],
+      "comuni": [
+        "acquaviva-collecroce"
+      ],
+      "telefono": "347 2193694",
+      "tipo_numero": "telefono",
+      "orari": "Lun–ven 08:30–17:00",
+      "prenotazione": false,
+      "regole": [
+        "Per le famiglie il ritiro a domicilio si prenota al numero indicato, anche via WhatsApp."
+      ],
+      "regole_en": [
+        "Households can book home collection using the listed number, including WhatsApp."
+      ],
+      "fonte": "https://comune.acquavivacollecroce.cb.it/index.php/it/faq | https://comune.acquavivacollecroce.cb.it/s3/37/allegati/ecocalendario-2027.pdf",
+      "verificato": "2026-12-01"
+    },
+    {
       "id": "aprica-erbusco",
       "nome": "Aprica",
       "gestori": [],
