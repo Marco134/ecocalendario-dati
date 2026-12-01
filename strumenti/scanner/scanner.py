@@ -78,6 +78,7 @@ def link_pagina(base, corpo):
         ancora = re.sub(r'<[^>]+>', ' ', m.group(2)); ancora = html.unescape(re.sub(r'\s+', ' ', ancora)).strip()
         yield urllib.parse.urljoin(base, href), ancora
 
+@__import__('functools').lru_cache(maxsize=None)
 def pdf_del_nuovo_anno(u):
     """True se il PDF esiste e il testo parla dell'anno nuovo (non solo il nome del file).
     Senza testo estraibile (PDF immagine) resta candidato: lo verifica una persona."""
@@ -91,28 +92,40 @@ def pdf_del_nuovo_anno(u):
     if len(testo.strip()) < 200: return True
     return str(ANNO) in testo
 
+_L = __import__('threading').Lock()
+def _agg(l, x):
+    with _L: l.append(x)
+def _agg_set(st, x):
+    with _L: st.add(x)
+
 def scansiona_gestore(nome, g, stato):
     """Restituisce l'esito del gestore e aggiorna lo stato (impronte dei PDF, link già visti)."""
     st = stato.setdefault(slug(nome), {'pdf': {}, 'link': []})
     visti = set(st['link']); trovati = []; modificati = []; errori = 0; controllati = 0
-    for u in sorted(g['url']):
-        controllati += 1
+    import threading
+    blocco = threading.Lock()
+    def una(u):
+        nonlocal controllati, errori
+        with blocco: controllati += 1
         if e_pdf(u):
             for v in varianti(u):
                 # solo un PDF vero: alcuni server rispondono 200 con 0 byte o con una pagina d'errore
                 if pdf_del_nuovo_anno(v):
-                    trovati.append({'url': v, 'motivo': f'stesso indirizzo con {ANNO}'})
+                    _agg(trovati, {'url': v, 'motivo': f'stesso indirizzo con {ANNO}'})
             s, h, corpo, _ = scarica(u, 'HEAD')
             if s in (403, 405): s, h, corpo, _ = scarica(u, 'GET', 1)
             if s == 200:
                 firma = '|'.join(h.get(k, '') for k in ('ETag', 'Last-Modified', 'Content-Length'))
                 vecchia = st['pdf'].get(u)
-                if vecchia and firma and vecchia != firma: modificati.append(u)
+                if vecchia and firma and vecchia != firma: _agg(modificati, u)
                 if firma: st['pdf'][u] = firma
-            else: errori += 1
+            else:
+                with blocco: errori += 1
         else:
             s, h, corpo, fin = scarica(u)
-            if s != 200: errori += 1; continue
+            if s != 200:
+                with blocco: errori += 1
+                return
             for link, ancora in link_pagina(fin, corpo):
                 chiave = link
                 testo = link + ' ' + ancora
@@ -121,8 +134,9 @@ def scansiona_gestore(nome, g, stato):
                 if str(ANNO) in testo and (PAROLE.search(testo) or e_pdf(link)):
                     if e_pdf(link) and not pdf_del_nuovo_anno(link): continue
                     if not any(t['url'] == link for t in trovati):
-                        trovati.append({'url': link, 'motivo': (ancora[:80] or 'link con ' + str(ANNO)), 'nuovo': chiave not in visti})
-                if e_pdf(link) and PAROLE.search(testo): visti.add(chiave)
+                        _agg(trovati, {'url': link, 'motivo': (ancora[:80] or 'link con ' + str(ANNO)), 'nuovo': chiave not in visti})
+                if e_pdf(link) and PAROLE.search(testo): _agg_set(visti, chiave)
+    with cf.ThreadPoolExecutor(6) as ex: list(ex.map(una, sorted(g['url'])))
     st['link'] = sorted(visti)[-3000:]
     stato_txt = 'uscito' if trovati else ('modificato' if modificati else ('irraggiungibile' if errori == controllati and controllati else 'non ancora'))
     return {'gestore': nome, 'comuni': len(g['comuni']), 'zone': g['zone'], 'scadenza': g['scadenza'],

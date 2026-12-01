@@ -27,7 +27,7 @@ jobs:
     needs: regioni
     if: needs.regioni.outputs.elenco != '[]'
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       max-parallel: 20
