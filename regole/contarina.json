@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "nome": "Contarina",
+  "fonte": "https://contarina.it/cittadino/raccolta-differenziata/porta-a-porta | https://contarina.it/faq-domande-frequenti",
+  "voci": {
+    "bottiglie di vetro": {
+      "dove": "vetro",
+      "nota": "Con vetro, plastica e lattine nel contenitore blu VPL."
+    },
+    "bottiglie di plastica": {
+      "dove": "plastica",
+      "nota": "Imballaggi nel contenitore blu VPL, insieme a vetro e lattine."
+    },
+    "lattine di alluminio": {
+      "dove": "plastica",
+      "nota": "Nel contenitore blu VPL, insieme a vetro e plastica."
+    },
+    "sfalci d’erba": {
+      "dove": "sfalci",
+      "nota": "Contenitore beige se è stato attivato il servizio. La tariffa si basa sugli svuotamenti."
+    }
+  },
+  "verificato": {
+    "voci": "2026-12-01"
+  }
+}
