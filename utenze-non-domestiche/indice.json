@@ -709,7 +709,7 @@
    "id": "altamura",
    "nome": "Altamura",
    "provincia": "BA",
-   "gestore": "Teknoservice S.r.l. · ARO BA/4",
+   "gestore": "Teknoservice S.r.l.",
    "consorzio": "aroba4-altamura-und",
    "lat": 40.82856,
    "lon": 16.552731,
@@ -3034,7 +3034,7 @@
    "id": "bisceglie",
    "nome": "Bisceglie",
    "provincia": "BT",
-   "gestore": "Teknoservice",
+   "gestore": "Teknoservice S.r.l.",
    "consorzio": "teknoservice-bisceglie-und",
    "lat": 41.242445,
    "lon": 16.502499,
@@ -3933,7 +3933,7 @@
    "id": "brindisi",
    "nome": "Brindisi",
    "provincia": "BR",
-   "gestore": "Teknoservice",
+   "gestore": "Teknoservice S.r.l.",
    "consorzio": "teknoservice-brindisi-und",
    "lat": 40.632,
    "lon": 17.942,
@@ -6367,7 +6367,7 @@
    "id": "cassano-delle-murge",
    "nome": "Cassano delle Murge",
    "provincia": "BA",
-   "gestore": "Teknoservice S.r.l. · ARO BA/4",
+   "gestore": "Teknoservice S.r.l.",
    "consorzio": "aroba4-cassano-delle-murge-und",
    "lat": 40.89101,
    "lon": 16.768619,
@@ -7324,7 +7324,7 @@
    "id": "cellamare",
    "nome": "Cellamare",
    "provincia": "BA",
-   "gestore": "TeknoService",
+   "gestore": "Teknoservice S.r.l.",
    "consorzio": "aroba7-cellamare-und",
    "lat": 41.019333,
    "lon": 16.928288,
@@ -8836,7 +8836,7 @@
    "id": "conversano",
    "nome": "Conversano",
    "provincia": "BA",
-   "gestore": "SI.ECO",
+   "gestore": "Si.Eco S.p.A.",
    "consorzio": "aroba8-conversano-und",
    "lat": 40.968396,
    "lon": 17.113771,
@@ -11872,7 +11872,7 @@
    "id": "gravina-in-puglia",
    "nome": "Gravina in Puglia",
    "provincia": "BA",
-   "gestore": "Teknoservice S.r.l. · ARO BA/4",
+   "gestore": "Teknoservice S.r.l.",
    "consorzio": "aroba4-gravina-in-puglia-und",
    "lat": 40.819725,
    "lon": 16.422779,
@@ -12088,7 +12088,7 @@
    "id": "grumo-appula",
    "nome": "Grumo Appula",
    "provincia": "BA",
-   "gestore": "Teknoservice S.r.l. · ARO BA/4",
+   "gestore": "Teknoservice S.r.l.",
    "consorzio": "aroba4-grumo-appula-und",
    "lat": 41.013531,
    "lon": 16.708483,
@@ -18808,7 +18808,7 @@
    "id": "poggiorsini",
    "nome": "Poggiorsini",
    "provincia": "BA",
-   "gestore": "Teknoservice S.r.l. · ARO BA/4",
+   "gestore": "Teknoservice S.r.l.",
    "consorzio": "aroba4-poggiorsini-und",
    "lat": 40.917126,
    "lon": 16.254774,
@@ -22467,7 +22467,7 @@
    "id": "santeramo-in-colle",
    "nome": "Santeramo in Colle",
    "provincia": "BA",
-   "gestore": "Teknoservice S.r.l. · ARO BA/4",
+   "gestore": "Teknoservice S.r.l.",
    "consorzio": "aroba4-santeramo-und",
    "lat": 40.793027,
    "lon": 16.755286,
@@ -25011,7 +25011,7 @@
    "id": "valenzano",
    "nome": "Valenzano",
    "provincia": "BA",
-   "gestore": "SI.ECO",
+   "gestore": "Si.Eco S.p.A.",
    "consorzio": "aroba7-valenzano-und",
    "lat": 41.045333,
    "lon": 16.885086,
@@ -28293,7 +28293,7 @@
   },
   "aroba7-cellamare-und": {
    "nome": "ARO BA/7 · Cellamare",
-   "gestore": "TeknoService",
+   "gestore": "Teknoservice S.r.l.",
    "ecocentri": "ecocentri/aroba7-cellamare-und.json",
    "regole": "regole/aroba7-cellamare.json"
   },
@@ -28311,13 +28311,13 @@
   },
   "aroba7-valenzano-und": {
    "nome": "ARO BA/7 · Valenzano",
-   "gestore": "SI.ECO",
+   "gestore": "Si.Eco S.p.A.",
    "ecocentri": "ecocentri/aroba7-valenzano-und.json",
    "regole": "regole/aroba7-valenzano.json"
   },
   "aroba8-conversano-und": {
    "nome": "ARO BA/8 · Conversano",
-   "gestore": "SI.ECO",
+   "gestore": "Si.Eco S.p.A.",
    "ecocentri": "ecocentri/aroba8-conversano-und.json",
    "regole": "regole/aroba8-conversano.json"
   },
@@ -28377,43 +28377,43 @@
   },
   "aroba4-santeramo-und": {
    "nome": "ARO BA/4 · Santeramo in Colle",
-   "gestore": "Teknoservice S.r.l. · ARO BA/4",
+   "gestore": "Teknoservice S.r.l.",
    "ecocentri": "ecocentri/aroba4-santeramo-und.json",
    "regole": "regole/aroba4-santeramo-und.json"
   },
   "aroba4-altamura-und": {
    "nome": "ARO BA/4 · Altamura",
-   "gestore": "Teknoservice S.r.l. · ARO BA/4",
+   "gestore": "Teknoservice S.r.l.",
    "ecocentri": "ecocentri/aroba4-altamura-und.json",
    "regole": "regole/aroba4-altamura-und.json"
   },
   "aroba4-cassano-delle-murge-und": {
    "nome": "ARO BA/4 · Cassano delle Murge",
-   "gestore": "Teknoservice S.r.l. · ARO BA/4",
+   "gestore": "Teknoservice S.r.l.",
    "ecocentri": "ecocentri/aroba4-cassano-delle-murge-und.json",
    "regole": "regole/aroba4-cassano-delle-murge-und.json"
   },
   "aroba4-gravina-in-puglia-und": {
    "nome": "ARO BA/4 · Gravina in Puglia",
-   "gestore": "Teknoservice S.r.l. · ARO BA/4",
+   "gestore": "Teknoservice S.r.l.",
    "ecocentri": "ecocentri/aroba4-gravina-in-puglia-und.json",
    "regole": "regole/aroba4-gravina-in-puglia-und.json"
   },
   "aroba4-grumo-appula-und": {
    "nome": "ARO BA/4 · Grumo Appula",
-   "gestore": "Teknoservice S.r.l. · ARO BA/4",
+   "gestore": "Teknoservice S.r.l.",
    "ecocentri": "ecocentri/aroba4-grumo-appula-und.json",
    "regole": "regole/aroba4-grumo-appula-und.json"
   },
   "aroba4-poggiorsini-und": {
    "nome": "ARO BA/4 · Poggiorsini",
-   "gestore": "Teknoservice S.r.l. · ARO BA/4",
+   "gestore": "Teknoservice S.r.l.",
    "ecocentri": "ecocentri/aroba4-poggiorsini-und.json",
    "regole": "regole/aroba4-poggiorsini-und.json"
   },
   "aroba4-toritto-und": {
    "nome": "ARO BA/4 · Toritto",
-   "gestore": "Teknoservice S.r.l. · ARO BA/4",
+   "gestore": "Teknoservice S.r.l.",
    "ecocentri": "ecocentri/aroba4-toritto-und.json",
    "regole": "regole/aroba4-toritto-und.json"
   },
@@ -28472,8 +28472,8 @@
    "regole": "regole/gial-andria-und.json"
   },
   "teknoservice-bisceglie-und": {
-   "nome": "Teknoservice · Bisceglie",
-   "gestore": "Teknoservice",
+   "nome": "Teknoservice S.r.l. · Bisceglie",
+   "gestore": "Teknoservice S.r.l.",
    "ecocentri": "ecocentri/teknoservice-bisceglie-und.json",
    "regole": "regole/teknoservice-bisceglie-und.json"
   },
@@ -28496,8 +28496,8 @@
    "regole": "regole/velia-spinazzola-und.json"
   },
   "teknoservice-brindisi-und": {
-   "nome": "Teknoservice · Brindisi",
-   "gestore": "Teknoservice",
+   "nome": "Teknoservice S.r.l. · Brindisi",
+   "gestore": "Teknoservice S.r.l.",
    "ecocentri": "ecocentri/teknoservice-brindisi-und.json",
    "regole": "regole/teknoservice-brindisi-und.json"
   },
