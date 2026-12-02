@@ -1,13 +1,13 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2026-12-01 13:26 UTC. Gestori con zone in scadenza entro 60 giorni: **65**.
+Ultimo giro: 2026-12-02 10:47 UTC. Gestori con zone in scadenza entro 60 giorni: **61**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
 | 🟢 uscito | 3 | 24 |
 | 🟡 modificato | 0 | 0 |
-| ⚪ non ancora | 59 | 973 |
-| 🔴 irraggiungibile | 3 | 21 |
+| ⚪ non ancora | 54 | 970 |
+| 🔴 irraggiungibile | 4 | 22 |
 
 🟢 uscito: trovato un link o un PDF con l'anno nuovo, **da verificare a mano** prima di trascrivere. 🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). 🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.
 
@@ -18,7 +18,7 @@ Ultimo giro: 2026-12-01 13:26 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Lombardia | Silea S.p.A. | 90 | 103 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | ConSer VCO | 71 | 74 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | SCS – Società Canavesana Servizi | 56 | 84 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | STR – Verde Gufo (CoAbSeR) | 53 | 61 | 2026-12-31 | ⚪ non ancora |  |
+| Piemonte | STR – Verde Gufo (CoAbSeR) | 52 | 60 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | SECAM S.p.A. | 51 | 53 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | Teknoservice (Consorzio Canavesano Ambiente) | 47 | 62 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Mantova Ambiente | 39 | 58 | 2026-12-31 | ⚪ non ancora |  |
@@ -38,23 +38,21 @@ Ultimo giro: 2026-12-01 13:26 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Piemonte | Acsel S.p.A. | 18 | 21 | 2026-12-31 | ⚪ non ancora |  |
 | Emilia-Romagna | Alea Ambiente | 13 | 56 | 2026-12-31 | ⚪ non ancora |  |
 | Marche | ASET | 11 | 36 | 2026-12-31 | ⚪ non ancora |  |
+| Puglia | Teknoservice S.r.l. | 11 | 17 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Navita | 9 | 31 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Monteco | 9 | 24 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | TSA Trasimeno Servizi Ambientali | 9 | 35 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Servizi Comunali S.p.A. | 8 | 8 | 2026-12-31 | ⚪ non ancora |  |
 | Sicilia | Gial Ambiente | 8 | 15 | 2026-12-31 | ⚪ non ancora |  |
 | Basilicata | Ecotrash Company S.r.l. | 7 | 7 | 2026-12-31 | ⚪ non ancora |  |
-| Puglia | Teknoservice S.r.l. · ARO BA/4 | 7 | 10 | 2026-12-31 | ⚪ non ancora |  |
 | Sicilia | Impregico | 7 | 13 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | Aprica | 6 | 6 | 2026-12-31 | ⚪ non ancora |  |
+| Piemonte | Aprica | 5 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | SANB S.p.A. | 4 | 14 | 2026-12-31 | ⚪ non ancora |  |
+| Puglia | Si.Eco S.p.A. | 4 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | ARO BA/2 | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf) |
+| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf) |
 | Puglia | Impregico | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
-| Puglia | SI.ECO | 2 | 3 | 2026-12-31 | ⚪ non ancora |  |
-| Puglia | Si.Eco S.p.A. | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Gial Ambiente | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
-| Puglia | Teknoservice | 2 | 4 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Cogeir | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | GESENU | 2 | 8 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | ECE | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
@@ -65,12 +63,10 @@ Ultimo giro: 2026-12-01 13:26 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Lombardia | Mantova Ambiente S.r.l. e AMSA S.p.A. | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Marche | AnconAmbiente | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | ASP – Asti Servizi Pubblici | 1 | 14 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [Raccolta di potature e ramaglie nel periodo invernale](https://asp.asti.it/wp-content/uploads/2026/11/cartello-raccolta-verde-inverno-2026-2027.pdf) |
-| Puglia | AVR per l’Ambiente | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
-| Puglia | TeknoService | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Puglia | AVR per l’Ambiente | 1 | 1 | 2026-12-31 | 🔴 irraggiungibile | 2/2 fonti senza risposta |
 | Puglia | Raccolgo S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Omnitech · Ciclat | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Multiservizi | 1 | 5 | 2026-12-31 | ⚪ non ancora |  |
-| Puglia | Teknoservice S.r.l. | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | AMIU Puglia S.p.A. | 1 | 7 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Impresa Sangalli | 1 | 7 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | AMIU Trani | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
