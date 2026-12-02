@@ -6619,9 +6619,11 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/cavallerleone/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "ecocentri": "ecocentri/aprica-cavallerleone.json",
+      "regole": "regole/aprica-cavallerleone.json"
     },
     {
       "id": "cavallino-treporti",

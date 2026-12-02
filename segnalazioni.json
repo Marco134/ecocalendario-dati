@@ -4,6 +4,16 @@
  "nota": "Canali per segnalare un mancato ritiro. Il telefono è quello del gestore in ingombranti.json (numero verde, obbligatorio per ARERA); qui il modulo online ufficiale e gli orari del servizio clienti, dove li abbiamo trovati sul sito del gestore. Le voci sono legate per id a ingombranti.json.",
  "gestori": [
   {
+   "id": "aprica-csea",
+   "comuni": [
+    "cavallerleone"
+   ],
+   "telefono": "800 365552",
+   "modulo_url": "https://www.apricaspa.it/it/cavallerleone/servizi/puliamo",
+   "fonte": "https://www.apricaspa.it/it/cavallerleone/servizi/puliamo | https://content.apricaspa.it/sites/default/files/2026-11/calendario-rd-cavallerleone.pdf",
+   "verificato": "2026-12-02"
+  },
+  {
    "id": "coabser-cervere",
    "comuni": [
     "cervere"

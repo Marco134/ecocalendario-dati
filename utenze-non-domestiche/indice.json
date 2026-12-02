@@ -7180,6 +7180,25 @@
    ]
   },
   {
+   "id": "cavallerleone",
+   "nome": "Cavallerleone",
+   "provincia": "CN",
+   "gestore": "Aprica",
+   "lat": 44.7394,
+   "lon": 7.6627,
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività",
+     "file": "comuni/cavallerleone/zona-servizi-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ],
+   "zone_url": "https://www.apricaspa.it/it/cavallerleone/servizi/raccolta-differenziata",
+   "ecocentri": "ecocentri/aprica-cavallerleone.json",
+   "regole": "regole/aprica-cavallerleone.json"
+  },
+  {
    "id": "cavallirio",
    "nome": "Cavallirio",
    "provincia": "NO",
