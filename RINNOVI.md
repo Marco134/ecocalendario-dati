@@ -1,13 +1,13 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2026-12-03 05:00 UTC. Gestori con zone in scadenza entro 60 giorni: **68**.
+Ultimo giro: 2026-12-03 15:01 UTC. Gestori con zone in scadenza entro 60 giorni: **68**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
 | 🟢 uscito | 5 | 94 |
-| 🟡 modificato | 1 | 1 |
+| 🟡 modificato | 0 | 0 |
 | ⚪ non ancora | 59 | 1203 |
-| 🔴 irraggiungibile | 3 | 21 |
+| 🔴 irraggiungibile | 4 | 22 |
 
 🟢 uscito: trovato un link o un PDF con l'anno nuovo, **da verificare a mano** prima di trascrivere. 🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). 🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.
 
@@ -50,7 +50,7 @@ Ultimo giro: 2026-12-03 05:00 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Puglia | SANB S.p.A. | 4 | 14 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Si.Eco S.p.A. | 4 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | ARO BA/2 | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf) |
+| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf) |
 | Puglia | Impregico | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Gial Ambiente | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Cogeir | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
@@ -63,11 +63,11 @@ Ultimo giro: 2026-12-03 05:00 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Lombardia | Mantova Ambiente S.r.l. e AMSA S.p.A. | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Marche | AnconAmbiente | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | ASP – Asti Servizi Pubblici | 1 | 14 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [Raccolta di potature e ramaglie nel periodo invernale](https://asp.asti.it/wp-content/uploads/2026/11/cartello-raccolta-verde-inverno-2026-2027.pdf) |
-| Puglia | AVR per l’Ambiente | 1 | 1 | 2026-12-31 | 🟡 modificato | [PDF cambiato](https://avrgroup.it/wp-content/uploads/2024/06/Calendario-Capurso-2025-monthly-1.pdf) |
+| Puglia | AVR per l’Ambiente | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Raccolgo S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Omnitech · Ciclat | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Multiservizi | 1 | 5 | 2026-12-31 | ⚪ non ancora |  |
-| Puglia | AMIU Puglia S.p.A. | 1 | 7 | 2026-12-31 | ⚪ non ancora |  |
+| Puglia | AMIU Puglia S.p.A. | 1 | 7 | 2026-12-31 | 🔴 irraggiungibile | 9/9 fonti senza risposta |
 | Puglia | Impresa Sangalli | 1 | 7 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | AMIU Trani | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Bar.S.A. | 1 | 3 | 2026-12-31 | ⚪ non ancora |  |
