@@ -4,6 +4,17 @@
  "nota": "Canali per segnalare un mancato ritiro. Il telefono è quello del gestore in ingombranti.json (numero verde, obbligatorio per ARERA); qui il modulo online ufficiale e gli orari del servizio clienti, dove li abbiamo trovati sul sito del gestore. Le voci sono legate per id a ingombranti.json.",
  "gestori": [
   {
+   "id": "cec",
+   "comuni": [
+    "beinette",
+    "bernezzo"
+   ],
+   "telefono": "800 654300",
+   "modulo_url": "https://cecrifiuti.it/fai-un-reclamo/",
+   "fonte": "https://cecrifiuti.it/fai-un-reclamo/",
+   "verificato": "2026-12-04"
+  },
+  {
    "id": "aprica-csea",
    "comuni": [
     "cavallerleone"

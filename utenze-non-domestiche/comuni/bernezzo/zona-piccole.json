@@ -5,10 +5,10 @@
  "gestore": "CEC – San Germano / Iren Ambiente",
  "zona": "Uffici e piccole attività",
  "valido_dal": "2026-11-28",
- "valido_al": "2026-12-31",
- "esposizione": "Esponi i rifiuti dalle 21:00 della sera prima ed entro le 6:00 del giorno di raccolta. Vetro nelle campane o bidoni stradali. Ingombranti e informazioni: numero verde 800 654300 o app Iren Ambiente.",
- "esposizione_entro": "06:00",
- "fonte": "Calendario di raccolta 2026 – https://cecrifiuti.it/wp-content/uploads/2025/12/Bernezzo-calendario-2026-UD.pdf",
+ "valido_al": "2027-12-31",
+ "esposizione": "Esporre dalle 21:00 della sera prima entro le 09:00 del giorno di raccolta.",
+ "esposizione_entro": "09:00",
+ "fonte": "Calendario di raccolta 2026 – https://cecrifiuti.it/wp-content/uploads/2025/12/Bernezzo-calendario-2026-UD.pdf | Calendario 2027 – https://cecrifiuti.it/wp-content/uploads/2026/12/Bernezzo-calendario-2027-UD.pdf",
  "raccolte": {
   "2026-11-28": [
    "organico",
@@ -64,10 +64,798 @@
   "2026-12-30": [
    "organico",
    "carta"
+  ],
+  "2027-01-01": [
+   "organico"
+  ],
+  "2027-01-02": [
+   "indifferenziato"
+  ],
+  "2027-01-04": [
+   "plastica"
+  ],
+  "2027-01-05": [
+   "organico"
+  ],
+  "2027-01-06": [
+   "carta"
+  ],
+  "2027-01-08": [
+   "organico"
+  ],
+  "2027-01-09": [
+   "indifferenziato"
+  ],
+  "2027-01-11": [
+   "plastica"
+  ],
+  "2027-01-12": [
+   "organico"
+  ],
+  "2027-01-13": [
+   "carta"
+  ],
+  "2027-01-15": [
+   "organico"
+  ],
+  "2027-01-16": [
+   "indifferenziato"
+  ],
+  "2027-01-18": [
+   "plastica"
+  ],
+  "2027-01-19": [
+   "organico"
+  ],
+  "2027-01-20": [
+   "carta"
+  ],
+  "2027-01-22": [
+   "organico"
+  ],
+  "2027-01-23": [
+   "indifferenziato"
+  ],
+  "2027-01-25": [
+   "plastica"
+  ],
+  "2027-01-26": [
+   "organico"
+  ],
+  "2027-01-27": [
+   "carta"
+  ],
+  "2027-01-29": [
+   "organico"
+  ],
+  "2027-01-30": [
+   "indifferenziato"
+  ],
+  "2027-02-01": [
+   "plastica"
+  ],
+  "2027-02-02": [
+   "organico"
+  ],
+  "2027-02-03": [
+   "carta"
+  ],
+  "2027-02-05": [
+   "organico"
+  ],
+  "2027-02-06": [
+   "indifferenziato"
+  ],
+  "2027-02-08": [
+   "plastica"
+  ],
+  "2027-02-09": [
+   "organico"
+  ],
+  "2027-02-10": [
+   "carta"
+  ],
+  "2027-02-12": [
+   "organico"
+  ],
+  "2027-02-13": [
+   "indifferenziato"
+  ],
+  "2027-02-15": [
+   "plastica"
+  ],
+  "2027-02-16": [
+   "organico"
+  ],
+  "2027-02-17": [
+   "carta"
+  ],
+  "2027-02-19": [
+   "organico"
+  ],
+  "2027-02-20": [
+   "indifferenziato"
+  ],
+  "2027-02-22": [
+   "plastica"
+  ],
+  "2027-02-23": [
+   "organico"
+  ],
+  "2027-02-24": [
+   "carta"
+  ],
+  "2027-02-26": [
+   "organico"
+  ],
+  "2027-02-27": [
+   "indifferenziato"
+  ],
+  "2027-03-01": [
+   "plastica"
+  ],
+  "2027-03-02": [
+   "organico"
+  ],
+  "2027-03-03": [
+   "carta"
+  ],
+  "2027-03-05": [
+   "organico"
+  ],
+  "2027-03-06": [
+   "indifferenziato"
+  ],
+  "2027-03-08": [
+   "plastica"
+  ],
+  "2027-03-09": [
+   "organico"
+  ],
+  "2027-03-10": [
+   "carta"
+  ],
+  "2027-03-12": [
+   "organico"
+  ],
+  "2027-03-13": [
+   "indifferenziato"
+  ],
+  "2027-03-15": [
+   "plastica"
+  ],
+  "2027-03-16": [
+   "organico"
+  ],
+  "2027-03-17": [
+   "carta"
+  ],
+  "2027-03-19": [
+   "organico"
+  ],
+  "2027-03-20": [
+   "indifferenziato"
+  ],
+  "2027-03-22": [
+   "plastica"
+  ],
+  "2027-03-23": [
+   "organico"
+  ],
+  "2027-03-24": [
+   "carta"
+  ],
+  "2027-03-26": [
+   "organico"
+  ],
+  "2027-03-27": [
+   "indifferenziato"
+  ],
+  "2027-03-29": [
+   "plastica"
+  ],
+  "2027-03-30": [
+   "organico"
+  ],
+  "2027-03-31": [
+   "carta"
+  ],
+  "2027-04-02": [
+   "organico"
+  ],
+  "2027-04-03": [
+   "indifferenziato"
+  ],
+  "2027-04-05": [
+   "plastica"
+  ],
+  "2027-04-06": [
+   "organico"
+  ],
+  "2027-04-07": [
+   "carta"
+  ],
+  "2027-04-09": [
+   "organico"
+  ],
+  "2027-04-10": [
+   "indifferenziato"
+  ],
+  "2027-04-12": [
+   "plastica"
+  ],
+  "2027-04-13": [
+   "organico"
+  ],
+  "2027-04-14": [
+   "carta"
+  ],
+  "2027-04-16": [
+   "organico"
+  ],
+  "2027-04-17": [
+   "indifferenziato"
+  ],
+  "2027-04-19": [
+   "plastica"
+  ],
+  "2027-04-20": [
+   "organico"
+  ],
+  "2027-04-21": [
+   "carta"
+  ],
+  "2027-04-23": [
+   "organico"
+  ],
+  "2027-04-24": [
+   "indifferenziato"
+  ],
+  "2027-04-26": [
+   "plastica"
+  ],
+  "2027-04-27": [
+   "organico"
+  ],
+  "2027-04-28": [
+   "carta"
+  ],
+  "2027-04-30": [
+   "organico"
+  ],
+  "2027-05-01": [
+   "indifferenziato"
+  ],
+  "2027-05-03": [
+   "plastica"
+  ],
+  "2027-05-04": [
+   "organico"
+  ],
+  "2027-05-05": [
+   "carta"
+  ],
+  "2027-05-07": [
+   "organico"
+  ],
+  "2027-05-08": [
+   "indifferenziato"
+  ],
+  "2027-05-10": [
+   "plastica"
+  ],
+  "2027-05-11": [
+   "organico"
+  ],
+  "2027-05-12": [
+   "carta"
+  ],
+  "2027-05-14": [
+   "organico"
+  ],
+  "2027-05-15": [
+   "indifferenziato"
+  ],
+  "2027-05-17": [
+   "plastica"
+  ],
+  "2027-05-18": [
+   "organico"
+  ],
+  "2027-05-19": [
+   "carta"
+  ],
+  "2027-05-21": [
+   "organico"
+  ],
+  "2027-05-22": [
+   "indifferenziato"
+  ],
+  "2027-05-24": [
+   "plastica"
+  ],
+  "2027-05-25": [
+   "organico"
+  ],
+  "2027-05-26": [
+   "carta"
+  ],
+  "2027-05-28": [
+   "organico"
+  ],
+  "2027-05-29": [
+   "indifferenziato"
+  ],
+  "2027-05-31": [
+   "plastica"
+  ],
+  "2027-06-01": [
+   "organico"
+  ],
+  "2027-06-02": [
+   "carta"
+  ],
+  "2027-06-04": [
+   "organico"
+  ],
+  "2027-06-05": [
+   "indifferenziato"
+  ],
+  "2027-06-07": [
+   "plastica"
+  ],
+  "2027-06-08": [
+   "organico"
+  ],
+  "2027-06-09": [
+   "carta"
+  ],
+  "2027-06-11": [
+   "organico"
+  ],
+  "2027-06-12": [
+   "indifferenziato"
+  ],
+  "2027-06-14": [
+   "plastica"
+  ],
+  "2027-06-15": [
+   "organico"
+  ],
+  "2027-06-16": [
+   "carta"
+  ],
+  "2027-06-18": [
+   "organico"
+  ],
+  "2027-06-19": [
+   "indifferenziato"
+  ],
+  "2027-06-21": [
+   "plastica"
+  ],
+  "2027-06-22": [
+   "organico"
+  ],
+  "2027-06-23": [
+   "carta"
+  ],
+  "2027-06-25": [
+   "organico"
+  ],
+  "2027-06-26": [
+   "indifferenziato"
+  ],
+  "2027-06-28": [
+   "plastica"
+  ],
+  "2027-06-29": [
+   "organico"
+  ],
+  "2027-06-30": [
+   "carta"
+  ],
+  "2027-07-02": [
+   "organico"
+  ],
+  "2027-07-03": [
+   "indifferenziato"
+  ],
+  "2027-07-05": [
+   "plastica"
+  ],
+  "2027-07-06": [
+   "organico"
+  ],
+  "2027-07-07": [
+   "carta"
+  ],
+  "2027-07-09": [
+   "organico"
+  ],
+  "2027-07-10": [
+   "indifferenziato"
+  ],
+  "2027-07-12": [
+   "plastica"
+  ],
+  "2027-07-13": [
+   "organico"
+  ],
+  "2027-07-14": [
+   "carta"
+  ],
+  "2027-07-16": [
+   "organico"
+  ],
+  "2027-07-17": [
+   "indifferenziato"
+  ],
+  "2027-07-19": [
+   "plastica"
+  ],
+  "2027-07-20": [
+   "organico"
+  ],
+  "2027-07-21": [
+   "carta"
+  ],
+  "2027-07-23": [
+   "organico"
+  ],
+  "2027-07-24": [
+   "indifferenziato"
+  ],
+  "2027-07-26": [
+   "plastica"
+  ],
+  "2027-07-27": [
+   "organico"
+  ],
+  "2027-07-28": [
+   "carta"
+  ],
+  "2027-07-30": [
+   "organico"
+  ],
+  "2027-07-31": [
+   "indifferenziato"
+  ],
+  "2027-08-02": [
+   "plastica"
+  ],
+  "2027-08-03": [
+   "organico"
+  ],
+  "2027-08-04": [
+   "carta"
+  ],
+  "2027-08-06": [
+   "organico"
+  ],
+  "2027-08-07": [
+   "indifferenziato"
+  ],
+  "2027-08-09": [
+   "plastica"
+  ],
+  "2027-08-10": [
+   "organico"
+  ],
+  "2027-08-11": [
+   "carta"
+  ],
+  "2027-08-13": [
+   "organico"
+  ],
+  "2027-08-14": [
+   "indifferenziato"
+  ],
+  "2027-08-16": [
+   "plastica"
+  ],
+  "2027-08-17": [
+   "organico"
+  ],
+  "2027-08-18": [
+   "carta"
+  ],
+  "2027-08-20": [
+   "organico"
+  ],
+  "2027-08-21": [
+   "indifferenziato"
+  ],
+  "2027-08-23": [
+   "plastica"
+  ],
+  "2027-08-24": [
+   "organico"
+  ],
+  "2027-08-25": [
+   "carta"
+  ],
+  "2027-08-27": [
+   "organico"
+  ],
+  "2027-08-28": [
+   "indifferenziato"
+  ],
+  "2027-08-30": [
+   "plastica"
+  ],
+  "2027-08-31": [
+   "organico"
+  ],
+  "2027-09-01": [
+   "carta"
+  ],
+  "2027-09-03": [
+   "organico"
+  ],
+  "2027-09-04": [
+   "indifferenziato"
+  ],
+  "2027-09-06": [
+   "plastica"
+  ],
+  "2027-09-07": [
+   "organico"
+  ],
+  "2027-09-08": [
+   "carta"
+  ],
+  "2027-09-10": [
+   "organico"
+  ],
+  "2027-09-11": [
+   "indifferenziato"
+  ],
+  "2027-09-13": [
+   "plastica"
+  ],
+  "2027-09-14": [
+   "organico"
+  ],
+  "2027-09-15": [
+   "carta"
+  ],
+  "2027-09-17": [
+   "organico"
+  ],
+  "2027-09-18": [
+   "indifferenziato"
+  ],
+  "2027-09-20": [
+   "plastica"
+  ],
+  "2027-09-21": [
+   "organico"
+  ],
+  "2027-09-22": [
+   "carta"
+  ],
+  "2027-09-24": [
+   "organico"
+  ],
+  "2027-09-25": [
+   "indifferenziato"
+  ],
+  "2027-09-27": [
+   "plastica"
+  ],
+  "2027-09-28": [
+   "organico"
+  ],
+  "2027-09-29": [
+   "carta"
+  ],
+  "2027-10-01": [
+   "organico"
+  ],
+  "2027-10-02": [
+   "indifferenziato"
+  ],
+  "2027-10-04": [
+   "plastica"
+  ],
+  "2027-10-05": [
+   "organico"
+  ],
+  "2027-10-06": [
+   "carta"
+  ],
+  "2027-10-08": [
+   "organico"
+  ],
+  "2027-10-09": [
+   "indifferenziato"
+  ],
+  "2027-10-11": [
+   "plastica"
+  ],
+  "2027-10-12": [
+   "organico"
+  ],
+  "2027-10-13": [
+   "carta"
+  ],
+  "2027-10-15": [
+   "organico"
+  ],
+  "2027-10-16": [
+   "indifferenziato"
+  ],
+  "2027-10-18": [
+   "plastica"
+  ],
+  "2027-10-19": [
+   "organico"
+  ],
+  "2027-10-20": [
+   "carta"
+  ],
+  "2027-10-22": [
+   "organico"
+  ],
+  "2027-10-23": [
+   "indifferenziato"
+  ],
+  "2027-10-25": [
+   "plastica"
+  ],
+  "2027-10-26": [
+   "organico"
+  ],
+  "2027-10-27": [
+   "carta"
+  ],
+  "2027-10-29": [
+   "organico"
+  ],
+  "2027-10-30": [
+   "indifferenziato"
+  ],
+  "2027-11-01": [
+   "plastica"
+  ],
+  "2027-11-02": [
+   "organico"
+  ],
+  "2027-11-03": [
+   "carta"
+  ],
+  "2027-11-05": [
+   "organico"
+  ],
+  "2027-11-06": [
+   "indifferenziato"
+  ],
+  "2027-11-08": [
+   "plastica"
+  ],
+  "2027-11-09": [
+   "organico"
+  ],
+  "2027-11-10": [
+   "carta"
+  ],
+  "2027-11-12": [
+   "organico"
+  ],
+  "2027-11-13": [
+   "indifferenziato"
+  ],
+  "2027-11-15": [
+   "plastica"
+  ],
+  "2027-11-16": [
+   "organico"
+  ],
+  "2027-11-17": [
+   "carta"
+  ],
+  "2027-11-19": [
+   "organico"
+  ],
+  "2027-11-20": [
+   "indifferenziato"
+  ],
+  "2027-11-22": [
+   "plastica"
+  ],
+  "2027-11-23": [
+   "organico"
+  ],
+  "2027-11-24": [
+   "carta"
+  ],
+  "2027-11-26": [
+   "organico"
+  ],
+  "2027-11-27": [
+   "indifferenziato"
+  ],
+  "2027-11-29": [
+   "plastica"
+  ],
+  "2027-11-30": [
+   "organico"
+  ],
+  "2027-12-01": [
+   "carta"
+  ],
+  "2027-12-03": [
+   "organico"
+  ],
+  "2027-12-04": [
+   "indifferenziato"
+  ],
+  "2027-12-06": [
+   "plastica"
+  ],
+  "2027-12-07": [
+   "organico"
+  ],
+  "2027-12-08": [
+   "carta"
+  ],
+  "2027-12-10": [
+   "organico"
+  ],
+  "2027-12-11": [
+   "indifferenziato"
+  ],
+  "2027-12-13": [
+   "plastica"
+  ],
+  "2027-12-14": [
+   "organico"
+  ],
+  "2027-12-15": [
+   "carta"
+  ],
+  "2027-12-17": [
+   "organico"
+  ],
+  "2027-12-18": [
+   "indifferenziato"
+  ],
+  "2027-12-20": [
+   "plastica"
+  ],
+  "2027-12-21": [
+   "organico"
+  ],
+  "2027-12-22": [
+   "carta"
+  ],
+  "2027-12-24": [
+   "organico"
+  ],
+  "2027-12-26": [
+   "indifferenziato"
+  ],
+  "2027-12-27": [
+   "plastica"
+  ],
+  "2027-12-28": [
+   "organico"
+  ],
+  "2027-12-29": [
+   "carta"
+  ],
+  "2027-12-31": [
+   "organico"
   ]
  },
  "note": [
-  "Calendario delle utenze domestiche, che il gestore applica anche alle attività a scarsa produzione (uffici, studi medici e professionali, piccole attività commerciali, botteghe).",
-  "Centro di raccolta: per le attività accesso solo su prenotazione (prenotazioni.cec-cuneo.it) con la tessera dedicata e iscrizione all’Albo Gestori Ambientali."
+  "Date 2027 ricavate dai giorni fissi indicati dal gestore e dalle variazioni festività del prospetto.",
+  "Il solo secco residuo del 25 dicembre è posticipato a domenica 26 dicembre 2027.",
+  "Vetro sfuso nei contenitori stradali.",
+  "Sfalci e ramaglie su prenotazione con cassonetto secondo il calendario del gestore. WhatsApp 366 6700689, 800 654300 o app Iren Ambiente.",
+  "Il prospetto domestico include uffici, studi e piccole attività a scarsa produzione, con esposizione entro le 09:00.",
+  "Centro di raccolta: Caraglio, via F. Mistral. Lun, mar, gio, ven 09:30–12:30, mer 14:00–17:00, sab 08:30–17:00.",
+  "Accesso per attività su prenotazione. https://prenotazioni.ceccuneo.it/centridiraccolta/ Autorizzazione CEC al primo accesso, iscrizione all’Albo Gestori Ambientali e trasporto in conto proprio. Si accettano solo rifiuti urbani ammessi, con esclusione del secco ritirato a domicilio."
  ]
 }

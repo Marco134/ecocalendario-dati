@@ -2367,22 +2367,23 @@
      "id": "attivita",
      "nome": "Attività",
      "file": "comuni/beinette/zona-attivita.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "cartone",
      "nome": "Cartone · attività abilitate",
      "file": "comuni/beinette/zona-cartone.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "piccole",
      "nome": "Uffici e piccole attività",
      "file": "comuni/beinette/zona-piccole.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     }
    ],
-   "zone_url": "https://www.cec-cuneo.it/"
+   "zone_url": "https://www.cec-cuneo.it/",
+   "regole": "regole/cec-beinette.json"
   },
   {
    "id": "belgirate",
@@ -2714,22 +2715,23 @@
      "id": "attivita",
      "nome": "Attività",
      "file": "comuni/bernezzo/zona-attivita.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "cartone",
      "nome": "Cartone · attività abilitate",
      "file": "comuni/bernezzo/zona-cartone.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "piccole",
      "nome": "Uffici e piccole attività",
      "file": "comuni/bernezzo/zona-piccole.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     }
    ],
-   "zone_url": "https://www.cec-cuneo.it/"
+   "zone_url": "https://www.cec-cuneo.it/",
+   "regole": "regole/cec-bernezzo.json"
   },
   {
    "id": "bertinoro",
