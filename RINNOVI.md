@@ -1,10 +1,10 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2026-12-04 05:57 UTC. Gestori con zone in scadenza entro 60 giorni: **68**.
+Ultimo giro: 2026-12-04 20:44 UTC. Gestori con zone in scadenza entro 60 giorni: **68**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
-| 🟢 uscito | 5 | 94 |
+| 🟢 uscito | 5 | 88 |
 | 🟡 modificato | 0 | 0 |
 | ⚪ non ancora | 60 | 1204 |
 | 🔴 irraggiungibile | 3 | 21 |
@@ -30,12 +30,12 @@ Ultimo giro: 2026-12-04 05:57 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Umbria | COSP Tecno Service | 24 | 45 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Garda Uno | 23 | 36 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | Valle Umbra Servizi | 22 | 37 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | CEC – San Germano / Iren Ambiente | 21 | 23 | 2026-12-31 | 🟢 uscito dal 2026-12-03 | [Calendari di raccolta 2027](https://cecrifiuti.it/calendari-di-raccolta/)<br>[UTENZE DOMESTICHE](https://cecrifiuti.it/wp-content/uploads/2026/12/Beinette-calendario-2027-UD.pdf)<br>[UTENZE NON DOMESTICHE](https://cecrifiuti.it/wp-content/uploads/2026/12/Beinette-calendario-2027-UND.pdf)<br>[UTENZE DOMESTICHE](https://cecrifiuti.it/wp-content/uploads/2026/12/Bernezzo-calendario-2027-UD.pdf) |
 | Toscana | Geofor S.p.A. | 21 | 53 | 2026-12-31 | ⚪ non ancora |  |
-| Trentino-Alto Adige | Dolomiti Ambiente S.r.l. | 21 | 25 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [Ravina - Romagnano 2027](https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_RAVINA.pdf)<br>[Povo - Villazzano 2027](https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_POVO.pdf)<br>[Argentario 2027](https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_ARGENTARIO.pdf)<br>[Bondone e Sardagna 2027](https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_BONDONE.pdf) |
+| Trentino-Alto Adige | Dolomiti Ambiente S.r.l. | 21 | 25 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [Ravina - Romagnano 2027](https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_RAVINA.pdf)<br>[Rovereto - Zona A - 2027](https://dolomitiambiente.it/it/vfm/Documenti/calendari/rovereto-2027/261201_CAL_ROVERETO_26_ZONA_A_WEB.pdf)<br>[Povo - Villazzano 2027](https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_POVO.pdf)<br>[Argentario 2027](https://dolomitiambiente.it/it/vfm/Documenti/calendari/TN-2027/261124_CAL_TRENTO_WEB_ARGENTARIO.pdf) |
 | Veneto | Valpe Ambiente | 21 | 36 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | CCS – Consorzio Chierese per i Servizi | 19 | 51 | 2026-12-31 | 🔴 irraggiungibile | 1/1 fonti senza risposta |
 | Piemonte | Acsel S.p.A. | 18 | 21 | 2026-12-31 | ⚪ non ancora |  |
+| Piemonte | CEC – San Germano / Iren Ambiente | 15 | 17 | 2026-12-31 | 🟢 uscito dal 2026-12-03 | [Calendari di raccolta 2027](https://cecrifiuti.it/calendari-di-raccolta/)<br>[UTENZE DOMESTICHE](https://cecrifiuti.it/wp-content/uploads/2026/12/Beinette-calendario-2027-UD.pdf)<br>[UTENZE NON DOMESTICHE](https://cecrifiuti.it/wp-content/uploads/2026/12/Beinette-calendario-2027-UND.pdf)<br>[UTENZE DOMESTICHE](https://cecrifiuti.it/wp-content/uploads/2026/12/Bernezzo-calendario-2027-UD.pdf) |
 | Emilia-Romagna | Alea Ambiente | 13 | 56 | 2026-12-31 | ⚪ non ancora |  |
 | Marche | ASET | 11 | 36 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Teknoservice S.r.l. | 11 | 17 | 2026-12-31 | ⚪ non ancora |  |
@@ -50,7 +50,7 @@ Ultimo giro: 2026-12-04 05:57 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Puglia | SANB S.p.A. | 4 | 14 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Si.Eco S.p.A. | 4 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | ARO BA/2 | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf) |
+| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf) |
 | Puglia | Impregico | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Gial Ambiente | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Cogeir | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
