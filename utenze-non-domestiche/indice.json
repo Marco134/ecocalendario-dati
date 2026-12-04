@@ -4283,22 +4283,23 @@
      "id": "attivita",
      "nome": "Attività",
      "file": "comuni/busca/zona-attivita.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "cartone",
      "nome": "Cartone · attività abilitate",
      "file": "comuni/busca/zona-cartone.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "piccole",
      "nome": "Uffici e piccole attività",
      "file": "comuni/busca/zona-piccole.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     }
    ],
-   "zone_url": "https://www.cec-cuneo.it/"
+   "zone_url": "https://www.cec-cuneo.it/",
+   "regole": "regole/cec-busca.json"
   },
   {
    "id": "busnago",
@@ -5373,22 +5374,23 @@
      "id": "attivita",
      "nome": "Attività",
      "file": "comuni/caraglio/zona-attivita.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "cartone",
      "nome": "Cartone · attività abilitate",
      "file": "comuni/caraglio/zona-cartone.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "piccole",
      "nome": "Uffici e piccole attività",
      "file": "comuni/caraglio/zona-piccole.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     }
    ],
-   "zone_url": "https://www.cec-cuneo.it/"
+   "zone_url": "https://www.cec-cuneo.it/",
+   "regole": "regole/cec-caraglio.json"
   },
   {
    "id": "carate-brianza",
@@ -6745,22 +6747,23 @@
      "id": "attivita",
      "nome": "Attività",
      "file": "comuni/castelletto-stura/zona-attivita.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "cartone",
      "nome": "Cartone · attività abilitate",
      "file": "comuni/castelletto-stura/zona-cartone.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "piccole",
      "nome": "Uffici e piccole attività",
      "file": "comuni/castelletto-stura/zona-piccole.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     }
    ],
-   "zone_url": "https://www.cec-cuneo.it/"
+   "zone_url": "https://www.cec-cuneo.it/",
+   "regole": "regole/cec-castelletto-stura.json"
   },
   {
    "id": "castelletto-sopra-ticino",
@@ -7450,22 +7453,23 @@
      "id": "attivita",
      "nome": "Attività",
      "file": "comuni/centallo/zona-attivita.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "cartone",
      "nome": "Cartone · attività abilitate",
      "file": "comuni/centallo/zona-cartone.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "piccole",
      "nome": "Uffici e piccole attività",
      "file": "comuni/centallo/zona-piccole.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     }
    ],
-   "zone_url": "https://www.cec-cuneo.it/"
+   "zone_url": "https://www.cec-cuneo.it/",
+   "regole": "regole/cec-centallo.json"
   },
   {
    "id": "ceppo-morelli",

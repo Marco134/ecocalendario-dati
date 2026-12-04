@@ -3810,9 +3810,10 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/busca/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "regole": "regole/cec-busca.json"
     },
     {
       "id": "busnago",
@@ -4969,9 +4970,10 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/caraglio/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "regole": "regole/cec-caraglio.json"
     },
     {
       "id": "caramagna-piemonte",
@@ -6234,9 +6236,10 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/castelletto-stura/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "regole": "regole/cec-castelletto-stura.json"
     },
     {
       "id": "castelletto-sopra-ticino",
@@ -6968,9 +6971,10 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/centallo/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "regole": "regole/cec-centallo.json"
     },
     {
       "id": "ceppo-morelli",
