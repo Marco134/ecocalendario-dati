@@ -7184,9 +7184,10 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/cervasca/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "regole": "regole/cec-cervasca.json"
     },
     {
       "id": "cerveno",
@@ -10005,9 +10006,10 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/dronero/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "regole": "regole/cec-dronero.json"
     },
     {
       "id": "druento",

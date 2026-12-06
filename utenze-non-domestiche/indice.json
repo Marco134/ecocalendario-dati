@@ -7684,22 +7684,23 @@
      "id": "attivita",
      "nome": "Attività",
      "file": "comuni/cervasca/zona-attivita.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "cartone",
      "nome": "Cartone · attività abilitate",
      "file": "comuni/cervasca/zona-cartone.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "piccole",
      "nome": "Uffici e piccole attività",
      "file": "comuni/cervasca/zona-piccole.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     }
    ],
-   "zone_url": "https://www.cec-cuneo.it/"
+   "zone_url": "https://www.cec-cuneo.it/",
+   "regole": "regole/cec-cervasca.json"
   },
   {
    "id": "cerveno",
@@ -10018,22 +10019,23 @@
      "id": "attivita",
      "nome": "Attività",
      "file": "comuni/dronero/zona-attivita.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "cartone",
      "nome": "Cartone · attività abilitate",
      "file": "comuni/dronero/zona-cartone.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "piccole",
      "nome": "Uffici e piccole attività",
      "file": "comuni/dronero/zona-piccole.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     }
    ],
-   "zone_url": "https://www.cec-cuneo.it/"
+   "zone_url": "https://www.cec-cuneo.it/",
+   "regole": "regole/cec-dronero.json"
   },
   {
    "id": "druento",
