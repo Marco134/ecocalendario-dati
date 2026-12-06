@@ -6676,6 +6676,22 @@
       ]
     },
     {
+      "id": "castel-volturno",
+      "nome": "Castel Volturno",
+      "provincia": "CE",
+      "gestore": "Comune di Castel Volturno",
+      "lat": 41.0346,
+      "lon": 13.9409,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/castel-volturno/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "castelcucco",
       "nome": "Castelcucco",
       "provincia": "TV",
@@ -21841,6 +21857,22 @@
           "nome": "Zona unica",
           "file": "comuni/quarna-sotto/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "quarto",
+      "nome": "Quarto",
+      "provincia": "NA",
+      "gestore": "DM Technology",
+      "lat": 40.8777,
+      "lon": 14.1435,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/quarto/zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },

@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1767,
+ "totale": 1769,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -18661,6 +18661,26 @@
    "fonte": "https://www.dusty.it/mottasantanastasia/wp-content/uploads/sites/21/2025/06/calendario_ud_motta_sant_anastasia.pdf",
    "verificato": "2026-12-06",
    "nota": "Calendario settimanale Dusty UD e UND."
+  },
+  {
+   "id": "quarto",
+   "nome": "Quarto",
+   "provincia": "NA",
+   "gestore": "DM Technology",
+   "stato": "calendario_verificato",
+   "fonte": "https://comune.quarto.na.it/servizio/raccolta-porta-a-porta-rsu-differenziati/",
+   "verificato": "2026-12-06",
+   "nota": "Calendari di deposito settimanali UD e UND dal sito del Comune."
+  },
+  {
+   "id": "castel-volturno",
+   "nome": "Castel Volturno",
+   "provincia": "CE",
+   "gestore": "Comune di Castel Volturno",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.comune.castelvolturno.ce.it/sito/pagina/204198-calendario-raccolta-differenziata",
+   "verificato": "2026-12-06",
+   "nota": "Calendario settimanale dalla pagina del Comune."
   }
  ]
 }

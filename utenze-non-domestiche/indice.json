@@ -19432,6 +19432,23 @@
    "ecocentri": "ecocentri/conser-vco-und-quarna-sotto.json"
   },
   {
+   "id": "quarto",
+   "nome": "Quarto",
+   "provincia": "NA",
+   "gestore": "DM Technology",
+   "lat": 40.8777,
+   "lon": 14.1435,
+   "zone": [
+    {
+     "id": "attivita",
+     "nome": "Attività",
+     "file": "comuni/quarto/zona-attivita.json",
+     "valido_al": "2027-12-31"
+    }
+   ],
+   "zone_url": "https://comune.quarto.na.it/servizio/raccolta-porta-a-porta-rsu-differenziati/"
+  },
+  {
    "id": "quassolo",
    "nome": "Quassolo",
    "provincia": "TO",
