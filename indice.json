@@ -5518,9 +5518,11 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/casalgrasso/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "ecocentri": "ecocentri/aprica-casalgrasso.json",
+      "regole": "regole/aprica-casalgrasso.json"
     },
     {
       "id": "casalmaiocco",

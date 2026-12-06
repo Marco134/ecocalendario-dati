@@ -6009,6 +6009,25 @@
    "zone_url": "https://www.apricaspa.it/it/casaletto-di-sopra"
   },
   {
+   "id": "casalgrasso",
+   "nome": "Casalgrasso",
+   "provincia": "CN",
+   "gestore": "Aprica",
+   "lat": 44.8195,
+   "lon": 7.625,
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività",
+     "file": "comuni/casalgrasso/zona-servizi-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ],
+   "zone_url": "https://www.apricaspa.it/it/casalgrasso/servizi/raccolta-differenziata",
+   "ecocentri": "ecocentri/aprica-casalgrasso.json",
+   "regole": "regole/aprica-casalgrasso.json"
+  },
+  {
    "id": "casalmaiocco",
    "nome": "Casalmaiocco",
    "provincia": "LO",
