@@ -17852,6 +17852,22 @@
       ]
     },
     {
+      "id": "montemiletto",
+      "nome": "Montemiletto",
+      "provincia": "AV",
+      "gestore": "Irpiniambiente",
+      "lat": 41.0115,
+      "lon": 14.9072,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/montemiletto/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "montescheno",
       "nome": "Montescheno",
       "provincia": "VB",

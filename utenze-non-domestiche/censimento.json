@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1790,
+ "totale": 1791,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -18905,6 +18905,16 @@
    "fonte": "https://www.salernopulita.it/",
    "verificato": "2026-12-06",
    "nota": "Calendari settimanali per 3 zone UD e UND (Salerno Pulita)."
+  },
+  {
+   "id": "montemiletto",
+   "nome": "Montemiletto",
+   "provincia": "AV",
+   "gestore": "Irpiniambiente",
+   "stato": "fonte_individuata",
+   "fonte": "https://montemiletto-api.municipiumapp.it/s3/4384/allegati/prot_par-0006312-del-18-06-2026-documento-avviso-nuovo-calendario-rifiuti.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Calendario settimanale (ordinanza dal 15/12/2025) dal sito del Comune."
   }
  ]
 }

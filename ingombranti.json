@@ -8015,6 +8015,25 @@
       "regole_en": [
         "Bulky waste/WEEE: free kerbside pickup by appointment at 089 288 2036 or via Junker app."
       ]
+    },
+    {
+      "id": "irpiniambiente-montemiletto",
+      "nome": "Irpiniambiente – Montemiletto",
+      "gestori": [],
+      "comuni": [
+        "montemiletto"
+      ],
+      "telefono": "800901628",
+      "prenota_url": "https://irpiniambiente.it/urp-online/",
+      "prenotazione": true,
+      "fonte": "https://montemiletto-api.municipiumapp.it/s3/4384/allegati/prot_par-0006312-del-18-06-2026-documento-avviso-nuovo-calendario-rifiuti.pdf",
+      "verificato": "2026-12-06",
+      "regole": [
+        "Ingombranti e RAEE non rientrano nel porta a porta: richiedere il ritiro al numero verde Irpiniambiente 800 901628, allo sportello online o con l'app Junker."
+      ],
+      "regole_en": [
+        "Bulky waste/WEEE: request pickup from Irpiniambiente at 800 901628 or online."
+      ]
     }
   ]
 }
