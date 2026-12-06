@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1762,
+ "totale": 1767,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -18611,6 +18611,56 @@
    "fonte": "https://ecolandiasrl.it/wp-content/uploads/2025/02/CALENDARIO-SANTA-VENERINA-2025-2-1.pdf",
    "verificato": "2026-12-06",
    "nota": "Ecocalendario Ecolandia dal sito del gestore."
+  },
+  {
+   "id": "san-giovanni-la-punta",
+   "nome": "San Giovanni la Punta",
+   "provincia": "CT",
+   "gestore": "Dusty",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.dusty.it/sangiovannilapunta/",
+   "verificato": "2026-12-06",
+   "nota": "Calendari settimanali Dusty zone A/B e UND (2026)."
+  },
+  {
+   "id": "noto",
+   "nome": "Noto",
+   "provincia": "SR",
+   "gestore": "Dusty",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.dusty.it/noto/wp-content/uploads/sites/46/2026/03/calendario_noto_ud.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Calendari settimanali Dusty UD e UND (2026)."
+  },
+  {
+   "id": "avola",
+   "nome": "Avola",
+   "provincia": "SR",
+   "gestore": "Dusty",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.dusty.it/avola/wp-content/uploads/sites/19/2025/09/AVOLA__U.D._calendario.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Calendari settimanali Dusty UD e UND."
+  },
+  {
+   "id": "san-gregorio-di-catania",
+   "nome": "San Gregorio di Catania",
+   "provincia": "CT",
+   "gestore": "Dusty",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.dusty.it/sangregoriodicatania/wp-content/uploads/sites/25/2024/09/calendario_san_gregorio_di_catania1.2.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Calendario settimanale Dusty."
+  },
+  {
+   "id": "motta-sant-anastasia",
+   "nome": "Motta Sant'Anastasia",
+   "provincia": "CT",
+   "gestore": "Dusty",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.dusty.it/mottasantanastasia/wp-content/uploads/sites/21/2025/06/calendario_ud_motta_sant_anastasia.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Calendario settimanale Dusty UD e UND."
   }
  ]
 }

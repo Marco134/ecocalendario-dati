@@ -1574,6 +1574,22 @@
       "zone_url": "https://www.cosptecnoservice.it/raccolta-differenziata-avigliano-umbro/"
     },
     {
+      "id": "avola",
+      "nome": "Avola",
+      "provincia": "SR",
+      "gestore": "Dusty",
+      "lat": 36.9084,
+      "lon": 15.1354,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/avola/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "azeglio",
       "nome": "Azeglio",
       "provincia": "TO",
@@ -17957,6 +17973,22 @@
       ]
     },
     {
+      "id": "motta-sant-anastasia",
+      "nome": "Motta Sant'Anastasia",
+      "provincia": "CT",
+      "gestore": "Dusty",
+      "lat": 37.5121,
+      "lon": 14.9698,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/motta-sant-anastasia/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "mozzo",
       "nome": "Mozzo",
       "provincia": "BG",
@@ -18318,6 +18350,22 @@
           "nome": "Zona unica",
           "file": "comuni/nonio/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "noto",
+      "nome": "Noto",
+      "provincia": "SR",
+      "gestore": "Dusty",
+      "lat": 36.8917,
+      "lon": 15.0667,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/noto/zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -23847,6 +23895,29 @@
       ]
     },
     {
+      "id": "san-giovanni-la-punta",
+      "nome": "San Giovanni la Punta",
+      "provincia": "CT",
+      "gestore": "Dusty",
+      "lat": 37.5771,
+      "lon": 15.0943,
+      "zone": [
+        {
+          "id": "zona-a-nord-e-centro",
+          "nome": "Zona A – Nord e Centro",
+          "file": "comuni/san-giovanni-la-punta/zona-zona-a-nord-e-centro.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-b-sud-trappeto-e-madonna-delle-lacrime",
+          "nome": "Zona B – Sud, Trappeto e Madonna delle Lacrime",
+          "file": "comuni/san-giovanni-la-punta/zona-zona-b-sud-trappeto-e-madonna-delle-lacrime.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.dusty.it/sangiovannilapunta/"
+    },
+    {
       "id": "san-giusto-canavese",
       "nome": "San Giusto Canavese",
       "provincia": "TO",
@@ -23860,6 +23931,22 @@
           "nome": "Zona unica",
           "file": "comuni/san-giusto-canavese/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "san-gregorio-di-catania",
+      "nome": "San Gregorio di Catania",
+      "provincia": "CT",
+      "gestore": "Dusty",
+      "lat": 37.5649,
+      "lon": 15.1085,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/san-gregorio-di-catania/zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },

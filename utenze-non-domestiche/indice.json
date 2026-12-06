@@ -1430,6 +1430,23 @@
    ]
   },
   {
+   "id": "avola",
+   "nome": "Avola",
+   "provincia": "SR",
+   "gestore": "Dusty",
+   "lat": 36.9084,
+   "lon": 15.1354,
+   "zone": [
+    {
+     "id": "attivita",
+     "nome": "Attività",
+     "file": "comuni/avola/zona-attivita.json",
+     "valido_al": "2027-12-31"
+    }
+   ],
+   "zone_url": "https://www.dusty.it/avola/wp-content/uploads/sites/19/2025/09/AVOLA__U.D._calendario.pdf"
+  },
+  {
    "id": "azeglio",
    "nome": "Azeglio",
    "provincia": "TO",
@@ -15904,6 +15921,23 @@
    "zone_url": "https://www.apricaspa.it/it/moscazzano"
   },
   {
+   "id": "motta-sant-anastasia",
+   "nome": "Motta Sant'Anastasia",
+   "provincia": "CT",
+   "gestore": "Dusty",
+   "lat": 37.5121,
+   "lon": 14.9698,
+   "zone": [
+    {
+     "id": "attivita",
+     "nome": "Attività",
+     "file": "comuni/motta-sant-anastasia/zona-attivita.json",
+     "valido_al": "2027-12-31"
+    }
+   ],
+   "zone_url": "https://www.dusty.it/mottasantanastasia/wp-content/uploads/sites/21/2025/06/calendario_ud_motta_sant_anastasia.pdf"
+  },
+  {
    "id": "mulazzano",
    "nome": "Mulazzano",
    "provincia": "LO",
@@ -16285,6 +16319,23 @@
     }
    ],
    "ecocentri": "ecocentri/conser-vco-und-nonio.json"
+  },
+  {
+   "id": "noto",
+   "nome": "Noto",
+   "provincia": "SR",
+   "gestore": "Dusty",
+   "lat": 36.8917,
+   "lon": 15.0667,
+   "zone": [
+    {
+     "id": "attivita",
+     "nome": "Attività",
+     "file": "comuni/noto/zona-attivita.json",
+     "valido_al": "2027-12-31"
+    }
+   ],
+   "zone_url": "https://www.dusty.it/noto/wp-content/uploads/sites/46/2026/03/calendario_noto_ud.pdf"
   },
   {
    "id": "nova-siri",
@@ -21101,6 +21152,29 @@
      "valido_al": "2026-12-31"
     }
    ]
+  },
+  {
+   "id": "san-giovanni-la-punta",
+   "nome": "San Giovanni la Punta",
+   "provincia": "CT",
+   "gestore": "Dusty",
+   "lat": 37.5771,
+   "lon": 15.0943,
+   "zone": [
+    {
+     "id": "attivita-commerciali",
+     "nome": "Attività commerciali",
+     "file": "comuni/san-giovanni-la-punta/zona-attivita-commerciali.json",
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "food-beverage",
+     "nome": "Food & beverage",
+     "file": "comuni/san-giovanni-la-punta/zona-food-beverage.json",
+     "valido_al": "2027-12-31"
+    }
+   ],
+   "zone_url": "https://www.dusty.it/sangiovannilapunta/"
   },
   {
    "id": "san-giuliano-terme",
