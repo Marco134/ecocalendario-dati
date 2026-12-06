@@ -14284,22 +14284,23 @@
      "id": "attivita",
      "nome": "Attività",
      "file": "comuni/margarita/zona-attivita.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "cartone",
      "nome": "Cartone · attività abilitate",
      "file": "comuni/margarita/zona-cartone.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "piccole",
      "nome": "Uffici e piccole attività",
      "file": "comuni/margarita/zona-piccole.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     }
    ],
-   "zone_url": "https://www.cec-cuneo.it/"
+   "zone_url": "https://www.cec-cuneo.it/",
+   "regole": "regole/cec-margarita.json"
   },
   {
    "id": "margno",
@@ -15726,22 +15727,23 @@
      "id": "attivita",
      "nome": "Attività",
      "file": "comuni/montanera/zona-attivita.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "cartone",
      "nome": "Cartone · attività abilitate",
      "file": "comuni/montanera/zona-cartone.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "piccole",
      "nome": "Uffici e piccole attività",
      "file": "comuni/montanera/zona-piccole.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     }
    ],
-   "zone_url": "https://www.cec-cuneo.it/"
+   "zone_url": "https://www.cec-cuneo.it/",
+   "regole": "regole/cec-montanera.json"
   },
   {
    "id": "montano-lucino",
@@ -16261,22 +16263,23 @@
      "id": "attivita",
      "nome": "Attività",
      "file": "comuni/morozzo/zona-attivita.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "cartone",
      "nome": "Cartone · attività abilitate",
      "file": "comuni/morozzo/zona-cartone.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "piccole",
      "nome": "Uffici e piccole attività",
      "file": "comuni/morozzo/zona-piccole.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     }
    ],
-   "zone_url": "https://www.cec-cuneo.it/"
+   "zone_url": "https://www.cec-cuneo.it/",
+   "regole": "regole/cec-morozzo.json"
   },
   {
    "id": "morsano-al-tagliamento",
@@ -18293,22 +18296,23 @@
      "id": "attivita",
      "nome": "Attività",
      "file": "comuni/pianfei/zona-attivita.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "cartone",
      "nome": "Cartone · attività abilitate",
      "file": "comuni/pianfei/zona-cartone.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     },
     {
      "id": "piccole",
      "nome": "Uffici e piccole attività",
      "file": "comuni/pianfei/zona-piccole.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
     }
    ],
-   "zone_url": "https://www.cec-cuneo.it/"
+   "zone_url": "https://www.cec-cuneo.it/",
+   "regole": "regole/cec-pianfei.json"
   },
   {
    "id": "pianico",
