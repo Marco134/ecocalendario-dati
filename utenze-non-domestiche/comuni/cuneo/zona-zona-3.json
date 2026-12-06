@@ -5,10 +5,10 @@
  "gestore": "CEC – San Germano / Iren Ambiente",
  "zona": "Zona 3",
  "valido_dal": "2026-11-28",
- "valido_al": "2026-12-31",
- "esposizione": "Esporre entro le 9:00 del mattino del giorno di raccolta. Solo sacchi e contenitori forniti.",
+ "valido_al": "2027-04-30",
+ "esposizione": "Esporre entro le 09:00 del giorno di raccolta.",
  "esposizione_entro": "09:00",
- "fonte": "Calendario 2026 per utenze non domestiche – https://cecrifiuti.it/wp-content/uploads/2026/04/3Cuneo-calendario-UND-zona-3_web.pdf",
+ "fonte": "https://cecrifiuti.it/wp-content/uploads/2026/04/3Cuneo-calendario-UND-zona-3_web.pdf",
  "raccolte": {
   "2026-11-28": [
    "organico",
@@ -159,6 +159,456 @@
   "2026-12-31": [
    "plastica",
    "carta"
+  ],
+  "2027-01-02": [
+   "organico",
+   "plastica",
+   "carta",
+   "lattine"
+  ],
+  "2027-01-03": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-01-04": [
+   "organico",
+   "plastica",
+   "vetro"
+  ],
+  "2027-01-05": [
+   "plastica"
+  ],
+  "2027-01-06": [
+   "organico",
+   "plastica",
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-01-07": [
+   "plastica"
+  ],
+  "2027-01-08": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-01-09": [
+   "organico",
+   "plastica",
+   "carta"
+  ],
+  "2027-01-11": [
+   "organico",
+   "plastica",
+   "vetro"
+  ],
+  "2027-01-12": [
+   "plastica"
+  ],
+  "2027-01-13": [
+   "organico",
+   "plastica",
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-01-14": [
+   "plastica"
+  ],
+  "2027-01-15": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-01-16": [
+   "organico",
+   "plastica",
+   "carta"
+  ],
+  "2027-01-18": [
+   "organico",
+   "plastica",
+   "vetro"
+  ],
+  "2027-01-19": [
+   "plastica"
+  ],
+  "2027-01-20": [
+   "organico",
+   "plastica",
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-01-21": [
+   "plastica"
+  ],
+  "2027-01-22": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-01-23": [
+   "organico",
+   "plastica",
+   "carta"
+  ],
+  "2027-01-25": [
+   "organico",
+   "plastica",
+   "vetro"
+  ],
+  "2027-01-26": [
+   "plastica"
+  ],
+  "2027-01-27": [
+   "organico",
+   "plastica",
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-01-28": [
+   "plastica"
+  ],
+  "2027-01-29": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-01-30": [
+   "organico",
+   "plastica",
+   "carta"
+  ],
+  "2027-02-01": [
+   "organico",
+   "plastica",
+   "vetro"
+  ],
+  "2027-02-02": [
+   "plastica"
+  ],
+  "2027-02-03": [
+   "organico",
+   "plastica",
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-02-04": [
+   "plastica"
+  ],
+  "2027-02-05": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-02-06": [
+   "organico",
+   "plastica",
+   "carta",
+   "lattine"
+  ],
+  "2027-02-08": [
+   "organico",
+   "plastica",
+   "vetro"
+  ],
+  "2027-02-09": [
+   "plastica"
+  ],
+  "2027-02-10": [
+   "organico",
+   "plastica",
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-02-11": [
+   "plastica"
+  ],
+  "2027-02-12": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-02-13": [
+   "organico",
+   "plastica",
+   "carta"
+  ],
+  "2027-02-15": [
+   "organico",
+   "plastica",
+   "vetro"
+  ],
+  "2027-02-16": [
+   "plastica"
+  ],
+  "2027-02-17": [
+   "organico",
+   "plastica",
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-02-18": [
+   "plastica"
+  ],
+  "2027-02-19": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-02-20": [
+   "organico",
+   "plastica",
+   "carta"
+  ],
+  "2027-02-22": [
+   "organico",
+   "plastica",
+   "vetro"
+  ],
+  "2027-02-23": [
+   "plastica"
+  ],
+  "2027-02-24": [
+   "organico",
+   "plastica",
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-02-25": [
+   "plastica"
+  ],
+  "2027-02-26": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-02-27": [
+   "organico",
+   "plastica",
+   "carta"
+  ],
+  "2027-03-01": [
+   "organico",
+   "plastica",
+   "vetro"
+  ],
+  "2027-03-02": [
+   "plastica"
+  ],
+  "2027-03-03": [
+   "organico",
+   "plastica",
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-03-04": [
+   "plastica"
+  ],
+  "2027-03-05": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-03-06": [
+   "organico",
+   "plastica",
+   "carta",
+   "lattine"
+  ],
+  "2027-03-08": [
+   "organico",
+   "plastica",
+   "vetro"
+  ],
+  "2027-03-09": [
+   "plastica"
+  ],
+  "2027-03-10": [
+   "organico",
+   "plastica",
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-03-11": [
+   "plastica"
+  ],
+  "2027-03-12": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-03-13": [
+   "organico",
+   "plastica",
+   "carta"
+  ],
+  "2027-03-15": [
+   "organico",
+   "plastica",
+   "vetro"
+  ],
+  "2027-03-16": [
+   "plastica"
+  ],
+  "2027-03-17": [
+   "organico",
+   "plastica",
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-03-18": [
+   "plastica"
+  ],
+  "2027-03-19": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-03-20": [
+   "organico",
+   "plastica",
+   "carta"
+  ],
+  "2027-03-22": [
+   "organico",
+   "plastica",
+   "vetro"
+  ],
+  "2027-03-23": [
+   "plastica"
+  ],
+  "2027-03-24": [
+   "organico",
+   "plastica",
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-03-25": [
+   "plastica"
+  ],
+  "2027-03-26": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-03-27": [
+   "organico",
+   "plastica",
+   "carta"
+  ],
+  "2027-03-29": [
+   "organico",
+   "plastica",
+   "vetro"
+  ],
+  "2027-03-30": [
+   "plastica"
+  ],
+  "2027-03-31": [
+   "organico",
+   "plastica",
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-04-01": [
+   "plastica"
+  ],
+  "2027-04-02": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-04-03": [
+   "organico",
+   "plastica",
+   "carta",
+   "lattine"
+  ],
+  "2027-04-05": [
+   "organico",
+   "plastica",
+   "vetro"
+  ],
+  "2027-04-06": [
+   "plastica"
+  ],
+  "2027-04-07": [
+   "organico",
+   "plastica",
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-04-08": [
+   "plastica"
+  ],
+  "2027-04-09": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-04-10": [
+   "organico",
+   "plastica",
+   "carta"
+  ],
+  "2027-04-12": [
+   "organico",
+   "plastica",
+   "vetro"
+  ],
+  "2027-04-13": [
+   "plastica"
+  ],
+  "2027-04-14": [
+   "organico",
+   "plastica",
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-04-15": [
+   "plastica"
+  ],
+  "2027-04-16": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-04-17": [
+   "organico",
+   "plastica",
+   "carta"
+  ],
+  "2027-04-19": [
+   "organico",
+   "plastica",
+   "vetro"
+  ],
+  "2027-04-20": [
+   "plastica"
+  ],
+  "2027-04-21": [
+   "organico",
+   "plastica",
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-04-22": [
+   "plastica"
+  ],
+  "2027-04-23": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-04-24": [
+   "organico",
+   "plastica",
+   "carta"
+  ],
+  "2027-04-26": [
+   "organico",
+   "plastica",
+   "vetro"
+  ],
+  "2027-04-27": [
+   "plastica"
+  ],
+  "2027-04-28": [
+   "organico",
+   "plastica",
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-04-29": [
+   "plastica"
+  ],
+  "2027-04-30": [
+   "plastica",
+   "vetro"
   ]
  },
  "eccezioni": [
@@ -179,12 +629,23 @@
    "tipo": "spostato",
    "raccolta": "vetro",
    "da": "2026-12-25"
+  },
+  {
+   "data": "2027-01-03",
+   "tipo": "spostato",
+   "raccolta": "plastica",
+   "da": "2027-01-01"
+  },
+  {
+   "data": "2027-01-03",
+   "tipo": "spostato",
+   "raccolta": "vetro",
+   "da": "2027-01-01"
   }
  ],
  "note": [
-  "Imballaggi in plastica e cartone dal lunedì al sabato.",
-  "Imballaggi metallici una volta al mese: vedi il calendario del gestore.",
-  "Cassette in legno o plastica: servizio da attivare al numero verde 800 654300.",
-  "Centro di raccolta: per le attività accesso solo su prenotazione (prenotazioni.cec-cuneo.it) con la tessera dedicata e iscrizione all’Albo Gestori Ambientali."
+  "Il 1° gennaio si recuperano le frazioni previste domenica 3 gennaio.",
+  "Ecocentri di Madonna dell’Olmo e Madonna delle Grazie. Accesso UND su prenotazione e iscrizione all’Albo per trasporto in conto proprio.",
+  "Il giro del cartone ha un profilo dedicato."
  ]
 }
