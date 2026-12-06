@@ -20697,9 +20697,16 @@
      "id": "unica",
      "nome": "Tutte le attività",
      "file": "comuni/roccavione/zona-unica.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "cartone",
+     "nome": "Cartone · attività abilitate",
+     "file": "comuni/roccavione/zona-cartone.json",
+     "valido_al": "2027-12-31"
     }
-   ]
+   ],
+   "zone_url": "https://cecrifiuti.it/calendari-di-raccolta/"
   },
   {
    "id": "rodano",
