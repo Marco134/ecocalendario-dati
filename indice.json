@@ -4454,6 +4454,22 @@
       ]
     },
     {
+      "id": "caivano",
+      "nome": "Caivano",
+      "provincia": "NA",
+      "gestore": "ATI Green Attitude",
+      "lat": 40.9568,
+      "lon": 14.3011,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/caivano/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "calasca-castiglione",
       "nome": "Calasca-Castiglione",
       "provincia": "VB",
@@ -19175,6 +19191,22 @@
           "nome": "Zona unica",
           "file": "comuni/paladina/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "palagiano",
+      "nome": "Palagiano",
+      "provincia": "TA",
+      "gestore": "Impregico",
+      "lat": 40.5785,
+      "lon": 17.0372,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/palagiano/zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },

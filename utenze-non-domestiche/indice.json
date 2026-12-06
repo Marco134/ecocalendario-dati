@@ -4454,6 +4454,23 @@
    ]
   },
   {
+   "id": "caivano",
+   "nome": "Caivano",
+   "provincia": "NA",
+   "gestore": "ATI Green Attitude",
+   "lat": 40.9568,
+   "lon": 14.3011,
+   "zone": [
+    {
+     "id": "utenze-commerciali",
+     "nome": "Utenze commerciali",
+     "file": "comuni/caivano/zona-utenze-commerciali.json",
+     "valido_al": "2027-12-31"
+    }
+   ],
+   "zone_url": "https://comune.caivano.na.it/novita/22-04-2026-nuovo-calendario-della-raccolta-differenziata/"
+  },
+  {
    "id": "calasca-castiglione",
    "nome": "Calasca-Castiglione",
    "provincia": "VB",
@@ -17007,6 +17024,23 @@
      "valido_al": "2027-01-31"
     }
    ]
+  },
+  {
+   "id": "palagiano",
+   "nome": "Palagiano",
+   "provincia": "TA",
+   "gestore": "Impregico",
+   "lat": 40.5785,
+   "lon": 17.0372,
+   "zone": [
+    {
+     "id": "attivita",
+     "nome": "Attività",
+     "file": "comuni/palagiano/zona-attivita.json",
+     "valido_al": "2027-12-31"
+    }
+   ],
+   "zone_url": "https://comune.palagiano.ta.it/novita/nuovo-calendario-raccolta-differenziata-in-vigore-dal-6-aprile-2026/"
   },
   {
    "id": "palagonia",

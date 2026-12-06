@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1742,
+ "totale": 1744,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -18411,6 +18411,26 @@
    "fonte": "https://terranovasappominulio-api.municipiumapp.it/s3/7218/allegati/avvisi/manifesto-raccolta-rifiuti-2026.pdf",
    "verificato": "2026-12-06",
    "nota": "Calendario settimanale sul sito del Comune; UND da verificare."
+  },
+  {
+   "id": "palagiano",
+   "nome": "Palagiano",
+   "provincia": "TA",
+   "gestore": "Impregico",
+   "stato": "calendario_verificato",
+   "fonte": "https://comune.palagiano.ta.it/novita/nuovo-calendario-raccolta-differenziata-in-vigore-dal-6-aprile-2026/",
+   "verificato": "2026-12-06",
+   "nota": "Calendari settimanali UD e UND dal sito del Comune (in vigore dal 06/04/2026)."
+  },
+  {
+   "id": "caivano",
+   "nome": "Caivano",
+   "provincia": "NA",
+   "gestore": "ATI Green Attitude",
+   "stato": "calendario_verificato",
+   "fonte": "https://comune.caivano.na.it/novita/22-04-2026-nuovo-calendario-della-raccolta-differenziata/",
+   "verificato": "2026-12-06",
+   "nota": "Calendari settimanali UD e UND (in vigore dal 01/06/2026) dal sito del Comune."
   }
  ]
 }
