@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1791,
+ "totale": 1799,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -18929,6 +18929,86 @@
    "fonte": "https://montemiletto-api.municipiumapp.it/s3/4384/allegati/prot_par-0006312-del-18-06-2026-documento-avviso-nuovo-calendario-rifiuti.pdf",
    "verificato": "2026-12-06",
    "nota": "Calendario settimanale (ordinanza dal 15/12/2025) dal sito del Comune."
+  },
+  {
+   "id": "albenga",
+   "nome": "Albenga",
+   "provincia": "SV",
+   "gestore": "SAT Servizi Ambientali",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.satservizi.org/wp-content/uploads/2026/04/CALENDARIO-FRAZIONI-UTENZE-DOMESTICHE-DI-ALBENGA-2026.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Calendario settimanale SAT dal sito del gestore."
+  },
+  {
+   "id": "finale-ligure",
+   "nome": "Finale Ligure",
+   "provincia": "SV",
+   "gestore": "SAT Servizi Ambientali",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.satservizi.org/wp-content/uploads/2026/10/calendario-NUOVO-FINALE-LIGURE-DOMESTICHE-mastelli-e-contenitori-cond-2026-3.1.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Calendario settimanale SAT dal sito del gestore."
+  },
+  {
+   "id": "castelbianco",
+   "nome": "Castelbianco",
+   "provincia": "SV",
+   "gestore": "SAT Servizi Ambientali",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.satservizi.org/wp-content/uploads/2026/04/CASTELBIANCO-Calendario-A3-con-umido-2026.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Calendario settimanale SAT dal sito del gestore."
+  },
+  {
+   "id": "balestrino",
+   "nome": "Balestrino",
+   "provincia": "SV",
+   "gestore": "SAT Servizi Ambientali",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.satservizi.org/wp-content/uploads/2026/10/Balestrino-Calendario-settimanale.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Calendario settimanale SAT dal sito del gestore."
+  },
+  {
+   "id": "magliolo",
+   "nome": "Magliolo",
+   "provincia": "SV",
+   "gestore": "SAT Servizi Ambientali",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.satservizi.org/wp-content/uploads/2026/06/CALENDARIO-MAGLIOLO-REV.-2026-UD.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Calendario settimanale SAT dal sito del gestore."
+  },
+  {
+   "id": "mioglia",
+   "nome": "Mioglia",
+   "provincia": "SV",
+   "gestore": "SAT Servizi Ambientali",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.satservizi.org/wp-content/uploads/2025/06/MIOGLIA-calendario-UD-1.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Calendario settimanale SAT dal sito del gestore."
+  },
+  {
+   "id": "bardineto",
+   "nome": "Bardineto",
+   "provincia": "SV",
+   "gestore": "SAT Servizi Ambientali",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.satservizi.org/wp-content/uploads/2026/10/BARDINETO-CON-CARTA-INVERNALE-cal-2026-2027.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Calendario settimanale SAT dal sito del gestore."
+  },
+  {
+   "id": "cairo-montenotte",
+   "nome": "Cairo Montenotte",
+   "provincia": "SV",
+   "gestore": "SAT Servizi Ambientali",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.satservizi.org/comune/cairo-montenotte/",
+   "verificato": "2026-12-06",
+   "nota": "Calendari zona A/B SAT."
   }
  ]
 }

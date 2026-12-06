@@ -395,6 +395,23 @@
       ]
     },
     {
+      "id": "albenga",
+      "nome": "Albenga",
+      "provincia": "SV",
+      "gestore": "SAT Servizi Ambientali",
+      "lat": 44.0491,
+      "lon": 8.2129,
+      "zone": [
+        {
+          "id": "frazioni",
+          "nome": "Frazioni",
+          "file": "comuni/albenga/zona-frazioni.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.satservizi.org/wp-content/uploads/2026/04/CALENDARIO-FRAZIONI-UTENZE-DOMESTICHE-DI-ALBENGA-2026.pdf"
+    },
+    {
       "id": "albiano-d-ivrea",
       "nome": "Albiano d'Ivrea",
       "provincia": "TO",
@@ -1935,6 +1952,22 @@
       ]
     },
     {
+      "id": "balestrino",
+      "nome": "Balestrino",
+      "provincia": "SV",
+      "gestore": "SAT Servizi Ambientali",
+      "lat": 44.1249,
+      "lon": 8.1746,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/balestrino/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "ballabio",
       "nome": "Ballabio",
       "provincia": "LC",
@@ -2090,6 +2123,22 @@
           "nome": "Zona unica",
           "file": "comuni/barbata/zona-zona-unica.json",
           "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "bardineto",
+      "nome": "Bardineto",
+      "provincia": "SV",
+      "gestore": "SAT Servizi Ambientali",
+      "lat": 44.1921,
+      "lon": 8.1294,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/bardineto/zona-unica.json",
+          "valido_al": "2027-07-30"
         }
       ]
     },
@@ -4534,6 +4583,29 @@
       ]
     },
     {
+      "id": "cairo-montenotte",
+      "nome": "Cairo Montenotte",
+      "provincia": "SV",
+      "gestore": "SAT Servizi Ambientali",
+      "lat": 44.3997,
+      "lon": 8.2742,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/cairo-montenotte/zona-zona-a.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/cairo-montenotte/zona-zona-b.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.satservizi.org/comune/cairo-montenotte/"
+    },
+    {
       "id": "caivano",
       "nome": "Caivano",
       "provincia": "NA",
@@ -6745,6 +6817,22 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/castel-volturno/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "castelbianco",
+      "nome": "Castelbianco",
+      "provincia": "SV",
+      "gestore": "SAT Servizi Ambientali",
+      "lat": 44.1132,
+      "lon": 8.0748,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/castelbianco/zona-unica.json",
           "valido_al": "2027-12-31"
         }
       ]
@@ -11799,6 +11887,22 @@
       ]
     },
     {
+      "id": "finale-ligure",
+      "nome": "Finale Ligure",
+      "provincia": "SV",
+      "gestore": "SAT Servizi Ambientali",
+      "lat": 44.169,
+      "lon": 8.3436,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/finale-ligure/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "fiorano-canavese",
       "nome": "Fiorano Canavese",
       "provincia": "TO",
@@ -15391,6 +15495,22 @@
       ]
     },
     {
+      "id": "magliolo",
+      "nome": "Magliolo",
+      "provincia": "SV",
+      "gestore": "SAT Servizi Ambientali",
+      "lat": 44.1916,
+      "lon": 8.2502,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/magliolo/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "maglione",
       "nome": "Maglione",
       "provincia": "TO",
@@ -16836,6 +16956,22 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/minervino-di-lecce/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "mioglia",
+      "nome": "Mioglia",
+      "provincia": "SV",
+      "gestore": "SAT Servizi Ambientali",
+      "lat": 44.4899,
+      "lon": 8.4113,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/mioglia/zona-unica.json",
           "valido_al": "2027-12-31"
         }
       ]
