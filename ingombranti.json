@@ -737,6 +737,27 @@
       ]
     },
     {
+      "id": "silea-barzio",
+      "nome": "Silea S.p.A. · Barzio",
+      "gestori": [],
+      "comuni": [
+        "barzio"
+      ],
+      "telefono": "800004590",
+      "prenotazione": false,
+      "prenota_url": null,
+      "regole": [
+        "Il calendario digitale 2027 indica il ritiro degli ingombranti il secondo mercoledì del mese.",
+        "Prima di esporre verificare quantità ammesse, prenotazione e condizioni con Silea. Per ferrosi e grandi elettrodomestici chiedere il servizio dedicato."
+      ],
+      "regole_en": [
+        "The official digital calendar lists bulky waste collection on the second Wednesday of each month in 2027.",
+        "Check quantity limits, booking and set-out requirements with Silea. Ask about separate collections for metal items and large appliances."
+      ],
+      "fonte": "https://www.sileaspa.it/raccolte-differenziate/calendario-raccolta-rifiuti/ | https://github.com/Marco134/ecocalendario/blob/main/archivio-ecocalendari/lombardia/gestori/silea/barzio-ingombranti-2027.tsv | https://www.sileaspa.it/wp-content/uploads/2025/12/Barzio-ecocalendario26_web.pdf",
+      "verificato": "2026-12-06"
+    },
+    {
       "prenota_url": null,
       "account": null,
       "account_en": null,
