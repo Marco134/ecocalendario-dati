@@ -1,0 +1,39 @@
+name: Scarica PDF ufficiali
+
+# Scarica i calendari ufficiali (PDF dei gestori e dei Comuni) per trascriverli.
+# Ogni riga: URL oppure URL|nome.pdf (serve quando l'indirizzo non contiene il nome del file).
+# I file vanno nella release "pdf-ufficiali" di questo repo. Non entrano nel git.
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Indirizzi dei PDF, separati da spazi (URL oppure URL|nome.pdf)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  scarica:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica
+        env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          mkdir pdf
+          for voce in $URLS; do
+            u="${voce%%|*}"; nome="${voce#*|}"
+            [ "$nome" = "$voce" ] && nome=$(basename "${u%%\?*}")
+            curl -sSL --fail --retry 4 --retry-delay 8 --retry-all-errors -A "Mozilla/5.0 EcoCalendario" -o "pdf/$nome" "$u" && echo "ok $nome $(stat -c%s "pdf/$nome")" || echo "ERRORE $u"
+            sleep 2
+          done
+          for f in pdf/*; do [ -f "$f" ] || continue; head -c 1024 "$f" | grep -q '%PDF' || { echo "SCARTATO $(basename "$f")"; rm -f "$f"; }; done
+      - name: Salva nella release pdf-ufficiali
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          ls pdf/* >/dev/null 2>&1 || exit 0
+          gh release view pdf-ufficiali >/dev/null 2>&1 || gh release create pdf-ufficiali --title "PDF ufficiali scaricati" --notes "PDF scaricati dal workflow, da trascrivere."
+          gh release upload pdf-ufficiali pdf/* --clobber
