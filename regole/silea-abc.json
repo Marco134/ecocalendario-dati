@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "nome": "Silea S.p.A.",
+  "fonte": "https://www.sileaspa.it/raccolte-differenziate/abc-dove-lo-butto/",
+  "voci": {
+    "giornali": {
+      "dove": "carta"
+    },
+    "imballaggi in carta e cartone": {
+      "dove": "carta"
+    },
+    "vasetti e bottiglie di vetro": {
+      "dove": "vetro"
+    },
+    "avanzi di cibo": {
+      "dove": "organico"
+    },
+    "gusci di cozze e vongole": {
+      "dove": "indifferenziato"
+    },
+    "fazzoletti di carta usati": {
+      "dove": "indifferenziato"
+    },
+    "contenitori in plastica dello yogurt": {
+      "dove": "plastica",
+      "nota": "Svuotare e pulire il contenitore."
+    }
+  },
+  "verificato": {
+    "voci": "2026-12-06"
+  }
+}
