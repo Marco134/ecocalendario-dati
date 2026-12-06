@@ -126,6 +126,38 @@
       "zone_url": "https://www.cosptecnoservice.it/raccolta-differenziata-acquasparta/"
     },
     {
+      "id": "adrara-san-martino",
+      "nome": "Adrara San Martino",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6982,
+      "lon": 9.9482,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/adrara-san-martino/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "adrara-san-rocco",
+      "nome": "Adrara San Rocco",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.7122,
+      "lon": 9.9577,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/adrara-san-rocco/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "aglie",
       "nome": "Agliè",
       "provincia": "TO",
@@ -329,6 +361,22 @@
       "zone_url": "https://coabser.it/pdf/calendari_raccolte/alba.pdf"
     },
     {
+      "id": "albano-sant-alessandro",
+      "nome": "Albano Sant'Alessandro",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6865,
+      "lon": 9.7662,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/albano-sant-alessandro/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "albiano-d-ivrea",
       "nome": "Albiano d'Ivrea",
       "provincia": "TO",
@@ -376,6 +424,29 @@
       "zone_url": "https://www.gelsiambiente.it/servizi/calendario-dei-servizi/"
     },
     {
+      "id": "albino",
+      "nome": "Albino",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.7606,
+      "lon": 9.7969,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/albino/zona-zona-a.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/albino/zona-zona-b.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.rumentologo.it/index_carica.php?comune=Albino"
+    },
+    {
       "id": "albizzate",
       "nome": "Albizzate",
       "provincia": "VA",
@@ -406,6 +477,22 @@
           "nome": "Zona unica",
           "file": "comuni/albosaggia/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "algua",
+      "nome": "Algua",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.8258,
+      "lon": 9.7222,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/algua/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -785,6 +872,22 @@
         }
       ],
       "zone_url": "https://www.gruppoveritas.it/comune/annone-veneto/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
+      "id": "antegnate",
+      "nome": "Antegnate",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.4844,
+      "lon": 9.7925,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/antegnate/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "antrona-schieranco",
@@ -1388,6 +1491,22 @@
       ]
     },
     {
+      "id": "aviatico",
+      "nome": "Aviatico",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.7928,
+      "lon": 9.7689,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/aviatico/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "avigliana",
       "nome": "Avigliana",
       "provincia": "TO",
@@ -1469,6 +1588,22 @@
       ]
     },
     {
+      "id": "azzano-san-paolo",
+      "nome": "Azzano San Paolo",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6619,
+      "lon": 9.6763,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/azzano-san-paolo/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "azzate",
       "nome": "Azzate",
       "provincia": "VA",
@@ -1531,7 +1666,7 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/bagnatica/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -1792,6 +1927,22 @@
       ]
     },
     {
+      "id": "baranzate",
+      "nome": "Baranzate",
+      "provincia": "MI",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.5273,
+      "lon": 9.1139,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/baranzate/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "barbania",
       "nome": "Barbania",
       "provincia": "TO",
@@ -1839,6 +1990,22 @@
           "nome": "Zona unica",
           "file": "comuni/barbaresco/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "barbata",
+      "nome": "Barbata",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.4749,
+      "lon": 9.7762,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/barbata/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -2100,6 +2267,22 @@
       ]
     },
     {
+      "id": "bedulita",
+      "nome": "Bedulita",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.7906,
+      "lon": 9.5509,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/bedulita/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "bee",
       "nome": "Bee",
       "provincia": "VB",
@@ -2285,6 +2468,22 @@
         }
       ],
       "zone_url": "https://coabser.it/pdf/calendari_raccolte/bene_vagienna.pdf"
+    },
+    {
+      "id": "berbenno",
+      "nome": "Berbenno",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.8117,
+      "lon": 9.5683,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/berbenno/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "berbenno-di-valtellina",
@@ -2729,6 +2928,22 @@
       ]
     },
     {
+      "id": "blello",
+      "nome": "Blello",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.8369,
+      "lon": 9.5643,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/blello/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "bobbio-pellice",
       "nome": "Bobbio Pellice",
       "provincia": "TO",
@@ -2842,7 +3057,7 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/bolgare/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -2877,6 +3092,22 @@
           "nome": "Zona unica",
           "file": "comuni/bolsena/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "boltiere",
+      "nome": "Boltiere",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.5998,
+      "lon": 9.5782,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/boltiere/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -3366,6 +3597,22 @@
       "zone_url": "https://coabser.it/pdf/calendari_raccolte/bra.pdf"
     },
     {
+      "id": "bracca",
+      "nome": "Bracca",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.8227,
+      "lon": 9.7078,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/bracca/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "brandico",
       "nome": "Brandico",
       "provincia": "BS",
@@ -3803,6 +4050,38 @@
       "zone_url": "https://www.teknoserviceitalia.com/piemonte/torino/bruino/"
     },
     {
+      "id": "brumano",
+      "nome": "Brumano",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.8546,
+      "lon": 9.5006,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/brumano/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "brusaporto",
+      "nome": "Brusaporto",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6708,
+      "lon": 9.7613,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/brusaporto/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "brusasco",
       "nome": "Brusasco",
       "provincia": "TO",
@@ -4192,7 +4471,7 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/calcinate/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -4225,6 +4504,22 @@
         }
       ],
       "zone_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/eco-calendari-2026"
+    },
+    {
+      "id": "calcio",
+      "nome": "Calcio",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.5077,
+      "lon": 9.8551,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/calcio/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "calco",
@@ -4379,6 +4674,22 @@
           "nome": "Zona unica",
           "file": "comuni/cambiasca/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "camerata-cornello",
+      "nome": "Camerata Cornello",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.8996,
+      "lon": 9.6557,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/camerata-cornello/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -4948,6 +5259,22 @@
       "zone_url": "https://www.apricaspa.it/it/capergnanica"
     },
     {
+      "id": "capizzone",
+      "nome": "Capizzone",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.7845,
+      "lon": 9.5685,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/capizzone/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "capo-di-ponte",
       "nome": "Capo di Ponte",
       "provincia": "BS",
@@ -5102,6 +5429,22 @@
           "nome": "Zona unica",
           "file": "comuni/caprino-bergamasco/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "capriolo",
+      "nome": "Capriolo",
+      "provincia": "BS",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6398,
+      "lon": 9.936,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/capriolo/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -5427,6 +5770,22 @@
           "nome": "Zona unica",
           "file": "comuni/carnate/zona-unica.json",
           "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "carobbio-degli-angeli",
+      "nome": "Carobbio degli Angeli",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6705,
+      "lon": 9.8286,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/carobbio-degli-angeli/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -6416,6 +6775,29 @@
       "zone_url": "https://www.consorziomedionovarese.it/it-it/rifiuti/rifiuti/calendario"
     },
     {
+      "id": "castelli-calepio",
+      "nome": "Castelli Calepio",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6415,
+      "lon": 9.9023,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/castelli-calepio/zona-zona-a.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/castelli-calepio/zona-zona-b.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.rumentologo.it/index_carica.php?comune=Castelli%20Calepio"
+    },
+    {
       "id": "castellinaldo-d-alba",
       "nome": "Castellinaldo d'Alba",
       "provincia": "CN",
@@ -6913,6 +7295,22 @@
       ]
     },
     {
+      "id": "cavernago",
+      "nome": "Cavernago",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6238,
+      "lon": 9.7637,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/cavernago/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "cavour",
       "nome": "Cavour",
       "provincia": "TO",
@@ -7085,6 +7483,22 @@
       ]
     },
     {
+      "id": "cenate-sotto",
+      "nome": "Cenate Sotto",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6984,
+      "lon": 9.824,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/cenate-sotto/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "cencenighe-agordino",
       "nome": "Cencenighe Agordino",
       "provincia": "BL",
@@ -7107,6 +7521,22 @@
         }
       ],
       "zone_url": "https://valpeambiente.it"
+    },
+    {
+      "id": "cene",
+      "nome": "Cene",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.7794,
+      "lon": 9.8256,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/cene/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "centallo",
@@ -7885,6 +8315,22 @@
       ]
     },
     {
+      "id": "chiuduno",
+      "nome": "Chiuduno",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6469,
+      "lon": 9.8538,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/chiuduno/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "chiuro",
       "nome": "Chiuro",
       "provincia": "SO",
@@ -8156,6 +8602,38 @@
       "zone_url": "https://www.cisaweb.info/it-it/comune/cirie/servizi-/servizi/calendari-di-raccolta"
     },
     {
+      "id": "cisano-bergamasco",
+      "nome": "Cisano Bergamasco",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.7424,
+      "lon": 9.4744,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/cisano-bergamasco/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "ciserano",
+      "nome": "Ciserano",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.5867,
+      "lon": 9.6007,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/ciserano/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "cison-di-valmarino",
       "nome": "Cison di Valmarino",
       "provincia": "TV",
@@ -8238,6 +8716,22 @@
           "nome": "Zona unica",
           "file": "comuni/civate/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "cividate-al-piano",
+      "nome": "Cividate al Piano",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.5543,
+      "lon": 9.8298,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/cividate-al-piano/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -8352,6 +8846,22 @@
       "zone_url": "https://cidiu.it/cidiu/comune-di-coazze/"
     },
     {
+      "id": "coccaglio",
+      "nome": "Coccaglio",
+      "provincia": "BS",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.5624,
+      "lon": 9.977,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/coccaglio/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "codogne",
       "nome": "Codognè",
       "provincia": "TV",
@@ -8434,6 +8944,22 @@
           "nome": "Zona unica",
           "file": "comuni/colceresa/zona-zona-unica.json",
           "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "colere",
+      "nome": "Colere",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.9739,
+      "lon": 10.0857,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/colere/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -8679,6 +9205,38 @@
       ]
     },
     {
+      "id": "cologne",
+      "nome": "Cologne",
+      "provincia": "BS",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.5856,
+      "lon": 9.9431,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/cologne/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "cologno-al-serio",
+      "nome": "Cologno al Serio",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.5794,
+      "lon": 9.7061,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/cologno-al-serio/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "cologno-monzese",
       "nome": "Cologno Monzese",
       "provincia": "MI",
@@ -8847,6 +9405,22 @@
         }
       ],
       "zone_url": "https://www.apricaspa.it/it/bergamo"
+    },
+    {
+      "id": "comun-nuovo",
+      "nome": "Comun Nuovo",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6233,
+      "lon": 9.6647,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/comun-nuovo/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "cona",
@@ -9092,6 +9666,22 @@
       "zone_url": "https://www.cisaweb.info/it-it/comune/corio/servizi-/servizi/calendari-di-raccolta"
     },
     {
+      "id": "cornalba",
+      "nome": "Cornalba",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.8502,
+      "lon": 9.7446,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/cornalba/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "cornate-d-adda",
       "nome": "Cornate d'Adda",
       "provincia": "MB",
@@ -9271,6 +9861,22 @@
       ]
     },
     {
+      "id": "corte-franca",
+      "nome": "Corte Franca",
+      "provincia": "BS",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6372,
+      "lon": 10.007,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/corte-franca/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "corte-palasio",
       "nome": "Corte Palasio",
       "provincia": "LO",
@@ -9413,6 +10019,22 @@
       ]
     },
     {
+      "id": "costa-di-mezzate",
+      "nome": "Costa di Mezzate",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6629,
+      "lon": 9.7945,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/costa-di-mezzate/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "costa-masnaga",
       "nome": "Costa Masnaga",
       "provincia": "LC",
@@ -9426,6 +10048,54 @@
           "nome": "Zona unica",
           "file": "comuni/costa-masnaga/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "costa-serina",
+      "nome": "Costa Serina",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.831,
+      "lon": 9.7392,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/costa-serina/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "costa-valle-imagna",
+      "nome": "Costa Valle Imagna",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.8008,
+      "lon": 9.5057,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/costa-valle-imagna/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "covo",
+      "nome": "Covo",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.5011,
+      "lon": 9.7685,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/covo/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -9498,6 +10168,22 @@
       ],
       "zone_url": "https://www.agnochiampoambiente.it/",
       "ecocentri": "ecocentri/agno-chiampo-creazzo.json"
+    },
+    {
+      "id": "credaro",
+      "nome": "Credaro",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6584,
+      "lon": 9.929,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/credaro/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "credera-rubbiano",
@@ -9828,6 +10514,22 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/curiglia-con-monteviasco/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "curno",
+      "nome": "Curno",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6915,
+      "lon": 9.6113,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/curno/zona-zona-unica.json",
           "valido_al": "2027-12-31"
         }
       ]
@@ -10266,6 +10968,22 @@
       ]
     },
     {
+      "id": "dossena",
+      "nome": "Dossena",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.8792,
+      "lon": 9.697,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/dossena/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "dovera",
       "nome": "Dovera",
       "provincia": "CR",
@@ -10670,6 +11388,22 @@
       ]
     },
     {
+      "id": "fara-olivana-con-sola",
+      "nome": "Fara Olivana con Sola",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.4952,
+      "lon": 9.7497,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/fara-olivana-con-sola/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "farnese",
       "nome": "Farnese",
       "provincia": "VT",
@@ -10926,6 +11660,22 @@
       "zone_url": "https://www.apricaspa.it/it/fombio"
     },
     {
+      "id": "fontanella",
+      "nome": "Fontanella",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.4722,
+      "lon": 9.8004,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/fontanella/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "fontanelle",
       "nome": "Fontanelle",
       "provincia": "TV",
@@ -11012,6 +11762,22 @@
           "nome": "Zona unica",
           "file": "comuni/forcola/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "foresto-sparso",
+      "nome": "Foresto Sparso",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6951,
+      "lon": 9.9137,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/foresto-sparso/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -11203,6 +11969,22 @@
       ]
     },
     {
+      "id": "fuipiano-valle-imagna",
+      "nome": "Fuipiano Valle Imagna",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.8571,
+      "lon": 9.525,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/fuipiano-valle-imagna/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "gabbioneta-binanuova",
       "nome": "Gabbioneta-Binanuova",
       "provincia": "CR",
@@ -11379,6 +12161,22 @@
       ],
       "ecocentri": "ecocentri/teknoservice-gambolo.json",
       "regole": "regole/teknoservice-gambolo.json"
+    },
+    {
+      "id": "gandosso",
+      "nome": "Gandosso",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6624,
+      "lon": 9.8899,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/gandosso/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "garbagnate-monastero",
@@ -11982,6 +12780,22 @@
       "zone_url": "https://www.cemambiente.it/cemfacile/?citta=Gorgonzola"
     },
     {
+      "id": "gorlago",
+      "nome": "Gorlago",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6765,
+      "lon": 9.8292,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/gorlago/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "gorle",
       "nome": "Gorle",
       "provincia": "BG",
@@ -12186,7 +13000,7 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/grassobbio/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -12454,6 +13268,22 @@
         }
       ],
       "zone_url": "https://cidiu.it/cidiu/comune-di-grugliasco/"
+    },
+    {
+      "id": "grumello-del-monte",
+      "nome": "Grumello del Monte",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.634,
+      "lon": 9.8698,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/grumello-del-monte/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "guardamiglio",
@@ -13371,6 +14201,22 @@
       "zone_url": "https://www.cisaweb.info/it-it/comune/lemie/servizi-/servizi/calendari-di-raccolta"
     },
     {
+      "id": "lenna",
+      "nome": "Lenna",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.9432,
+      "lon": 9.6773,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/lenna/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "lesa",
       "nome": "Lesa",
       "provincia": "NO",
@@ -13659,6 +14505,22 @@
         }
       ],
       "zone_url": "https://www.teknoserviceitalia.com/piemonte/torino/locana/"
+    },
+    {
+      "id": "locatello",
+      "nome": "Locatello",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.8322,
+      "lon": 9.5325,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/locatello/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "lograto",
@@ -14738,7 +15600,7 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/martinengo/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -15049,6 +15911,22 @@
         }
       ],
       "zone_url": "https://www.cemambiente.it/cemfacile/?citta=Mediglia"
+    },
+    {
+      "id": "medolago",
+      "nome": "Medolago",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6728,
+      "lon": 9.4935,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/medolago/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "meduna-di-livenza",
@@ -16420,6 +17298,22 @@
       "zone_url": "https://www.cosptecnoservice.it/raccolta-differenziata-monteleone-d-orvieto/"
     },
     {
+      "id": "montello",
+      "nome": "Montello",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6709,
+      "lon": 9.8051,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/montello/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "montelupo-albese",
       "nome": "Montelupo Albese",
       "provincia": "CN",
@@ -16709,6 +17603,22 @@
       ]
     },
     {
+      "id": "mornico-al-serio",
+      "nome": "Mornico al Serio",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.5905,
+      "lon": 9.8087,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/mornico-al-serio/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "morozzo",
       "nome": "Morozzo",
       "provincia": "CN",
@@ -16756,6 +17666,22 @@
           "nome": "Zona unica",
           "file": "comuni/motta-di-livenza/zona-zona-unica.json",
           "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "mozzo",
+      "nome": "Mozzo",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.7002,
+      "lon": 9.609,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/mozzo/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -17481,6 +18407,22 @@
       ]
     },
     {
+      "id": "oltre-il-colle",
+      "nome": "Oltre il Colle",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.8927,
+      "lon": 9.7668,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/oltre-il-colle/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "ome",
       "nome": "Ome",
       "provincia": "BS",
@@ -17875,6 +18817,38 @@
       ]
     },
     {
+      "id": "osio-sopra",
+      "nome": "Osio Sopra",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6298,
+      "lon": 9.5919,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/osio-sopra/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "osio-sotto",
+      "nome": "Osio Sotto",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6162,
+      "lon": 9.5927,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/osio-sotto/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "osnago",
       "nome": "Osnago",
       "provincia": "LC",
@@ -18259,7 +19233,7 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/paratico/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -18334,6 +19308,22 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/paruzzaro/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "parzanica",
+      "nome": "Parzanica",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.7381,
+      "lon": 10.0359,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/parzanica/zona-zona-unica.json",
           "valido_al": "2027-12-31"
         }
       ]
@@ -18460,6 +19450,22 @@
           "nome": "Zona unica",
           "file": "comuni/pederobba/zona-unica.json",
           "valido_al": "2028-01-31"
+        }
+      ]
+    },
+    {
+      "id": "pedrengo",
+      "nome": "Pedrengo",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6984,
+      "lon": 9.7341,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/pedrengo/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -19382,6 +20388,38 @@
       ]
     },
     {
+      "id": "pogliano-milanese",
+      "nome": "Pogliano Milanese",
+      "provincia": "MI",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.5373,
+      "lon": 8.9936,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/pogliano-milanese/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "pognano",
+      "nome": "Pognano",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.5859,
+      "lon": 9.642,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/pognano/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "pogno",
       "nome": "Pogno",
       "provincia": "NO",
@@ -19567,6 +20605,22 @@
       ]
     },
     {
+      "id": "ponteranica",
+      "nome": "Ponteranica",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.7307,
+      "lon": 9.6548,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/ponteranica/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "pontevico",
       "nome": "Pontevico",
       "provincia": "BS",
@@ -19589,6 +20643,38 @@
         }
       ],
       "zone_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/eco-calendari-2026"
+    },
+    {
+      "id": "pontida",
+      "nome": "Pontida",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.7315,
+      "lon": 9.5005,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/pontida/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "pontoglio",
+      "nome": "Pontoglio",
+      "provincia": "BS",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.5706,
+      "lon": 9.8527,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/pontoglio/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "ponzano-veneto",
@@ -20073,6 +21159,22 @@
       ]
     },
     {
+      "id": "predore",
+      "nome": "Predore",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6807,
+      "lon": 10.0195,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/predore/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "preganziol",
       "nome": "Preganziol",
       "provincia": "TV",
@@ -20272,6 +21374,22 @@
           "nome": "Zona unica",
           "file": "comuni/puegnago-del-garda/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "pumenengo",
+      "nome": "Pumenengo",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.4803,
+      "lon": 9.8677,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/pumenengo/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -21491,6 +22609,22 @@
       ]
     },
     {
+      "id": "roncobello",
+      "nome": "Roncobello",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.9564,
+      "lon": 9.7478,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/roncobello/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "rondissone",
       "nome": "Rondissone",
       "provincia": "TO",
@@ -22585,6 +23719,22 @@
       ]
     },
     {
+      "id": "san-paolo-d-argon",
+      "nome": "San Paolo d'Argon",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6876,
+      "lon": 9.8017,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/san-paolo-d-argon/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "san-pietro-di-feletto",
       "nome": "San Pietro di Feletto",
       "provincia": "TV",
@@ -23026,6 +24176,22 @@
       ]
     },
     {
+      "id": "sant-omobono-terme",
+      "nome": "Sant'Omobono Terme",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.8168,
+      "lon": 9.5187,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/sant-omobono-terme/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "santa-giustina-in-colle",
       "nome": "Santa Giustina in Colle",
       "provincia": "PD",
@@ -23250,6 +24416,22 @@
       "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
     },
     {
+      "id": "sarnico",
+      "nome": "Sarnico",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.668,
+      "lon": 9.9584,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/sarnico/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "sassetta",
       "nome": "Sassetta",
       "provincia": "LI",
@@ -23448,7 +24630,7 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/sedrina/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -23584,6 +24766,22 @@
         }
       ],
       "zone_url": "https://www.gelsiambiente.it/servizi/calendario-dei-servizi/"
+    },
+    {
+      "id": "serina",
+      "nome": "Serina",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.8714,
+      "lon": 9.7301,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/serina/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "sernaglia-della-battaglia",
@@ -23933,6 +25131,22 @@
       ]
     },
     {
+      "id": "solza",
+      "nome": "Solza",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6778,
+      "lon": 9.4903,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/solza/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "sommariva-perno",
       "nome": "Sommariva Perno",
       "provincia": "CN",
@@ -24168,6 +25382,22 @@
         }
       ],
       "zone_url": "https://www.teknoserviceitalia.com/piemonte/torino/sparone/"
+    },
+    {
+      "id": "spirano",
+      "nome": "Spirano",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.5822,
+      "lon": 9.671,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/spirano/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "spresiano",
@@ -24531,6 +25761,22 @@
       ]
     },
     {
+      "id": "taleggio",
+      "nome": "Taleggio",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.894,
+      "lon": 9.5648,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/taleggio/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "tarantasca",
       "nome": "Tarantasca",
       "provincia": "CN",
@@ -24588,6 +25834,22 @@
       ]
     },
     {
+      "id": "tavernola-bergamasca",
+      "nome": "Tavernola Bergamasca",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.7092,
+      "lon": 10.0453,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/tavernola-bergamasca/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "teglio",
       "nome": "Teglio",
       "provincia": "SO",
@@ -24617,6 +25879,22 @@
           "nome": "Zona unica",
           "file": "comuni/teglio-veneto/zona-zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "telgate",
+      "nome": "Telgate",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6273,
+      "lon": 9.8534,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/telgate/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -24782,6 +26060,22 @@
       ]
     },
     {
+      "id": "torre-de-roveri",
+      "nome": "Torre de' Roveri",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6995,
+      "lon": 9.7722,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/torre-de-roveri/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "torre-di-mosto",
       "nome": "Torre di Mosto",
       "provincia": "VE",
@@ -24803,6 +26097,22 @@
         }
       ],
       "zone_url": "https://www.gruppoveritas.it/comune/torre-di-mosto/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+    },
+    {
+      "id": "torre-pallavicina",
+      "nome": "Torre Pallavicina",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.4415,
+      "lon": 9.8626,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/torre-pallavicina/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "torre-pellice",
@@ -25082,6 +26392,22 @@
           "nome": "Zona unica",
           "file": "comuni/tremosine-sul-garda/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "trescore-cremasco",
+      "nome": "Trescore Cremasco",
+      "provincia": "CR",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.4017,
+      "lon": 9.6254,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/trescore-cremasco/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -25378,6 +26704,38 @@
       ]
     },
     {
+      "id": "ubiale-clanezzo",
+      "nome": "Ubiale Clanezzo",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.7834,
+      "lon": 9.6167,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/ubiale-clanezzo/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "urago-d-oglio",
+      "nome": "Urago d'Oglio",
+      "provincia": "BS",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.5133,
+      "lon": 9.8704,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/urago-d-oglio/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "urgnano",
       "nome": "Urgnano",
       "provincia": "BG",
@@ -25465,6 +26823,22 @@
           "nome": "Zona unica (porta a porta solo indifferenziato)",
           "file": "comuni/vaie/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "val-brembilla",
+      "nome": "Val Brembilla",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.8211,
+      "lon": 9.5965,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/val-brembilla/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -26175,6 +27549,22 @@
       ]
     },
     {
+      "id": "vedeseta",
+      "nome": "Vedeseta",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.8895,
+      "lon": 9.5427,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/vedeseta/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "veduggio-con-colzano",
       "nome": "Veduggio con Colzano",
       "provincia": "MB",
@@ -26570,6 +27960,22 @@
       ]
     },
     {
+      "id": "viadanica",
+      "nome": "Viadanica",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6855,
+      "lon": 9.9613,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/viadanica/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "vialfre",
       "nome": "Vialfrè",
       "provincia": "TO",
@@ -26726,6 +28132,22 @@
         }
       ],
       "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
+      "id": "vigolo",
+      "nome": "Vigolo",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.7164,
+      "lon": 10.0263,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/vigolo/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "vigone",
@@ -27222,6 +28644,22 @@
       ]
     },
     {
+      "id": "villongo",
+      "nome": "Villongo",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.6724,
+      "lon": 9.9348,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/villongo/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "villorba",
       "nome": "Villorba",
       "provincia": "TV",
@@ -27235,6 +28673,22 @@
           "nome": "Zona unica",
           "file": "comuni/villorba/zona-unica.json",
           "valido_al": "2028-01-31"
+        }
+      ]
+    },
+    {
+      "id": "vilminore-di-scalve",
+      "nome": "Vilminore di Scalve",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.9979,
+      "lon": 10.0953,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/vilminore-di-scalve/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -27617,7 +29071,23 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/zandobbio/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "zanica",
+      "nome": "Zanica",
+      "provincia": "BG",
+      "gestore": "Servizi Comunali S.p.A.",
+      "lat": 45.642,
+      "lon": 9.681,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/zanica/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
