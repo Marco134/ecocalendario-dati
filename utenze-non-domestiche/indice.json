@@ -342,24 +342,6 @@
    ]
   },
   {
-   "id": "alba",
-   "nome": "Alba",
-   "provincia": "CN",
-   "gestore": "San Germano (Gruppo Iren) e STR",
-   "consorzio": "str-coabser-und",
-   "lat": 44.7009,
-   "lon": 8.0357,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Calendario attività da confermare",
-     "file": "comuni/alba/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "zone_url": "https://www.comune.alba.cn.it/index.php/it/news/2053110"
-  },
-  {
    "id": "alberobello",
    "nome": "Alberobello",
    "provincia": "BA",
@@ -593,25 +575,6 @@
    ]
   },
   {
-   "id": "albosaggia",
-   "nome": "Albosaggia",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1474,
-   "lon": 9.8547,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/albosaggia/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/secam-und-albosaggia.json",
-   "regole": "regole/secam-und-ventina.json"
-  },
-  {
    "id": "alleghe",
    "nome": "Alleghe",
    "provincia": "BL",
@@ -803,23 +766,6 @@
     }
    ],
    "zone_url": "https://www.consorziomedionovarese.it/it-it/rifiuti/rifiuti/calendario"
-  },
-  {
-   "id": "andalo-valtellino",
-   "nome": "Andalo Valtellino",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1345,
-   "lon": 9.473,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/andalo-valtellino/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
   },
   {
    "id": "andezeno",
@@ -1165,23 +1111,6 @@
      "nome": "Zona Sud",
      "file": "comuni/arcore/zona-sud.json",
      "valido_al": "2027-01-31"
-    }
-   ]
-  },
-  {
-   "id": "ardenno",
-   "nome": "Ardenno",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1728,
-   "lon": 9.6517,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/ardenno/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
     }
    ]
   },
@@ -2048,25 +1977,6 @@
      "valido_al": "2026-12-31"
     }
    ]
-  },
-  {
-   "id": "barlassina",
-   "nome": "Barlassina",
-   "provincia": "MB",
-   "gestore": "Gelsia Ambiente",
-   "consorzio": "gelsia-und",
-   "lat": 45.656416,
-   "lon": 9.130101,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/barlassina/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/gelsia-und-barlassina.json",
-   "regole": "regole/gelsia-und-barlassina.json"
   },
   {
    "id": "barletta",
@@ -4264,23 +4174,6 @@
    ]
   },
   {
-   "id": "buglio-in-monte",
-   "nome": "Buglio in Monte",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1834,
-   "lon": 9.6754,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/buglio-in-monte/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "bulciago",
    "nome": "Bulciago",
    "provincia": "LC",
@@ -4561,25 +4454,6 @@
    ]
   },
   {
-   "id": "caiolo",
-   "nome": "Caiolo",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1523,
-   "lon": 9.8171,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/caiolo/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/secam-und-caiolo.json",
-   "regole": "regole/secam-und-ventina.json"
-  },
-  {
    "id": "calasca-castiglione",
    "nome": "Calasca-Castiglione",
    "provincia": "VB",
@@ -4782,24 +4656,6 @@
     }
    ],
    "zone_url": "https://scsivrea.it/calendario-2-0/calendario-comune-di-caluso-capoluogo/"
-  },
-  {
-   "id": "calvagese-della-riviera",
-   "nome": "Calvagese della Riviera",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.54004,
-   "lon": 10.445833,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/calvagese-della-riviera/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-calvagese-della-riviera.json"
   },
   {
    "id": "cambiago",
@@ -5957,24 +5813,6 @@
    "zone_url": "https://www.apricaspa.it/it/casaletto-ceredano"
   },
   {
-   "id": "casaletto-lodigiano",
-   "nome": "Casaletto Lodigiano",
-   "provincia": "LO",
-   "gestore": "CEM Ambiente",
-   "consorzio": "cem-ambiente-und",
-   "lat": 45.293568,
-   "lon": 9.361954,
-   "ecocentri": "ecocentri/cem-und-casaletto-lodigiano.json",
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/casaletto-lodigiano/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "casaletto-vaprio",
    "nome": "Casaletto Vaprio",
    "provincia": "CR",
@@ -6330,24 +6168,6 @@
    ]
   },
   {
-   "id": "caselle-lurani",
-   "nome": "Caselle Lurani",
-   "provincia": "LO",
-   "gestore": "CEM Ambiente",
-   "consorzio": "cem-ambiente-und",
-   "lat": 45.280388,
-   "lon": 9.360225,
-   "ecocentri": "ecocentri/cem-und-caselle-lurani.json",
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/caselle-lurani/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "caselle-torinese",
    "nome": "Caselle Torinese",
    "provincia": "TO",
@@ -6403,23 +6223,6 @@
      "nome": "Zona unica",
      "file": "comuni/casier/zona-unica.json",
      "valido_al": "2028-01-31"
-    }
-   ]
-  },
-  {
-   "id": "caspoggio",
-   "nome": "Caspoggio",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.2647,
-   "lon": 9.8618,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/caspoggio/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
     }
    ]
   },
@@ -7150,25 +6953,6 @@
     }
    ],
    "zone_url": "https://www.apricaspa.it/it/castiglione-d-adda"
-  },
-  {
-   "id": "castione-andevenno",
-   "nome": "Castione Andevenno",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1729,
-   "lon": 9.8003,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/castione-andevenno/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/secam-und-castione-andevenno.json",
-   "regole": "regole/secam-und-ventina.json"
   },
   {
    "id": "castro",
@@ -8063,25 +7847,6 @@
    ]
   },
   {
-   "id": "chiavenna",
-   "nome": "Chiavenna",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.321,
-   "lon": 9.4055,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/chiavenna/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/secam-und-chiavenna.json",
-   "regole": "regole/secam-und-chiavenna.json"
-  },
-  {
    "id": "chiaverano",
    "nome": "Chiaverano",
    "provincia": "TO",
@@ -8122,23 +7887,6 @@
     }
    ],
    "zone_url": "https://comune.chieri.to.it/it/garbage-calendars"
-  },
-  {
-   "id": "chiesa-in-valmalenco",
-   "nome": "Chiesa in Valmalenco",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.2638,
-   "lon": 9.8483,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/chiesa-in-valmalenco/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
   },
   {
    "id": "chiesanuova",
@@ -8239,23 +7987,6 @@
     }
    ],
    "zone_url": "https://www.ambienteservizi.net/comuni/chions"
-  },
-  {
-   "id": "chiuro",
-   "nome": "Chiuro",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1696,
-   "lon": 9.9892,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/chiuro/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
   },
   {
    "id": "chiusa-di-pesio",
@@ -8611,25 +8342,6 @@
    "zone_url": "https://cidiu.it/cidiu/comune-di-coazze/"
   },
   {
-   "id": "cogliate",
-   "nome": "Cogliate",
-   "provincia": "MB",
-   "gestore": "Gelsia Ambiente",
-   "consorzio": "gelsia-und",
-   "lat": 45.64548,
-   "lon": 9.080732,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/cogliate/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/gelsia-und-cogliate.json",
-   "regole": "regole/gelsia-und-cogliate.json"
-  },
-  {
    "id": "colazza",
    "nome": "Colazza",
    "provincia": "NO",
@@ -8838,23 +8550,6 @@
     }
    ],
    "regole": "regole/cem-und-cologno-monzese.json"
-  },
-  {
-   "id": "colorina",
-   "nome": "Colorina",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1518,
-   "lon": 9.7335,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/colorina/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
   },
   {
    "id": "colturano",
@@ -9136,24 +8831,6 @@
    ]
   },
   {
-   "id": "correzzana",
-   "nome": "Correzzana",
-   "provincia": "MB",
-   "gestore": "CEM Ambiente",
-   "consorzio": "cem-ambiente-und",
-   "lat": 45.665689,
-   "lon": 9.303626,
-   "ecocentri": "ecocentri/cem-und-correzzana.json",
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/correzzana/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "corteno-golgi",
    "nome": "Corteno Golgi",
    "provincia": "BS",
@@ -9200,23 +8877,6 @@
      "id": "unica",
      "nome": "Zona unica",
      "file": "comuni/corzano/zona-unica.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "id": "cosio-valtellino",
-   "nome": "Cosio Valtellino",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1304,
-   "lon": 9.5499,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/cosio-valtellino/zona-da-confermare.json",
      "valido_al": "2026-12-31"
     }
    ]
@@ -9904,58 +9564,6 @@
    ]
   },
   {
-   "id": "dazio",
-   "nome": "Dazio",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1607,
-   "lon": 9.6002,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/dazio/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "id": "delebio",
-   "nome": "Delebio",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1372,
-   "lon": 9.4593,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/delebio/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "id": "dello",
-   "nome": "Dello",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.41811,
-   "lon": 10.075203,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/dello/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-dello.json"
-  },
-  {
    "id": "dervio",
    "nome": "Dervio",
    "provincia": "LC",
@@ -10263,23 +9871,6 @@
    "ecocentri": "ecocentri/conser-vco-und-druogno.json"
   },
   {
-   "id": "dubino",
-   "nome": "Dubino",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.153,
-   "lon": 9.4609,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/dubino/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "dumenza",
    "nome": "Dumenza",
    "provincia": "VA",
@@ -10452,23 +10043,6 @@
      "id": "unica",
      "nome": "Area intensa e area vasta",
      "file": "comuni/fabro/zona-unica.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "id": "faedo-valtellino",
-   "nome": "Faedo Valtellino",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1531,
-   "lon": 9.9063,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/faedo-valtellino/zona-da-confermare.json",
      "valido_al": "2026-12-31"
     }
    ]
@@ -10918,23 +10492,6 @@
    ]
   },
   {
-   "id": "forcola",
-   "nome": "Forcola",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1582,
-   "lon": 9.6611,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/forcola/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "forlimpopoli",
    "nome": "Forlimpopoli",
    "provincia": "FC",
@@ -11273,24 +10830,6 @@
    "zone_url": "https://www.sileaspa.it/calendario-raccolta-rifiuti/"
   },
   {
-   "id": "gardone-riviera",
-   "nome": "Gardone Riviera",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.618785,
-   "lon": 10.559101,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/gardone-riviera/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-gardone-riviera.json"
-  },
-  {
    "id": "gardone-val-trompia",
    "nome": "Gardone Val Trompia",
    "provincia": "BS",
@@ -11329,24 +10868,6 @@
     }
    ],
    "zone_url": "https://www.consorziomedionovarese.it/it-it/rifiuti/rifiuti/calendario"
-  },
-  {
-   "id": "gargnano",
-   "nome": "Gargnano",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.688138,
-   "lon": 10.663501,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/gargnano/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-gargnano.json"
   },
   {
    "id": "garlate",
@@ -12211,42 +11732,6 @@
    ]
   },
   {
-   "id": "grosio",
-   "nome": "Grosio",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.2973,
-   "lon": 10.2757,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/grosio/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/secam-und-grosio.json",
-   "regole": "regole/secam-und-grosio.json"
-  },
-  {
-   "id": "grosotto",
-   "nome": "Grosotto",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.2788,
-   "lon": 10.2571,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/grosotto/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "grosso",
    "nome": "Grosso",
    "provincia": "TO",
@@ -13004,23 +12489,6 @@
    "zone_url": "https://www.geofor.it/lajatico/"
   },
   {
-   "id": "lanzada",
-   "nome": "Lanzada",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.2694,
-   "lon": 9.8739,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/lanzada/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "lanzo-torinese",
    "nome": "Lanzo Torinese",
    "provincia": "TO",
@@ -13710,25 +13178,6 @@
    "zone_url": "https://www.covar14.it/it/servizi-e-impianti/servizi/calendario-di-raccolta"
   },
   {
-   "id": "lonato-del-garda",
-   "nome": "Lonato del Garda",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.461039,
-   "lon": 10.484535,
-   "zone_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/eco-calendari-2026",
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/lonato-del-garda/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-lonato-del-garda.json"
-  },
-  {
    "id": "loranze",
    "nome": "Loranzè",
    "provincia": "TO",
@@ -14258,24 +13707,6 @@
    "zone_url": "https://www.sileaspa.it/calendario-raccolta-rifiuti/"
   },
   {
-   "id": "manerba-del-garda",
-   "nome": "Manerba del Garda",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.556043,
-   "lon": 10.562593,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/manerba-del-garda/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-manerba-del-garda.json"
-  },
-  {
    "id": "manerbio",
    "nome": "Manerbio",
    "provincia": "BS",
@@ -14313,23 +13744,6 @@
      "id": "unica",
      "nome": "Raccolta ordinaria · attività",
      "file": "comuni/mango/zona-unica.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "id": "mantello",
-   "nome": "Mantello",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1529,
-   "lon": 9.488,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/mantello/zona-da-confermare.json",
      "valido_al": "2026-12-31"
     }
    ]
@@ -14781,23 +14195,6 @@
    ]
   },
   {
-   "id": "mazzo-di-valtellina",
-   "nome": "Mazzo di Valtellina",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.2565,
-   "lon": 10.2548,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/mazzo-di-valtellina/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "mazze",
    "nome": "Mazzè",
    "provincia": "TO",
@@ -14920,25 +14317,6 @@
      "id": "cintura-urbana-4",
      "nome": "Cintura urbana 4",
      "file": "comuni/meldola/zona-cintura-urbana-4.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "id": "melegnano",
-   "nome": "Melegnano",
-   "provincia": "MI",
-   "gestore": "CEM Ambiente",
-   "consorzio": "cem-ambiente-und",
-   "lat": 45.358789,
-   "lon": 9.323976,
-   "zone_url": "https://www.cemambiente.it/cemfacile/?citta=Melegnano",
-   "ecocentri": "ecocentri/cem-und-melegnano.json",
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/melegnano/zona-turni-da-confermare.json",
      "valido_al": "2026-12-31"
     }
    ]
@@ -15238,25 +14616,6 @@
      "valido_al": "2026-12-31"
     }
    ]
-  },
-  {
-   "id": "misinto",
-   "nome": "Misinto",
-   "provincia": "MB",
-   "gestore": "Gelsia Ambiente",
-   "consorzio": "gelsia-und",
-   "lat": 45.662375,
-   "lon": 9.083941,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/misinto/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/gelsia-und-misinto.json",
-   "regole": "regole/gelsia-und-misinto.json"
   },
   {
    "id": "missaglia",
@@ -15730,24 +15089,6 @@
    ]
   },
   {
-   "id": "moniga-del-garda",
-   "nome": "Moniga del Garda",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.528523,
-   "lon": 10.537573,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/moniga-del-garda/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-moniga-del-garda.json"
-  },
-  {
    "id": "monopoli",
    "nome": "Monopoli",
    "provincia": "BA",
@@ -15776,25 +15117,6 @@
      "valido_al": "2026-12-31"
     }
    ]
-  },
-  {
-   "id": "montagna-in-valtellina",
-   "nome": "Montagna in Valtellina",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1782,
-   "lon": 9.9006,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/montagna-in-valtellina/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/secam-und-montagna-in-valtellina.json",
-   "regole": "regole/secam-und-ventina.json"
   },
   {
    "id": "montaldo-roero",
@@ -16931,25 +16253,6 @@
    "ecocentri": "ecocentri/conser-vco-und-nonio.json"
   },
   {
-   "id": "nova-milanese",
-   "nome": "Nova Milanese",
-   "provincia": "MB",
-   "gestore": "Gelsia Ambiente",
-   "consorzio": "gelsia-und",
-   "lat": 45.58929,
-   "lon": 9.20034,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/nova-milanese/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/gelsia-und-nova-milanese.json",
-   "regole": "regole/gelsia-und-nova-milanese.json"
-  },
-  {
    "id": "nova-siri",
    "nome": "Nova Siri",
    "provincia": "MT",
@@ -16981,23 +16284,6 @@
      "id": "stradale",
      "nome": "Circuito stradale · informazioni UND",
      "file": "comuni/novalesa/zona-stradale.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "id": "novate-mezzola",
-   "nome": "Novate Mezzola",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.222,
-   "lon": 9.4468,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/novate-mezzola/zona-da-confermare.json",
      "valido_al": "2026-12-31"
     }
    ]
@@ -17035,25 +16321,6 @@
     }
    ],
    "zone_url": "https://www.apricaspa.it/it/offanengo"
-  },
-  {
-   "id": "offlaga",
-   "nome": "Offlaga",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.386133,
-   "lon": 10.117457,
-   "zone_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/eco-calendari-2026",
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/offlaga/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-offlaga.json"
   },
   {
    "id": "oggebbio",
@@ -17635,24 +16902,6 @@
      "valido_al": "2026-12-31"
     }
    ]
-  },
-  {
-   "id": "padenghe-sul-garda",
-   "nome": "Padenghe sul Garda",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.509584,
-   "lon": 10.506376,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/padenghe-sul-garda/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-padenghe-sul-garda.json"
   },
   {
    "id": "paderno-franciacorta",
@@ -18595,23 +17844,6 @@
    "zone_url": "https://serviziambientali.idealservice.it/it/comuni/piansano/calendario?tipologiaUtenza=non-domestica"
   },
   {
-   "id": "piateda",
-   "nome": "Piateda",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1598,
-   "lon": 9.9389,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/piateda/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "piazza-brembana",
    "nome": "Piazza Brembana",
    "provincia": "BG",
@@ -19098,23 +18330,6 @@
    ]
   },
   {
-   "id": "poggiridenti",
-   "nome": "Poggiridenti",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1759,
-   "lon": 9.9287,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/poggiridenti/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "pogno",
    "nome": "Pogno",
    "provincia": "NO",
@@ -19253,24 +18468,6 @@
    ]
   },
   {
-   "id": "polpenazze-del-garda",
-   "nome": "Polpenazze del Garda",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.551185,
-   "lon": 10.504875,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/polpenazze-del-garda/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-polpenazze-del-garda.json"
-  },
-  {
    "id": "pomaretto",
    "nome": "Pomaretto",
    "provincia": "TO",
@@ -19365,23 +18562,6 @@
    ]
   },
   {
-   "id": "ponte-in-valtellina",
-   "nome": "Ponte in Valtellina",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1744,
-   "lon": 9.9775,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/ponte-in-valtellina/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "pontedera",
    "nome": "Pontedera",
    "provincia": "PI",
@@ -19398,25 +18578,6 @@
     }
    ],
    "zone_url": "https://www.geofor.it/pontedera/calendario-raccolta-porta-a-porta-pontedera/"
-  },
-  {
-   "id": "pontevico",
-   "nome": "Pontevico",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.274374,
-   "lon": 10.092471,
-   "zone_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/eco-calendari-2026",
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/pontevico/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-pontevico.json"
   },
   {
    "id": "ponti-sul-mincio",
@@ -19659,24 +18820,6 @@
    ]
   },
   {
-   "id": "pozzolengo",
-   "nome": "Pozzolengo",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.40597,
-   "lon": 10.631373,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/pozzolengo/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-pozzolengo.json"
-  },
-  {
    "id": "pozzuolo-martesana",
    "nome": "Pozzuolo Martesana",
    "provincia": "MI",
@@ -19793,23 +18936,6 @@
      "id": "cartone-commerciale",
      "nome": "Cartone commerciale",
      "file": "comuni/prascorsano/zona-cartone-commerciale.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "id": "prata-camportaccio",
-   "nome": "Prata Camportaccio",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.3064,
-   "lon": 9.395,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/prata-camportaccio/zona-da-confermare.json",
      "valido_al": "2026-12-31"
     }
    ]
@@ -20032,24 +19158,6 @@
    "zone_url": "https://www.sileaspa.it/calendario-raccolta-rifiuti/"
   },
   {
-   "id": "prevalle",
-   "nome": "Prevalle",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.551482,
-   "lon": 10.421857,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/prevalle/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-prevalle.json"
-  },
-  {
    "id": "primaluna",
    "nome": "Primaluna",
    "provincia": "LC",
@@ -20101,24 +19209,6 @@
     }
    ],
    "zone_url": "https://serviziambientali.idealservice.it/it/comuni/proceno/calendario?tipologiaUtenza=non-domestica"
-  },
-  {
-   "id": "puegnago-del-garda",
-   "nome": "Puegnago del Garda",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.565692,
-   "lon": 10.51147,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/puegnago-del-garda/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-puegnago-del-garda.json"
   },
   {
    "id": "pusiano",
@@ -20368,23 +19458,6 @@
      "id": "unica",
      "nome": "Zona unica",
      "file": "comuni/ranzanico/zona-unica.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "id": "rasura",
-   "nome": "Rasura",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1007,
-   "lon": 9.5529,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/rasura/zona-da-confermare.json",
      "valido_al": "2026-12-31"
     }
    ]
@@ -21058,23 +20131,6 @@
    ]
   },
   {
-   "id": "rogolo",
-   "nome": "Rogolo",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1363,
-   "lon": 9.4879,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/rogolo/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "roletto",
    "nome": "Roletto",
    "provincia": "TO",
@@ -21656,23 +20712,6 @@
    "ecocentri": "ecocentri/garda-und-salo.json"
   },
   {
-   "id": "samolaco",
-   "nome": "Samolaco",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.2442,
-   "lon": 9.3951,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/samolaco/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "samone",
    "nome": "Samone",
    "provincia": "TO",
@@ -21825,24 +20864,6 @@
    ]
   },
   {
-   "id": "san-felice-del-benaco",
-   "nome": "San Felice del Benaco",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.589546,
-   "lon": 10.551733,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/san-felice-del-benaco/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-san-felice-del-benaco.json"
-  },
-  {
    "id": "san-francesco-al-campo",
    "nome": "San Francesco al Campo",
    "provincia": "TO",
@@ -21891,23 +20912,6 @@
      "nome": "Eco-Punti e servizi dedicati",
      "file": "comuni/san-germano-chisone/zona-ecopunti-e-servizi-dedicati.json",
      "valido_al": "2027-12-31"
-    }
-   ]
-  },
-  {
-   "id": "san-giacomo-filippo",
-   "nome": "San Giacomo Filippo",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.3371,
-   "lon": 9.3704,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/san-giacomo-filippo/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
     }
    ]
   },
@@ -23342,24 +22346,6 @@
    "zone_url": "https://www.consorziomedionovarese.it/it-it/rifiuti/rifiuti/calendario"
   },
   {
-   "id": "soiano-del-lago",
-   "nome": "Soiano del Lago",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.527784,
-   "lon": 10.512675,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/soiano-del-lago/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-soiano-del-lago.json"
-  },
-  {
    "id": "solbiate-arno",
    "nome": "Solbiate Arno",
    "provincia": "VA",
@@ -23441,23 +22427,6 @@
      "id": "unica",
      "nome": "Raccolta ordinaria · attività",
      "file": "comuni/sommariva-del-bosco/zona-unica.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "id": "sondalo",
-   "nome": "Sondalo",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.332,
-   "lon": 10.3237,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/sondalo/zona-da-confermare.json",
      "valido_al": "2026-12-31"
     }
    ]
@@ -23680,23 +22649,6 @@
      "nome": "Zona unica",
      "file": "comuni/spresiano/zona-unica.json",
      "valido_al": "2028-01-31"
-    }
-   ]
-  },
-  {
-   "id": "spriana",
-   "nome": "Spriana",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.2201,
-   "lon": 9.8645,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/spriana/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
     }
    ]
   },
@@ -23991,23 +22943,6 @@
     }
    ],
    "zone_url": "https://valpeambiente.it/p/gestione-rifiuti/calendari/calendari-uma"
-  },
-  {
-   "id": "talamona",
-   "nome": "Talamona",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1375,
-   "lon": 9.6095,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/talamona/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
   },
   {
    "id": "tarantasca",
@@ -24310,23 +23245,6 @@
    "zone_url": "https://www.sileaspa.it/calendario-raccolta-rifiuti/"
   },
   {
-   "id": "torre-di-santa-maria",
-   "nome": "Torre di Santa Maria",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.2326,
-   "lon": 9.8521,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/torre-di-santa-maria/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "torrevecchia-pia",
    "nome": "Torrevecchia Pia",
    "provincia": "PV",
@@ -24343,24 +23261,6 @@
      "valido_al": "2027-01-31"
     }
    ]
-  },
-  {
-   "id": "toscolano-maderno",
-   "nome": "Toscolano-Maderno",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.63453,
-   "lon": 10.609521,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/toscolano-maderno/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-toscolano-maderno.json"
   },
   {
    "id": "trambileno",
@@ -24412,23 +23312,6 @@
      "id": "servizi",
      "nome": "Servizi per le attività",
      "file": "comuni/trani/zona-servizi.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "id": "traona",
-   "nome": "Traona",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1469,
-   "lon": 9.5268,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/traona/zona-da-confermare.json",
      "valido_al": "2026-12-31"
     }
    ]
@@ -24576,24 +23459,6 @@
    ]
   },
   {
-   "id": "tremosine-sul-garda",
-   "nome": "Tremosine sul Garda",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.771079,
-   "lon": 10.760773,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/tremosine-sul-garda/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-tremosine-sul-garda.json"
-  },
-  {
    "id": "trento",
    "nome": "Trento",
    "provincia": "TN",
@@ -24708,23 +23573,6 @@
    ]
   },
   {
-   "id": "tresivio",
-   "nome": "Tresivio",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1747,
-   "lon": 9.9454,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/tresivio/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "trevignano",
    "nome": "Trevignano",
    "provincia": "TV",
@@ -24788,24 +23636,6 @@
      "valido_al": "2027-01-31"
     }
    ]
-  },
-  {
-   "id": "trezzo-tinella",
-   "nome": "Trezzo Tinella",
-   "provincia": "CN",
-   "gestore": "STR – Verde Gufo (CoAbSeR)",
-   "consorzio": "str-coabser-und",
-   "lat": 44.677,
-   "lon": 8.1076,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Calendario attività da confermare",
-     "file": "comuni/trezzo-tinella/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "zone_url": "https://www.comune.trezzotinella.cn.it/it-it/amministrazione/trasparenza-gestione-rifiuti/d-calendario-orari-e-modalita-di-raccolta-dei-rifiuti"
   },
   {
    "id": "trezzo-sull-adda",
@@ -24873,25 +23703,6 @@
      "valido_al": "2026-12-31"
     }
    ]
-  },
-  {
-   "id": "triuggio",
-   "nome": "Triuggio",
-   "provincia": "MB",
-   "gestore": "Gelsia Ambiente",
-   "consorzio": "gelsia-und",
-   "lat": 45.661364,
-   "lon": 9.267441,
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/triuggio/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/gelsia-und-triuggio.json",
-   "regole": "regole/gelsia-und-triuggio.json"
   },
   {
    "id": "trofarello",
@@ -25179,23 +23990,6 @@
    "zone_url": "https://www.ambienteservizi.net/comuni/vajont"
   },
   {
-   "id": "val-masino",
-   "nome": "Val Masino",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.2111,
-   "lon": 9.6366,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/val-masino/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "val-della-torre",
    "nome": "Val della Torre",
    "provincia": "TO",
@@ -25315,23 +24109,6 @@
      "id": "alimentari",
      "nome": "Attività che somministrano alimenti",
      "file": "comuni/valenzano/zona-alimentari.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "id": "valfurva",
-   "nome": "Valfurva",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.4631,
-   "lon": 10.4109,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/valfurva/zona-da-confermare.json",
      "valido_al": "2026-12-31"
     }
    ]
@@ -25990,23 +24767,6 @@
    "ecocentri": "ecocentri/conser-vco-und-verbania.json"
   },
   {
-   "id": "verceia",
-   "nome": "Verceia",
-   "provincia": "SO",
-   "gestore": "SECAM S.p.A.",
-   "consorzio": "secam-und",
-   "lat": 46.1966,
-   "lon": 9.4528,
-   "zone": [
-    {
-     "id": "da-confermare",
-     "nome": "Scheda attività",
-     "file": "comuni/verceia/zona-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ]
-  },
-  {
    "id": "vercurago",
    "nome": "Vercurago",
    "provincia": "LC",
@@ -26058,25 +24818,6 @@
      "valido_al": "2026-12-31"
     }
    ]
-  },
-  {
-   "id": "verolanuova",
-   "nome": "Verolanuova",
-   "provincia": "BS",
-   "gestore": "Garda Uno",
-   "consorzio": "garda-uno-und",
-   "lat": 45.328581,
-   "lon": 10.076086,
-   "zone_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/eco-calendari-2026",
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · turni da confermare",
-     "file": "comuni/verolanuova/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
-    }
-   ],
-   "ecocentri": "ecocentri/garda-und-verolanuova.json"
   },
   {
    "id": "verolengo",
@@ -27131,24 +25872,6 @@
      "nome": "Zona unica",
      "file": "comuni/zero-branco/zona-unica.json",
      "valido_al": "2028-01-31"
-    }
-   ]
-  },
-  {
-   "id": "zogno",
-   "nome": "Zogno",
-   "provincia": "BG",
-   "gestore": "Servizi Comunali S.p.A.",
-   "lat": 45.793706,
-   "lon": 9.666203,
-   "consorzio": "servizi-comunali-und-zogno",
-   "zone_url": "https://www.servizicomunali.it/area-cittadini/comune-zogno/",
-   "zone": [
-    {
-     "id": "turni-da-confermare",
-     "nome": "Servizi per le attività · zona da confermare",
-     "file": "comuni/zogno/zona-turni-da-confermare.json",
-     "valido_al": "2026-12-31"
     }
    ]
   },
