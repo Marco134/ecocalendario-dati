@@ -26581,6 +26581,48 @@
       "zone_url": "https://www.teknoserviceitalia.com/piemonte/torino/vistrorio/"
     },
     {
+      "id": "viterbo",
+      "nome": "Viterbo",
+      "provincia": "VT",
+      "gestore": "Viterbo Ambiente",
+      "lat": 42.4174,
+      "lon": 12.1047,
+      "zone": [
+        {
+          "id": "zona-1",
+          "nome": "Zona 1",
+          "file": "comuni/viterbo/zona-zona-1.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-2",
+          "nome": "Zona 2",
+          "file": "comuni/viterbo/zona-zona-2.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-3",
+          "nome": "Zona 3",
+          "file": "comuni/viterbo/zona-zona-3.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-4",
+          "nome": "Zona 4",
+          "file": "comuni/viterbo/zona-zona-4.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "centro-storico",
+          "nome": "Centro storico",
+          "file": "comuni/viterbo/zona-centro-storico.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://viterboambiente.net/pagine/calendari-viterbo",
+      "ecocentri": "ecocentri/viterbo-ambiente.json"
+    },
+    {
       "id": "vittorio-veneto",
       "nome": "Vittorio Veneto",
       "provincia": "TV",

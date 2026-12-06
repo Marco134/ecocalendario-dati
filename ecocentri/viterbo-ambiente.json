@@ -1,0 +1,74 @@
+{
+ "schema": 1,
+ "aggiornato": "2026-12-06",
+ "gestore": "Viterbo Ambiente",
+ "fonte": "https://viterboambiente.net/pagine/centri-di-raccolta-comunali-viterbo",
+ "numero_verde": "800 81 48 48",
+ "orari_numero_verde": "solo da rete fissa; da cellulare 0761 253997. Lun–ven 8:30–13:30 e 14:30–16:20",
+ "accesso": "Per gli iscritti alla TARI del Comune di Viterbo, con documento e copia dell’ultimo avviso o pagamento TARI. Il secco residuo non è accettato.",
+ "avviso": "Festivi chiuso. Plastiche dure solo al CCR Poggino.",
+ "centri": [
+  {
+   "id": "viterbo-poggino",
+   "tipo": "raccolta",
+   "comune": "Viterbo",
+   "indirizzo": "CCR Poggino, via Duilio Mainella",
+   "per": "domestiche e attività",
+   "orari": {
+    "1": [
+     [
+      "07:00",
+      "18:20"
+     ]
+    ],
+    "3": [
+     [
+      "07:00",
+      "18:20"
+     ]
+    ],
+    "6": [
+     [
+      "07:00",
+      "12:40"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "avviso": "",
+   "lat": 42.4429,
+   "lon": 12.09
+  },
+  {
+   "id": "viterbo-grotte-santo-stefano",
+   "tipo": "raccolta",
+   "comune": "Viterbo",
+   "indirizzo": "CCR Grotte Santo Stefano, via Lucca",
+   "per": "domestiche e attività",
+   "orari": {
+    "2": [
+     [
+      "07:00",
+      "12:40"
+     ]
+    ],
+    "4": [
+     [
+      "07:00",
+      "12:40"
+     ]
+    ],
+    "5": [
+     [
+      "07:00",
+      "18:20"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "avviso": "",
+   "lat": 42.5141,
+   "lon": 12.1661
+  }
+ ]
+}
