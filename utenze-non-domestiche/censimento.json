@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1737,
+ "totale": 1740,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -18361,6 +18361,36 @@
    "fonte": null,
    "verificato": "2026-12-06",
    "nota": "Calendario utenze domestiche 2027 da rumentologo.it (gestore). UND da verificare."
+  },
+  {
+   "id": "monforte-san-giorgio",
+   "nome": "Monforte San Giorgio",
+   "provincia": "ME",
+   "gestore": "Caruter (ARO Valle del Mela)",
+   "stato": "fonte_individuata",
+   "fonte": "https://monforte-san-giorgio-api.municipiumapp.it/s3/4188/allegati/calendario-monforte-san-giorgio.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Schema settimanale per utenze domestiche e commerciali sul sito del Comune; UND da verificare."
+  },
+  {
+   "id": "lucca",
+   "nome": "Lucca",
+   "provincia": "LU",
+   "gestore": "Sistema Ambiente S.p.A.",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.sistemaambientelucca.it/it/la-raccolta/la-raccolta-differenziata-nella-periferia/",
+   "verificato": "2026-12-06",
+   "nota": "Utenze domestiche periferia (3 zone) dal sito del gestore; centro storico a isole ecologiche. UND (grandi utenze, centro storico) da verificare."
+  },
+  {
+   "id": "maniace",
+   "nome": "Maniace",
+   "provincia": "CT",
+   "gestore": "Comune di Maniace",
+   "stato": "fonte_individuata",
+   "fonte": "https://maniace-api.municipiumapp.it/s3/3817/allegati/rifiuti/_calendario_portaaporta_comunedimaniace.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Schema settimanale sul sito del Comune; UND da verificare."
   }
  ]
 }

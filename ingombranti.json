@@ -7118,6 +7118,44 @@
         "For bulky waste check the operator website (rumentologo.it) or the municipal collection centre.",
         "Servizi Comunali toll-free number: 800 452 616."
       ]
+    },
+    {
+      "id": "caruter-monforte-san-giorgio",
+      "nome": "Caruter – Monforte San Giorgio",
+      "gestori": [],
+      "comuni": [
+        "monforte-san-giorgio"
+      ],
+      "telefono": "800196868",
+      "prenota_url": null,
+      "prenotazione": true,
+      "fonte": "https://monforte-san-giorgio-api.municipiumapp.it/s3/4188/allegati/calendario-monforte-san-giorgio.pdf",
+      "verificato": "2026-12-06",
+      "regole": [
+        "Ritiro di ingombranti e RAEE da prenotare al numero verde 800 196868 (lun–ven 9:00–13:00) o via email a segnalazioni@caruter.it."
+      ],
+      "regole_en": [
+        "Bulky waste and WEEE pickup by booking at 800 196868 (Mon–Fri 9:00–13:00) or segnalazioni@caruter.it."
+      ]
+    },
+    {
+      "id": "maniace",
+      "nome": "Comune di Maniace",
+      "gestori": [],
+      "comuni": [
+        "maniace"
+      ],
+      "telefono": "095690139",
+      "prenota_url": null,
+      "prenotazione": true,
+      "fonte": "https://maniace-api.municipiumapp.it/s3/3817/allegati/rifiuti/_calendario_portaaporta_comunedimaniace.pdf",
+      "verificato": "2026-12-06",
+      "regole": [
+        "Rifiuti ingombranti: ritiro su richiesta. Informazioni e prenotazioni al numero comunale 095 690139 o al numero verde 800 328 550."
+      ],
+      "regole_en": [
+        "Bulky waste: pickup on request. Info and booking: 095 690139 or toll-free 800 328 550."
+      ]
     }
   ]
 }

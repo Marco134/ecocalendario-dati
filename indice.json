@@ -14777,6 +14777,41 @@
       "consorzio": "lubriano"
     },
     {
+      "id": "lucca",
+      "nome": "Lucca",
+      "provincia": "LU",
+      "gestore": "Sistema Ambiente S.p.A.",
+      "lat": 43.8443,
+      "lon": 10.5015,
+      "zone": [
+        {
+          "id": "zona-gialla",
+          "nome": "Zona Gialla",
+          "file": "comuni/lucca/zona-zona-gialla.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-rossa",
+          "nome": "Zona Rossa",
+          "file": "comuni/lucca/zona-zona-rossa.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-blu",
+          "nome": "Zona Blu",
+          "file": "comuni/lucca/zona-zona-blu.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "centro-storico",
+          "nome": "Centro storico",
+          "file": "comuni/lucca/zona-centro-storico.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.sistemaambientelucca.it/it/la-raccolta/la-raccolta-differenziata-nella-periferia/"
+    },
+    {
       "id": "lugnano-in-teverina",
       "nome": "Lugnano in Teverina",
       "provincia": "TR",
@@ -15306,6 +15341,22 @@
           "nome": "Zona unica",
           "file": "comuni/mango/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "maniace",
+      "nome": "Maniace",
+      "provincia": "CT",
+      "gestore": "Comune di Maniace",
+      "lat": 37.862,
+      "lon": 14.8078,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/maniace/zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -16731,6 +16782,22 @@
           "nome": "Zona unica",
           "file": "comuni/monforte-d-alba/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "monforte-san-giorgio",
+      "nome": "Monforte San Giorgio",
+      "provincia": "ME",
+      "gestore": "Caruter (ARO Valle del Mela)",
+      "lat": 38.1569,
+      "lon": 15.3835,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/monforte-san-giorgio/zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
