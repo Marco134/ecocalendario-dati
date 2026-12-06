@@ -1122,6 +1122,90 @@
       ]
     },
     {
+      "id": "arzignano",
+      "nome": "Arzignano",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.521,
+      "lon": 11.3323,
+      "zone": [
+        {
+          "id": "zona-1-vetro-zona-viola",
+          "nome": "Zona 1 · vetro zona viola",
+          "file": "comuni/arzignano/zona-zona-1-vetro-zona-viola.json",
+          "valido_al": "2028-01-07"
+        },
+        {
+          "id": "zona-1-vetro-zona-gialla",
+          "nome": "Zona 1 · vetro zona gialla",
+          "file": "comuni/arzignano/zona-zona-1-vetro-zona-gialla.json",
+          "valido_al": "2028-01-07"
+        },
+        {
+          "id": "zona-1-vetro-zona-rosa",
+          "nome": "Zona 1 · vetro zona rosa",
+          "file": "comuni/arzignano/zona-zona-1-vetro-zona-rosa.json",
+          "valido_al": "2028-01-07"
+        },
+        {
+          "id": "zona-1-vetro-zona-verde",
+          "nome": "Zona 1 · vetro zona verde",
+          "file": "comuni/arzignano/zona-zona-1-vetro-zona-verde.json",
+          "valido_al": "2028-01-07"
+        },
+        {
+          "id": "zona-1-vetro-zona-blu",
+          "nome": "Zona 1 · vetro zona blu",
+          "file": "comuni/arzignano/zona-zona-1-vetro-zona-blu.json",
+          "valido_al": "2028-01-07"
+        },
+        {
+          "id": "zona-1-vetro-zona-arancione",
+          "nome": "Zona 1 · vetro zona arancione",
+          "file": "comuni/arzignano/zona-zona-1-vetro-zona-arancione.json",
+          "valido_al": "2028-01-07"
+        },
+        {
+          "id": "zona-2-vetro-zona-viola",
+          "nome": "Zona 2 · vetro zona viola",
+          "file": "comuni/arzignano/zona-zona-2-vetro-zona-viola.json",
+          "valido_al": "2028-01-07"
+        },
+        {
+          "id": "zona-2-vetro-zona-gialla",
+          "nome": "Zona 2 · vetro zona gialla",
+          "file": "comuni/arzignano/zona-zona-2-vetro-zona-gialla.json",
+          "valido_al": "2028-01-07"
+        },
+        {
+          "id": "zona-2-vetro-zona-rosa",
+          "nome": "Zona 2 · vetro zona rosa",
+          "file": "comuni/arzignano/zona-zona-2-vetro-zona-rosa.json",
+          "valido_al": "2028-01-07"
+        },
+        {
+          "id": "zona-2-vetro-zona-verde",
+          "nome": "Zona 2 · vetro zona verde",
+          "file": "comuni/arzignano/zona-zona-2-vetro-zona-verde.json",
+          "valido_al": "2028-01-07"
+        },
+        {
+          "id": "zona-2-vetro-zona-blu",
+          "nome": "Zona 2 · vetro zona blu",
+          "file": "comuni/arzignano/zona-zona-2-vetro-zona-blu.json",
+          "valido_al": "2028-01-07"
+        },
+        {
+          "id": "zona-2-vetro-zona-arancione",
+          "nome": "Zona 2 · vetro zona arancione",
+          "file": "comuni/arzignano/zona-zona-2-vetro-zona-arancione.json",
+          "valido_al": "2028-01-07"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-arzignano.json"
+    },
+    {
       "id": "asciano",
       "nome": "Asciano",
       "provincia": "SI",
@@ -3359,6 +3443,30 @@
           "valido_al": "2028-01-31"
         }
       ]
+    },
+    {
+      "id": "brendola",
+      "nome": "Brendola",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.4694,
+      "lon": 11.4552,
+      "zone": [
+        {
+          "id": "vetro-zona-1-gialla",
+          "nome": "vetro zona 1 (gialla)",
+          "file": "comuni/brendola/zona-vetro-zona-1-gialla.json",
+          "valido_al": "2028-01-06"
+        },
+        {
+          "id": "vetro-zona-2-verde",
+          "nome": "vetro zona 2 (verde)",
+          "file": "comuni/brendola/zona-vetro-zona-2-verde.json",
+          "valido_al": "2028-01-06"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-brendola.json"
     },
     {
       "id": "breno",
@@ -7484,6 +7592,66 @@
       "zone_url": "https://www.cisaweb.info/it-it/comune/chialamberto/servizi-/servizi/calendari-di-raccolta"
     },
     {
+      "id": "chiampo",
+      "nome": "Chiampo",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.5448,
+      "lon": 11.2817,
+      "zone": [
+        {
+          "id": "zona-1-vetro-zona-a",
+          "nome": "Zona 1 · vetro zona A",
+          "file": "comuni/chiampo/zona-zona-1-vetro-zona-a.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "zona-1-vetro-zona-b",
+          "nome": "Zona 1 · vetro zona B",
+          "file": "comuni/chiampo/zona-zona-1-vetro-zona-b.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "zona-1-vetro-zona-c",
+          "nome": "Zona 1 · vetro zona C",
+          "file": "comuni/chiampo/zona-zona-1-vetro-zona-c.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "zona-1-vetro-zona-d",
+          "nome": "Zona 1 · vetro zona D",
+          "file": "comuni/chiampo/zona-zona-1-vetro-zona-d.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "zona-2-vetro-zona-a",
+          "nome": "Zona 2 · vetro zona A",
+          "file": "comuni/chiampo/zona-zona-2-vetro-zona-a.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "zona-2-vetro-zona-b",
+          "nome": "Zona 2 · vetro zona B",
+          "file": "comuni/chiampo/zona-zona-2-vetro-zona-b.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "zona-2-vetro-zona-c",
+          "nome": "Zona 2 · vetro zona C",
+          "file": "comuni/chiampo/zona-zona-2-vetro-zona-c.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "zona-2-vetro-zona-d",
+          "nome": "Zona 2 · vetro zona D",
+          "file": "comuni/chiampo/zona-zona-2-vetro-zona-d.json",
+          "valido_al": "2028-01-08"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-chiampo.json"
+    },
+    {
       "id": "chianocco",
       "nome": "Chianocco",
       "provincia": "TO",
@@ -8941,6 +9109,66 @@
       ]
     },
     {
+      "id": "cornedo-vicentino",
+      "nome": "Cornedo Vicentino",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.6141,
+      "lon": 11.3432,
+      "zone": [
+        {
+          "id": "centro-vetro-zona-1",
+          "nome": "Centro · vetro zona 1",
+          "file": "comuni/cornedo-vicentino/zona-centro-vetro-zona-1.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "centro-vetro-zona-2",
+          "nome": "Centro · vetro zona 2",
+          "file": "comuni/cornedo-vicentino/zona-centro-vetro-zona-2.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "centro-vetro-zona-3",
+          "nome": "Centro · vetro zona 3",
+          "file": "comuni/cornedo-vicentino/zona-centro-vetro-zona-3.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "centro-vetro-zona-4",
+          "nome": "Centro · vetro zona 4",
+          "file": "comuni/cornedo-vicentino/zona-centro-vetro-zona-4.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "frazioni-vetro-zona-1",
+          "nome": "Frazioni · vetro zona 1",
+          "file": "comuni/cornedo-vicentino/zona-frazioni-vetro-zona-1.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "frazioni-vetro-zona-2",
+          "nome": "Frazioni · vetro zona 2",
+          "file": "comuni/cornedo-vicentino/zona-frazioni-vetro-zona-2.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "frazioni-vetro-zona-3",
+          "nome": "Frazioni · vetro zona 3",
+          "file": "comuni/cornedo-vicentino/zona-frazioni-vetro-zona-3.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "frazioni-vetro-zona-4",
+          "nome": "Frazioni · vetro zona 4",
+          "file": "comuni/cornedo-vicentino/zona-frazioni-vetro-zona-4.json",
+          "valido_al": "2028-01-08"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-cornedo-vicentino.json"
+    },
+    {
       "id": "cornegliano-laudense",
       "nome": "Cornegliano Laudense",
       "provincia": "LO",
@@ -9234,6 +9462,42 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "creazzo",
+      "nome": "Creazzo",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.5319,
+      "lon": 11.4789,
+      "zone": [
+        {
+          "id": "vetro-zona-1",
+          "nome": "vetro zona 1",
+          "file": "comuni/creazzo/zona-vetro-zona-1.json",
+          "valido_al": "2028-01-05"
+        },
+        {
+          "id": "vetro-zona-2",
+          "nome": "vetro zona 2",
+          "file": "comuni/creazzo/zona-vetro-zona-2.json",
+          "valido_al": "2028-01-05"
+        },
+        {
+          "id": "vetro-zona-3",
+          "nome": "vetro zona 3",
+          "file": "comuni/creazzo/zona-vetro-zona-3.json",
+          "valido_al": "2028-01-05"
+        },
+        {
+          "id": "vetro-zona-4",
+          "nome": "vetro zona 4",
+          "file": "comuni/creazzo/zona-vetro-zona-4.json",
+          "valido_al": "2028-01-05"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-creazzo.json"
     },
     {
       "id": "credera-rubbiano",
@@ -15811,6 +16075,42 @@
       "zone_url": "https://www.sileaspa.it/wp-content/uploads/2025/12/MMarenzo-cap-ecocalendario26_web.pdf"
     },
     {
+      "id": "montebello-vicentino",
+      "nome": "Montebello Vicentino",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.4576,
+      "lon": 11.3858,
+      "zone": [
+        {
+          "id": "centro-vetro-zona-1",
+          "nome": "Centro · vetro zona 1",
+          "file": "comuni/montebello-vicentino/zona-centro-vetro-zona-1.json",
+          "valido_al": "2028-01-07"
+        },
+        {
+          "id": "centro-vetro-zona-2",
+          "nome": "Centro · vetro zona 2",
+          "file": "comuni/montebello-vicentino/zona-centro-vetro-zona-2.json",
+          "valido_al": "2028-01-07"
+        },
+        {
+          "id": "fuori-centro-vetro-zona-1",
+          "nome": "Fuori centro · vetro zona 1",
+          "file": "comuni/montebello-vicentino/zona-fuori-centro-vetro-zona-1.json",
+          "valido_al": "2028-01-07"
+        },
+        {
+          "id": "fuori-centro-vetro-zona-2",
+          "nome": "Fuori centro · vetro zona 2",
+          "file": "comuni/montebello-vicentino/zona-fuori-centro-vetro-zona-2.json",
+          "valido_al": "2028-01-07"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-montebello-vicentino.json"
+    },
+    {
       "id": "montebelluna",
       "nome": "Montebelluna",
       "provincia": "TV",
@@ -15881,6 +16181,114 @@
         }
       ],
       "zone_url": "https://www.cosptecnoservice.it/raccolta-differenziata-montecchio/"
+    },
+    {
+      "id": "montecchio-maggiore",
+      "nome": "Montecchio Maggiore",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.5058,
+      "lon": 11.4073,
+      "zone": [
+        {
+          "id": "zona-1-centro-vetro-zona-a",
+          "nome": "Zona 1 centro · vetro zona A",
+          "file": "comuni/montecchio-maggiore/zona-zona-1-centro-vetro-zona-a.json",
+          "valido_al": "2028-01-03"
+        },
+        {
+          "id": "zona-1-centro-vetro-zona-b",
+          "nome": "Zona 1 centro · vetro zona B",
+          "file": "comuni/montecchio-maggiore/zona-zona-1-centro-vetro-zona-b.json",
+          "valido_al": "2028-01-03"
+        },
+        {
+          "id": "zona-1-centro-vetro-zona-c",
+          "nome": "Zona 1 centro · vetro zona C",
+          "file": "comuni/montecchio-maggiore/zona-zona-1-centro-vetro-zona-c.json",
+          "valido_al": "2028-01-03"
+        },
+        {
+          "id": "zona-1-centro-vetro-zona-d",
+          "nome": "Zona 1 centro · vetro zona D",
+          "file": "comuni/montecchio-maggiore/zona-zona-1-centro-vetro-zona-d.json",
+          "valido_al": "2028-01-03"
+        },
+        {
+          "id": "zona-1-fuori-centro-vetro-zona-a",
+          "nome": "Zona 1 fuori centro · vetro zona A",
+          "file": "comuni/montecchio-maggiore/zona-zona-1-fuori-centro-vetro-zona-a.json",
+          "valido_al": "2028-01-03"
+        },
+        {
+          "id": "zona-1-fuori-centro-vetro-zona-b",
+          "nome": "Zona 1 fuori centro · vetro zona B",
+          "file": "comuni/montecchio-maggiore/zona-zona-1-fuori-centro-vetro-zona-b.json",
+          "valido_al": "2028-01-03"
+        },
+        {
+          "id": "zona-1-fuori-centro-vetro-zona-c",
+          "nome": "Zona 1 fuori centro · vetro zona C",
+          "file": "comuni/montecchio-maggiore/zona-zona-1-fuori-centro-vetro-zona-c.json",
+          "valido_al": "2028-01-03"
+        },
+        {
+          "id": "zona-1-fuori-centro-vetro-zona-d",
+          "nome": "Zona 1 fuori centro · vetro zona D",
+          "file": "comuni/montecchio-maggiore/zona-zona-1-fuori-centro-vetro-zona-d.json",
+          "valido_al": "2028-01-03"
+        },
+        {
+          "id": "zona-2-centro-vetro-zona-e",
+          "nome": "Zona 2 centro · vetro zona E",
+          "file": "comuni/montecchio-maggiore/zona-zona-2-centro-vetro-zona-e.json",
+          "valido_al": "2028-01-03"
+        },
+        {
+          "id": "zona-2-centro-vetro-zona-f",
+          "nome": "Zona 2 centro · vetro zona F",
+          "file": "comuni/montecchio-maggiore/zona-zona-2-centro-vetro-zona-f.json",
+          "valido_al": "2028-01-03"
+        },
+        {
+          "id": "zona-2-centro-vetro-zona-g",
+          "nome": "Zona 2 centro · vetro zona G",
+          "file": "comuni/montecchio-maggiore/zona-zona-2-centro-vetro-zona-g.json",
+          "valido_al": "2028-01-03"
+        },
+        {
+          "id": "zona-2-centro-vetro-zona-h",
+          "nome": "Zona 2 centro · vetro zona H",
+          "file": "comuni/montecchio-maggiore/zona-zona-2-centro-vetro-zona-h.json",
+          "valido_al": "2028-01-03"
+        },
+        {
+          "id": "zona-2-fuori-centro-vetro-zona-e",
+          "nome": "Zona 2 fuori centro · vetro zona E",
+          "file": "comuni/montecchio-maggiore/zona-zona-2-fuori-centro-vetro-zona-e.json",
+          "valido_al": "2028-01-03"
+        },
+        {
+          "id": "zona-2-fuori-centro-vetro-zona-f",
+          "nome": "Zona 2 fuori centro · vetro zona F",
+          "file": "comuni/montecchio-maggiore/zona-zona-2-fuori-centro-vetro-zona-f.json",
+          "valido_al": "2028-01-03"
+        },
+        {
+          "id": "zona-2-fuori-centro-vetro-zona-g",
+          "nome": "Zona 2 fuori centro · vetro zona G",
+          "file": "comuni/montecchio-maggiore/zona-zona-2-fuori-centro-vetro-zona-g.json",
+          "valido_al": "2028-01-03"
+        },
+        {
+          "id": "zona-2-fuori-centro-vetro-zona-h",
+          "nome": "Zona 2 fuori centro · vetro zona H",
+          "file": "comuni/montecchio-maggiore/zona-zona-2-fuori-centro-vetro-zona-h.json",
+          "valido_al": "2028-01-03"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-montecchio-maggiore.json"
     },
     {
       "id": "montecrestese",
@@ -23712,6 +24120,30 @@
       "zone_url": "https://www.gelsiambiente.it/servizi/calendario-dei-servizi/"
     },
     {
+      "id": "sovizzo",
+      "nome": "Sovizzo",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.5266,
+      "lon": 11.4431,
+      "zone": [
+        {
+          "id": "sovizzo",
+          "nome": "Sovizzo",
+          "file": "comuni/sovizzo/zona-sovizzo.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "gambugliano",
+          "nome": "Gambugliano",
+          "file": "comuni/sovizzo/zona-gambugliano.json",
+          "valido_al": "2028-01-08"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-sovizzo.json"
+    },
+    {
       "id": "sparone",
       "nome": "Sparone",
       "provincia": "TO",
@@ -24789,6 +25221,42 @@
           "valido_al": "2027-01-31"
         }
       ]
+    },
+    {
+      "id": "trissino",
+      "nome": "Trissino",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.5651,
+      "lon": 11.3742,
+      "zone": [
+        {
+          "id": "vetro-zona-1",
+          "nome": "vetro zona 1",
+          "file": "comuni/trissino/zona-vetro-zona-1.json",
+          "valido_al": "2028-01-07"
+        },
+        {
+          "id": "vetro-zona-2",
+          "nome": "vetro zona 2",
+          "file": "comuni/trissino/zona-vetro-zona-2.json",
+          "valido_al": "2028-01-07"
+        },
+        {
+          "id": "vetro-zona-3",
+          "nome": "vetro zona 3",
+          "file": "comuni/trissino/zona-vetro-zona-3.json",
+          "valido_al": "2028-01-07"
+        },
+        {
+          "id": "vetro-zona-4",
+          "nome": "vetro zona 4",
+          "file": "comuni/trissino/zona-vetro-zona-4.json",
+          "valido_al": "2028-01-07"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-trissino.json"
     },
     {
       "id": "triuggio",
