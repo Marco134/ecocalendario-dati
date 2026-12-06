@@ -20812,6 +20812,23 @@
    ]
   },
   {
+   "id": "salerno",
+   "nome": "Salerno",
+   "provincia": "SA",
+   "gestore": "Salerno Pulita",
+   "lat": 40.6782,
+   "lon": 14.7594,
+   "zone": [
+    {
+     "id": "attivita-zona-movida-centro-ovest-est-giovi",
+     "nome": "Attività (Zona Movida, Centro, Ovest, Est, Giovi)",
+     "file": "comuni/salerno/zona-attivita-zona-movida-centro-ovest-est-giovi.json",
+     "valido_al": "2027-12-31"
+    }
+   ],
+   "zone_url": "https://www.salernopulita.it/"
+  },
+  {
    "id": "salmour",
    "nome": "Salmour",
    "provincia": "CN",

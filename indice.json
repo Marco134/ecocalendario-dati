@@ -23687,6 +23687,35 @@
       ]
     },
     {
+      "id": "salerno",
+      "nome": "Salerno",
+      "provincia": "SA",
+      "gestore": "Salerno Pulita",
+      "lat": 40.6782,
+      "lon": 14.7594,
+      "zone": [
+        {
+          "id": "centro-zona-ovest-zona-est-e-giovi",
+          "nome": "Centro, Zona Ovest, Zona Est e Giovi",
+          "file": "comuni/salerno/zona-centro-zona-ovest-zona-est-e-giovi.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-movida",
+          "nome": "Zona Movida",
+          "file": "comuni/salerno/zona-zona-movida.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "rioni-collinari-matierno-cappelle-pastorano-ogliara-s-angelo-rufoli-sordina",
+          "nome": "Rioni Collinari (Matierno, Cappelle, Pastorano, Ogliara, S. Angelo, Rufoli, Sordina)",
+          "file": "comuni/salerno/zona-rioni-collinari-matierno-cappelle-pastorano-ogliara-s-angelo-rufoli-sordina.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.salernopulita.it/"
+    },
+    {
       "id": "salgareda",
       "nome": "Salgareda",
       "provincia": "TV",

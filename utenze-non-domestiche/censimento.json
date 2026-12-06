@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1789,
+ "totale": 1790,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -18895,6 +18895,16 @@
    "fonte": "https://gialambiente.it/comune-di-martina-franca",
    "verificato": "2026-12-06",
    "nota": "Calendari settimanali per 7 zone urbane (ARO TA/2)."
+  },
+  {
+   "id": "salerno",
+   "nome": "Salerno",
+   "provincia": "SA",
+   "gestore": "Salerno Pulita",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.salernopulita.it/",
+   "verificato": "2026-12-06",
+   "nota": "Calendari settimanali per 3 zone UD e UND (Salerno Pulita)."
   }
  ]
 }
