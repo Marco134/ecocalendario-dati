@@ -6220,16 +6220,23 @@
           "id": "capoluogo",
           "nome": "Capoluogo",
           "file": "comuni/casatenovo/zona-capoluogo.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "frazioni",
           "nome": "Frazioni",
           "file": "comuni/casatenovo/zona-frazioni.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "via-dei-partigiani",
+          "nome": "Via dei Partigiani",
+          "file": "comuni/casatenovo/zona-via-dei-partigiani.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.sileaspa.it/calendario-raccolta-rifiuti/"
+      "zone_url": "https://www.sileaspa.it/calendario-raccolta-rifiuti/",
+      "regole": "regole/silea-abc.json"
     },
     {
       "id": "cascinette-d-ivrea",
