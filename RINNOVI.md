@@ -1,13 +1,13 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2026-12-06 14:25 UTC. Gestori con zone in scadenza entro 60 giorni: **65**.
+Ultimo giro: 2026-12-06 20:25 UTC. Gestori con zone in scadenza entro 60 giorni: **65**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
-| 🟢 uscito | 1 | 1 |
+| 🟢 uscito | 2 | 3 |
 | 🟡 modificato | 0 | 0 |
-| ⚪ non ancora | 60 | 1199 |
-| 🔴 irraggiungibile | 4 | 23 |
+| ⚪ non ancora | 60 | 1180 |
+| 🔴 irraggiungibile | 3 | 21 |
 
 🟢 uscito: trovato un link o un PDF con l'anno nuovo, **da verificare a mano** prima di trascrivere. 🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). 🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.
 
@@ -15,8 +15,8 @@ Ultimo giro: 2026-12-06 14:25 UTC. Gestori con zone in scadenza entro 60 giorni:
 |---|---|---|---|---|---|---|
 | Puglia | ASM Molfetta S.r.l. | 1 | 2 | 2026-12-22 | 🔴 irraggiungibile | 4/4 fonti senza risposta |
 | Lombardia | Aprica | 127 | 178 | 2026-12-31 | ⚪ non ancora |  |
-| Lombardia | Silea S.p.A. | 78 | 91 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | ConSer VCO | 71 | 74 | 2026-12-31 | ⚪ non ancora |  |
+| Lombardia | Silea S.p.A. | 59 | 70 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | SCS – Società Canavesana Servizi | 56 | 84 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | STR – Verde Gufo (CoAbSeR) | 52 | 60 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | SECAM S.p.A. | 51 | 53 | 2026-12-31 | ⚪ non ancora |  |
@@ -47,7 +47,7 @@ Ultimo giro: 2026-12-06 14:25 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Puglia | SANB S.p.A. | 4 | 14 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Si.Eco S.p.A. | 4 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | ARO BA/2 | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🔴 irraggiungibile | 4/4 fonti senza risposta |
+| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-06 | [Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf) |
 | Puglia | Impregico | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Gial Ambiente | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Cogeir | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
