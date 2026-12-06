@@ -21127,6 +21127,22 @@
       ]
     },
     {
+      "id": "porto-torres",
+      "nome": "Porto Torres",
+      "provincia": "SS",
+      "gestore": "Impresa Sangalli",
+      "lat": 40.8372,
+      "lon": 8.4012,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/porto-torres/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "porto-valtravaglia",
       "nome": "Porto Valtravaglia",
       "provincia": "VA",

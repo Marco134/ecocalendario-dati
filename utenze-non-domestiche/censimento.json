@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1770,
+ "totale": 1771,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -18691,6 +18691,16 @@
    "fonte": "https://www.dusty.it/portopalodicapopassero/wp-content/uploads/sites/45/2025/03/calendario_ud_portopalo.pdf",
    "verificato": "2026-12-06",
    "nota": "Calendari settimanali Dusty UD e UND."
+  },
+  {
+   "id": "porto-torres",
+   "nome": "Porto Torres",
+   "provincia": "SS",
+   "gestore": "Impresa Sangalli",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.portotorrespulita.it/calendario.php",
+   "verificato": "2026-12-06",
+   "nota": "Calendari settimanali UD e UND (food/no food) dal sito del gestore."
   }
  ]
 }

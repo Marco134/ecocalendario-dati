@@ -18869,6 +18869,29 @@
    ]
   },
   {
+   "id": "porto-torres",
+   "nome": "Porto Torres",
+   "provincia": "SS",
+   "gestore": "Impresa Sangalli",
+   "lat": 40.8372,
+   "lon": 8.4012,
+   "zone": [
+    {
+     "id": "attivita-no-food",
+     "nome": "Attività no food",
+     "file": "comuni/porto-torres/zona-attivita-no-food.json",
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "attivita-food",
+     "nome": "Attività food",
+     "file": "comuni/porto-torres/zona-attivita-food.json",
+     "valido_al": "2027-12-31"
+    }
+   ],
+   "zone_url": "https://www.portotorrespulita.it/calendario.php"
+  },
+  {
    "id": "porto-valtravaglia",
    "nome": "Porto Valtravaglia",
    "provincia": "VA",
