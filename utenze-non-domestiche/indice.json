@@ -17689,6 +17689,25 @@
    "zone_url": "https://www.sileaspa.it/calendario-raccolta-rifiuti/"
   },
   {
+   "id": "paesana",
+   "nome": "Paesana",
+   "provincia": "CN",
+   "gestore": "Aprica",
+   "lat": 44.6854,
+   "lon": 7.2766,
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività",
+     "file": "comuni/paesana/zona-servizi-attivita.json",
+     "valido_al": "2027-12-31"
+    }
+   ],
+   "zone_url": "https://www.apricaspa.it/it/paesana/servizi/raccolta-differenziata",
+   "ecocentri": "ecocentri/aprica-paesana.json",
+   "regole": "regole/aprica-paesana.json"
+  },
+  {
    "id": "paese",
    "nome": "Paese",
    "provincia": "TV",
