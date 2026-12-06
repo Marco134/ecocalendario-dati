@@ -1625,6 +1625,25 @@
    "zone_url": "https://www.apricaspa.it/it/bagnolo-cremasco"
   },
   {
+   "id": "bagnolo-piemonte",
+   "nome": "Bagnolo Piemonte",
+   "provincia": "CN",
+   "gestore": "Aprica",
+   "lat": 44.7599,
+   "lon": 7.3155,
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività",
+     "file": "comuni/bagnolo-piemonte/zona-servizi-attivita.json",
+     "valido_al": "2026-12-31"
+    }
+   ],
+   "zone_url": "https://www.apricaspa.it/it/bagnolo-piemonte/servizi/raccolta-differenziata",
+   "ecocentri": "ecocentri/aprica-bagnolo-piemonte.json",
+   "regole": "regole/aprica-bagnolo-piemonte.json"
+  },
+  {
    "id": "bagnolo-san-vito",
    "nome": "Bagnolo San Vito",
    "provincia": "MN",
