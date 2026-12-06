@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1741,
+ "totale": 1742,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -18401,6 +18401,16 @@
    "fonte": "https://www.messinaservizibenecomune.it/zone_cats/utenze-domestiche/",
    "verificato": "2026-12-06",
    "nota": "Calendari settimanali UD per area dal sito del gestore; UND (pagina utenze non domestiche per area) da verificare."
+  },
+  {
+   "id": "terranova-sappo-minulio",
+   "nome": "Terranova Sappo Minulio",
+   "provincia": "RC",
+   "gestore": "Comune di Terranova Sappo Minulio",
+   "stato": "fonte_individuata",
+   "fonte": "https://terranovasappominulio-api.municipiumapp.it/s3/7218/allegati/avvisi/manifesto-raccolta-rifiuti-2026.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Calendario settimanale sul sito del Comune; UND da verificare."
   }
  ]
 }

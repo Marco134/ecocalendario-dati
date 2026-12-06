@@ -26033,6 +26033,22 @@
       "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
+      "id": "terranova-sappo-minulio",
+      "nome": "Terranova Sappo Minulio",
+      "provincia": "RC",
+      "gestore": "Comune di Terranova Sappo Minulio",
+      "lat": 38.3217,
+      "lon": 16.0075,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/terranova-sappo-minulio/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "tezze-sul-brenta",
       "nome": "Tezze sul Brenta",
       "provincia": "VI",
