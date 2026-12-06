@@ -499,6 +499,38 @@
       ]
     },
     {
+      "id": "alessano",
+      "nome": "Alessano",
+      "provincia": "LE",
+      "gestore": "Gial Ambiente (ARO Lecce 8)",
+      "lat": 39.885,
+      "lon": 18.3372,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/alessano/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "alezio",
+      "nome": "Alezio",
+      "provincia": "LE",
+      "gestore": "Gial Ambiente (ARO Lecce 6)",
+      "lat": 40.0601,
+      "lon": 18.0622,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/alezio/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "algua",
       "nome": "Algua",
       "provincia": "BG",
@@ -561,6 +593,22 @@
         }
       ],
       "zone_url": "https://www.cosptecnoservice.it/raccolta-differenziata-allerona/"
+    },
+    {
+      "id": "alliste",
+      "nome": "Alliste",
+      "provincia": "LE",
+      "gestore": "Gial Ambiente (ARO Lecce 11)",
+      "lat": 39.9475,
+      "lon": 18.0895,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/alliste/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "almese",
@@ -8753,6 +8801,22 @@
       "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
     },
     {
+      "id": "cisternino",
+      "nome": "Cisternino",
+      "provincia": "BR",
+      "gestore": "Gial Ambiente",
+      "lat": 40.7393,
+      "lon": 17.4257,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/cisternino/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "cittadella",
       "nome": "Cittadella",
       "provincia": "PD",
@@ -12240,6 +12304,22 @@
         }
       ],
       "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
+      "id": "gallipoli",
+      "nome": "Gallipoli",
+      "provincia": "LE",
+      "gestore": "Gial Ambiente (ARO Lecce 11)",
+      "lat": 40.0532,
+      "lon": 17.9742,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/gallipoli/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "galzignano-terme",
@@ -15736,6 +15816,22 @@
       "regole": "regole/cec-margarita.json"
     },
     {
+      "id": "margherita-di-savoia",
+      "nome": "Margherita di Savoia",
+      "provincia": "BT",
+      "gestore": "Gial Ambiente (ARO BT3)",
+      "lat": 41.3726,
+      "lon": 16.1489,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/margherita-di-savoia/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "margno",
       "nome": "Margno",
       "provincia": "LC",
@@ -15813,6 +15909,75 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "martignano",
+      "nome": "Martignano",
+      "provincia": "LE",
+      "gestore": "Gial Ambiente",
+      "lat": 40.2375,
+      "lon": 18.2589,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/martignano/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "martina-franca",
+      "nome": "Martina Franca",
+      "provincia": "TA",
+      "gestore": "Gial Ambiente – Impregico (ARO TA/2)",
+      "lat": 40.7049,
+      "lon": 17.339,
+      "zone": [
+        {
+          "id": "centro-storico-extramurale",
+          "nome": "Centro storico extramurale",
+          "file": "comuni/martina-franca/zona-centro-storico-extramurale.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "carmine-palombelle",
+          "nome": "Carmine – Palombelle",
+          "file": "comuni/martina-franca/zona-carmine-palombelle.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "stazione-san-paolo",
+          "nome": "Stazione – San Paolo",
+          "file": "comuni/martina-franca/zona-stazione-san-paolo.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "mercato",
+          "nome": "Mercato",
+          "file": "comuni/martina-franca/zona-mercato.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "montetullio-sanita",
+          "nome": "Montetullio – Sanità",
+          "file": "comuni/martina-franca/zona-montetullio-sanita.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "paolotti-ospedale",
+          "nome": "Paolotti – Ospedale",
+          "file": "comuni/martina-franca/zona-paolotti-ospedale.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "fabbrica-rossa",
+          "nome": "Fabbrica Rossa",
+          "file": "comuni/martina-franca/zona-fabbrica-rossa.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://gialambiente.it/comune-di-martina-franca"
     },
     {
       "id": "martinengo",
@@ -16228,6 +16393,29 @@
         }
       ],
       "zone_url": "https://www.apricaspa.it/it/meleti"
+    },
+    {
+      "id": "melissano",
+      "nome": "Melissano",
+      "provincia": "LE",
+      "gestore": "Gial Ambiente (ARO Lecce 11)",
+      "lat": 39.9735,
+      "lon": 18.1236,
+      "zone": [
+        {
+          "id": "area-urbana",
+          "nome": "Area urbana",
+          "file": "comuni/melissano/zona-area-urbana.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "area-rurale",
+          "nome": "Area rurale",
+          "file": "comuni/melissano/zona-area-rurale.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://gialambiente.it/comune-di-melissano"
     },
     {
       "id": "melzo",
@@ -17852,6 +18040,22 @@
           "nome": "Zona unica",
           "file": "comuni/morbegno/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "morciano-di-leuca",
+      "nome": "Morciano di Leuca",
+      "provincia": "LE",
+      "gestore": "Gial Ambiente (ARO Lecce 8)",
+      "lat": 39.847,
+      "lon": 18.3114,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/morciano-di-leuca/zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -20736,6 +20940,22 @@
       ]
     },
     {
+      "id": "poggiardo",
+      "nome": "Poggiardo",
+      "provincia": "LE",
+      "gestore": "Gial Ambiente (ARO Lecce 7)",
+      "lat": 40.0534,
+      "lon": 18.3769,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/poggiardo/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "poggibonsi",
       "nome": "Poggibonsi",
       "provincia": "SI",
@@ -22033,6 +22253,22 @@
           "nome": "Zona unica",
           "file": "comuni/quinto-di-treviso/zona-unica.json",
           "valido_al": "2028-01-31"
+        }
+      ]
+    },
+    {
+      "id": "racale",
+      "nome": "Racale",
+      "provincia": "LE",
+      "gestore": "Gial Ambiente (ARO Lecce 11)",
+      "lat": 39.9575,
+      "lon": 18.0906,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/racale/zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -23471,6 +23707,22 @@
       ]
     },
     {
+      "id": "salve",
+      "nome": "Salve",
+      "provincia": "LE",
+      "gestore": "Gial Ambiente (ARO Lecce 8)",
+      "lat": 39.8618,
+      "lon": 18.2941,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/salve/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "salvirola",
       "nome": "Salvirola",
       "provincia": "CR",
@@ -23745,6 +23997,22 @@
           "nome": "Zona unica",
           "file": "comuni/san-felice-del-benaco/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "san-ferdinando-di-puglia",
+      "nome": "San Ferdinando di Puglia",
+      "provincia": "BT",
+      "gestore": "Gial Ambiente (ARO BT3)",
+      "lat": 41.3008,
+      "lon": 16.0688,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/san-ferdinando-di-puglia/zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -24204,6 +24472,22 @@
         }
       ],
       "zone_url": "https://www.impregico.it/san-michele-di-ganzaria/"
+    },
+    {
+      "id": "san-nicandro-garganico",
+      "nome": "San Nicandro Garganico",
+      "provincia": "FG",
+      "gestore": "Gial Ambiente",
+      "lat": 41.8389,
+      "lon": 15.5613,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/san-nicandro-garganico/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "san-paolo",
@@ -26401,6 +26685,22 @@
       ]
     },
     {
+      "id": "taviano",
+      "nome": "Taviano",
+      "provincia": "LE",
+      "gestore": "Gial Ambiente (ARO Lecce 11)",
+      "lat": 39.983,
+      "lon": 18.0885,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/taviano/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "teglio",
       "nome": "Teglio",
       "provincia": "SO",
@@ -26510,6 +26810,22 @@
         }
       ],
       "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
+      "id": "tiggiano",
+      "nome": "Tiggiano",
+      "provincia": "LE",
+      "gestore": "Gial Ambiente (ARO Lecce 8)",
+      "lat": 39.9028,
+      "lon": 18.3672,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/tiggiano/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "tignale",
@@ -27114,6 +27430,22 @@
           "nome": "Zona unica",
           "file": "comuni/tribiano/zona-unica.json",
           "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "tricase",
+      "nome": "Tricase",
+      "provincia": "LE",
+      "gestore": "Gial Ambiente (ARO Lecce 8)",
+      "lat": 39.935,
+      "lon": 18.3508,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/tricase/zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
