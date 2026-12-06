@@ -522,6 +522,24 @@
       "zone_url": "https://cidiu.it/cidiu/comune-di-alpignano/"
     },
     {
+      "id": "altissimo",
+      "nome": "Altissimo",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.6151,
+      "lon": 11.2512,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/altissimo/zona-zona-unica.json",
+          "valido_al": "2028-01-08"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-altissimo.json"
+    },
+    {
       "id": "altivole",
       "nome": "Altivole",
       "provincia": "TV",
@@ -3540,6 +3558,24 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "brogliano",
+      "nome": "Brogliano",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.5884,
+      "lon": 11.3645,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/brogliano/zona-zona-unica.json",
+          "valido_al": "2028-01-08"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-brogliano.json"
     },
     {
       "id": "brossasco",
@@ -11039,6 +11075,30 @@
       "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
+      "id": "gambellara",
+      "nome": "Gambellara",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.4602,
+      "lon": 11.3414,
+      "zone": [
+        {
+          "id": "centro",
+          "nome": "Centro",
+          "file": "comuni/gambellara/zona-centro.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "fuori-centro",
+          "nome": "Fuori centro",
+          "file": "comuni/gambellara/zona-fuori-centro.json",
+          "valido_al": "2028-01-08"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-gambellara.json"
+    },
+    {
       "id": "gambolo",
       "nome": "Gambolò",
       "provincia": "PV",
@@ -16037,6 +16097,24 @@
       ]
     },
     {
+      "id": "monteviale",
+      "nome": "Monteviale",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.5608,
+      "lon": 11.4579,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/monteviale/zona-zona-unica.json",
+          "valido_al": "2028-01-08"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-monteviale.json"
+    },
+    {
       "id": "monticello-brianza",
       "nome": "Monticello Brianza",
       "provincia": "LC",
@@ -16102,6 +16180,24 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "montorso-vicentino",
+      "nome": "Montorso Vicentino",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.4896,
+      "lon": 11.3622,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/montorso-vicentino/zona-zona-unica.json",
+          "valido_al": "2028-01-08"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-montorso-vicentino.json"
     },
     {
       "id": "morazzone",
@@ -16517,6 +16613,24 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "nogarole-vicentino",
+      "nome": "Nogarole Vicentino",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.5595,
+      "lon": 11.2879,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/nogarole-vicentino/zona-zona-unica.json",
+          "valido_al": "2028-01-08"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-nogarole-vicentino.json"
     },
     {
       "id": "nole",
@@ -20132,6 +20246,30 @@
       ]
     },
     {
+      "id": "recoaro-terme",
+      "nome": "Recoaro Terme",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.7051,
+      "lon": 11.226,
+      "zone": [
+        {
+          "id": "centro",
+          "nome": "Centro",
+          "file": "comuni/recoaro-terme/zona-centro.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "frazioni",
+          "nome": "Frazioni",
+          "file": "comuni/recoaro-terme/zona-frazioni.json",
+          "valido_al": "2028-01-08"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-recoaro-terme.json"
+    },
+    {
       "id": "refrontolo",
       "nome": "Refrontolo",
       "provincia": "TV",
@@ -22076,6 +22214,30 @@
       "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
     },
     {
+      "id": "san-pietro-mussolino",
+      "nome": "San Pietro Mussolino",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.5873,
+      "lon": 11.2581,
+      "zone": [
+        {
+          "id": "centro",
+          "nome": "Centro",
+          "file": "comuni/san-pietro-mussolino/zona-centro.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "fuori-centro",
+          "nome": "Fuori centro",
+          "file": "comuni/san-pietro-mussolino/zona-fuori-centro.json",
+          "valido_al": "2028-01-08"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-san-pietro-mussolino.json"
+    },
+    {
       "id": "san-pietro-val-lemina",
       "nome": "San Pietro Val Lemina",
       "provincia": "TO",
@@ -22619,6 +22781,24 @@
         }
       ],
       "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
+      "id": "sarego",
+      "nome": "Sarego",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.4071,
+      "lon": 11.405,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/sarego/zona-zona-unica.json",
+          "valido_al": "2028-01-08"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-sarego.json"
     },
     {
       "id": "sarezzo",
@@ -23460,6 +23640,24 @@
           "valido_al": "2027-02-28"
         }
       ]
+    },
+    {
+      "id": "sossano",
+      "nome": "Sossano",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.3586,
+      "lon": 11.5099,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/sossano/zona-zona-unica.json",
+          "valido_al": "2028-01-08"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-sossano.json"
     },
     {
       "id": "sovicille",
@@ -24904,6 +25102,54 @@
         }
       ],
       "zone_url": "https://www.teknoserviceitalia.com/piemonte/torino/valchiusa/"
+    },
+    {
+      "id": "valdagno",
+      "nome": "Valdagno",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.6454,
+      "lon": 11.2995,
+      "zone": [
+        {
+          "id": "zona-1-novale-sud-zona-collinare-di-novale",
+          "nome": "Zona 1 · Novale Sud, zona collinare di Novale",
+          "file": "comuni/valdagno/zona-zona-1-novale-sud-zona-collinare-di-novale.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "zona-2-oltreagno-massignani-zona-7-martiri-galvani-fermi",
+          "nome": "Zona 2 · Oltreagno, Massignani, Zona 7 Martiri, Galvani, Fermi",
+          "file": "comuni/valdagno/zona-zona-2-oltreagno-massignani-zona-7-martiri-galvani-fermi.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "zona-3-piana-zona-industriale-zona-belfiore",
+          "nome": "Zona 3 · Piana, Zona Industriale, Zona Belfiore",
+          "file": "comuni/valdagno/zona-zona-3-piana-zona-industriale-zona-belfiore.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "zona-4-campotamaso-maglio-di-sopra-s-quirico-novale-nord",
+          "nome": "Zona 4 · Campotamaso, Maglio di Sopra, S. Quirico, Novale Nord",
+          "file": "comuni/valdagno/zona-zona-4-campotamaso-maglio-di-sopra-s-quirico-novale-nord.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "zona-5-centro-storico-viale-trento-don-minzoni-castello",
+          "nome": "Zona 5 · Centro storico, viale Trento, Don Minzoni, Castello",
+          "file": "comuni/valdagno/zona-zona-5-centro-storico-viale-trento-don-minzoni-castello.json",
+          "valido_al": "2028-01-08"
+        },
+        {
+          "id": "zona-6-cerealto-castelvecchio-borne-viale-regina-margherita",
+          "nome": "Zona 6 · Cerealto, Castelvecchio, Borne, viale Regina Margherita",
+          "file": "comuni/valdagno/zona-zona-6-cerealto-castelvecchio-borne-viale-regina-margherita.json",
+          "valido_al": "2028-01-08"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-valdagno.json"
     },
     {
       "id": "valdisotto",
@@ -26921,6 +27167,24 @@
           "valido_al": "2028-01-31"
         }
       ]
+    },
+    {
+      "id": "zermeghedo",
+      "nome": "Zermeghedo",
+      "provincia": "VI",
+      "gestore": "Agno Chiampo Ambiente",
+      "lat": 45.4754,
+      "lon": 11.3689,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica",
+          "file": "comuni/zermeghedo/zona-zona-unica.json",
+          "valido_al": "2028-01-08"
+        }
+      ],
+      "zone_url": "https://www.agnochiampoambiente.it/",
+      "ecocentri": "ecocentri/agno-chiampo-zermeghedo.json"
     },
     {
       "id": "zero-branco",
