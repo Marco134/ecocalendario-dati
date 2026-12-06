@@ -16057,6 +16057,42 @@
    ]
   },
   {
+   "id": "montefiascone",
+   "nome": "Montefiascone",
+   "provincia": "VT",
+   "gestore": "Viterbo Ambiente",
+   "lat": 42.5376,
+   "lon": 12.0304,
+   "zone": [
+    {
+     "id": "zona-nord",
+     "nome": "Zona Nord",
+     "file": "comuni/montefiascone/zona-zona-nord.json",
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "zona-sud",
+     "nome": "Zona Sud",
+     "file": "comuni/montefiascone/zona-zona-sud.json",
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "utenze-specifiche-zona-nord",
+     "nome": "Utenze specifiche · Zona Nord",
+     "file": "comuni/montefiascone/zona-utenze-specifiche-zona-nord.json",
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "utenze-specifiche-zona-sud",
+     "nome": "Utenze specifiche · Zona Sud",
+     "file": "comuni/montefiascone/zona-utenze-specifiche-zona-sud.json",
+     "valido_al": "2027-12-31"
+    }
+   ],
+   "zone_url": "https://www.viterboambiente.net/pagine/calendari-raccolta-montefiascone",
+   "ecocentri": "ecocentri/viterbo-ambiente-montefiascone-und.json"
+  },
+  {
    "id": "montegabbione",
    "nome": "Montegabbione",
    "provincia": "TR",

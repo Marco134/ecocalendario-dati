@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1624,
+ "totale": 1625,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -17196,6 +17196,16 @@
    "fonte": "https://viterboambiente.net/pagine/calendari-viterbo",
    "verificato": "2026-12-06",
    "nota": "Calendari UND per 4 zone, centro storico e ristorazione del centro storico."
+  },
+  {
+   "id": "montefiascone",
+   "nome": "Montefiascone",
+   "provincia": "VT",
+   "gestore": "Viterbo Ambiente",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.viterboambiente.net/pagine/calendari-raccolta-montefiascone",
+   "verificato": "2026-12-06",
+   "nota": "Calendari UND per zona Nord e Sud e per le utenze specifiche."
   }
  ]
 }

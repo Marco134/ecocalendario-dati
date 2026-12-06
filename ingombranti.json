@@ -6900,10 +6900,10 @@
     {
       "id": "viterbo-ambiente",
       "nome": "Viterbo Ambiente",
-      "gestori": [
-        "Viterbo Ambiente"
+      "gestori": [],
+      "comuni": [
+        "viterbo"
       ],
-      "comuni": [],
       "prenota_url": null,
       "prenotazione": true,
       "account": null,
@@ -6925,6 +6925,36 @@
         "You can also take them to a municipal recycling centre"
       ],
       "fonte": "https://viterboambiente.net/pagine/ritiro-ingombranti-viterbo",
+      "verificato": "2026-12-06"
+    },
+    {
+      "id": "viterbo-ambiente-montefiascone",
+      "nome": "Viterbo Ambiente",
+      "gestori": [],
+      "comuni": [
+        "montefiascone"
+      ],
+      "prenota_url": null,
+      "prenotazione": true,
+      "account": null,
+      "account_en": null,
+      "telefono": "0761 253997",
+      "tipo_numero": "telefono",
+      "orari": "0761 253997 (fisso e cellulare) o numero verde 800 81 48 48 (solo fisso)",
+      "orari_en": "0761 253997 (landline and mobile) or toll-free 800 81 48 48 (landline only)",
+      "data": "comunicata",
+      "stampa": "promemoria",
+      "cartello": null,
+      "esponi_entro": null,
+      "regole": [
+        "Ritiro gratuito degli ingombranti a domicilio, su prenotazione all’ufficio clienti",
+        "In alternativa li porti al centro comunale di raccolta di Strada Calandrelli"
+      ],
+      "regole_en": [
+        "Free home pickup of bulky waste, booked with customer service",
+        "You can also take them to the municipal recycling centre in Strada Calandrelli"
+      ],
+      "fonte": "https://www.viterboambiente.net/MC-API/Risorse/StreamRisorsa.aspx?guid=536d6164-e223-4090-9631-940e785da425",
       "verificato": "2026-12-06"
     }
   ]
