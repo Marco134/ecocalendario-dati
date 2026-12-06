@@ -11,6 +11,22 @@
   },
   "comuni": [
     {
+      "id": "aci-bonaccorsi",
+      "nome": "Aci Bonaccorsi",
+      "provincia": "CT",
+      "gestore": "Ecolandia",
+      "lat": 37.5979,
+      "lon": 15.1086,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/aci-bonaccorsi/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "acquaviva-collecroce",
       "nome": "Acquaviva Collecroce",
       "provincia": "CB",
@@ -11682,6 +11698,22 @@
       ]
     },
     {
+      "id": "fiumefreddo-di-sicilia",
+      "nome": "Fiumefreddo di Sicilia",
+      "provincia": "CT",
+      "gestore": "Ecolandia",
+      "lat": 37.7929,
+      "lon": 15.2082,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/fiumefreddo-di-sicilia/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "foglizzo",
       "nome": "Foglizzo",
       "provincia": "TO",
@@ -12629,6 +12661,22 @@
           "nome": "Zona unica",
           "file": "comuni/gianico/zona-unica.json",
           "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "giardini-naxos",
+      "nome": "Giardini-Naxos",
+      "provincia": "ME",
+      "gestore": "Ecolandia",
+      "lat": 37.8402,
+      "lon": 15.2774,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/giardini-naxos/zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -14472,6 +14520,22 @@
         }
       ],
       "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
+      "id": "linguaglossa",
+      "nome": "Linguaglossa",
+      "provincia": "CT",
+      "gestore": "Ecolandia",
+      "lat": 37.8407,
+      "lon": 15.144,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/linguaglossa/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "liscate",
@@ -16478,6 +16542,22 @@
         }
       ],
       "zone_url": "https://gialambiente.it/comune-di-militello-in-val-di-catania/"
+    },
+    {
+      "id": "milo",
+      "nome": "Milo",
+      "provincia": "CT",
+      "gestore": "Ecolandia",
+      "lat": 37.7233,
+      "lon": 15.1161,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/milo/zona-unica.json",
+          "valido_al": "2027-03-31"
+        }
+      ]
     },
     {
       "id": "mineo",
@@ -19660,6 +19740,22 @@
       ]
     },
     {
+      "id": "pedara",
+      "nome": "Pedara",
+      "provincia": "CT",
+      "gestore": "Ecolandia",
+      "lat": 37.6172,
+      "lon": 15.0602,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/pedara/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "pederobba",
       "nome": "Pederobba",
       "provincia": "TV",
@@ -20141,6 +20237,22 @@
         }
       ],
       "zone_url": "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026"
+    },
+    {
+      "id": "piedimonte-etneo",
+      "nome": "Piedimonte Etneo",
+      "provincia": "CT",
+      "gestore": "Ecolandia",
+      "lat": 37.8077,
+      "lon": 15.1782,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/piedimonte-etneo/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "piedimulera",
@@ -24350,6 +24462,38 @@
       "zone_url": "https://seitoscana.it/comuni/sansepolcro/raccolta-rifiuti"
     },
     {
+      "id": "sant-agata-li-battiati",
+      "nome": "Sant'Agata li Battiati",
+      "provincia": "CT",
+      "gestore": "Ecolandia",
+      "lat": 37.5586,
+      "lon": 15.0802,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/sant-agata-li-battiati/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "sant-alfio",
+      "nome": "Sant'Alfio",
+      "provincia": "CT",
+      "gestore": "Ecolandia",
+      "lat": 37.7441,
+      "lon": 15.1441,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/sant-alfio/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "sant-ambrogio-di-torino",
       "nome": "Sant'Ambrogio di Torino",
       "provincia": "TO",
@@ -24507,6 +24651,22 @@
           "nome": "Zona unica",
           "file": "comuni/santa-maria-maggiore/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "santa-venerina",
+      "nome": "Santa Venerina",
+      "provincia": "CT",
+      "gestore": "Ecolandia",
+      "lat": 37.687,
+      "lon": 15.1389,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/santa-venerina/zona-unica.json",
+          "valido_al": "2027-04-30"
         }
       ]
     },
@@ -28231,6 +28391,22 @@
       ]
     },
     {
+      "id": "viagrande",
+      "nome": "Viagrande",
+      "provincia": "CT",
+      "gestore": "Ecolandia",
+      "lat": 37.6106,
+      "lon": 15.0963,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/viagrande/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "vialfre",
       "nome": "Vialfrè",
       "provincia": "TO",
@@ -29311,6 +29487,22 @@
           "nome": "Raccolta stradale (Eco-Punti)",
           "file": "comuni/volvera/zona-unica.json",
           "valido_al": "2099-12-31"
+        }
+      ]
+    },
+    {
+      "id": "zafferana-etnea",
+      "nome": "Zafferana Etnea",
+      "provincia": "CT",
+      "gestore": "Ecolandia",
+      "lat": 37.6947,
+      "lon": 15.1034,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/zafferana-etnea/zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },

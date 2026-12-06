@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1750,
+ "totale": 1762,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -18491,6 +18491,126 @@
    "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/07/Calendario-Monreale-3.pdf",
    "verificato": "2026-12-06",
    "nota": "Calendario settimanale UD e UND (Ecolandia)."
+  },
+  {
+   "id": "aci-bonaccorsi",
+   "nome": "Aci Bonaccorsi",
+   "provincia": "CT",
+   "gestore": "Ecolandia",
+   "stato": "fonte_individuata",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/02/Calendario-Aci-Bonaccorsi-1.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Ecocalendario Ecolandia dal sito del gestore."
+  },
+  {
+   "id": "pedara",
+   "nome": "Pedara",
+   "provincia": "CT",
+   "gestore": "Ecolandia",
+   "stato": "fonte_individuata",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/02/Calendario-Pedara-2026-6-2.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Ecocalendario Ecolandia dal sito del gestore."
+  },
+  {
+   "id": "piedimonte-etneo",
+   "nome": "Piedimonte Etneo",
+   "provincia": "CT",
+   "gestore": "Ecolandia",
+   "stato": "calendario_verificato",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/07/Calendario-Piedimonte-Etneo-5-30.04.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Ecocalendario Ecolandia dal sito del gestore."
+  },
+  {
+   "id": "sant-agata-li-battiati",
+   "nome": "Sant'Agata li Battiati",
+   "provincia": "CT",
+   "gestore": "Ecolandia",
+   "stato": "fonte_individuata",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/02/Calendario-SantAgata-li-Battiati-aggionato-2026.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Ecocalendario Ecolandia dal sito del gestore."
+  },
+  {
+   "id": "sant-alfio",
+   "nome": "Sant'Alfio",
+   "provincia": "CT",
+   "gestore": "Ecolandia",
+   "stato": "fonte_individuata",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/02/Calendario-Santalfio-2026-3-1.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Ecocalendario Ecolandia dal sito del gestore."
+  },
+  {
+   "id": "viagrande",
+   "nome": "Viagrande",
+   "provincia": "CT",
+   "gestore": "Ecolandia",
+   "stato": "fonte_individuata",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/02/Calendario-Viagrande-aggiornato-2026.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Ecocalendario Ecolandia dal sito del gestore."
+  },
+  {
+   "id": "zafferana-etnea",
+   "nome": "Zafferana Etnea",
+   "provincia": "CT",
+   "gestore": "Ecolandia",
+   "stato": "fonte_individuata",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/03/Calendario-Zafferana-Etnea-2026-1.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Ecocalendario Ecolandia dal sito del gestore."
+  },
+  {
+   "id": "linguaglossa",
+   "nome": "Linguaglossa",
+   "provincia": "CT",
+   "gestore": "Ecolandia",
+   "stato": "fonte_individuata",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/02/def.-calendario-raccolta-Linguaglossa-11-11.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Ecocalendario Ecolandia dal sito del gestore."
+  },
+  {
+   "id": "fiumefreddo-di-sicilia",
+   "nome": "Fiumefreddo di Sicilia",
+   "provincia": "CT",
+   "gestore": "Ecolandia",
+   "stato": "fonte_individuata",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2025/07/Calendario-Fiumefreddo-2025-8.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Ecocalendario Ecolandia dal sito del gestore."
+  },
+  {
+   "id": "giardini-naxos",
+   "nome": "Giardini-Naxos",
+   "provincia": "ME",
+   "gestore": "Ecolandia",
+   "stato": "fonte_individuata",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2025/02/GIARDINI-NAXOS-calendario.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Ecocalendario Ecolandia dal sito del gestore."
+  },
+  {
+   "id": "milo",
+   "nome": "Milo",
+   "provincia": "CT",
+   "gestore": "Ecolandia",
+   "stato": "fonte_individuata",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2025/02/CALENDARIO-MILO-2025.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Ecocalendario Ecolandia dal sito del gestore."
+  },
+  {
+   "id": "santa-venerina",
+   "nome": "Santa Venerina",
+   "provincia": "CT",
+   "gestore": "Ecolandia",
+   "stato": "calendario_verificato",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2025/02/CALENDARIO-SANTA-VENERINA-2025-2-1.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Ecocalendario Ecolandia dal sito del gestore."
   }
  ]
 }

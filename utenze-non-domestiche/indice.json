@@ -17913,6 +17913,23 @@
    ]
   },
   {
+   "id": "piedimonte-etneo",
+   "nome": "Piedimonte Etneo",
+   "provincia": "CT",
+   "gestore": "Ecolandia",
+   "lat": 37.8077,
+   "lon": 15.1782,
+   "zone": [
+    {
+     "id": "attivita",
+     "nome": "Attività",
+     "file": "comuni/piedimonte-etneo/zona-attivita.json",
+     "valido_al": "2027-12-31"
+    }
+   ],
+   "zone_url": "https://ecolandiasrl.it/wp-content/uploads/2026/07/Calendario-Piedimonte-Etneo-5-30.04.pdf"
+  },
+  {
    "id": "piedimulera",
    "nome": "Piedimulera",
    "provincia": "VB",
@@ -21685,6 +21702,23 @@
      "valido_al": "2026-12-31"
     }
    ]
+  },
+  {
+   "id": "santa-venerina",
+   "nome": "Santa Venerina",
+   "provincia": "CT",
+   "gestore": "Ecolandia",
+   "lat": 37.687,
+   "lon": 15.1389,
+   "zone": [
+    {
+     "id": "attivita",
+     "nome": "Attività",
+     "file": "comuni/santa-venerina/zona-attivita.json",
+     "valido_al": "2027-04-30"
+    }
+   ],
+   "zone_url": "https://ecolandiasrl.it/wp-content/uploads/2025/02/CALENDARIO-SANTA-VENERINA-2025-2-1.pdf"
   },
   {
    "id": "santippolito",
