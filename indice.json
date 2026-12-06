@@ -16250,6 +16250,35 @@
       ]
     },
     {
+      "id": "messina",
+      "nome": "Messina",
+      "provincia": "ME",
+      "gestore": "Messinaservizi Bene Comune S.p.A.",
+      "lat": 38.194,
+      "lon": 15.5557,
+      "zone": [
+        {
+          "id": "area-nord",
+          "nome": "Area Nord",
+          "file": "comuni/messina/zona-area-nord.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "area-centro",
+          "nome": "Area Centro",
+          "file": "comuni/messina/zona-area-centro.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "area-sud",
+          "nome": "Area Sud",
+          "file": "comuni/messina/zona-area-sud.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.messinaservizibenecomune.it/zone_cats/utenze-domestiche/"
+    },
+    {
       "id": "mestrino",
       "nome": "Mestrino",
       "provincia": "PD",

@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1740,
+ "totale": 1741,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -18391,6 +18391,16 @@
    "fonte": "https://maniace-api.municipiumapp.it/s3/3817/allegati/rifiuti/_calendario_portaaporta_comunedimaniace.pdf",
    "verificato": "2026-12-06",
    "nota": "Schema settimanale sul sito del Comune; UND da verificare."
+  },
+  {
+   "id": "messina",
+   "nome": "Messina",
+   "provincia": "ME",
+   "gestore": "Messinaservizi Bene Comune S.p.A.",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.messinaservizibenecomune.it/zone_cats/utenze-domestiche/",
+   "verificato": "2026-12-06",
+   "nota": "Calendari settimanali UD per area dal sito del gestore; UND (pagina utenze non domestiche per area) da verificare."
   }
  ]
 }
