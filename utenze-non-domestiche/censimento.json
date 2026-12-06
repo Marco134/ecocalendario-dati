@@ -14250,10 +14250,12 @@
    "nome": "Brossasco",
    "provincia": "CN",
    "gestore": "Aprica",
-   "stato": "scheda_informativa",
-   "fonte": "https://content.apricaspa.it/sites/default/files/2026-11/calendario-rd-brossasco-piemonte-2026.pdf",
-   "verificato": "2026-11-28",
-   "nota": "Il calendario 2026 Aprica del Comune è per le famiglie e non dice se vale per le attività. Le Carte della qualità Aprica dicono solo che il servizio riguarda utenze domestiche e non domestiche (Premessa) e che i calendari sono distribuiti ai cittadini (3.1), senza un programma per le attività. Verificare sul sito del gestore (apricaspa.it, pagina del Comune)."
+   "stato": "calendario",
+   "fonte": "https://content.apricaspa.it/sites/default/files/2026-08/calendario-rd-brossasco-und.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Cartone il venerdì con esposizione entro le 12:00. Organico lunedì e giovedì con esposizione dalle 22:00 del giorno precedente alle 05:00. Aprica indica recupero dal 1° al 2 gennaio e dal 25 al 26 dicembre. Il 25 dicembre cade di sabato, senza turni ordinari nella scheda UND. Ingombranti su prenotazione tramite 800 365552, app PULIamo o apricaspa.it.",
+   "zone_und": 1,
+   "valido_al": "2027-12-31"
   },
   {
    "id": "caramagna-piemonte",

@@ -4089,6 +4089,25 @@
    "zone_url": "https://www.sileaspa.it/calendario-raccolta-rifiuti/"
   },
   {
+   "id": "brossasco",
+   "nome": "Brossasco",
+   "provincia": "CN",
+   "gestore": "Aprica",
+   "lat": 44.5703,
+   "lon": 7.3604,
+   "zone": [
+    {
+     "id": "servizi-attivita",
+     "nome": "Servizi per le attività",
+     "file": "comuni/brossasco/zona-servizi-attivita.json",
+     "valido_al": "2027-12-31"
+    }
+   ],
+   "zone_url": "https://www.apricaspa.it/it/brossasco/servizi/raccolta-differenziata",
+   "ecocentri": "ecocentri/aprica-brossasco.json",
+   "regole": "regole/aprica-brossasco.json"
+  },
+  {
    "id": "brosso",
    "nome": "Brosso",
    "provincia": "TO",
