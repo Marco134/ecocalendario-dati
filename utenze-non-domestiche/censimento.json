@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1746,
+ "totale": 1749,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -18451,6 +18451,36 @@
    "fonte": "https://comune.minervino.le.it/vivere-il-comune/territorio/raccolta-rifiuti/",
    "verificato": "2026-12-06",
    "nota": "Calendario settimanale dal sito del Comune (in vigore dal 03/11/2025)."
+  },
+  {
+   "id": "favara",
+   "nome": "Favara",
+   "provincia": "AG",
+   "gestore": "Comune di Favara",
+   "stato": "fonte_individuata",
+   "fonte": "https://comune.favara.ag.it/servizio/raccolta-differenziata-dei-rifiuti-solidi-urbani/",
+   "verificato": "2026-12-06",
+   "nota": "Calendario settimanale dalla scheda servizio del Comune."
+  },
+  {
+   "id": "regalbuto",
+   "nome": "Regalbuto",
+   "provincia": "EN",
+   "gestore": "Società Ambiente e Servizi (SAES)",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.saes-rc.it/comuni/regalbuto/calendario-settimanale",
+   "verificato": "2026-12-06",
+   "nota": "Calendario settimanale dal sito del gestore SAES."
+  },
+  {
+   "id": "centuripe",
+   "nome": "Centuripe",
+   "provincia": "EN",
+   "gestore": "Società Ambiente e Servizi (SAES)",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.saes-rc.it/comuni/centuripe/calendario-settimanale",
+   "verificato": "2026-12-06",
+   "nota": "Calendario settimanale dal sito del gestore SAES."
   }
  ]
 }

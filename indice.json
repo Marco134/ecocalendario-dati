@@ -7588,6 +7588,22 @@
       "regole": "regole/cec-centallo.json"
     },
     {
+      "id": "centuripe",
+      "nome": "Centuripe",
+      "provincia": "EN",
+      "gestore": "Società Ambiente e Servizi (SAES)",
+      "lat": 37.6203,
+      "lon": 14.7414,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/centuripe/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "ceppo-morelli",
       "nome": "Ceppo Morelli",
       "provincia": "VB",
@@ -11464,6 +11480,22 @@
           "nome": "Zona unica",
           "file": "comuni/farra-di-soligo/zona-zona-unica.json",
           "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "favara",
+      "nome": "Favara",
+      "provincia": "AG",
+      "gestore": "Comune di Favara",
+      "lat": 37.3107,
+      "lon": 13.6565,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/favara/zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
@@ -21985,6 +22017,22 @@
           "nome": "Zona unica",
           "file": "comuni/refrontolo/zona-zona-unica.json",
           "valido_al": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "regalbuto",
+      "nome": "Regalbuto",
+      "provincia": "EN",
+      "gestore": "Società Ambiente e Servizi (SAES)",
+      "lat": 37.6526,
+      "lon": 14.6408,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/regalbuto/zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
