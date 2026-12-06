@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1744,
+ "totale": 1746,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -18431,6 +18431,26 @@
    "fonte": "https://comune.caivano.na.it/novita/22-04-2026-nuovo-calendario-della-raccolta-differenziata/",
    "verificato": "2026-12-06",
    "nota": "Calendari settimanali UD e UND (in vigore dal 01/06/2026) dal sito del Comune."
+  },
+  {
+   "id": "figline-e-incisa-valdarno",
+   "nome": "Figline e Incisa Valdarno",
+   "provincia": "FI",
+   "gestore": "Plures Alia",
+   "stato": "fonte_individuata",
+   "fonte": "https://comunefiv.it/novita/passaggiotaric2026/",
+   "verificato": "2026-12-06",
+   "nota": "Calendario settimanale dal sito del Comune (in vigore dal 05/01/2026)."
+  },
+  {
+   "id": "minervino-di-lecce",
+   "nome": "Minervino di Lecce",
+   "provincia": "LE",
+   "gestore": "Comune di Minervino di Lecce",
+   "stato": "fonte_individuata",
+   "fonte": "https://comune.minervino.le.it/vivere-il-comune/territorio/raccolta-rifiuti/",
+   "verificato": "2026-12-06",
+   "nota": "Calendario settimanale dal sito del Comune (in vigore dal 03/11/2025)."
   }
  ]
 }

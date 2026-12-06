@@ -11617,6 +11617,22 @@
       "zone_url": "https://www.gruppoveritas.it/comune/fiesso-dartico/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
     },
     {
+      "id": "figline-e-incisa-valdarno",
+      "nome": "Figline e Incisa Valdarno",
+      "provincia": "FI",
+      "gestore": "Plures Alia",
+      "lat": 43.6291,
+      "lon": 11.4449,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/figline-e-incisa-valdarno/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "fiorano-canavese",
       "nome": "Fiorano Canavese",
       "provincia": "TO",
@@ -16453,6 +16469,22 @@
         }
       ],
       "zone_url": "https://gialambiente.it/comune-di-mineo/"
+    },
+    {
+      "id": "minervino-di-lecce",
+      "nome": "Minervino di Lecce",
+      "provincia": "LE",
+      "gestore": "Comune di Minervino di Lecce",
+      "lat": 40.0926,
+      "lon": 18.4224,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/minervino-di-lecce/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     },
     {
       "id": "mira",
