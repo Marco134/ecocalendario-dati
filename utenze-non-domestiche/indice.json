@@ -3372,37 +3372,103 @@
      "id": "zona-1",
      "nome": "Zona 1",
      "file": "comuni/borgo-san-dalmazzo/zona-zona-1.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "zona-1-carta-venerdi",
+     "nome": "Zona 1 · carta il venerdì",
+     "file": "comuni/borgo-san-dalmazzo/zona-zona-1-carta-venerdi.json",
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "metalli-zona-1",
+     "nome": "Zona 1 · imballaggi metallici",
+     "file": "comuni/borgo-san-dalmazzo/zona-metalli-zona-1.json",
+     "valido_al": "2027-12-31"
     },
     {
      "id": "zona-2",
      "nome": "Zona 2",
      "file": "comuni/borgo-san-dalmazzo/zona-zona-2.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "metalli-zona-2",
+     "nome": "Zona 2 · imballaggi metallici",
+     "file": "comuni/borgo-san-dalmazzo/zona-metalli-zona-2.json",
+     "valido_al": "2027-12-31"
     },
     {
      "id": "zona-3",
      "nome": "Zona 3",
      "file": "comuni/borgo-san-dalmazzo/zona-zona-3.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "metalli-zona-3",
+     "nome": "Zona 3 · imballaggi metallici",
+     "file": "comuni/borgo-san-dalmazzo/zona-metalli-zona-3.json",
+     "valido_al": "2027-12-31"
     },
     {
      "id": "grandi-1",
      "nome": "Zona 1 · grandi produttori",
      "file": "comuni/borgo-san-dalmazzo/zona-grandi-1.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "grandi-1-carta-venerdi",
+     "nome": "Zona 1 · grandi produttori · carta il venerdì",
+     "file": "comuni/borgo-san-dalmazzo/zona-grandi-1-carta-venerdi.json",
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "cartone-grandi-1",
+     "nome": "Zona 1 · cartone grandi utenze",
+     "file": "comuni/borgo-san-dalmazzo/zona-cartone-grandi-1.json",
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "metalli-grandi-1",
+     "nome": "Zona 1 · grandi produttori · imballaggi metallici",
+     "file": "comuni/borgo-san-dalmazzo/zona-metalli-grandi-1.json",
+     "valido_al": "2027-12-31"
     },
     {
      "id": "grandi-2",
      "nome": "Zona 2 · grandi produttori",
      "file": "comuni/borgo-san-dalmazzo/zona-grandi-2.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "cartone-grandi-2",
+     "nome": "Zona 2 · cartone grandi utenze",
+     "file": "comuni/borgo-san-dalmazzo/zona-cartone-grandi-2.json",
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "metalli-grandi-2",
+     "nome": "Zona 2 · grandi produttori · imballaggi metallici",
+     "file": "comuni/borgo-san-dalmazzo/zona-metalli-grandi-2.json",
+     "valido_al": "2027-12-31"
     },
     {
      "id": "grandi-3",
      "nome": "Zona 3 · grandi produttori",
      "file": "comuni/borgo-san-dalmazzo/zona-grandi-3.json",
-     "valido_al": "2026-12-31"
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "cartone-grandi-3",
+     "nome": "Zona 3 · cartone grandi utenze",
+     "file": "comuni/borgo-san-dalmazzo/zona-cartone-grandi-3.json",
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "metalli-grandi-3",
+     "nome": "Zona 3 · grandi produttori · imballaggi metallici",
+     "file": "comuni/borgo-san-dalmazzo/zona-metalli-grandi-3.json",
+     "valido_al": "2027-12-31"
     }
    ],
    "zone_url": "https://cecrifiuti.it/calendari-di-raccolta/"
