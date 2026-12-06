@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1769,
+ "totale": 1770,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -18681,6 +18681,16 @@
    "fonte": "https://www.comune.castelvolturno.ce.it/sito/pagina/204198-calendario-raccolta-differenziata",
    "verificato": "2026-12-06",
    "nota": "Calendario settimanale dalla pagina del Comune."
+  },
+  {
+   "id": "portopalo-di-capo-passero",
+   "nome": "Portopalo di Capo Passero",
+   "provincia": "SR",
+   "gestore": "Dusty",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.dusty.it/portopalodicapopassero/wp-content/uploads/sites/45/2025/03/calendario_ud_portopalo.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Calendari settimanali Dusty UD e UND."
   }
  ]
 }

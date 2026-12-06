@@ -21249,6 +21249,22 @@
       "zone_url": "https://www.gruppoveritas.it/comune/portogruaro/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
     },
     {
+      "id": "portopalo-di-capo-passero",
+      "nome": "Portopalo di Capo Passero",
+      "provincia": "SR",
+      "gestore": "Dusty",
+      "lat": 36.6833,
+      "lon": 15.134,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/portopalo-di-capo-passero/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "possagno",
       "nome": "Possagno",
       "provincia": "TV",

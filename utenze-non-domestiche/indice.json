@@ -18887,6 +18887,23 @@
    "zone_url": "https://vallidelverbano.va.it/calendari-raccolta-differenziata-2027/"
   },
   {
+   "id": "portopalo-di-capo-passero",
+   "nome": "Portopalo di Capo Passero",
+   "provincia": "SR",
+   "gestore": "Dusty",
+   "lat": 36.6833,
+   "lon": 15.134,
+   "zone": [
+    {
+     "id": "attivita",
+     "nome": "Attività",
+     "file": "comuni/portopalo-di-capo-passero/zona-attivita.json",
+     "valido_al": "2027-12-31"
+    }
+   ],
+   "zone_url": "https://www.dusty.it/portopalodicapopassero/wp-content/uploads/sites/45/2025/03/calendario_ud_portopalo.pdf"
+  },
+  {
    "id": "possagno",
    "nome": "Possagno",
    "provincia": "TV",
