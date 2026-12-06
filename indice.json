@@ -16945,6 +16945,22 @@
       ]
     },
     {
+      "id": "monreale",
+      "nome": "Monreale",
+      "provincia": "PA",
+      "gestore": "Ecolandia",
+      "lat": 38.0823,
+      "lon": 13.2917,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/monreale/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "montagna-in-valtellina",
       "nome": "Montagna in Valtellina",
       "provincia": "SO",

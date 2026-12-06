@@ -15136,6 +15136,23 @@
    ]
   },
   {
+   "id": "monreale",
+   "nome": "Monreale",
+   "provincia": "PA",
+   "gestore": "Ecolandia",
+   "lat": 38.0823,
+   "lon": 13.2917,
+   "zone": [
+    {
+     "id": "attivita",
+     "nome": "Attività",
+     "file": "comuni/monreale/zona-attivita.json",
+     "valido_al": "2027-12-31"
+    }
+   ],
+   "zone_url": "https://ecolandiasrl.it/wp-content/uploads/2026/07/Calendario-Monreale-3.pdf"
+  },
+  {
    "id": "montaldo-roero",
    "nome": "Montaldo Roero",
    "provincia": "CN",

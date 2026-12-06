@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1749,
+ "totale": 1750,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -18481,6 +18481,16 @@
    "fonte": "https://www.saes-rc.it/comuni/centuripe/calendario-settimanale",
    "verificato": "2026-12-06",
    "nota": "Calendario settimanale dal sito del gestore SAES."
+  },
+  {
+   "id": "monreale",
+   "nome": "Monreale",
+   "provincia": "PA",
+   "gestore": "Ecolandia",
+   "stato": "calendario_verificato",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/07/Calendario-Monreale-3.pdf",
+   "verificato": "2026-12-06",
+   "nota": "Calendario settimanale UD e UND (Ecolandia)."
   }
  ]
 }
