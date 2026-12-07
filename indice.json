@@ -17624,16 +17624,17 @@
           "id": "capoluogo",
           "nome": "Capoluogo",
           "file": "comuni/monte-marenzo/zona-capoluogo.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "frazione-levata",
           "nome": "Frazione Levata",
           "file": "comuni/monte-marenzo/zona-frazione-levata.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.sileaspa.it/wp-content/uploads/2025/12/MMarenzo-cap-ecocalendario26_web.pdf"
+      "zone_url": "https://www.sileaspa.it/wp-content/uploads/2025/12/MMarenzo-cap-ecocalendario26_web.pdf",
+      "regole": "regole/silea-abc.json"
     },
     {
       "id": "montebello-vicentino",
