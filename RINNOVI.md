@@ -1,12 +1,12 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2026-12-06 20:25 UTC. Gestori con zone in scadenza entro 60 giorni: **65**.
+Ultimo giro: 2026-12-07 16:59 UTC. Gestori con zone in scadenza entro 60 giorni: **65**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
-| 🟢 uscito | 2 | 3 |
+| 🟢 uscito | 3 | 47 |
 | 🟡 modificato | 0 | 0 |
-| ⚪ non ancora | 60 | 1180 |
+| ⚪ non ancora | 59 | 1090 |
 | 🔴 irraggiungibile | 3 | 21 |
 
 🟢 uscito: trovato un link o un PDF con l'anno nuovo, **da verificare a mano** prima di trascrivere. 🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). 🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.
@@ -16,7 +16,6 @@ Ultimo giro: 2026-12-06 20:25 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Puglia | ASM Molfetta S.r.l. | 1 | 2 | 2026-12-22 | 🔴 irraggiungibile | 4/4 fonti senza risposta |
 | Lombardia | Aprica | 127 | 178 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | ConSer VCO | 71 | 74 | 2026-12-31 | ⚪ non ancora |  |
-| Lombardia | Silea S.p.A. | 59 | 70 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | SCS – Società Canavesana Servizi | 56 | 84 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | STR – Verde Gufo (CoAbSeR) | 52 | 60 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | SECAM S.p.A. | 51 | 53 | 2026-12-31 | ⚪ non ancora |  |
@@ -36,6 +35,7 @@ Ultimo giro: 2026-12-06 20:25 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Trentino-Alto Adige | Dolomiti Ambiente S.r.l. | 19 | 22 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | Acsel S.p.A. | 18 | 21 | 2026-12-31 | ⚪ non ancora |  |
 | Emilia-Romagna | Alea Ambiente | 13 | 56 | 2026-12-31 | ⚪ non ancora |  |
+| Lombardia | Silea S.p.A. | 13 | 22 | 2026-12-31 | ⚪ non ancora |  |
 | Marche | ASET | 11 | 36 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Teknoservice S.r.l. | 11 | 17 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Navita | 9 | 31 | 2026-12-31 | ⚪ non ancora |  |
@@ -47,7 +47,7 @@ Ultimo giro: 2026-12-06 20:25 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Puglia | SANB S.p.A. | 4 | 14 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Si.Eco S.p.A. | 4 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | ARO BA/2 | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-06 | [Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf) |
+| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-06 | [Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf) |
 | Puglia | Impregico | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Gial Ambiente | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Cogeir | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
@@ -74,7 +74,7 @@ Ultimo giro: 2026-12-06 20:25 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Umbria | GESENU per conto di Sogeco | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | CEM Ambiente | 77 | 97 | 2027-01-31 | ⚪ non ancora |  |
 | Veneto | Etra | 60 | 127 | 2027-01-31 | ⚪ non ancora |  |
-| Veneto | Savno | 44 | 85 | 2027-01-31 | ⚪ non ancora |  |
+| Veneto | Savno | 44 | 85 | 2027-01-31 | 🟢 uscito dal 2026-12-07 | [Clicca qui per scaricarli](https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027) |
 | Lombardia | Valle Camonica Servizi | 32 | 34 | 2027-01-31 | ⚪ non ancora |  |
 | Piemonte | SETA S.p.A. | 31 | 71 | 2027-01-31 | ⚪ non ancora |  |
 | Abruzzo | ASM L’Aquila | 10 | 20 | 2027-01-31 | ⚪ non ancora |  |
