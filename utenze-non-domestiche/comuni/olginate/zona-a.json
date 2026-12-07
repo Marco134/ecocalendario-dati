@@ -5,10 +5,9 @@
  "gestore": "Silea S.p.A.",
  "zona": "Zona A",
  "valido_dal": "2026-11-28",
- "valido_al": "2026-12-31",
- "esposizione": "Esponi i rifiuti la sera prima oppure entro le 5:30 del giorno di ritiro; il passaggio termina di solito entro le 13:30. Sacco viola: multimateriale leggero (plastica e metalli). Variazioni per festività già indicate nel calendario. Info: numero verde Silea 800 004 590.",
- "esposizione_entro": "05:30",
- "fonte": "EcoCalendario 2026 Silea – https://www.sileaspa.it/wp-content/uploads/2025/12/Olginate-ecocalendario26_web.pdf | Carta della qualità Silea: https://sileaspa.portaletrasparenza.net/download/attachment/2423/o_1h2ffvc9sts36iah811h0ie3hg.pdf",
+ "valido_al": "2027-12-31",
+ "esposizione": "Esporre la sera precedente. Per l’orario del mattino verificare il calendario Silea per il proprio indirizzo.",
+ "fonte": "EcoCalendario 2026 Silea – https://www.sileaspa.it/wp-content/uploads/2025/12/Olginate-ecocalendario26_web.pdf | Carta della qualità Silea: https://sileaspa.portaletrasparenza.net/download/attachment/2423/o_1h2ffvc9sts36iah811h0ie3hg.pdf | Calendario digitale Silea 2027 per via: https://www.sileaspa.it/raccolte-differenziate/calendario-raccolta-rifiuti/",
  "raccolte": {
   "2026-11-28": [
    "organico"
@@ -61,11 +60,559 @@
   "2026-12-30": [
    "organico",
    "indifferenziato"
+  ],
+  "2027-01-02": [
+   "organico"
+  ],
+  "2027-01-05": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-01-06": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-01-09": [
+   "organico"
+  ],
+  "2027-01-12": [
+   "carta"
+  ],
+  "2027-01-13": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-01-16": [
+   "organico"
+  ],
+  "2027-01-19": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-01-20": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-01-23": [
+   "organico"
+  ],
+  "2027-01-26": [
+   "carta"
+  ],
+  "2027-01-27": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-01-30": [
+   "organico"
+  ],
+  "2027-02-02": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-02-03": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-02-06": [
+   "organico"
+  ],
+  "2027-02-09": [
+   "carta"
+  ],
+  "2027-02-10": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-02-13": [
+   "organico"
+  ],
+  "2027-02-16": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-02-17": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-02-20": [
+   "organico"
+  ],
+  "2027-02-23": [
+   "carta"
+  ],
+  "2027-02-24": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-02-27": [
+   "organico"
+  ],
+  "2027-03-02": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-03-03": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-03-06": [
+   "organico"
+  ],
+  "2027-03-09": [
+   "carta"
+  ],
+  "2027-03-10": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-03-13": [
+   "organico"
+  ],
+  "2027-03-16": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-03-17": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-03-20": [
+   "organico"
+  ],
+  "2027-03-23": [
+   "carta"
+  ],
+  "2027-03-24": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-03-27": [
+   "organico"
+  ],
+  "2027-03-30": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-03-31": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-04-03": [
+   "organico"
+  ],
+  "2027-04-06": [
+   "carta"
+  ],
+  "2027-04-07": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-04-10": [
+   "organico"
+  ],
+  "2027-04-13": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-04-14": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-04-17": [
+   "organico"
+  ],
+  "2027-04-20": [
+   "carta"
+  ],
+  "2027-04-21": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-04-24": [
+   "organico"
+  ],
+  "2027-04-27": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-04-28": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-05-01": [
+   "organico"
+  ],
+  "2027-05-04": [
+   "carta"
+  ],
+  "2027-05-05": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-05-08": [
+   "organico"
+  ],
+  "2027-05-11": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-05-12": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-05-15": [
+   "organico"
+  ],
+  "2027-05-18": [
+   "carta"
+  ],
+  "2027-05-19": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-05-22": [
+   "organico"
+  ],
+  "2027-05-25": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-05-26": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-05-29": [
+   "organico"
+  ],
+  "2027-06-01": [
+   "carta"
+  ],
+  "2027-06-02": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-06-05": [
+   "organico"
+  ],
+  "2027-06-08": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-06-09": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-06-12": [
+   "organico"
+  ],
+  "2027-06-15": [
+   "carta"
+  ],
+  "2027-06-16": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-06-19": [
+   "organico"
+  ],
+  "2027-06-22": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-06-23": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-06-26": [
+   "organico"
+  ],
+  "2027-06-29": [
+   "carta"
+  ],
+  "2027-06-30": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-07-03": [
+   "organico"
+  ],
+  "2027-07-06": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-07-07": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-07-10": [
+   "organico"
+  ],
+  "2027-07-13": [
+   "carta"
+  ],
+  "2027-07-14": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-07-17": [
+   "organico"
+  ],
+  "2027-07-20": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-07-21": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-07-24": [
+   "organico"
+  ],
+  "2027-07-27": [
+   "carta"
+  ],
+  "2027-07-28": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-07-31": [
+   "organico"
+  ],
+  "2027-08-03": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-08-04": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-08-07": [
+   "organico"
+  ],
+  "2027-08-10": [
+   "carta"
+  ],
+  "2027-08-11": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-08-14": [
+   "organico"
+  ],
+  "2027-08-17": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-08-18": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-08-21": [
+   "organico"
+  ],
+  "2027-08-24": [
+   "carta"
+  ],
+  "2027-08-25": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-08-28": [
+   "organico"
+  ],
+  "2027-08-31": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-09-01": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-09-04": [
+   "organico"
+  ],
+  "2027-09-07": [
+   "carta"
+  ],
+  "2027-09-08": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-09-11": [
+   "organico"
+  ],
+  "2027-09-14": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-09-15": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-09-18": [
+   "organico"
+  ],
+  "2027-09-21": [
+   "carta"
+  ],
+  "2027-09-22": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-09-25": [
+   "organico"
+  ],
+  "2027-09-28": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-09-29": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-10-02": [
+   "organico"
+  ],
+  "2027-10-05": [
+   "carta"
+  ],
+  "2027-10-06": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-10-09": [
+   "organico"
+  ],
+  "2027-10-12": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-10-13": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-10-16": [
+   "organico"
+  ],
+  "2027-10-19": [
+   "carta"
+  ],
+  "2027-10-20": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-10-23": [
+   "organico"
+  ],
+  "2027-10-26": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-10-27": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-10-30": [
+   "organico"
+  ],
+  "2027-11-02": [
+   "carta"
+  ],
+  "2027-11-03": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-11-06": [
+   "organico"
+  ],
+  "2027-11-09": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-11-10": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-11-13": [
+   "organico"
+  ],
+  "2027-11-16": [
+   "carta"
+  ],
+  "2027-11-17": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-11-20": [
+   "organico"
+  ],
+  "2027-11-23": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-11-24": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-11-27": [
+   "organico"
+  ],
+  "2027-11-30": [
+   "carta"
+  ],
+  "2027-12-01": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-12-04": [
+   "organico"
+  ],
+  "2027-12-07": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-12-08": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-12-11": [
+   "organico"
+  ],
+  "2027-12-14": [
+   "carta"
+  ],
+  "2027-12-15": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-12-18": [
+   "organico"
+  ],
+  "2027-12-21": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-12-22": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-12-25": [
+   "organico"
+  ],
+  "2027-12-28": [
+   "carta"
+  ],
+  "2027-12-29": [
+   "indifferenziato",
+   "organico"
   ]
  },
  "note": [
   "Vie della zona: Vie Adda, Al Crotto, Albegno, Bedesco, Belvedere, Brianza, Ca’ Romano, Citerna, Concordia, Consonno, Contrina, Del Lavoro, Dell’Industria, Diligenza, Don Airoldi, Don Macchi E., Gambate, Gramsci, Grassi, Lavello, Milano, Mons. Orsenigo, Moronata, Partigiani, Postale Vecchia, I° Maggio, Prealpi, Promessi Sposi, IV Novembre, Ronco Praderigo, Santa Maria, Serigola, Spluga numeri pari, Stoppata, Strada Alzaia, XXV Aprile, Vignole.",
   "Calendario ordinario del Comune. La Carta della qualità Silea (sez. III, punto 2) prevede che ogni utenza esponga i contenitori nei giorni del calendario; per la ristorazione lo svuotamento può essere attivato su chiamata. Servizi aggiuntivi, grandi quantità e rifiuti speciali vanno concordati con Silea (800 004 590).",
-  "Centro di raccolta: per le attività serve il QR code Silea e l’iscrizione all’Albo Gestori Ambientali per i rifiuti ammessi."
+  "Centro di raccolta: per le attività serve il QR code Silea e l’iscrizione all’Albo Gestori Ambientali per i rifiuti ammessi.",
+  "Centro di raccolta in Strada dell’Alzaia, Olginate. Verificare giorni e orari sul sito Silea: https://www.sileaspa.it/calendario-centri-di-raccolta-riciclerie/",
+  "Sacco viola per il multimateriale leggero. Ingombranti su richiesta all’800 004 590."
  ]
 }
