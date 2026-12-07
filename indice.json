@@ -19113,9 +19113,10 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/olgiate-molgora/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "regole": "regole/silea-abc.json"
     },
     {
       "id": "olginate",
