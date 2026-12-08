@@ -1,0 +1,59 @@
+{
+  "numero_verde": "800 955029",
+  "tipo_numero": "verde",
+  "accesso": "Contattare il numero verde per i requisiti di accesso.",
+  "avviso": "",
+  "centri": [
+    {
+      "id": "idealservice-gallese",
+      "tipo": "raccolta",
+      "comune": "Gallese",
+      "indirizzo": "Località La Valle",
+      "per": "domestiche",
+      "orari": {
+        "1": [
+          [
+            "08:30",
+            "12:00"
+          ]
+        ],
+        "2": [
+          [
+            "08:30",
+            "12:00"
+          ]
+        ],
+        "3": [
+          [
+            "08:30",
+            "12:00"
+          ]
+        ],
+        "4": [
+          [
+            "14:00",
+            "17:00"
+          ]
+        ],
+        "5": [
+          [
+            "08:30",
+            "12:00"
+          ]
+        ],
+        "6": [
+          [
+            "08:30",
+            "12:00"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "avviso": "Giovedì in estate 15:00–18:00.",
+      "lat": 42.37193135730243,
+      "lon": 12.445020825458192,
+      "fonte": "https://serviziambientali.idealservice.it/comuni/gallese/calendario"
+    }
+  ],
+  "fonte": "https://serviziambientali.idealservice.it/comuni/gallese"
+}

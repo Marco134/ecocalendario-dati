@@ -1,0 +1,61 @@
+{
+  "numero_verde": "800 688583",
+  "tipo_numero": "verde",
+  "accesso": "Contattare il numero verde per i requisiti di accesso.",
+  "avviso": "",
+  "centri": [
+    {
+      "id": "idealservice-acquapendente",
+      "tipo": "raccolta",
+      "comune": "Acquapendente",
+      "indirizzo": "Località Cufone",
+      "per": "domestiche",
+      "orari": {
+        "2": [
+          [
+            "09:30",
+            "12:30"
+          ]
+        ],
+        "3": [
+          [
+            "09:30",
+            "12:30"
+          ]
+        ],
+        "4": [
+          [
+            "09:30",
+            "12:30"
+          ],
+          [
+            "15:00",
+            "18:00"
+          ]
+        ],
+        "5": [
+          [
+            "09:00",
+            "12:30"
+          ]
+        ],
+        "6": [
+          [
+            "09:00",
+            "12:30"
+          ],
+          [
+            "15:00",
+            "18:00"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "avviso": "",
+      "lat": 42.74326209,
+      "lon": 11.8763849,
+      "fonte": "https://serviziambientali.idealservice.it/comuni/acquapendente/calendario"
+    }
+  ],
+  "fonte": "https://serviziambientali.idealservice.it/comuni/acquapendente"
+}

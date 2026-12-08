@@ -1,0 +1,41 @@
+{
+  "numero_verde": "800 688583",
+  "tipo_numero": "verde",
+  "accesso": "Contattare il numero verde per i requisiti di accesso.",
+  "avviso": "",
+  "centri": [
+    {
+      "id": "idealservice-san-lorenzo-nuovo",
+      "tipo": "raccolta",
+      "comune": "San Lorenzo Nuovo",
+      "indirizzo": "Località Cava Merle",
+      "per": "domestiche",
+      "orari": {
+        "2": [
+          [
+            "10:00",
+            "11:30"
+          ]
+        ],
+        "4": [
+          [
+            "14:30",
+            "16:00"
+          ]
+        ],
+        "6": [
+          [
+            "10:00",
+            "12:00"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "avviso": "",
+      "lat": 42.69045371,
+      "lon": 11.89766547,
+      "fonte": "https://serviziambientali.idealservice.it/comuni/san-lorenzo-nuovo/calendario"
+    }
+  ],
+  "fonte": "https://serviziambientali.idealservice.it/comuni/san-lorenzo-nuovo"
+}

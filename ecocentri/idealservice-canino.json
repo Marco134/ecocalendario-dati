@@ -1,0 +1,47 @@
+{
+  "numero_verde": "800 955029",
+  "tipo_numero": "verde",
+  "accesso": "Contattare il numero verde per i requisiti di accesso.",
+  "avviso": "",
+  "centri": [
+    {
+      "id": "idealservice-canino",
+      "tipo": "raccolta",
+      "comune": "Canino",
+      "indirizzo": "Località Madonna delle Mosse",
+      "per": "domestiche",
+      "orari": {
+        "2": [
+          [
+            "08:30",
+            "12:00"
+          ]
+        ],
+        "4": [
+          [
+            "08:30",
+            "12:00"
+          ]
+        ],
+        "5": [
+          [
+            "08:30",
+            "12:00"
+          ]
+        ],
+        "6": [
+          [
+            "08:30",
+            "12:00"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "avviso": "",
+      "lat": 42.44767934,
+      "lon": 11.73720724,
+      "fonte": "https://serviziambientali.idealservice.it/comuni/canino/calendario"
+    }
+  ],
+  "fonte": "https://serviziambientali.idealservice.it/comuni/canino"
+}

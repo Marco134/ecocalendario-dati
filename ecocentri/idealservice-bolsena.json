@@ -1,0 +1,59 @@
+{
+  "numero_verde": "800 688583",
+  "tipo_numero": "verde",
+  "accesso": "Contattare il numero verde per i requisiti di accesso.",
+  "avviso": "",
+  "centri": [
+    {
+      "id": "idealservice-bolsena",
+      "tipo": "raccolta",
+      "comune": "Bolsena",
+      "indirizzo": "Località Morone",
+      "per": "domestiche",
+      "orari": {
+        "1": [
+          [
+            "15:00",
+            "17:30"
+          ]
+        ],
+        "2": [
+          [
+            "15:00",
+            "17:30"
+          ]
+        ],
+        "3": [
+          [
+            "15:00",
+            "17:30"
+          ]
+        ],
+        "4": [
+          [
+            "15:00",
+            "17:30"
+          ]
+        ],
+        "5": [
+          [
+            "15:00",
+            "17:30"
+          ]
+        ],
+        "6": [
+          [
+            "15:00",
+            "17:30"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "avviso": "Dal 16 maggio al 14 settembre lun–sab 16:30–19:00. Orario invernale dal 15 settembre al 15 maggio.",
+      "lat": 42.65376689659294,
+      "lon": 11.97299661707492,
+      "fonte": "https://serviziambientali.idealservice.it/comuni/bolsena/calendario"
+    }
+  ],
+  "fonte": "https://serviziambientali.idealservice.it/comuni/bolsena"
+}

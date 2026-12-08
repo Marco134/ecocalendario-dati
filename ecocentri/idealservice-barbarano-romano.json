@@ -1,0 +1,41 @@
+{
+  "numero_verde": "800 719744",
+  "tipo_numero": "verde",
+  "accesso": "Contattare il numero verde per i requisiti di accesso.",
+  "avviso": "",
+  "centri": [
+    {
+      "id": "idealservice-barbarano-romano",
+      "tipo": "raccolta",
+      "comune": "Barbarano Romano",
+      "indirizzo": "Località San Quirico",
+      "per": "domestiche",
+      "orari": {
+        "1": [
+          [
+            "10:00",
+            "12:00"
+          ]
+        ],
+        "3": [
+          [
+            "10:00",
+            "12:00"
+          ]
+        ],
+        "6": [
+          [
+            "10:00",
+            "12:00"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "avviso": "",
+      "lat": 42.238993,
+      "lon": 12.092128,
+      "fonte": "https://serviziambientali.idealservice.it/comuni/barbarano-romano/calendario"
+    }
+  ],
+  "fonte": "https://serviziambientali.idealservice.it/comuni/barbarano-romano"
+}

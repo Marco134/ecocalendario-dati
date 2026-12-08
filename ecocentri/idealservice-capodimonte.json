@@ -1,0 +1,35 @@
+{
+  "numero_verde": "800 688583",
+  "tipo_numero": "verde",
+  "accesso": "Contattare il numero verde per i requisiti di accesso.",
+  "avviso": "",
+  "centri": [
+    {
+      "id": "idealservice-capodimonte",
+      "tipo": "raccolta",
+      "comune": "Capodimonte",
+      "indirizzo": "Località Montecchio",
+      "per": "domestiche",
+      "orari": {
+        "2": [
+          [
+            "09:30",
+            "12:30"
+          ]
+        ],
+        "6": [
+          [
+            "09:30",
+            "12:30"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "avviso": "Dal 16 giugno al 14 settembre aperto anche gio 15:00–18:00.",
+      "lat": 42.54226648,
+      "lon": 11.90126801,
+      "fonte": "https://serviziambientali.idealservice.it/comuni/capodimonte/calendario"
+    }
+  ],
+  "fonte": "https://serviziambientali.idealservice.it/comuni/capodimonte"
+}
