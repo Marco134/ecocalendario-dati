@@ -5733,6 +5733,23 @@
    "zone_url": "https://www.consorziomedionovarese.it/it-it/rifiuti/rifiuti/calendario"
   },
   {
+   "id": "carrara",
+   "nome": "Carrara",
+   "provincia": "MS",
+   "gestore": "Retiambiente Carrara",
+   "lat": 44.0773,
+   "lon": 10.0968,
+   "zone": [
+    {
+     "id": "area-porta-a-porta",
+     "nome": "Area porta a porta",
+     "file": "comuni/carrara/zona-area-porta-a-porta.json",
+     "valido_al": "2027-12-31"
+    }
+   ],
+   "zone_url": "https://carrara-api.municipiumapp.it/s3/1421/allegati/ordinanza-95-2025-valida-dal-8-dicembre-signed.pdf"
+  },
+  {
    "id": "cartoceto",
    "nome": "Cartoceto",
    "provincia": "PU",

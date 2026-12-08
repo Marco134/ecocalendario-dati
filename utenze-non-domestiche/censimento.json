@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1812,
+ "totale": 1813,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -19329,6 +19329,16 @@
    "fonte": "https://www.riecospa.it/comuni/sant-eufemia-a-maiella",
    "verificato": "2026-12-08",
    "nota": "Eco calendario Rieco 2026-2027."
+  },
+  {
+   "id": "carrara",
+   "nome": "Carrara",
+   "provincia": "MS",
+   "gestore": "Retiambiente Carrara",
+   "stato": "calendario_verificato",
+   "fonte": "https://carrara-api.municipiumapp.it/s3/1421/allegati/ordinanza-95-2025-valida-dal-8-dicembre-signed.pdf",
+   "verificato": "2026-12-08",
+   "nota": "Calendario settimanale da ordinanza 95/2025."
   }
  ]
 }
