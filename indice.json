@@ -831,6 +831,22 @@
       ]
     },
     {
+      "id": "ancarano",
+      "nome": "Ancarano",
+      "provincia": "TE",
+      "gestore": "Poliservice",
+      "lat": 42.8368,
+      "lon": 13.7414,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/ancarano/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "andalo-valtellino",
       "nome": "Andalo Valtellino",
       "provincia": "SO",
@@ -18900,6 +18916,22 @@
           "nome": "Zona unica",
           "file": "comuni/nonio/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "notaresco",
+      "nome": "Notaresco",
+      "provincia": "TE",
+      "gestore": "Diodoro Ecologia",
+      "lat": 42.659,
+      "lon": 13.894,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/notaresco/zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },
