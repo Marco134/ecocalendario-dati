@@ -1,13 +1,13 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2026-12-07 16:59 UTC. Gestori con zone in scadenza entro 60 giorni: **65**.
+Ultimo giro: 2026-12-08 01:55 UTC. Gestori con zone in scadenza entro 60 giorni: **65**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
 | 🟢 uscito | 3 | 47 |
 | 🟡 modificato | 0 | 0 |
-| ⚪ non ancora | 59 | 1090 |
-| 🔴 irraggiungibile | 3 | 21 |
+| ⚪ non ancora | 58 | 1089 |
+| 🔴 irraggiungibile | 4 | 22 |
 
 🟢 uscito: trovato un link o un PDF con l'anno nuovo, **da verificare a mano** prima di trascrivere. 🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). 🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.
 
@@ -71,7 +71,7 @@ Ultimo giro: 2026-12-07 16:59 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Puglia | Bar.S.A. | 1 | 3 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Velia Ambiente | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Ciclat · Teknowaste | 1 | 1 | 2026-12-31 | 🔴 irraggiungibile | 2/2 fonti senza risposta |
-| Umbria | GESENU per conto di Sogeco | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Umbria | GESENU per conto di Sogeco | 1 | 1 | 2026-12-31 | 🔴 irraggiungibile | 2/2 fonti senza risposta |
 | Lombardia | CEM Ambiente | 77 | 97 | 2027-01-31 | ⚪ non ancora |  |
 | Veneto | Etra | 60 | 127 | 2027-01-31 | ⚪ non ancora |  |
 | Veneto | Savno | 44 | 85 | 2027-01-31 | 🟢 uscito dal 2026-12-07 | [Clicca qui per scaricarli](https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027) |
