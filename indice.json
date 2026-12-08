@@ -28338,6 +28338,22 @@
       "zone_url": "https://www.teknoserviceitalia.com/piemonte/torino/val-di-chy/"
     },
     {
+      "id": "valbondione",
+      "nome": "Valbondione",
+      "provincia": "BG",
+      "gestore": "G.Eco",
+      "lat": 46.038,
+      "lon": 10.0126,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/valbondione/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "valbrenta",
       "nome": "Valbrenta",
       "provincia": "VI",

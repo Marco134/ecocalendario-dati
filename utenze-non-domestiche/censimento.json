@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1815,
+ "totale": 1816,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -19359,6 +19359,16 @@
    "fonte": "https://www.comune.notaresco.te.it/novita/notizie/eco-calendario-raccolta-rifiuti-anno-2027/",
    "verificato": "2026-12-08",
    "nota": "Ecocalendario 2027 dal sito del Comune."
+  },
+  {
+   "id": "valbondione",
+   "nome": "Valbondione",
+   "provincia": "BG",
+   "gestore": "G.Eco",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.comune.valbondione.bg.it/it/page/calendario-raccolta-rifiuti-2024",
+   "verificato": "2026-12-08",
+   "nota": "Calendari G.Eco 2026 e 2027 dal sito del Comune."
   }
  ]
 }
