@@ -1,12 +1,12 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2026-12-08 16:43 UTC. Gestori con zone in scadenza entro 60 giorni: **65**.
+Ultimo giro: 2026-12-08 23:30 UTC. Gestori con zone in scadenza entro 60 giorni: **64**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
 | 🟢 uscito | 3 | 47 |
 | 🟡 modificato | 0 | 0 |
-| ⚪ non ancora | 59 | 1017 |
+| ⚪ non ancora | 58 | 975 |
 | 🔴 irraggiungibile | 3 | 21 |
 
 🟢 uscito: trovato un link o un PDF con l'anno nuovo, **da verificare a mano** prima di trascrivere. 🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). 🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.
@@ -23,12 +23,10 @@ Ultimo giro: 2026-12-08 16:43 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Lombardia | Val Cavallina Servizi | 34 | 36 | 2026-12-31 | ⚪ non ancora |  |
 | Toscana | Sei Toscana | 31 | 67 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Gelsia Ambiente | 26 | 76 | 2026-12-31 | ⚪ non ancora |  |
-| Lazio | Idealservice | 25 | 26 | 2026-12-31 | ⚪ non ancora |  |
 | Veneto | Veritas | 25 | 86 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | COSP Tecno Service | 24 | 45 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Garda Uno | 23 | 36 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | Valle Umbra Servizi | 22 | 37 | 2026-12-31 | ⚪ non ancora |  |
-| Veneto | Valpe Ambiente | 21 | 36 | 2026-12-31 | ⚪ non ancora |  |
 | Toscana | Geofor S.p.A. | 20 | 52 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | CCS – Consorzio Chierese per i Servizi | 19 | 51 | 2026-12-31 | 🔴 irraggiungibile | 1/1 fonti senza risposta |
 | Trentino-Alto Adige | Dolomiti Ambiente S.r.l. | 19 | 22 | 2026-12-31 | ⚪ non ancora |  |
@@ -43,10 +41,11 @@ Ultimo giro: 2026-12-08 16:43 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Sicilia | Gial Ambiente | 8 | 15 | 2026-12-31 | ⚪ non ancora |  |
 | Basilicata | Ecotrash Company S.r.l. | 7 | 7 | 2026-12-31 | ⚪ non ancora |  |
 | Sicilia | Impregico | 7 | 13 | 2026-12-31 | ⚪ non ancora |  |
+| Lazio | Idealservice | 4 | 4 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | SANB S.p.A. | 4 | 14 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Si.Eco S.p.A. | 4 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | ARO BA/2 | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-06 | [Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf) |
+| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-06 | [Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf) |
 | Puglia | Impregico | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Gial Ambiente | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Cogeir | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
