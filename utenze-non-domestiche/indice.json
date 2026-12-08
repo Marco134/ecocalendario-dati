@@ -4418,6 +4418,29 @@
    "zone_url": "https://cidiu.it/cidiu/comune-di-buttigliera-alta/"
   },
   {
+   "id": "cabras",
+   "nome": "Cabras",
+   "provincia": "OR",
+   "gestore": "Cosir",
+   "lat": 39.9299,
+   "lon": 8.5312,
+   "zone": [
+    {
+     "id": "zona-1-centro",
+     "nome": "Zona 1 Centro",
+     "file": "comuni/cabras/zona-zona-1-centro.json",
+     "valido_al": "2027-03-31"
+    },
+    {
+     "id": "zona-2-periferie-e-marine",
+     "nome": "Zona 2 Periferie e Marine",
+     "file": "comuni/cabras/zona-zona-2-periferie-e-marine.json",
+     "valido_al": "2027-03-31"
+    }
+   ],
+   "zone_url": "https://www.comune.cabras.or.it/it/page/calendario-raccolta-differenziata-2022-23"
+  },
+  {
    "id": "caerano-di-san-marco",
    "nome": "Caerano di San Marco",
    "provincia": "TV",

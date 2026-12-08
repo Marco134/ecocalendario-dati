@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1803,
+ "totale": 1804,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -19239,6 +19239,16 @@
    "fonte": "https://www.sea-s.it/servizi/raccolta-dei-rifiuti/raccolta-differenziata/",
    "verificato": "2026-12-08",
    "nota": "Calendari settimanali SEA-S per zona (rev. 04)."
+  },
+  {
+   "id": "cabras",
+   "nome": "Cabras",
+   "provincia": "OR",
+   "gestore": "Cosir",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.comune.cabras.or.it/it/page/calendario-raccolta-differenziata-2022-23",
+   "verificato": "2026-12-08",
+   "nota": "Calendari Cosir ottobre 2026 – marzo 2027 dal sito del Comune."
   }
  ]
 }
