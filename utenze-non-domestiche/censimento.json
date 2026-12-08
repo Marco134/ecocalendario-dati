@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1804,
+ "totale": 1807,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -19249,6 +19249,36 @@
    "fonte": "https://www.comune.cabras.or.it/it/page/calendario-raccolta-differenziata-2022-23",
    "verificato": "2026-12-08",
    "nota": "Calendari Cosir ottobre 2026 – marzo 2027 dal sito del Comune."
+  },
+  {
+   "id": "sant-anna-arresi",
+   "nome": "Sant'Anna Arresi",
+   "provincia": "SU",
+   "gestore": "Cosir",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.cosir.org/raccolta-differenziata/",
+   "verificato": "2026-12-08",
+   "nota": "Calendari Cosir novembre 2026 – ottobre 2027."
+  },
+  {
+   "id": "santadi",
+   "nome": "Santadi",
+   "provincia": "SU",
+   "gestore": "Cosir",
+   "stato": "calendario_verificato",
+   "fonte": "https://www.cosir.org/raccolta-differenziata/",
+   "verificato": "2026-12-08",
+   "nota": "Calendari Cosir novembre 2026 – ottobre 2027."
+  },
+  {
+   "id": "baratili-san-pietro",
+   "nome": "Baratili San Pietro",
+   "provincia": "OR",
+   "gestore": "Cosir",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.cosir.org/raccolta-differenziata/",
+   "verificato": "2026-12-08",
+   "nota": "Calendario Cosir ottobre 2026 – marzo 2027."
   }
  ]
 }

@@ -2076,6 +2076,22 @@
       ]
     },
     {
+      "id": "baratili-san-pietro",
+      "nome": "Baratili San Pietro",
+      "provincia": "OR",
+      "gestore": "Cosir",
+      "lat": 39.9933,
+      "lon": 8.555,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/baratili-san-pietro/zona-unica.json",
+          "valido_al": "2027-03-31"
+        }
+      ]
+    },
+    {
       "id": "barbania",
       "nome": "Barbania",
       "provincia": "TO",
@@ -25311,6 +25327,22 @@
       "zone_url": "https://www.cemambiente.it/cemfacile/?citta=Sant%27Angelo+Lodigiano"
     },
     {
+      "id": "sant-anna-arresi",
+      "nome": "Sant'Anna Arresi",
+      "provincia": "SU",
+      "gestore": "Cosir",
+      "lat": 39.005,
+      "lon": 8.6423,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/sant-anna-arresi/zona-unica.json",
+          "valido_al": "2027-10-31"
+        }
+      ]
+    },
+    {
       "id": "sant-antonino-di-susa",
       "nome": "Sant'Antonino di Susa",
       "provincia": "TO",
@@ -25437,6 +25469,22 @@
           "nome": "Zona unica",
           "file": "comuni/santa-venerina/zona-unica.json",
           "valido_al": "2027-04-30"
+        }
+      ]
+    },
+    {
+      "id": "santadi",
+      "nome": "Santadi",
+      "provincia": "SU",
+      "gestore": "Cosir",
+      "lat": 39.0937,
+      "lon": 8.7165,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/santadi/zona-unica.json",
+          "valido_al": "2027-10-31"
         }
       ]
     },

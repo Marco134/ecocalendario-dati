@@ -21857,6 +21857,22 @@
    ]
   },
   {
+   "id": "sant-anna-arresi",
+   "nome": "Sant'Anna Arresi",
+   "provincia": "SU",
+   "gestore": "Cosir",
+   "lat": 39.005,
+   "lon": 8.6423,
+   "zone": [
+    {
+     "id": "unica",
+     "nome": "Zona unica",
+     "file": "comuni/sant-anna-arresi/zona-unica.json",
+     "valido_al": "2027-10-31"
+    }
+   ]
+  },
+  {
    "id": "sant-antonino-di-susa",
    "nome": "Sant'Antonino di Susa",
    "provincia": "TO",
@@ -21896,6 +21912,22 @@
     }
    ],
    "zone_url": "https://ecolandiasrl.it/wp-content/uploads/2025/02/CALENDARIO-SANTA-VENERINA-2025-2-1.pdf"
+  },
+  {
+   "id": "santadi",
+   "nome": "Santadi",
+   "provincia": "SU",
+   "gestore": "Cosir",
+   "lat": 39.0937,
+   "lon": 8.7165,
+   "zone": [
+    {
+     "id": "unica",
+     "nome": "Zona unica",
+     "file": "comuni/santadi/zona-unica.json",
+     "valido_al": "2027-10-31"
+    }
+   ]
   },
   {
    "id": "santippolito",
