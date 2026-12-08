@@ -1,46 +1,45 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2026-12-08 01:55 UTC. Gestori con zone in scadenza entro 60 giorni: **65**.
+Ultimo giro: 2026-12-08 16:43 UTC. Gestori con zone in scadenza entro 60 giorni: **65**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
 | 🟢 uscito | 3 | 47 |
 | 🟡 modificato | 0 | 0 |
-| ⚪ non ancora | 58 | 1089 |
-| 🔴 irraggiungibile | 4 | 22 |
+| ⚪ non ancora | 59 | 1017 |
+| 🔴 irraggiungibile | 3 | 21 |
 
 🟢 uscito: trovato un link o un PDF con l'anno nuovo, **da verificare a mano** prima di trascrivere. 🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). 🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.
 
 | Regione | Gestore | Comuni | Zone | Scadenza | Stato | Cosa ha trovato |
 |---|---|---|---|---|---|---|
 | Puglia | ASM Molfetta S.r.l. | 1 | 2 | 2026-12-22 | 🔴 irraggiungibile | 4/4 fonti senza risposta |
-| Lombardia | Aprica | 127 | 178 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | ConSer VCO | 71 | 74 | 2026-12-31 | ⚪ non ancora |  |
+| Lombardia | Aprica | 126 | 177 | 2026-12-31 | ⚪ non ancora |  |
+| Piemonte | ConSer VCO | 70 | 73 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | SCS – Società Canavesana Servizi | 56 | 84 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | STR – Verde Gufo (CoAbSeR) | 52 | 60 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | SECAM S.p.A. | 51 | 53 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | Teknoservice (Consorzio Canavesano Ambiente) | 47 | 62 | 2026-12-31 | ⚪ non ancora |  |
-| Lombardia | Mantova Ambiente | 39 | 58 | 2026-12-31 | ⚪ non ancora |  |
-| Veneto | Veritas | 36 | 111 | 2026-12-31 | ⚪ non ancora |  |
-| Lombardia | Val Cavallina Servizi | 35 | 37 | 2026-12-31 | ⚪ non ancora |  |
+| Lombardia | Mantova Ambiente | 38 | 57 | 2026-12-31 | ⚪ non ancora |  |
+| Lombardia | Val Cavallina Servizi | 34 | 36 | 2026-12-31 | ⚪ non ancora |  |
 | Toscana | Sei Toscana | 31 | 67 | 2026-12-31 | ⚪ non ancora |  |
-| Lombardia | Gelsia Ambiente | 27 | 82 | 2026-12-31 | ⚪ non ancora |  |
+| Lombardia | Gelsia Ambiente | 26 | 76 | 2026-12-31 | ⚪ non ancora |  |
 | Lazio | Idealservice | 25 | 26 | 2026-12-31 | ⚪ non ancora |  |
+| Veneto | Veritas | 25 | 86 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | COSP Tecno Service | 24 | 45 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Garda Uno | 23 | 36 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | Valle Umbra Servizi | 22 | 37 | 2026-12-31 | ⚪ non ancora |  |
-| Toscana | Geofor S.p.A. | 21 | 53 | 2026-12-31 | ⚪ non ancora |  |
 | Veneto | Valpe Ambiente | 21 | 36 | 2026-12-31 | ⚪ non ancora |  |
+| Toscana | Geofor S.p.A. | 20 | 52 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | CCS – Consorzio Chierese per i Servizi | 19 | 51 | 2026-12-31 | 🔴 irraggiungibile | 1/1 fonti senza risposta |
 | Trentino-Alto Adige | Dolomiti Ambiente S.r.l. | 19 | 22 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | Acsel S.p.A. | 18 | 21 | 2026-12-31 | ⚪ non ancora |  |
 | Emilia-Romagna | Alea Ambiente | 13 | 56 | 2026-12-31 | ⚪ non ancora |  |
-| Lombardia | Silea S.p.A. | 13 | 22 | 2026-12-31 | ⚪ non ancora |  |
 | Marche | ASET | 11 | 36 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Teknoservice S.r.l. | 11 | 17 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Navita | 9 | 31 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Monteco | 9 | 24 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | TSA Trasimeno Servizi Ambientali | 9 | 35 | 2026-12-31 | ⚪ non ancora |  |
+| Lombardia | Silea S.p.A. | 8 | 17 | 2026-12-31 | ⚪ non ancora |  |
 | Sicilia | Gial Ambiente | 8 | 15 | 2026-12-31 | ⚪ non ancora |  |
 | Basilicata | Ecotrash Company S.r.l. | 7 | 7 | 2026-12-31 | ⚪ non ancora |  |
 | Sicilia | Impregico | 7 | 13 | 2026-12-31 | ⚪ non ancora |  |
@@ -59,6 +58,7 @@ Ultimo giro: 2026-12-08 01:55 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Lombardia | Teknoservice S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Mantova Ambiente S.r.l. e AMSA S.p.A. | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Marche | AnconAmbiente | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Piemonte | STR – Verde Gufo (CoAbSeR) | 1 | 4 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | ASP – Asti Servizi Pubblici | 1 | 14 | 2026-12-31 | 🟢 uscito dal 2026-12-01 | [Raccolta di potature e ramaglie nel periodo invernale](https://asp.asti.it/wp-content/uploads/2026/11/cartello-raccolta-verde-inverno-2026-2027.pdf) |
 | Piemonte | Aprica | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | AVR per l’Ambiente | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
@@ -71,7 +71,7 @@ Ultimo giro: 2026-12-08 01:55 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Puglia | Bar.S.A. | 1 | 3 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Velia Ambiente | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Ciclat · Teknowaste | 1 | 1 | 2026-12-31 | 🔴 irraggiungibile | 2/2 fonti senza risposta |
-| Umbria | GESENU per conto di Sogeco | 1 | 1 | 2026-12-31 | 🔴 irraggiungibile | 2/2 fonti senza risposta |
+| Umbria | GESENU per conto di Sogeco | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | CEM Ambiente | 77 | 97 | 2027-01-31 | ⚪ non ancora |  |
 | Veneto | Etra | 60 | 127 | 2027-01-31 | ⚪ non ancora |  |
 | Veneto | Savno | 44 | 85 | 2027-01-31 | 🟢 uscito dal 2026-12-07 | [Clicca qui per scaricarli](https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027) |
