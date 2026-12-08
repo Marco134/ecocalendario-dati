@@ -22113,6 +22113,35 @@
    "ecocentri": "ecocentri/vcs-forno-allione-und.json"
   },
   {
+   "id": "savona",
+   "nome": "Savona",
+   "provincia": "SV",
+   "gestore": "SEA-S",
+   "lat": 44.3075,
+   "lon": 8.4811,
+   "zone": [
+    {
+     "id": "ponente",
+     "nome": "Ponente",
+     "file": "comuni/savona/zona-ponente.json",
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "levante",
+     "nome": "Levante",
+     "file": "comuni/savona/zona-levante.json",
+     "valido_al": "2027-12-31"
+    },
+    {
+     "id": "darsena",
+     "nome": "Darsena",
+     "file": "comuni/savona/zona-darsena.json",
+     "valido_al": "2027-12-31"
+    }
+   ],
+   "zone_url": "https://www.sea-s.it/servizi/raccolta-dei-rifiuti/raccolta-differenziata/"
+  },
+  {
    "id": "scalenghe",
    "nome": "Scalenghe",
    "provincia": "TO",
