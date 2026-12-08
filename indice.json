@@ -20907,6 +20907,29 @@
       ]
     },
     {
+      "id": "pineto",
+      "nome": "Pineto",
+      "provincia": "TE",
+      "gestore": "Pineco",
+      "lat": 42.6083,
+      "lon": 14.0675,
+      "zone": [
+        {
+          "id": "porta-a-porta",
+          "nome": "Porta a porta",
+          "file": "comuni/pineto/zona-porta-a-porta.json",
+          "valido_al": "2027-09-30"
+        },
+        {
+          "id": "area-vasta",
+          "nome": "Area vasta",
+          "file": "comuni/pineto/zona-area-vasta.json",
+          "valido_al": "2027-09-30"
+        }
+      ],
+      "zone_url": "https://www.comune.pineto.te.it/Servizi/Raccolta-differenziata"
+    },
+    {
       "id": "pino-torinese",
       "nome": "Pino Torinese",
       "provincia": "TO",

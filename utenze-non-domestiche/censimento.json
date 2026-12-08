@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1801,
+ "totale": 1802,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -19149,6 +19149,16 @@
    "fonte": "https://www.aemmelineaambiente.it/comuni/canegrate/manuale-e-calendari",
    "verificato": "2026-12-08",
    "nota": "Calendari 2027 per zona dal sito del Comune."
+  },
+  {
+   "id": "pineto",
+   "nome": "Pineto",
+   "provincia": "TE",
+   "gestore": "Pineco",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.comune.pineto.te.it/Servizi/Raccolta-differenziata",
+   "verificato": "2026-12-08",
+   "nota": "Ecocalendari 2026-27 dal sito del Comune."
   }
  ]
 }
