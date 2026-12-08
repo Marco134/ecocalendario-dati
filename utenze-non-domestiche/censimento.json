@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1800,
+ "totale": 1801,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -19131,6 +19131,16 @@
    "fonte": "https://comune.appianogentile.co.it/notizie/3173727/calendario-raccolta-differenziata-rifiuti-anno",
    "verificato": "2026-12-08",
    "nota": "Calendario 2027 dal sito del Comune."
+  },
+  {
+   "id": "canegrate",
+   "nome": "Canegrate",
+   "provincia": "MI",
+   "gestore": "Aemme Linea Ambiente",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.aemmelineaambiente.it/comuni/canegrate/manuale-e-calendari",
+   "verificato": "2026-12-08",
+   "nota": "Calendari 2027 per zona dal sito del Comune."
   }
  ]
 }

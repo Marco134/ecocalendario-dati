@@ -5254,6 +5254,36 @@
       "zone_url": "https://www.teknoserviceitalia.com/piemonte/torino/candiolo/"
     },
     {
+      "id": "canegrate",
+      "nome": "Canegrate",
+      "provincia": "MI",
+      "gestore": "Aemme Linea Ambiente",
+      "lat": 45.5725,
+      "lon": 8.9246,
+      "zone": [
+        {
+          "id": "zona-1-rossa",
+          "nome": "Zona 1 Rossa",
+          "file": "comuni/canegrate/zona-zona-1-rossa.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-2-blu",
+          "nome": "Zona 2 Blu",
+          "file": "comuni/canegrate/zona-zona-2-blu.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-3-verde",
+          "nome": "Zona 3 Verde",
+          "file": "comuni/canegrate/zona-zona-3-verde.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.aemmelineaambiente.it/comuni/canegrate/manuale-e-calendari",
+      "ecocentri": "ecocentri/aemme-canegrate.json"
+    },
+    {
       "id": "canino",
       "nome": "Canino",
       "provincia": "VT",
