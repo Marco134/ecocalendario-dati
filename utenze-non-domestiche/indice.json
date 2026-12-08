@@ -5410,6 +5410,22 @@
    "regole": "regole/cec-caraglio.json"
   },
   {
+   "id": "caramanico-terme",
+   "nome": "Caramanico Terme",
+   "provincia": "PE",
+   "gestore": "Rieco",
+   "lat": 42.1572,
+   "lon": 14.0031,
+   "zone": [
+    {
+     "id": "unica",
+     "nome": "Zona unica",
+     "file": "comuni/caramanico-terme/zona-unica.json",
+     "valido_al": "2027-12-31"
+    }
+   ]
+  },
+  {
    "id": "carate-brianza",
    "nome": "Carate Brianza",
    "provincia": "MB",

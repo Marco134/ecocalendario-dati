@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1808,
+ "totale": 1809,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -19289,6 +19289,16 @@
    "fonte": "https://www.cosir.org/raccolta-differenziata/",
    "verificato": "2026-12-08",
    "nota": "Calendario Cosir 2026-2027."
+  },
+  {
+   "id": "caramanico-terme",
+   "nome": "Caramanico Terme",
+   "provincia": "PE",
+   "gestore": "Rieco",
+   "stato": "calendario_verificato",
+   "fonte": "https://caramanico-terme-api.municipiumapp.it/s3/1335/allegati/2026_2027_cal_30x43-5_caramanico-ud_da-settembre.pdf",
+   "verificato": "2026-12-08",
+   "nota": "Calendari Rieco 2026-2027 dal sito del Comune."
   }
  ]
 }
