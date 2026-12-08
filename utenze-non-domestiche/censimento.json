@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1799,
+ "totale": 1800,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -19111,6 +19111,16 @@
    "fonte": "https://www.satservizi.org/comune/cairo-montenotte/",
    "verificato": "2026-12-06",
    "nota": "Calendari zona A/B SAT."
+  },
+  {
+   "id": "appiano-gentile",
+   "nome": "Appiano Gentile",
+   "provincia": "CO",
+   "gestore": "Econord",
+   "stato": "fonte_individuata",
+   "fonte": "https://comune.appianogentile.co.it/notizie/3173727/calendario-raccolta-differenziata-rifiuti-anno",
+   "verificato": "2026-12-08",
+   "nota": "Calendario 2027 dal sito del Comune."
   }
  ]
 }

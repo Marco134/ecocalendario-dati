@@ -1008,6 +1008,22 @@
       ]
     },
     {
+      "id": "appiano-gentile",
+      "nome": "Appiano Gentile",
+      "provincia": "CO",
+      "gestore": "Econord",
+      "lat": 45.735,
+      "lon": 8.9795,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/appiano-gentile/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "aprica",
       "nome": "Aprica",
       "provincia": "SO",
