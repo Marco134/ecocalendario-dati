@@ -11,6 +11,22 @@
   },
   "comuni": [
     {
+      "id": "abbateggio",
+      "nome": "Abbateggio",
+      "provincia": "PE",
+      "gestore": "Rieco",
+      "lat": 42.2245,
+      "lon": 14.0101,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/abbateggio/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "aci-bonaccorsi",
       "nome": "Aci Bonaccorsi",
       "provincia": "CT",
@@ -24055,6 +24071,22 @@
       ]
     },
     {
+      "id": "salle",
+      "nome": "Salle",
+      "provincia": "PE",
+      "gestore": "Rieco",
+      "lat": 42.177,
+      "lon": 13.9592,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/salle/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "salmour",
       "nome": "Salmour",
       "provincia": "CN",
@@ -25372,6 +25404,22 @@
           "nome": "Zona unica (porta a porta: indifferenziato e vetro)",
           "file": "comuni/sant-antonino-di-susa/zona-unica.json",
           "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "sant-eufemia-a-maiella",
+      "nome": "Sant'Eufemia a Maiella",
+      "provincia": "PE",
+      "gestore": "Rieco",
+      "lat": 42.1254,
+      "lon": 14.0277,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/sant-eufemia-a-maiella/zona-unica.json",
+          "valido_al": "2027-12-31"
         }
       ]
     },

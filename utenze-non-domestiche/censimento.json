@@ -2,7 +2,7 @@
  "schema": 1,
  "aggiornato": "2026-11-29",
  "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
- "totale": 1809,
+ "totale": 1812,
  "comuni": [
   {
    "id": "acquaviva-collecroce",
@@ -19299,6 +19299,36 @@
    "fonte": "https://caramanico-terme-api.municipiumapp.it/s3/1335/allegati/2026_2027_cal_30x43-5_caramanico-ud_da-settembre.pdf",
    "verificato": "2026-12-08",
    "nota": "Calendari Rieco 2026-2027 dal sito del Comune."
+  },
+  {
+   "id": "abbateggio",
+   "nome": "Abbateggio",
+   "provincia": "PE",
+   "gestore": "Rieco",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.riecospa.it/comuni/abbateggio",
+   "verificato": "2026-12-08",
+   "nota": "Eco calendario Rieco 2026-2027."
+  },
+  {
+   "id": "salle",
+   "nome": "Salle",
+   "provincia": "PE",
+   "gestore": "Rieco",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.riecospa.it/comuni/salle",
+   "verificato": "2026-12-08",
+   "nota": "Eco calendario Rieco 2026-2027."
+  },
+  {
+   "id": "sant-eufemia-a-maiella",
+   "nome": "Sant'Eufemia a Maiella",
+   "provincia": "PE",
+   "gestore": "Rieco",
+   "stato": "fonte_individuata",
+   "fonte": "https://www.riecospa.it/comuni/sant-eufemia-a-maiella",
+   "verificato": "2026-12-08",
+   "nota": "Eco calendario Rieco 2026-2027."
   }
  ]
 }
