@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "aggiornato": "2026-12-09",
+  "gestore": "Savno",
+  "fonte": "https://www.savnoservizi.it/admin/downloadcalendari/download/473 | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/centro-di-raccolta",
+  "numero_verde": "800 098288",
+  "accesso": "Utenze registrate. Famiglie con tessera sanitaria o ultima fattura Savno. Attività con copia dell’ultima fattura Savno.",
+  "avviso": "Il Centro di Raccolta è chiuso in occasione delle festività nazionali e nelle seguenti giornate: sabato 2 gennaio, lunedì 16 agosto e nel pomeriggio di sabato 27 marzo 2027.",
+  "centri": [
+    {
+      "id": "savno-santa-lucia-di-piave",
+      "tipo": "raccolta",
+      "comune": "Santa Lucia di Piave",
+      "indirizzo": "Via Majorana",
+      "orari": {
+        "1": [
+          [
+            "14:00",
+            "17:00"
+          ]
+        ],
+        "3": [
+          [
+            "14:00",
+            "17:00"
+          ]
+        ],
+        "4": [
+          [
+            "14:00",
+            "17:00"
+          ]
+        ],
+        "6": [
+          [
+            "09:00",
+            "12:00"
+          ],
+          [
+            "14:00",
+            "17:00"
+          ]
+        ]
+      },
+      "lat": 45.855378,
+      "lon": 12.273453,
+      "chiuso": false,
+      "avviso": ""
+    }
+  ]
+}
