@@ -12139,16 +12139,17 @@
           "id": "zona-a",
           "nome": "Zona A",
           "file": "comuni/follina/zona-zona-a.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-b",
           "nome": "Zona B",
           "file": "comuni/follina/zona-zona-b.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-follina.json"
     },
     {
       "id": "fombio",
@@ -12195,9 +12196,11 @@
           "id": "zona-unica",
           "nome": "Zona unica",
           "file": "comuni/fontanelle/zona-zona-unica.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-fontanelle.json"
     },
     {
       "id": "fontaneto-d-agogna",
@@ -12431,16 +12434,17 @@
           "id": "zona-a",
           "nome": "Zona A",
           "file": "comuni/fregona/zona-zona-a.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-b",
           "nome": "Zona B",
           "file": "comuni/fregona/zona-zona-b.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-fregona.json"
     },
     {
       "id": "front",
@@ -12520,9 +12524,11 @@
           "id": "zona-unica",
           "nome": "Zona unica",
           "file": "comuni/gaiarine/zona-zona-unica.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-gaiarine.json"
     },
     {
       "id": "galbiate",
@@ -13248,16 +13254,17 @@
           "id": "zona-nord",
           "nome": "Zona Nord",
           "file": "comuni/godega-di-sant-urbano/zona-zona-nord.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-sud",
           "nome": "Zona Sud",
           "file": "comuni/godega-di-sant-urbano/zona-zona-sud.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-godega-di-sant-urbano.json"
     },
     {
       "id": "gombito",
@@ -13288,9 +13295,11 @@
           "id": "zona-unica",
           "nome": "Zona unica",
           "file": "comuni/gorgo-al-monticano/zona-zona-unica.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-gorgo-al-monticano.json"
     },
     {
       "id": "gorgonzola",
@@ -15944,9 +15953,11 @@
           "id": "zona-unica",
           "nome": "Zona unica",
           "file": "comuni/mansue/zona-zona-unica.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-mansue.json"
     },
     {
       "id": "mantello",
@@ -16100,16 +16111,17 @@
           "id": "zona-a",
           "nome": "Zona A",
           "file": "comuni/mareno-di-piave/zona-zona-a.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-b",
           "nome": "Zona B",
           "file": "comuni/mareno-di-piave/zona-zona-b.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-mareno-di-piave.json"
     },
     {
       "id": "marentino",
@@ -16665,9 +16677,11 @@
           "id": "zona-unica",
           "nome": "Zona unica",
           "file": "comuni/meduna-di-livenza/zona-zona-unica.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-meduna-di-livenza.json"
     },
     {
       "id": "meina",
@@ -17036,9 +17050,11 @@
           "id": "zona-unica",
           "nome": "Zona unica",
           "file": "comuni/miane/zona-zona-unica.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-miane.json"
     },
     {
       "id": "miasino",

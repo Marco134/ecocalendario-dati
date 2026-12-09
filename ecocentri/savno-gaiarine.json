@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "aggiornato": "2026-12-09",
+  "gestore": "Savno",
+  "fonte": "https://www.savnoservizi.it/admin/downloadcalendari/download/440 | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/centro-di-raccolta",
+  "numero_verde": "800 098288",
+  "accesso": "Utenze registrate. Famiglie con tessera sanitaria o ultima fattura Savno. Attività con copia dell’ultima fattura Savno.",
+  "avviso": "Il Centro di Raccolta è chiuso in occasione delle festività nazionali, nell'intera giornata di sabato 2 gennaio e nel pomeriggio di sabato 27 marzo 2027.",
+  "centri": [
+    {
+      "id": "savno-gaiarine",
+      "tipo": "raccolta",
+      "comune": "Gaiarine",
+      "indirizzo": "Via delle Industrie - Albina",
+      "orari": {
+        "3": [
+          [
+            "14:00",
+            "17:00"
+          ]
+        ],
+        "6": [
+          [
+            "09:00",
+            "12:00"
+          ],
+          [
+            "14:00",
+            "17:00"
+          ]
+        ]
+      },
+      "lat": 45.878911,
+      "lon": 12.512813,
+      "chiuso": false,
+      "avviso": ""
+    }
+  ]
+}
