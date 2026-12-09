@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-11-29",
+  "aggiornato": "2026-12-09",
   "gestori": [
     {
       "id": "zuwa-acquaviva-collecroce",
@@ -9032,6 +9032,23 @@
       ],
       "regole_en": [
         "Bulky waste and WEEE by booking via the Junker app, 800 111 616 or 329 815 9549 (Mon–Fri 9:00–13:00)."
+      ]
+    },
+    {
+      "id": "savno-cappella-maggiore",
+      "nome": "Savno – Cappella Maggiore",
+      "gestori": [],
+      "comuni": [
+        "cappella-maggiore"
+      ],
+      "telefono": "0438 930232",
+      "prenota_url": null,
+      "prenotazione": true,
+      "fonte": "https://www.savnoservizi.it/admin/downloadcalendari/download/428",
+      "verificato": "2026-12-09",
+      "regole": [
+        "Ingombranti domestici al centro di Borgo Canalet o ritiro a domicilio nei mesi attivi, su prenotazione presso l’Ecosportello.",
+        "Al centro sono ammessi fino a 1 m³ al giorno. Per le utenze non domestiche il limite si applica ai soli arredi d’ufficio."
       ]
     }
   ]

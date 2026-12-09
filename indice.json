@@ -5657,16 +5657,17 @@
           "id": "zona-a",
           "nome": "Zona A",
           "file": "comuni/cappella-maggiore/zona-zona-a.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-b",
           "nome": "Zona B",
           "file": "comuni/cappella-maggiore/zona-zona-b.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-cappella-maggiore.json"
     },
     {
       "id": "capralba",

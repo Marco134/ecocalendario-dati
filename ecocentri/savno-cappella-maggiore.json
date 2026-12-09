@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "aggiornato": "2026-12-09",
+  "gestore": "Savno",
+  "fonte": "https://www.savnoservizi.it/admin/downloadcalendari/download/428 | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/centro-di-raccolta",
+  "numero_verde": "800 098288",
+  "orari_numero_verde": "lun–ven 09:00–12:30, mar–gio anche 14:30–17:00",
+  "accesso": "Utenze registrate. Famiglie con tessera sanitaria o ultima fattura Savno. Attività con copia dell’ultima fattura Savno.",
+  "avviso": "Chiuso nei festivi nazionali e il 2 gennaio 2027 per tutta la giornata. Il 27 marzo 2027 chiude nel pomeriggio.",
+  "centri": [
+    {
+      "id": "savno-sarmede-borgo-canalet",
+      "tipo": "raccolta",
+      "comune": "Sarmede",
+      "indirizzo": "Borgo Canalet",
+      "orari": {
+        "2": [
+          [
+            "09:00",
+            "12:00"
+          ]
+        ],
+        "3": [
+          [
+            "14:00",
+            "17:00"
+          ]
+        ],
+        "6": [
+          [
+            "09:00",
+            "12:00"
+          ],
+          [
+            "14:00",
+            "17:00"
+          ]
+        ]
+      },
+      "lat": 45.990337,
+      "lon": 12.368109,
+      "chiuso": false,
+      "avviso": ""
+    }
+  ]
+}
