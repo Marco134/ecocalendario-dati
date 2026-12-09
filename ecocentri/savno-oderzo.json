@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "aggiornato": "2026-12-09",
+  "gestore": "Savno",
+  "fonte": "https://www.savnoservizi.it/admin/downloadcalendari/download/450 | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/centro-di-raccolta",
+  "numero_verde": "800 098288",
+  "accesso": "Utenze registrate. Famiglie con tessera sanitaria o ultima fattura Savno. Attività con copia dell’ultima fattura Savno.",
+  "avviso": "Il Centro di Raccolta è chiuso in occasione delle festività nazionali e nelle seguenti giornate: sabato 2 gennaio, lunedì 16 agosto, venerdì 24 dicembre, venerdì 31 dicembre e nel pomeriggio di sabato 27 marzo 2027.",
+  "centri": [
+    {
+      "id": "savno-oderzo",
+      "tipo": "raccolta",
+      "comune": "Oderzo",
+      "indirizzo": "Via Cal dea Piera",
+      "orari": {
+        "1": [
+          [
+            "14:00",
+            "17:30"
+          ]
+        ],
+        "2": [
+          [
+            "14:00",
+            "17:30"
+          ]
+        ],
+        "3": [
+          [
+            "14:00",
+            "17:30"
+          ]
+        ],
+        "4": [
+          [
+            "09:00",
+            "12:00"
+          ],
+          [
+            "14:00",
+            "17:30"
+          ]
+        ],
+        "5": [
+          [
+            "14:00",
+            "17:30"
+          ]
+        ],
+        "6": [
+          [
+            "09:00",
+            "12:00"
+          ],
+          [
+            "14:00",
+            "17:30"
+          ]
+        ]
+      },
+      "lat": 45.763398,
+      "lon": 12.508145,
+      "chiuso": false,
+      "avviso": ""
+    }
+  ]
+}

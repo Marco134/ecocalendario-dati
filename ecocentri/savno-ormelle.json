@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "aggiornato": "2026-12-09",
+  "gestore": "Savno",
+  "fonte": "https://www.savnoservizi.it/admin/downloadcalendari/download/462 | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/centro-di-raccolta",
+  "numero_verde": "800 098288",
+  "accesso": "Utenze registrate. Famiglie con tessera sanitaria o ultima fattura Savno. Attività con copia dell’ultima fattura Savno.",
+  "avviso": "Il Centro di Raccolta è chiuso in occasione delle festività nazionali e nelle seguenti giornate: sabato 2 gennaio, lunedì 16 agosto, venerdì 31 dicembre e nel pomeriggio di sabato 27 marzo 2027.",
+  "centri": [
+    {
+      "id": "savno-ormelle",
+      "tipo": "raccolta",
+      "comune": "San Polo di Piave",
+      "indirizzo": "Via Sabbion - Zona Artiginale",
+      "orari": {
+        "1": [
+          [
+            "14:00",
+            "17:00"
+          ]
+        ],
+        "3": [
+          [
+            "14:00",
+            "17:00"
+          ]
+        ],
+        "5": [
+          [
+            "09:00",
+            "12:00"
+          ]
+        ],
+        "6": [
+          [
+            "09:00",
+            "12:00"
+          ],
+          [
+            "14:00",
+            "17:00"
+          ]
+        ]
+      },
+      "lat": 45.780557,
+      "lon": 12.403786,
+      "chiuso": false,
+      "avviso": ""
+    }
+  ]
+}

@@ -5,9 +5,9 @@
  "gestore": "Savno",
  "zona": "Zona A",
  "valido_dal": "2026-11-29",
- "valido_al": "2027-01-31",
+ "valido_al": "2027-12-31",
  "esposizione": "Il calendario non indica l’orario di esposizione: verificare sul sito del gestore.",
- "fonte": "Calendario Savno 2026 – https://www.savnoservizi.it/admin/downloadcalendari/download/408?f=open",
+ "fonte": "Calendario Savno 2027: https://www.savnoservizi.it/admin/downloadcalendari/download/468 | Indice ufficiale: https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
  "raccolte": {
   "2026-12-01": [
    "organico"
@@ -46,12 +46,12 @@
    "organico"
   ],
   "2027-01-02": [
-   "organico",
-   "carta"
+   "carta",
+   "organico"
   ],
   "2027-01-05": [
-   "organico",
-   "indifferenziato"
+   "indifferenziato",
+   "organico"
   ],
   "2027-01-08": [
    "organico",
@@ -61,12 +61,12 @@
    "organico"
   ],
   "2027-01-15": [
-   "organico",
-   "carta"
+   "carta",
+   "organico"
   ],
   "2027-01-19": [
-   "organico",
-   "indifferenziato"
+   "indifferenziato",
+   "organico"
   ],
   "2027-01-20": [
    "vetro"
@@ -79,12 +79,408 @@
    "organico"
   ],
   "2027-01-29": [
+   "carta",
+   "organico"
+  ],
+  "2027-02-02": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-02-05": [
    "organico",
-   "carta"
+   "plastica"
+  ],
+  "2027-02-09": [
+   "organico"
+  ],
+  "2027-02-12": [
+   "carta",
+   "organico"
+  ],
+  "2027-02-16": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-02-17": [
+   "vetro"
+  ],
+  "2027-02-19": [
+   "organico",
+   "plastica"
+  ],
+  "2027-02-23": [
+   "organico"
+  ],
+  "2027-02-26": [
+   "carta",
+   "organico"
+  ],
+  "2027-03-02": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-03-05": [
+   "organico",
+   "plastica"
+  ],
+  "2027-03-09": [
+   "organico"
+  ],
+  "2027-03-12": [
+   "carta",
+   "organico"
+  ],
+  "2027-03-16": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-03-17": [
+   "vetro"
+  ],
+  "2027-03-19": [
+   "organico",
+   "plastica"
+  ],
+  "2027-03-23": [
+   "organico"
+  ],
+  "2027-03-26": [
+   "carta",
+   "organico"
+  ],
+  "2027-03-31": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-04-02": [
+   "organico",
+   "plastica"
+  ],
+  "2027-04-06": [
+   "organico"
+  ],
+  "2027-04-09": [
+   "carta",
+   "organico"
+  ],
+  "2027-04-13": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-04-14": [
+   "vetro"
+  ],
+  "2027-04-16": [
+   "organico",
+   "plastica"
+  ],
+  "2027-04-20": [
+   "organico"
+  ],
+  "2027-04-23": [
+   "carta",
+   "organico"
+  ],
+  "2027-04-27": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-04-30": [
+   "organico",
+   "plastica"
+  ],
+  "2027-05-04": [
+   "organico"
+  ],
+  "2027-05-07": [
+   "carta",
+   "organico"
+  ],
+  "2027-05-11": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-05-12": [
+   "vetro"
+  ],
+  "2027-05-14": [
+   "organico",
+   "plastica"
+  ],
+  "2027-05-18": [
+   "organico"
+  ],
+  "2027-05-21": [
+   "carta",
+   "organico"
+  ],
+  "2027-05-25": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-05-28": [
+   "organico",
+   "plastica"
+  ],
+  "2027-06-01": [
+   "organico"
+  ],
+  "2027-06-04": [
+   "carta",
+   "organico"
+  ],
+  "2027-06-08": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-06-09": [
+   "vetro"
+  ],
+  "2027-06-11": [
+   "organico",
+   "plastica"
+  ],
+  "2027-06-15": [
+   "organico"
+  ],
+  "2027-06-18": [
+   "carta",
+   "organico"
+  ],
+  "2027-06-22": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-06-25": [
+   "organico",
+   "plastica"
+  ],
+  "2027-06-29": [
+   "organico"
+  ],
+  "2027-07-02": [
+   "carta",
+   "organico"
+  ],
+  "2027-07-06": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-07-07": [
+   "vetro"
+  ],
+  "2027-07-09": [
+   "organico",
+   "plastica"
+  ],
+  "2027-07-13": [
+   "organico"
+  ],
+  "2027-07-16": [
+   "carta",
+   "organico"
+  ],
+  "2027-07-20": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-07-23": [
+   "organico",
+   "plastica"
+  ],
+  "2027-07-27": [
+   "organico"
+  ],
+  "2027-07-30": [
+   "carta",
+   "organico"
+  ],
+  "2027-08-03": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-08-04": [
+   "vetro"
+  ],
+  "2027-08-06": [
+   "organico",
+   "plastica"
+  ],
+  "2027-08-10": [
+   "organico"
+  ],
+  "2027-08-13": [
+   "carta",
+   "organico"
+  ],
+  "2027-08-17": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-08-20": [
+   "organico",
+   "plastica"
+  ],
+  "2027-08-24": [
+   "organico"
+  ],
+  "2027-08-27": [
+   "carta",
+   "organico"
+  ],
+  "2027-08-31": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-09-01": [
+   "vetro"
+  ],
+  "2027-09-03": [
+   "organico",
+   "plastica"
+  ],
+  "2027-09-07": [
+   "organico"
+  ],
+  "2027-09-10": [
+   "carta",
+   "organico"
+  ],
+  "2027-09-14": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-09-17": [
+   "organico",
+   "plastica"
+  ],
+  "2027-09-21": [
+   "organico"
+  ],
+  "2027-09-24": [
+   "carta",
+   "organico"
+  ],
+  "2027-09-28": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-09-29": [
+   "vetro"
+  ],
+  "2027-10-01": [
+   "organico",
+   "plastica"
+  ],
+  "2027-10-06": [
+   "organico"
+  ],
+  "2027-10-08": [
+   "carta",
+   "organico"
+  ],
+  "2027-10-12": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-10-15": [
+   "organico",
+   "plastica"
+  ],
+  "2027-10-19": [
+   "organico"
+  ],
+  "2027-10-22": [
+   "carta",
+   "organico"
+  ],
+  "2027-10-26": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-10-27": [
+   "vetro"
+  ],
+  "2027-10-29": [
+   "organico",
+   "plastica"
+  ],
+  "2027-11-03": [
+   "organico"
+  ],
+  "2027-11-05": [
+   "carta",
+   "organico"
+  ],
+  "2027-11-09": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-11-12": [
+   "organico",
+   "plastica"
+  ],
+  "2027-11-16": [
+   "organico"
+  ],
+  "2027-11-19": [
+   "carta",
+   "organico"
+  ],
+  "2027-11-23": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-11-24": [
+   "vetro"
+  ],
+  "2027-11-26": [
+   "organico",
+   "plastica"
+  ],
+  "2027-11-30": [
+   "organico"
+  ],
+  "2027-12-03": [
+   "carta",
+   "organico"
+  ],
+  "2027-12-07": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-12-10": [
+   "organico",
+   "plastica"
+  ],
+  "2027-12-14": [
+   "organico"
+  ],
+  "2027-12-17": [
+   "carta",
+   "organico"
+  ],
+  "2027-12-21": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-12-22": [
+   "vetro"
+  ],
+  "2027-12-24": [
+   "organico",
+   "plastica"
+  ],
+  "2027-12-28": [
+   "organico"
+  ],
+  "2027-12-31": [
+   "carta",
+   "organico"
   ]
  },
  "note": [
   "Per sapere la propria zona: verificare sul sito del gestore o nell’app Savno.",
-  "Date dal calendario 2026 di Savno. Nei giorni con «attenzione raccolta modificata» la raccolta è già spostata nel giorno indicato."
+  "Date e variazioni riportate nella griglia ufficiale Savno 2027."
  ]
 }

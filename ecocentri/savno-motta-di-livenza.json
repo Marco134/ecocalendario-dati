@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "aggiornato": "2026-12-09",
+  "gestore": "Savno",
+  "fonte": "https://www.savnoservizi.it/admin/downloadcalendari/download/449 | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/centro-di-raccolta",
+  "numero_verde": "800 098288",
+  "accesso": "Utenze registrate. Famiglie con tessera sanitaria o ultima fattura Savno. Attività con copia dell’ultima fattura Savno.",
+  "avviso": "Il Centro di Raccolta è chiuso in occasione delle festività nazionali e nelle seguenti giornate: sabato 2 gennaio, venerdì 31 dicembre e nei pomeriggi di sabato 27 marzo e venerdì 24 dicembre 2027.",
+  "centri": [
+    {
+      "id": "savno-motta-di-livenza",
+      "tipo": "raccolta",
+      "comune": "Motta di Livenza",
+      "indirizzo": "Via Marche 23",
+      "orari": {
+        "2": [
+          [
+            "09:00",
+            "12:00"
+          ]
+        ],
+        "3": [
+          [
+            "14:00",
+            "17:00"
+          ]
+        ],
+        "5": [
+          [
+            "09:00",
+            "12:00"
+          ],
+          [
+            "14:00",
+            "17:00"
+          ]
+        ],
+        "6": [
+          [
+            "09:00",
+            "12:00"
+          ],
+          [
+            "14:00",
+            "17:00"
+          ]
+        ]
+      },
+      "lat": 45.748046,
+      "lon": 12.608047,
+      "chiuso": false,
+      "avviso": ""
+    }
+  ]
+}
