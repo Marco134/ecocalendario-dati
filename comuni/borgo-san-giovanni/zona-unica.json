@@ -5,9 +5,9 @@
  "gestore": "CEM Ambiente",
  "zona": "Zona unica",
  "valido_dal": "2026-11-22",
- "valido_al": "2027-01-31",
+ "valido_al": "2027-02-04",
  "esposizione": "Esporre i rifiuti dalle ore 20:00 del giorno precedente alle ore 06:00 del giorno di raccolta",
- "fonte": "https://cemfacile.cemambiente.it/public/download?file=BorgoSanGiovanni&folder=calendari | https://www.cemambiente.it/cemfacile/?citta=Borgo+San+Giovanni",
+ "fonte": "https://cemfacile.cemambiente.it/public/download?file=BorgoSanGiovanni&folder=calendari | https://www.cemambiente.it/cemfacile/?citta=Borgo+San+Giovanni | Turni di inizio febbraio verificati sul portale CEM Facile: https://www.cemambiente.it/cemfacile/?citta=Borgo+San+Giovanni",
  "note": [
   "Consulta il PDF per i servizi stagionali, il verde e i sacchi riservati."
  ],
@@ -128,6 +128,18 @@
    "plastica"
   ],
   "2027-01-28": [
+   "indifferenziato",
+   "organico",
+   "vetro"
+  ],
+  "2027-02-01": [
+   "carta",
+   "organico"
+  ],
+  "2027-02-03": [
+   "plastica"
+  ],
+  "2027-02-04": [
    "indifferenziato",
    "organico",
    "vetro"
