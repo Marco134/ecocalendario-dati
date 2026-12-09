@@ -9960,94 +9960,95 @@
           "id": "zona-lilla-vetro-1",
           "nome": "Zona Lilla · vetro 1",
           "file": "comuni/conegliano/zona-zona-lilla-vetro-1.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-lilla-vetro-2",
           "nome": "Zona Lilla · vetro 2",
           "file": "comuni/conegliano/zona-zona-lilla-vetro-2.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-marrone-vetro-1",
           "nome": "Zona Marrone · vetro 1",
           "file": "comuni/conegliano/zona-zona-marrone-vetro-1.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-marrone-vetro-2",
           "nome": "Zona Marrone · vetro 2",
           "file": "comuni/conegliano/zona-zona-marrone-vetro-2.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-rossa-1",
           "nome": "Zona Rossa 1",
           "file": "comuni/conegliano/zona-zona-rossa-1.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-rossa-2",
           "nome": "Zona Rossa 2",
           "file": "comuni/conegliano/zona-zona-rossa-2.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-verde-vetro-1",
           "nome": "Zona Verde · vetro 1",
           "file": "comuni/conegliano/zona-zona-verde-vetro-1.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-verde-vetro-2",
           "nome": "Zona Verde · vetro 2",
           "file": "comuni/conegliano/zona-zona-verde-vetro-2.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-blu-vetro-1",
           "nome": "Zona Blu · vetro 1",
           "file": "comuni/conegliano/zona-zona-blu-vetro-1.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-blu-vetro-2",
           "nome": "Zona Blu · vetro 2",
           "file": "comuni/conegliano/zona-zona-blu-vetro-2.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-celeste-vetro-1",
           "nome": "Zona Celeste · vetro 1",
           "file": "comuni/conegliano/zona-zona-celeste-vetro-1.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-celeste-vetro-2",
           "nome": "Zona Celeste · vetro 2",
           "file": "comuni/conegliano/zona-zona-celeste-vetro-2.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-gialla-vetro-1",
           "nome": "Zona Gialla · vetro 1",
           "file": "comuni/conegliano/zona-zona-gialla-vetro-1.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-gialla-vetro-2",
           "nome": "Zona Gialla · vetro 2",
           "file": "comuni/conegliano/zona-zona-gialla-vetro-2.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-arancio",
           "nome": "Zona Arancio",
           "file": "comuni/conegliano/zona-zona-arancio.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-conegliano.json"
     },
     {
       "id": "cordignano",
@@ -10061,16 +10062,17 @@
           "id": "zona-1",
           "nome": "Zona 1",
           "file": "comuni/cordignano/zona-zona-1.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-2",
           "nome": "Zona 2",
           "file": "comuni/cordignano/zona-zona-2.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-cordignano.json"
     },
     {
       "id": "corio",
@@ -22951,9 +22953,11 @@
           "id": "zona-unica",
           "nome": "Zona unica",
           "file": "comuni/refrontolo/zona-zona-unica.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-refrontolo.json"
     },
     {
       "id": "regalbuto",
@@ -26077,9 +26081,11 @@
           "id": "zona-unica",
           "nome": "Zona unica",
           "file": "comuni/segusino/zona-zona-unica.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-segusino.json"
     },
     {
       "id": "sellero",
@@ -27243,16 +27249,17 @@
           "id": "zona-a",
           "nome": "Zona A",
           "file": "comuni/tarzo/zona-zona-a.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-b",
           "nome": "Zona B",
           "file": "comuni/tarzo/zona-zona-b.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-tarzo.json"
     },
     {
       "id": "tavagnasco",
