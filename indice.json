@@ -28543,22 +28543,23 @@
           "id": "vetro-a",
           "nome": "Vetro A",
           "file": "comuni/valdobbiadene/zona-vetro-a.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "vetro-b",
           "nome": "Vetro B",
           "file": "comuni/valdobbiadene/zona-vetro-b.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "vetro-c",
           "nome": "Vetro C",
           "file": "comuni/valdobbiadene/zona-vetro-c.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-valdobbiadene.json"
     },
     {
       "id": "valentano",
@@ -29016,9 +29017,11 @@
           "id": "zona-unica",
           "nome": "Zona unica",
           "file": "comuni/vazzola/zona-zona-unica.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-vazzola.json"
     },
     {
       "id": "vedano-al-lambro",
@@ -29545,9 +29548,11 @@
           "id": "zona-unica",
           "nome": "Zona unica",
           "file": "comuni/vidor/zona-zona-unica.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-vidor.json"
     },
     {
       "id": "vidracco",
@@ -30395,40 +30400,41 @@
           "id": "zona-arancio",
           "nome": "Zona Arancio",
           "file": "comuni/vittorio-veneto/zona-zona-arancio.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-azzurra",
           "nome": "Zona Azzurra",
           "file": "comuni/vittorio-veneto/zona-zona-azzurra.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-gialla",
           "nome": "Zona Gialla",
           "file": "comuni/vittorio-veneto/zona-zona-gialla.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-marrone",
           "nome": "Zona Marrone",
           "file": "comuni/vittorio-veneto/zona-zona-marrone.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-rosa",
           "nome": "Zona Rosa",
           "file": "comuni/vittorio-veneto/zona-zona-rosa.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-verde",
           "nome": "Zona Verde",
           "file": "comuni/vittorio-veneto/zona-zona-verde.json",
-          "valido_al": "2027-01-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.savnoservizi.it/it/avvisi-e-download/download/calendari"
+      "zone_url": "https://www.savnoservizi.it/avvisi-e-download/download/calendari/calendari-2027",
+      "ecocentri": "ecocentri/savno-vittorio-veneto.json"
     },
     {
       "id": "vizzini",

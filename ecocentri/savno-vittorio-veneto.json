@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "aggiornato": "2026-12-09",
+  "gestore": "Savno",
+  "fonte": "https://www.savnoservizi.it/admin/downloadcalendari/download/443 | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/centro-di-raccolta",
+  "numero_verde": "800 098288",
+  "accesso": "Utenze registrate. Famiglie con tessera sanitaria o ultima fattura Savno. Attività con copia dell’ultima fattura Savno.",
+  "avviso": "Il Centro di Raccolta è chiuso in occasione delle festività nazionali e nelle seguenti giornate: sabato 2 gennaio, lunedì 16 agosto, venerdì 24 dicembre e venerdì 31 dicembre 2027.",
+  "centri": [
+    {
+      "id": "savno-vittorio-veneto",
+      "tipo": "raccolta",
+      "comune": "Vittorio Veneto",
+      "indirizzo": "Via dell'Ecocentro - San Giacomo di Veglia",
+      "orari": {
+        "1": [
+          [
+            "13:00",
+            "17:00"
+          ]
+        ],
+        "2": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "3": [
+          [
+            "13:00",
+            "17:00"
+          ]
+        ],
+        "4": [
+          [
+            "08:00",
+            "12:00"
+          ],
+          [
+            "13:00",
+            "17:00"
+          ]
+        ],
+        "5": [
+          [
+            "13:00",
+            "17:00"
+          ]
+        ],
+        "6": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "lat": 45.945057,
+      "lon": 12.313271,
+      "chiuso": false,
+      "avviso": ""
+    }
+  ]
+}
