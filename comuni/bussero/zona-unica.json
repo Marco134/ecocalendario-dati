@@ -5,9 +5,9 @@
  "gestore": "CEM Ambiente",
  "zona": "Zona unica",
  "valido_dal": "2026-11-22",
- "valido_al": "2027-01-31",
+ "valido_al": "2027-02-05",
  "esposizione": "Esporre i rifiuti dalle ore 18:00 del giorno precedente alle ore 06:00 del giorno di raccolta",
- "fonte": "https://cemfacile.cemambiente.it/public/download?file=Bussero&folder=calendari | https://www.cemambiente.it/cemfacile/?citta=Bussero",
+ "fonte": "https://cemfacile.cemambiente.it/public/download?file=Bussero&folder=calendari | https://www.cemambiente.it/cemfacile/?citta=Bussero | Turni di inizio febbraio verificati sul portale CEM Facile: https://www.cemambiente.it/cemfacile/?citta=Bussero",
  "note": [
   "Consulta il PDF per i servizi stagionali, il verde e i sacchi riservati."
  ],
@@ -131,6 +131,14 @@
   "2027-01-30": [
    "organico",
    "plastica"
+  ],
+  "2027-02-03": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-02-05": [
+   "carta",
+   "vetro"
   ]
  },
  "esposizione_entro": "06:00",
