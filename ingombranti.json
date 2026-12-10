@@ -9798,6 +9798,55 @@
         "Ritiro su prenotazione per ingombranti domestici o assimilabili, fino a tre pezzi per richiesta.",
         "Conferire nel luogo e negli orari confermati dal gestore."
       ]
+    },
+    {
+      "id": "5-valli-roccaforte-ligure",
+      "nome": "Comune di Roccaforte Ligure",
+      "gestori": [],
+      "comuni": [
+        "roccaforte-ligure"
+      ],
+      "telefono": "0143 94162",
+      "tipo_numero": "telefono",
+      "prenota_url": "https://www.comune.roccaforteligure.al.it",
+      "prenotazione": false,
+      "fonte": "https://www.5valliservizi.it/it-it/servizi-/comuni#hroccaforte-ligure",
+      "regole": [
+        "Per il ritiro degli ingombranti rivolgersi agli uffici comunali."
+      ],
+      "regole_en": [
+        "Contact the municipal office for bulky waste collection."
+      ],
+      "verificato": "2026-12-10"
+    },
+    {
+      "id": "5-valli-ritiro",
+      "nome": "5 Valli Servizi S.r.l.",
+      "gestori": [],
+      "comuni": [
+        "albera-ligure",
+        "cantalupo-ligure",
+        "carrega-ligure",
+        "dernice",
+        "mongiardino-ligure",
+        "rocchetta-ligure",
+        "garbagna",
+        "momperone",
+        "pozzol-groppo"
+      ],
+      "telefono": "800 950727",
+      "prenota_url": "https://www.5valliservizi.it/it-it/servizi-/servizi/raccolta-rifiuti/raccolta-a-domicilio-di-rifiuti-ingombranti-843-1-55760c835b5fa23e1989b8318b9c6a0c",
+      "prenotazione": false,
+      "fonte": "https://www.5valliservizi.it/it-it/servizi-/servizi/raccolta-rifiuti/raccolta-a-domicilio-di-rifiuti-ingombranti-843-1-55760c835b5fa23e1989b8318b9c6a0c",
+      "verificato": "2026-12-10",
+      "regole": [
+        "Ritiro su prenotazione secondo il prospetto del gestore. Dopo conferma esporre a piano strada vicino al civico, senza intralciare il passaggio.",
+        "Le scadenze di prenotazione e il limite dei pezzi dipendono dal comune."
+      ],
+      "regole_en": [
+        "Book collection with the operator. Once confirmed, place items at street level by your address without obstructing access.",
+        "Booking deadlines and item limits vary by municipality."
+      ]
     }
   ]
 }

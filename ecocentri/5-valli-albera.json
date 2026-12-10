@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "aggiornato": "2026-12-10",
+  "gestore": "5 Valli Servizi S.r.l.",
+  "fonte": "https://www.5valliservizi.it/it-it/servizi-/strutture/centro-di-raccolta-di-albera-ligure-322-1-47489dd19b447891aae40598ad77d5b4",
+  "numero_verde": "800 950727",
+  "accesso": "Accesso alle utenze domestiche dei comuni ammessi dal centro. Consultare le regole del gestore.",
+  "centri": [
+    {
+      "id": "5-valli-albera",
+      "tipo": "raccolta",
+      "comune": "Albera Ligure",
+      "indirizzo": "Via Figino s.n.c.",
+      "per": "domestiche",
+      "orari": {
+        "2": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "5": [
+          [
+            "14:00",
+            "18:00"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "avviso": "Chiuso nei giorni festivi.",
+      "lat": 44.703194,
+      "lon": 9.068306
+    }
+  ]
+}

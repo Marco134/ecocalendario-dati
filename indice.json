@@ -38149,6 +38149,176 @@
       ],
       "zone_url": "https://www.econetsrl.eu/testi.php?id_testi=56",
       "ecocentri": "ecocentri/econet-acqui-terme.json"
+    },
+    {
+      "id": "albera-ligure",
+      "nome": "Albera Ligure",
+      "provincia": "AL",
+      "gestore": "5 Valli Servizi S.r.l.",
+      "lat": 44.702351,
+      "lon": 9.066158,
+      "ecocentri": "ecocentri/5-valli-albera.json",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "valido_al": "2099-12-31",
+          "file": "comuni/albera-ligure/zona-unica.json"
+        }
+      ]
+    },
+    {
+      "id": "cantalupo-ligure",
+      "nome": "Cantalupo Ligure",
+      "provincia": "AL",
+      "gestore": "5 Valli Servizi S.r.l.",
+      "lat": 44.718152,
+      "lon": 9.044958,
+      "ecocentri": "ecocentri/5-valli-albera.json",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "valido_al": "2099-12-31",
+          "file": "comuni/cantalupo-ligure/zona-unica.json"
+        }
+      ]
+    },
+    {
+      "id": "carrega-ligure",
+      "nome": "Carrega Ligure",
+      "provincia": "AL",
+      "gestore": "5 Valli Servizi S.r.l.",
+      "lat": 44.619046,
+      "lon": 9.175637,
+      "ecocentri": "ecocentri/5-valli-albera.json",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "valido_al": "2099-12-31",
+          "file": "comuni/carrega-ligure/zona-unica.json"
+        }
+      ]
+    },
+    {
+      "id": "dernice",
+      "nome": "Dernice",
+      "provincia": "AL",
+      "gestore": "5 Valli Servizi S.r.l.",
+      "lat": 44.766872,
+      "lon": 9.05076,
+      "ecocentri": "ecocentri/5-valli-albera.json",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "valido_al": "2099-12-31",
+          "file": "comuni/dernice/zona-unica.json"
+        }
+      ]
+    },
+    {
+      "id": "mongiardino-ligure",
+      "nome": "Mongiardino Ligure",
+      "provincia": "AL",
+      "gestore": "5 Valli Servizi S.r.l.",
+      "lat": 44.640139,
+      "lon": 9.061854,
+      "ecocentri": "ecocentri/5-valli-albera.json",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "valido_al": "2099-12-31",
+          "file": "comuni/mongiardino-ligure/zona-unica.json"
+        }
+      ]
+    },
+    {
+      "id": "roccaforte-ligure",
+      "nome": "Roccaforte Ligure",
+      "provincia": "AL",
+      "gestore": "5 Valli Servizi S.r.l.",
+      "lat": 44.677486,
+      "lon": 9.028695,
+      "ecocentri": "ecocentri/5-valli-albera.json",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "valido_al": "2099-12-31",
+          "file": "comuni/roccaforte-ligure/zona-unica.json"
+        }
+      ]
+    },
+    {
+      "id": "rocchetta-ligure",
+      "nome": "Rocchetta Ligure",
+      "provincia": "AL",
+      "gestore": "5 Valli Servizi S.r.l.",
+      "lat": 44.706551,
+      "lon": 9.050458,
+      "ecocentri": "ecocentri/5-valli-albera.json",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "valido_al": "2099-12-31",
+          "file": "comuni/rocchetta-ligure/zona-unica.json"
+        }
+      ]
+    },
+    {
+      "id": "garbagna",
+      "nome": "Garbagna",
+      "provincia": "AL",
+      "gestore": "5 Valli Servizi S.r.l.",
+      "lat": 44.780453,
+      "lon": 8.997856,
+      "ecocentri": "ecocentri/5-valli-arquata.json",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "valido_al": "2099-12-31",
+          "file": "comuni/garbagna/zona-unica.json"
+        }
+      ]
+    },
+    {
+      "id": "momperone",
+      "nome": "Momperone",
+      "provincia": "AL",
+      "gestore": "5 Valli Servizi S.r.l.",
+      "lat": 44.838445,
+      "lon": 9.035317,
+      "ecocentri": "ecocentri/5-valli-arquata.json",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "valido_al": "2099-12-31",
+          "file": "comuni/momperone/zona-unica.json"
+        }
+      ]
+    },
+    {
+      "id": "pozzol-groppo",
+      "nome": "Pozzol Groppo",
+      "provincia": "AL",
+      "gestore": "5 Valli Servizi S.r.l.",
+      "lat": 44.878055,
+      "lon": 9.029854,
+      "ecocentri": "ecocentri/5-valli-arquata.json",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "valido_al": "2099-12-31",
+          "file": "comuni/pozzol-groppo/zona-unica.json"
+        }
+      ]
     }
   ],
   "consorzi": {
