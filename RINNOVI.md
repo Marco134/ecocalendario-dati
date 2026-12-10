@@ -1,12 +1,12 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2026-12-09 18:58 UTC. Gestori con zone in scadenza entro 60 giorni: **63**.
+Ultimo giro: 2026-12-10 02:57 UTC. Gestori con zone in scadenza entro 60 giorni: **63**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
 | 🟢 uscito | 3 | 29 |
-| 🟡 modificato | 0 | 0 |
-| ⚪ non ancora | 57 | 949 |
+| 🟡 modificato | 2 | 2 |
+| ⚪ non ancora | 55 | 947 |
 | 🔴 irraggiungibile | 3 | 21 |
 
 🟢 uscito: trovato un link o un PDF con l'anno nuovo, **da verificare a mano** prima di trascrivere. 🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). 🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.
@@ -22,7 +22,7 @@ Ultimo giro: 2026-12-09 18:58 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Lombardia | Mantova Ambiente | 38 | 57 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Val Cavallina Servizi | 34 | 36 | 2026-12-31 | ⚪ non ancora |  |
 | Toscana | Sei Toscana | 31 | 67 | 2026-12-31 | ⚪ non ancora |  |
-| Lombardia | Gelsia Ambiente | 26 | 76 | 2026-12-31 | 🟢 uscito dal 2026-12-09 | [Calendario 2027_zona A](https://www.gelsiambiente.it/servizi-ai-comuni/barlassina/barlassina_calendario-2027_zona-a/)<br>[Calendario 2027_zona B](https://www.gelsiambiente.it/servizi-ai-comuni/barlassina/barlassina_calendario-2027_zona-b/)<br>[Calendario 2027_zona C](https://www.gelsiambiente.it/servizi-ai-comuni/barlassina/barlassina_calendario-2027_zona-c/)<br>[Calendario 2027](https://www.gelsiambiente.it/servizi-ai-comuni/biassono/biassono_calendario-2027/) |
+| Lombardia | Gelsia Ambiente | 26 | 76 | 2026-12-31 | 🟢 uscito dal 2026-12-09 | [Calendario 2027_zona A](https://www.gelsiambiente.it/servizi-ai-comuni/carate-brianza/carate_calendario-2027_zona-a/)<br>[Calendario 2027_zona B](https://www.gelsiambiente.it/servizi-ai-comuni/carate-brianza/carate_calendario-2027_zona-b/)<br>[Calendario 2027_zona C](https://www.gelsiambiente.it/servizi-ai-comuni/carate-brianza/carate_calendario-2027_zona-c/)<br>[Calendario 2027_zona A](https://www.gelsiambiente.it/servizi-ai-comuni/cogliate/cogliate_calendario-2027_zona-a/) |
 | Veneto | Veritas | 25 | 86 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | COSP Tecno Service | 24 | 45 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Garda Uno | 23 | 36 | 2026-12-31 | ⚪ non ancora |  |
@@ -45,7 +45,7 @@ Ultimo giro: 2026-12-09 18:58 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Puglia | SANB S.p.A. | 4 | 14 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Si.Eco S.p.A. | 4 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | ARO BA/2 | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-06 | [Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf) |
+| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-06 | [Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf) |
 | Puglia | Impregico | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Gial Ambiente | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Cogeir | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
@@ -65,8 +65,8 @@ Ultimo giro: 2026-12-09 18:58 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Puglia | Omnitech · Ciclat | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Multiservizi | 1 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | AMIU Puglia S.p.A. | 1 | 7 | 2026-12-31 | ⚪ non ancora |  |
-| Puglia | Impresa Sangalli | 1 | 7 | 2026-12-31 | ⚪ non ancora |  |
-| Puglia | AMIU Trani | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Puglia | Impresa Sangalli | 1 | 7 | 2026-12-31 | 🟡 modificato | [PDF cambiato](https://www.canosadipugliapulita.it/images/calendars_pdf/Canosa_2026_Zona_3.pdf)<br>[PDF cambiato](https://www.canosadipugliapulita.it/images/calendars_pdf/Canosa_2026_Zona_4.pdf)<br>[PDF cambiato](https://www.canosadipugliapulita.it/images/calendars_pdf/Canosa_2026_Zona_2.pdf) |
+| Puglia | AMIU Trani | 1 | 1 | 2026-12-31 | 🟡 modificato | [PDF cambiato](https://amiutrani.it/wp-content/uploads/2021/05/A3-1-2.pdf) |
 | Puglia | Bar.S.A. | 1 | 3 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Velia Ambiente | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Ciclat · Teknowaste | 1 | 1 | 2026-12-31 | 🔴 irraggiungibile | 2/2 fonti senza risposta |
