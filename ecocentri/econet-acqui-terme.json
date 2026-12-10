@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "aggiornato": "2026-12-10",
+  "gestore": "Econet S.r.l.",
+  "fonte": "https://www.econetsrl.eu/testi.php?id_testi=12",
+  "numero_verde": "800 12 45 43",
+  "accesso": "Consultare il regolamento Econet per le modalità di accesso e per gli automezzi ammessi.",
+  "avviso": "Per conferimenti speciali o quantitativi elevati contattare Econet.",
+  "centri": [
+    {
+      "id": "econet-acqui-polveriera",
+      "tipo": "raccolta",
+      "comune": "Acqui Terme",
+      "indirizzo": "Strada della Polveriera",
+      "orari": {
+        "1": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "2": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "3": [
+          [
+            "14:00",
+            "17:30"
+          ]
+        ],
+        "4": [
+          [
+            "14:00",
+            "17:30"
+          ]
+        ],
+        "5": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "6": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "lat": 44.6713176,
+      "lon": 8.4517449,
+      "chiuso": false,
+      "avviso": ""
+    }
+  ]
+}

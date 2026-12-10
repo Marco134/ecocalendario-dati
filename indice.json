@@ -38119,6 +38119,36 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "acqui-terme",
+      "nome": "Acqui Terme",
+      "provincia": "AL",
+      "gestore": "Econet S.r.l.",
+      "lat": 44.6743287,
+      "lon": 8.4684633,
+      "zone": [
+        {
+          "id": "centro-storico",
+          "nome": "Centro storico",
+          "file": "comuni/acqui-terme/zona-centro-storico.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "citta",
+          "nome": "Città",
+          "file": "comuni/acqui-terme/zona-citta.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "standard",
+          "nome": "Standard",
+          "file": "comuni/acqui-terme/zona-standard.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.econetsrl.eu/testi.php?id_testi=56",
+      "ecocentri": "ecocentri/econet-acqui-terme.json"
     }
   ],
   "consorzi": {

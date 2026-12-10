@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-09",
+  "aggiornato": "2026-12-10",
   "gestori": [
     {
       "id": "zuwa-acquaviva-collecroce",
@@ -9780,6 +9780,23 @@
       "regole": [
         "Ingombranti domestici al centro oppure ritiro a domicilio nei mesi attivi, su prenotazione presso l’Ecosportello.",
         "Al centro sono ammessi fino a 1 m³ al giorno. Per le utenze non domestiche il limite si applica ai soli arredi d’ufficio."
+      ]
+    },
+    {
+      "id": "econet-acqui-terme",
+      "nome": "Econet – Acqui Terme",
+      "gestori": [],
+      "comuni": [
+        "acqui-terme"
+      ],
+      "telefono": "800 12 45 43",
+      "prenota_url": "https://www.econetsrl.eu/testi.php?id_testi=13",
+      "prenotazione": true,
+      "fonte": "https://www.econetsrl.eu/testi.php?id_testi=13 | https://www.econetsrl.eu/testi.php?id_testi=75",
+      "verificato": "2026-12-10",
+      "regole": [
+        "Ritiro su prenotazione per ingombranti domestici o assimilabili, fino a tre pezzi per richiesta.",
+        "Conferire nel luogo e negli orari confermati dal gestore."
       ]
     }
   ]
