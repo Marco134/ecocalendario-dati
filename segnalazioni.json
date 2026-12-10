@@ -1,2136 +1,2138 @@
 {
-  "schema": 1,
-  "aggiornato": "2026-12-10",
-  "nota": "Canali per segnalare un mancato ritiro. Il telefono è quello del gestore in ingombranti.json (numero verde, obbligatorio per ARERA); qui il modulo online ufficiale e gli orari del servizio clienti, dove li abbiamo trovati sul sito del gestore. Le voci sono legate per id a ingombranti.json.",
-  "gestori": [
-    {
-      "id": "cec",
-      "comuni": [
-        "beinette",
-        "bernezzo",
-        "busca",
-        "caraglio",
-        "castelletto-stura",
-        "centallo",
-        "cervasca",
-        "dronero",
-        "margarita",
-        "montanera",
-        "morozzo",
-        "pianfei"
-      ],
-      "telefono": "800 654300",
-      "modulo_url": "https://cecrifiuti.it/fai-un-reclamo/",
-      "fonte": "https://cecrifiuti.it/fai-un-reclamo/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "aprica-csea",
-      "comuni": [
-        "cavallerleone"
-      ],
-      "telefono": "800 365552",
-      "modulo_url": "https://www.apricaspa.it/it/cavallerleone/servizi/puliamo",
-      "fonte": "https://www.apricaspa.it/it/cavallerleone/servizi/puliamo | https://content.apricaspa.it/sites/default/files/2026-11/calendario-rd-cavallerleone.pdf",
-      "verificato": "2026-12-02"
-    },
-    {
-      "id": "coabser-cervere",
-      "comuni": [
-        "cervere"
-      ],
-      "telefono": "800 957 793 int. 13",
-      "modulo_url": "https://strweb.biz/sportello-online/",
-      "fonte": "https://strweb.biz/sportello-online/",
-      "verificato": "2026-12-02"
-    },
-    {
-      "id": "dolomiti-trento",
-      "telefono": "800 847 028",
-      "modulo_url": "https://dolomitiambiente.it/it/contatti",
-      "fonte": "https://dolomitiambiente.it/it/contatti",
-      "verificato": "2026-12-01"
-    },
-    {
-      "id": "zuwa-acquaviva-collecroce",
-      "telefono": "347 2193694",
-      "orari": "Lun–ven 08:30–17:00",
-      "modulo_url": "https://comune.acquavivacollecroce.cb.it/it/topics/gestione-rifiuti",
-      "fonte": "https://comune.acquavivacollecroce.cb.it/it/topics/gestione-rifiuti | https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/37/allegati/carta-dei-servizi.pdf | https://comune.acquavivacollecroce.cb.it/s3/37/allegati/ecocalendario-2027.pdf",
-      "verificato": "2026-12-01"
-    },
-    {
-      "id": "aprica-erbusco",
-      "telefono": "800 437678",
-      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
-      "modulo_url": "https://www.apricaspa.it/it/erbusco/servizi/segnalazioni",
-      "fonte": "https://www.apricaspa.it/it/erbusco/servizi/segnalazioni",
-      "verificato": "2026-12-01"
-    },
-    {
-      "id": "tsa-corciano",
-      "telefono": "800 23 91 95",
-      "orari": "Lun–ven 08:30–13:00 e 15:00–17:00; sab 08:30–12:30",
-      "modulo_url": "https://www.tsaweb.it/pagine/invio-reclami",
-      "fonte": "https://www.tsaweb.it/pagine/contatti-tsa-000",
-      "verificato": "2026-12-01"
-    },
-    {
-      "id": "tsa-paciano",
-      "telefono": "800 23 91 95",
-      "orari": "Lun–ven 08:30–13:00 e 15:00–17:00; sab 08:30–12:30",
-      "modulo_url": "https://www.tsaweb.it/pagine/invio-reclami",
-      "fonte": "https://www.tsaweb.it/pagine/contatti-tsa-000",
-      "verificato": "2026-12-01"
-    },
-    {
-      "id": "tsa-passignano",
-      "telefono": "800 23 91 95",
-      "orari": "Lun–ven 08:30–13:00 e 15:00–17:00; sab 08:30–12:30",
-      "modulo_url": "https://www.tsaweb.it/pagine/invio-reclami",
-      "fonte": "https://www.tsaweb.it/pagine/contatti-tsa-000",
-      "verificato": "2026-12-01"
-    },
-    {
-      "id": "tsa-tuoro",
-      "telefono": "800 23 91 95",
-      "orari": "Lun–ven 08:30–13:00 e 15:00–17:00; sab 08:30–12:30",
-      "modulo_url": "https://www.tsaweb.it/pagine/invio-reclami",
-      "fonte": "https://www.tsaweb.it/pagine/contatti-tsa-000",
-      "verificato": "2026-12-01"
-    },
-    {
-      "id": "anconambiente-sassoferrato",
-      "telefono": "800 680 800",
-      "orari": "Lun–ven 08:45–12:45",
-      "modulo_url": "https://www.anconambiente.it/invia-una-segnalazione-o-prenota-il-tuo-ritiro-gratuito/",
-      "fonte": "https://www.anconambiente.it/contact-center/",
-      "verificato": "2026-11-30"
-    },
-    {
-      "id": "seta",
-      "modulo_url": "https://www.setaspa.com/richieste-segnalazioni-e-disservizi",
-      "fonte": "https://www.setaspa.com/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–17:00"
-    },
-    {
-      "id": "coinger",
-      "modulo_url": "https://coinger.it/invia-richiesta/",
-      "fonte": "https://www.coinger.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–gio 8:30–13:00 e 14:00–17:00 · ven 8:30–13:00 e 14:00–16:00 · sab 8:30–13:30"
-    },
-    {
-      "id": "contarina",
-      "telefono": "800 07 66 11",
-      "modulo_url": "https://contarina.it/segnalazioni",
-      "fonte": "https://contarina.it/segnalazioni | https://contarina.it/contatti",
-      "verificato": "2026-12-01",
-      "orari": "lun–ven 8:30–18:00 · sab 8:30–13:00"
-    },
-    {
-      "id": "conservco",
-      "modulo_url": "https://www.conservco.it/it/segnalazione-disservizio/",
-      "fonte": "https://www.conservco.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "valpe",
-      "modulo_url": "https://valpeambiente.it/segnalazioni/",
-      "fonte": "https://www.valpeambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 8:30–18:00 · sab 8:30–13:00"
-    },
-    {
-      "id": "gelsia-ambiente",
-      "modulo_url": "https://www.gelsiambiente.it/contatti/",
-      "fonte": "https://www.gelsiambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 8:30–18:00 · sab 8:30–17:00"
-    },
-    {
-      "id": "garda-uno-calcinato",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-dello",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-gardone-riviera",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-gargnano",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-manerba-del-garda",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-manerbio",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-offlaga",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-padenghe-sul-garda",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-pontevico",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-pozzolengo",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-prevalle",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-puegnago-del-garda",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-san-felice-del-benaco",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-soiano-del-lago",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-toscolano-maderno",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-magasa",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-tignale",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-valvestino",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-calvagese-della-riviera",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-desenzano-del-garda",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-lonato-del-garda",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-polpenazze-del-garda",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-salo",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-tremosine-sul-garda",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-moniga-del-garda",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "garda-uno-verolanuova",
-      "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
-      "fonte": "https://www.gardauno.it/",
-      "verificato": "2026-11-22"
-    },
-    {
-      "id": "cidiu",
-      "fonte": "https://cidiu.it/cidiu/numero-verde/",
-      "verificato": "2026-11-30",
-      "orari": "lun–gio 08:30–16:30 · ven 08:30–15:00",
-      "modulo_url": "https://cidiu.it/cidiu/numero-verde/"
-    },
-    {
-      "id": "silea",
-      "fonte": "https://www.sileaspa.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 8:30–12:30 e 13:00–17:30 · sab 8:30–12:30"
-    },
-    {
-      "id": "cem-ambiente-agrate-brianza",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-aicurzio",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-arcore",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-basiano",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-bellinzago-lombardo",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-bellusco",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-bernareggio",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-borgo-san-giovanni",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-brugherio",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-burago-di-molgora",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-busnago",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-bussero",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-cambiago",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-camparada",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-caponago",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-carnate",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-carpiano",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-carugate",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-casaletto-lodigiano",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-casalmaiocco",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-caselle-lurani",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-cassano-d-adda",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-cassina-de-pecchi",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-cavenago-di-brianza",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-cernusco-sul-naviglio",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-cerro-al-lambro",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-cervignano-d-adda",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-cologno-monzese",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-colturano",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-comazzo",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-concorezzo",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-cornate-d-adda",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-correzzana",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-dresano",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-gessate",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-gorgonzola",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-grezzago",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-inzago",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-lesmo",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-liscate",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-macherio",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-masate",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-massalengo",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-mediglia",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-melegnano",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-melzo",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-merlino",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-mezzago",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-mulazzano",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-ornago",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-pantigliate",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-paullo",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-pessano-con-bornago",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-pozzo-d-adda",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-pozzuolo-martesana",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-rodano",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-roncello",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-ronco-briantino",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-salerano-sul-lambro",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-san-zenone-al-lambro",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-sant-angelo-lodigiano",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-settala",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-sordio",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-sulbiate",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-torrevecchia-pia",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-trezzano-rosa",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-trezzo-sull-adda",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-tribiano",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-truccazzano",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-usmate-velate",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-vaprio-d-adda",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-vedano-al-lambro",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-vignate",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-villasanta",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-vimercate",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-vimodrone",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "cem-ambiente-vizzolo-predabissi",
-      "fonte": "https://www.cemambiente.it/",
-      "verificato": "2026-11-22",
-      "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
-    },
-    {
-      "id": "aprica-torre-boldone",
-      "modulo_url": "https://www.apricaspa.it/it/torre-boldone/servizi/segnalazioni",
-      "fonte": "https://www.apricaspa.it/it/torre-boldone/servizi/segnalazioni",
-      "verificato": "2026-11-25"
-    },
-    {
-      "id": "aprica-montano-lucino",
-      "modulo_url": "https://www.apricaspa.it/it/montano-lucino/servizi/segnalazioni",
-      "fonte": "https://www.apricaspa.it/it/montano-lucino/servizi/segnalazioni",
-      "verificato": "2026-11-25"
-    },
-    {
-      "id": "aprica-nembro",
-      "modulo_url": "https://www.apricaspa.it/it/nembro/servizi/segnalazioni",
-      "fonte": "https://www.apricaspa.it/it/nembro/servizi/segnalazioni",
-      "verificato": "2026-11-25"
-    },
-    {
-      "id": "aprica-seriate",
-      "modulo_url": "https://www.apricaspa.it/it/seriate/servizi/segnalazioni",
-      "fonte": "https://www.apricaspa.it/it/seriate/servizi/segnalazioni",
-      "verificato": "2026-11-25"
-    },
-    {
-      "id": "amsa-settimo-milanese",
-      "modulo_url": "https://www.amsa.it/it/settimo-milanese/servizi/segnalazioni",
-      "fonte": "https://www.amsa.it/it/settimo-milanese/servizi/segnalazioni",
-      "verificato": "2026-11-30",
-      "telefono": "800 332 299"
-    },
-    {
-      "id": "servizi-comunali-martinengo",
-      "telefono": "800452616",
-      "orari": "Lun–ven 09:00–17:00, sab 09:00–12:00",
-      "fonte": "https://www.servizicomunali.it/area-cittadini/comune-di-martinengo/",
-      "verificato": "2026-11-25"
-    },
-    {
-      "id": "servizi-comunali-paratico",
-      "telefono": "800452616",
-      "orari": "Lun–ven 09:00–17:00, sab 09:00–12:00",
-      "fonte": "https://www.servizicomunali.it/area-cittadini/comune-di-paratico/",
-      "verificato": "2026-11-25"
-    },
-    {
-      "id": "servizi-comunali-sedrina",
-      "telefono": "800452616",
-      "orari": "Lun–ven 09:00–17:00, sab 09:00–12:00",
-      "fonte": "https://www.servizicomunali.it/area-cittadini/comune-di-sedrina/",
-      "verificato": "2026-11-25"
-    },
-    {
-      "id": "servizi-comunali-zogno",
-      "telefono": "800452616",
-      "orari": "Lun–ven 09:00–17:00, sab 09:00–12:00",
-      "fonte": "https://www.servizicomunali.it/area-cittadini/comune-zogno/",
-      "verificato": "2026-11-25"
-    },
-    {
-      "id": "aroba4-toritto",
-      "modulo_url": "https://www.teknoserviceitalia.com/richieste-e-segnalazioni/",
-      "fonte": "https://www.teknoserviceitalia.com/puglia/bari/toritto/",
-      "verificato": "2026-11-30",
-      "orari": "lun–ven 08:00–19:00 · sab 08:30–12:30"
-    },
-    {
-      "id": "raccolgo-minervino-murge",
-      "fonte": "https://ager.puglia.it/wp-content/uploads/2022/12/Carta_Servizi_-_Comune_di_Minervino_Murge_-_28_12_2022-11_04_36.pdf",
-      "verificato": "2026-11-30"
-    },
-    {
-      "id": "teknoservice-gambolo",
-      "modulo_url": "https://www.teknoserviceitalia.com/richieste-e-segnalazioni/",
-      "fonte": "https://www.comune.gambolo.pv.it/s3/3031/allegati/calendario-raccolta-rifiuti-2027.pdf",
-      "verificato": "2026-11-30",
-      "orari": "lun–ven 08:30–16:30 · sab 08:00–12:00"
-    },
-    {
-      "id": "aet-anzio",
-      "modulo_url": "https://comune.anzio.roma.it/segnalazione-disservizio",
-      "fonte": "https://comune.anzio.roma.it/node/11883 | https://aetspa.portaletrasparenza.net/download/attachment/1248/o_1huvjr5ctbkclom8hi1u2n2s8g.pdf",
-      "verificato": "2026-11-30"
-    },
-    {
-      "id": "viterbo-ambiente",
-      "comuni": [
-        "viterbo"
-      ],
-      "telefono": "0761 253997",
-      "fonte": "https://viterboambiente.net/pagine/centri-di-raccolta-comunali-viterbo",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "viterbo-ambiente-montefiascone",
-      "comuni": [
-        "montefiascone"
-      ],
-      "telefono": "0761 253997",
-      "fonte": "https://www.viterboambiente.net/MC-API/Risorse/StreamRisorsa.aspx?guid=536d6164-e223-4090-9631-940e785da425",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "agno-chiampo-ambiente",
-      "comuni": [
-        "altissimo",
-        "arzignano",
-        "brendola",
-        "brogliano",
-        "chiampo",
-        "cornedo-vicentino",
-        "creazzo",
-        "gambellara",
-        "montebello-vicentino",
-        "montecchio-maggiore",
-        "monteviale",
-        "montorso-vicentino",
-        "nogarole-vicentino",
-        "recoaro-terme",
-        "san-pietro-mussolino",
-        "sarego",
-        "sossano",
-        "sovizzo",
-        "trissino",
-        "valdagno",
-        "zermeghedo"
-      ],
-      "telefono": "800 959 366",
-      "fonte": "https://www.agnochiampoambiente.it/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "servizi-comunali",
-      "comuni": [
-        "adrara-san-martino",
-        "adrara-san-rocco",
-        "albano-sant-alessandro",
-        "albino",
-        "algua",
-        "antegnate",
-        "aviatico",
-        "azzano-san-paolo",
-        "baranzate",
-        "barbata",
-        "bedulita",
-        "berbenno",
-        "blello",
-        "boltiere",
-        "bracca",
-        "brumano",
-        "brusaporto",
-        "calcio",
-        "camerata-cornello",
-        "capizzone",
-        "capriolo",
-        "carobbio-degli-angeli",
-        "castelli-calepio",
-        "cavernago",
-        "cenate-sotto",
-        "cene",
-        "chiuduno",
-        "cisano-bergamasco",
-        "ciserano",
-        "cividate-al-piano",
-        "coccaglio",
-        "colere",
-        "cologne",
-        "cologno-al-serio",
-        "comun-nuovo",
-        "cornalba",
-        "corte-franca",
-        "costa-di-mezzate",
-        "costa-serina",
-        "costa-valle-imagna",
-        "covo",
-        "credaro",
-        "curno",
-        "dossena",
-        "fara-olivana-con-sola",
-        "fontanella",
-        "foresto-sparso",
-        "fuipiano-valle-imagna",
-        "gandosso",
-        "gorlago",
-        "grumello-del-monte",
-        "lenna",
-        "locatello",
-        "medolago",
-        "montello",
-        "mornico-al-serio",
-        "mozzo",
-        "oltre-il-colle",
-        "osio-sopra",
-        "osio-sotto",
-        "parzanica",
-        "pedrengo",
-        "pogliano-milanese",
-        "pognano",
-        "ponteranica",
-        "pontida",
-        "pontoglio",
-        "predore",
-        "pumenengo",
-        "roncobello",
-        "san-paolo-d-argon",
-        "sant-omobono-terme",
-        "sarnico",
-        "serina",
-        "solza",
-        "spirano",
-        "taleggio",
-        "tavernola-bergamasca",
-        "telgate",
-        "torre-de-roveri",
-        "torre-pallavicina",
-        "trescore-cremasco",
-        "ubiale-clanezzo",
-        "urago-d-oglio",
-        "val-brembilla",
-        "vedeseta",
-        "viadanica",
-        "vigolo",
-        "villongo",
-        "vilminore-di-scalve",
-        "zanica"
-      ],
-      "telefono": "800 452 616",
-      "fonte": "https://www.servizicomunali.it/area-cittadini/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "caruter-monforte",
-      "comuni": [
-        "monforte-san-giorgio"
-      ],
-      "telefono": "800 196868",
-      "fonte": "https://monforte-san-giorgio-api.municipiumapp.it/s3/4188/allegati/calendario-monforte-san-giorgio.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "messinaservizi",
-      "comuni": [
-        "messina"
-      ],
-      "telefono": "800 042 222",
-      "fonte": "https://www.messinaservizibenecomune.it/zone_cats/utenze-domestiche/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "impregico-palagiano",
-      "comuni": [
-        "palagiano"
-      ],
-      "telefono": "800 195 314",
-      "fonte": "https://comune.palagiano.ta.it/wp-content/uploads/2026/03/CALENDARIO-UTENZE-DOMESTICHE.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "green-attitude-caivano",
-      "comuni": [
-        "caivano"
-      ],
-      "telefono": "800 43 43 41",
-      "fonte": "https://comune.caivano.na.it/wp-content/uploads/2026/04/CALENDARIO-RACCOLTA-DIFFERENZIATA-IN-VIGORE-DAL-1-GIUGNO-2026-1.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "alia-figline",
-      "comuni": [
-        "figline-e-incisa-valdarno"
-      ],
-      "telefono": "800 888 333",
-      "fonte": "https://comunefiv.it/novita/passaggiotaric2026/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "minervino-di-lecce",
-      "comuni": [
-        "minervino-di-lecce"
-      ],
-      "telefono": "800 190 547",
-      "fonte": "https://comune.minervino.le.it/vivere-il-comune/territorio/raccolta-rifiuti/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "favara",
-      "comuni": [
-        "favara"
-      ],
-      "telefono": "347 702 7352",
-      "fonte": "https://comune.favara.ag.it/servizio/raccolta-differenziata-dei-rifiuti-solidi-urbani/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "saes-regalbuto",
-      "comuni": [
-        "regalbuto"
-      ],
-      "telefono": "0935 72112",
-      "fonte": "https://www.saes-rc.it/comuni/regalbuto/calendario-settimanale",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "saes-centuripe",
-      "comuni": [
-        "centuripe"
-      ],
-      "telefono": "0935 919405",
-      "fonte": "https://www.saes-rc.it/comuni/centuripe/calendario-settimanale",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "ecolandia-monreale",
-      "comuni": [
-        "monreale"
-      ],
-      "telefono": "095 713 9989",
-      "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/07/Calendario-Monreale-3.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "ecolandia-aci-bonaccorsi",
-      "comuni": [
-        "aci-bonaccorsi"
-      ],
-      "telefono": "800 596677",
-      "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/02/Calendario-Aci-Bonaccorsi-1.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "ecolandia-pedara",
-      "comuni": [
-        "pedara"
-      ],
-      "telefono": "800 596677",
-      "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/02/Calendario-Pedara-2026-6-2.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "ecolandia-piedimonte-etneo",
-      "comuni": [
-        "piedimonte-etneo"
-      ],
-      "telefono": "800 596677",
-      "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/07/Calendario-Piedimonte-Etneo-5-30.04.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "ecolandia-sant-agata-li-battiati",
-      "comuni": [
-        "sant-agata-li-battiati"
-      ],
-      "telefono": "800 596677",
-      "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/02/Calendario-SantAgata-li-Battiati-aggionato-2026.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "ecolandia-sant-alfio",
-      "comuni": [
-        "sant-alfio"
-      ],
-      "telefono": "800 596677",
-      "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/02/Calendario-Santalfio-2026-3-1.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "ecolandia-viagrande",
-      "comuni": [
-        "viagrande"
-      ],
-      "telefono": "800 596677",
-      "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/02/Calendario-Viagrande-aggiornato-2026.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "ecolandia-zafferana-etnea",
-      "comuni": [
-        "zafferana-etnea"
-      ],
-      "telefono": "800 596677",
-      "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/03/Calendario-Zafferana-Etnea-2026-1.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "ecolandia-linguaglossa",
-      "comuni": [
-        "linguaglossa"
-      ],
-      "telefono": "800 596677",
-      "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/02/def.-calendario-raccolta-Linguaglossa-11-11.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "ecolandia-fiumefreddo-di-sicilia",
-      "comuni": [
-        "fiumefreddo-di-sicilia"
-      ],
-      "telefono": "800 596677",
-      "fonte": "https://ecolandiasrl.it/wp-content/uploads/2025/07/Calendario-Fiumefreddo-2025-8.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "ecolandia-giardini-naxos",
-      "comuni": [
-        "giardini-naxos"
-      ],
-      "telefono": "800 596677",
-      "fonte": "https://ecolandiasrl.it/wp-content/uploads/2025/02/GIARDINI-NAXOS-calendario.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "ecolandia-milo",
-      "comuni": [
-        "milo"
-      ],
-      "telefono": "800 596677",
-      "fonte": "https://ecolandiasrl.it/wp-content/uploads/2025/02/CALENDARIO-MILO-2025.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "ecolandia-santa-venerina",
-      "comuni": [
-        "santa-venerina"
-      ],
-      "telefono": "800 596677",
-      "fonte": "https://ecolandiasrl.it/wp-content/uploads/2025/02/CALENDARIO-SANTA-VENERINA-2025-2-1.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "dusty-san-giovanni-la-punta",
-      "comuni": [
-        "san-giovanni-la-punta"
-      ],
-      "telefono": "800 164 722",
-      "fonte": "https://www.dusty.it/sangiovannilapunta/wp-content/uploads/sites/23/2026/10/calendario_san_giovanni_la_punta_-_zona_a.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "dusty-noto",
-      "comuni": [
-        "noto"
-      ],
-      "telefono": "800 164 722",
-      "fonte": "https://www.dusty.it/noto/wp-content/uploads/sites/46/2026/03/calendario_noto_ud.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "dusty-avola",
-      "comuni": [
-        "avola"
-      ],
-      "telefono": "800 164 722",
-      "fonte": "https://www.dusty.it/avola/wp-content/uploads/sites/19/2025/09/AVOLA__U.D._calendario.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "dusty-san-gregorio-di-catania",
-      "comuni": [
-        "san-gregorio-di-catania"
-      ],
-      "telefono": "800 164 722",
-      "fonte": "https://www.dusty.it/sangregoriodicatania/wp-content/uploads/sites/25/2024/09/calendario_san_gregorio_di_catania1.2.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "dusty-motta-sant-anastasia",
-      "comuni": [
-        "motta-sant-anastasia"
-      ],
-      "telefono": "800 164 722",
-      "fonte": "https://www.dusty.it/mottasantanastasia/wp-content/uploads/sites/21/2025/06/calendario_ud_motta_sant_anastasia.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "dmt-quarto",
-      "comuni": [
-        "quarto"
-      ],
-      "telefono": "800 689 611",
-      "fonte": "https://comune.quarto.na.it/download-file/2121",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "dusty-portopalo-di-capo-passero",
-      "comuni": [
-        "portopalo-di-capo-passero"
-      ],
-      "telefono": "800 164 722",
-      "fonte": "https://www.dusty.it/portopalodicapopassero/wp-content/uploads/sites/45/2025/03/calendario_ud_portopalo.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "sangalli-porto-torres",
-      "comuni": [
-        "porto-torres"
-      ],
-      "telefono": "800 408670",
-      "fonte": "https://www.portotorrespulita.it/images/calendars_pdf/porto_t_calendari_settimanali_UD.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "gial-alessano",
-      "comuni": [
-        "alessano"
-      ],
-      "telefono": "800 303333",
-      "fonte": "https://gialambiente.it/comune-di-alessano/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "gial-morciano-di-leuca",
-      "comuni": [
-        "morciano-di-leuca"
-      ],
-      "telefono": "800 303333",
-      "fonte": "https://gialambiente.it/comune-di-morciano/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "gial-salve",
-      "comuni": [
-        "salve"
-      ],
-      "telefono": "800 303333",
-      "fonte": "https://gialambiente.it/comune-di-salve/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "gial-tiggiano",
-      "comuni": [
-        "tiggiano"
-      ],
-      "telefono": "800 303333",
-      "fonte": "https://gialambiente.it/comune-di-tiggiano/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "gial-tricase",
-      "comuni": [
-        "tricase"
-      ],
-      "telefono": "800 303333",
-      "fonte": "https://gialambiente.it/comune-di-tricase/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "gial-alliste",
-      "comuni": [
-        "alliste"
-      ],
-      "telefono": "800 007 850",
-      "fonte": "https://gialambiente.it/comune-di-alliste/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "gial-gallipoli",
-      "comuni": [
-        "gallipoli"
-      ],
-      "telefono": "800 007 850",
-      "fonte": "https://gialambiente.it/comune-di-gallipoli/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "gial-racale",
-      "comuni": [
-        "racale"
-      ],
-      "telefono": "800 007 850",
-      "fonte": "https://gialambiente.it/comune-di-racale/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "gial-taviano",
-      "comuni": [
-        "taviano"
-      ],
-      "telefono": "800 007 850",
-      "fonte": "https://gialambiente.it/comune-di-taviano/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "gial-melissano",
-      "comuni": [
-        "melissano"
-      ],
-      "telefono": "800 007 850",
-      "fonte": "https://gialambiente.it/comune-di-melissano",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "gial-poggiardo",
-      "comuni": [
-        "poggiardo"
-      ],
-      "telefono": "800 959305",
-      "fonte": "https://gialambiente.it/comune-di-poggiardo/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "gial-san-nicandro-garganico",
-      "comuni": [
-        "san-nicandro-garganico"
-      ],
-      "telefono": "800 150078",
-      "fonte": "https://gialambiente.it/comune-di-san-nicandro/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "gial-margherita-di-savoia",
-      "comuni": [
-        "margherita-di-savoia"
-      ],
-      "telefono": "800 959305",
-      "fonte": "https://gialambiente.it/comune-di-margherita-di-savoia",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "gial-san-ferdinando-di-puglia",
-      "comuni": [
-        "san-ferdinando-di-puglia"
-      ],
-      "telefono": "800 959305",
-      "fonte": "https://gialambiente.it/comune-di-san-ferdinando/",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "salerno-pulita",
-      "comuni": [
-        "salerno"
-      ],
-      "telefono": "800 809303",
-      "fonte": "https://www.salernopulita.it/calendari_2022/Utenze_domestiche_Salerno_citta.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "irpiniambiente-montemiletto",
-      "comuni": [
-        "montemiletto"
-      ],
-      "telefono": "800 901628",
-      "fonte": "https://montemiletto-api.municipiumapp.it/s3/4384/allegati/prot_par-0006312-del-18-06-2026-documento-avviso-nuovo-calendario-rifiuti.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "sat-albenga",
-      "comuni": [
-        "albenga"
-      ],
-      "telefono": "800 966156",
-      "fonte": "https://www.satservizi.org/wp-content/uploads/2026/04/CALENDARIO-FRAZIONI-UTENZE-DOMESTICHE-DI-ALBENGA-2026.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "sat-finale-ligure",
-      "comuni": [
-        "finale-ligure"
-      ],
-      "telefono": "800 966156",
-      "fonte": "https://www.satservizi.org/wp-content/uploads/2026/10/calendario-NUOVO-FINALE-LIGURE-DOMESTICHE-mastelli-e-contenitori-cond-2026-3.1.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "sat-castelbianco",
-      "comuni": [
-        "castelbianco"
-      ],
-      "telefono": "800 966156",
-      "fonte": "https://www.satservizi.org/wp-content/uploads/2026/04/CASTELBIANCO-Calendario-A3-con-umido-2026.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "sat-balestrino",
-      "comuni": [
-        "balestrino"
-      ],
-      "telefono": "800 681626",
-      "fonte": "https://www.satservizi.org/wp-content/uploads/2026/10/Balestrino-Calendario-settimanale.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "sat-magliolo",
-      "comuni": [
-        "magliolo"
-      ],
-      "telefono": "800 681626",
-      "fonte": "https://www.satservizi.org/wp-content/uploads/2026/06/CALENDARIO-MAGLIOLO-REV.-2026-UD.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "sat-mioglia",
-      "comuni": [
-        "mioglia"
-      ],
-      "telefono": "800 966156",
-      "fonte": "https://www.satservizi.org/wp-content/uploads/2025/06/MIOGLIA-calendario-UD-1.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "sat-bardineto",
-      "comuni": [
-        "bardineto"
-      ],
-      "telefono": "800 966156",
-      "fonte": "https://www.satservizi.org/wp-content/uploads/2026/10/BARDINETO-CON-CARTA-INVERNALE-cal-2026-2027.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "sat-cairo-montenotte",
-      "comuni": [
-        "cairo-montenotte"
-      ],
-      "telefono": "800 681626",
-      "fonte": "https://www.satservizi.org/wp-content/uploads/2024/06/CAIRO-ZONA-A-per-Web.pdf",
-      "verificato": "2026-12-06"
-    },
-    {
-      "id": "econord-appiano-gentile",
-      "comuni": [
-        "appiano-gentile"
-      ],
-      "telefono": "800 178 973",
-      "fonte": "https://mycity.s3.sbg.io.cloud.ovh.net/5439573/APPIANO-GENTILE_CALENDARIO-A3-2027.pdf",
-      "verificato": "2026-12-08"
-    },
-    {
-      "id": "aemme-canegrate",
-      "comuni": [
-        "canegrate"
-      ],
-      "telefono": "800 19 63 63",
-      "fonte": "https://www.aemmelineaambiente.it/comuni/canegrate/segnalazioni-e-reclami",
-      "verificato": "2026-12-08"
-    },
-    {
-      "id": "pineco-pineto",
-      "comuni": [
-        "pineto"
-      ],
-      "telefono": "800 926 400",
-      "fonte": "https://www.comune.pineto.te.it/ocmultibinary/download/4907/87388/2/d7ce105364652870d53b801e7b6b6b80.pdf/file/Calendario%2BUtenze%2BDomestiche%2BPINETO.pdf",
-      "verificato": "2026-12-08"
-    },
-    {
-      "id": "seas-savona",
-      "comuni": [
-        "savona"
-      ],
-      "telefono": "800 453 562",
-      "fonte": "https://www.sea-s.it/",
-      "verificato": "2026-12-08"
-    },
-    {
-      "id": "cosir-cabras",
-      "comuni": [
-        "cabras"
-      ],
-      "telefono": "800 069 960",
-      "fonte": "https://www.comune.cabras.or.it/s3/1024/allegati/documento-pubblico/20260827-calendario-cabras-domestiche-zona-1-centro-ud.pdf",
-      "verificato": "2026-12-08"
-    },
-    {
-      "id": "cosir-sant-anna-arresi",
-      "comuni": [
-        "sant-anna-arresi"
-      ],
-      "telefono": "800 069 960",
-      "fonte": "https://www.cosir.org/wp-content/uploads/2026/10/20260914-Calendario-Comune-SantAnna-Arresi-Domestiche-Novembre-2026-Ottobre-2027.pdf",
-      "verificato": "2026-12-08"
-    },
-    {
-      "id": "cosir-santadi",
-      "comuni": [
-        "santadi"
-      ],
-      "telefono": "800 069 960",
-      "fonte": "https://www.cosir.org/wp-content/uploads/2026/10/20260914-Calendario-Santadi-Domestiche-Novembre-2026-Ottobre-2027.pdf",
-      "verificato": "2026-12-08"
-    },
-    {
-      "id": "cosir-baratili-san-pietro",
-      "comuni": [
-        "baratili-san-pietro"
-      ],
-      "telefono": "800 069 960",
-      "fonte": "https://www.cosir.org/wp-content/uploads/2026/09/20260827-Calendario-Baratili-San-Pietro-Domestiche.pdf",
-      "verificato": "2026-12-08"
-    },
-    {
-      "id": "cosir-villagrande-strisaili",
-      "comuni": [
-        "villagrande-strisaili"
-      ],
-      "telefono": "800 069 960",
-      "fonte": "https://www.cosir.org/wp-content/uploads/2026/07/20260727-Calendario-Villagrande-Strisaili-Luglio-2026-Giugno-2027.pdf",
-      "verificato": "2026-12-08"
-    },
-    {
-      "id": "rieco-caramanico-terme",
-      "comuni": [
-        "caramanico-terme"
-      ],
-      "telefono": "800 521 506",
-      "fonte": "https://caramanico-terme-api.municipiumapp.it/s3/1335/allegati/2026_2027_cal_30x43-5_caramanico-ud_da-settembre.pdf",
-      "verificato": "2026-12-08"
-    },
-    {
-      "id": "rieco-abbateggio",
-      "comuni": [
-        "abbateggio"
-      ],
-      "telefono": "800 521 506",
-      "fonte": "https://www.riecospa.it/comuni/abbateggio",
-      "verificato": "2026-12-08"
-    },
-    {
-      "id": "rieco-salle",
-      "comuni": [
-        "salle"
-      ],
-      "telefono": "800 521 506",
-      "fonte": "https://www.riecospa.it/comuni/salle",
-      "verificato": "2026-12-08"
-    },
-    {
-      "id": "rieco-sant-eufemia-a-maiella",
-      "comuni": [
-        "sant-eufemia-a-maiella"
-      ],
-      "telefono": "800 521 506",
-      "fonte": "https://www.riecospa.it/comuni/sant-eufemia-a-maiella",
-      "verificato": "2026-12-08"
-    },
-    {
-      "id": "poliservice-ancarano",
-      "comuni": [
-        "ancarano"
-      ],
-      "telefono": "800 111 616",
-      "fonte": "https://www.comune.ancarano.te.it/novita/notizie/novita_140.html",
-      "verificato": "2026-12-08"
-    },
-    {
-      "id": "diodoro-notaresco",
-      "comuni": [
-        "notaresco"
-      ],
-      "telefono": "800 127 644",
-      "fonte": "https://www.comune.notaresco.te.it/novita/notizie/eco-calendario-raccolta-rifiuti-anno-2027/",
-      "verificato": "2026-12-08"
-    },
-    {
-      "id": "geco-valbondione",
-      "comuni": [
-        "valbondione"
-      ],
-      "telefono": "0346 27788",
-      "fonte": "https://www.comune.valbondione.bg.it/s3/7565/allegati/valbondione-2027.pdf",
-      "verificato": "2026-12-08"
-    },
-    {
-      "id": "savno-cappella-maggiore",
-      "comuni": [
-        "cappella-maggiore"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 14:00 – 18:00; Giovedì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-cessalto",
-      "comuni": [
-        "cessalto"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-chiarano",
-      "comuni": [
-        "chiarano"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10"
-    },
-    {
-      "id": "savno-cimadolmo",
-      "comuni": [
-        "cimadolmo"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Venerdì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-cison-di-valmarino",
-      "comuni": [
-        "cison-di-valmarino"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Martedì: 14:00 – 18:00; Mercoledì: 9:00 – 13:00 e 14:00 – 17:30"
-    },
-    {
-      "id": "savno-codogne",
-      "comuni": [
-        "codogne"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Mercoledì: 09:00 – 13:00; Giovedì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-colle-umberto",
-      "comuni": [
-        "colle-umberto"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Martedì: 14:00 – 18:00; Mercoledì: 14:00 – 18:00"
-    },
-    {
-      "id": "savno-conegliano",
-      "comuni": [
-        "conegliano"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00 e 14:00 – 18:00; Giovedì: 14:00 – 18:00; Venerdì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-cordignano",
-      "comuni": [
-        "cordignano"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00; Giovedì: 14:30 – 18:00"
-    },
-    {
-      "id": "savno-farra-di-soligo",
-      "comuni": [
-        "farra-di-soligo"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 12:30; Venerdì: 09:00 – 12:30"
-    },
-    {
-      "id": "savno-follina",
-      "comuni": [
-        "follina"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Martedì: 14:00 – 18:00; Mercoledì: 9:00 – 13:00 e 14:00 – 17:30"
-    },
-    {
-      "id": "savno-fontanelle",
-      "comuni": [
-        "fontanelle"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Mercoledì: 09:00 – 13:00; Giovedì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-fregona",
-      "comuni": [
-        "fregona"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 14:00 – 18:00; Giovedì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-gaiarine",
-      "comuni": [
-        "gaiarine"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 14:00 – 18:00"
-    },
-    {
-      "id": "savno-godega-di-sant-urbano",
-      "comuni": [
-        "godega-di-sant-urbano"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10"
-    },
-    {
-      "id": "savno-gorgo-al-monticano",
-      "comuni": [
-        "gorgo-al-monticano"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00 e 15:00 – 18:00; Venerdì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-mansue",
-      "comuni": [
-        "mansue"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Giovedì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-mareno-di-piave",
-      "comuni": [
-        "mareno-di-piave"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00; Giovedì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-meduna-di-livenza",
-      "comuni": [
-        "meduna-di-livenza"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00; Giovedì: 09:00 – 13:00 e 14:00 – 17:30"
-    },
-    {
-      "id": "savno-miane",
-      "comuni": [
-        "miane"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Martedì: 14:00 – 18:00; Mercoledì: 09:00 – 13:00 e 14:00 – 17:30"
-    },
-    {
-      "id": "savno-moriago-della-battaglia",
-      "comuni": [
-        "moriago-della-battaglia"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-motta-di-livenza",
-      "comuni": [
-        "motta-di-livenza"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00; Giovedì: 09:00 – 13:00 e 14:00 – 17:30"
-    },
-    {
-      "id": "savno-oderzo",
-      "comuni": [
-        "oderzo"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00 e 15:00 – 18:00; Venerdì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-ormelle",
-      "comuni": [
-        "ormelle"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Mercoledì: 09:00 - 13:00 e 14:00 - 18:00"
-    },
-    {
-      "id": "savno-orsago",
-      "comuni": [
-        "orsago"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Giovedì: 14:00 – 18:00"
-    },
-    {
-      "id": "savno-pieve-di-soligo",
-      "comuni": [
-        "pieve-di-soligo"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Martedì: 14:30 – 17:30; Mercoledì: 09:00 – 12:30; Giovedì: 09:00 – 12:30 e 14:30 – 18:00"
-    },
-    {
-      "id": "savno-ponte-di-piave",
-      "comuni": [
-        "ponte-di-piave"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 15:00 – 18:00; Giovedì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-portobuffole",
-      "comuni": [
-        "portobuffole"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Giovedì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-refrontolo",
-      "comuni": [
-        "refrontolo"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Mercoledì: ogni 2° e 4° mercoledì del mese dalle 14:00 alle 17:30"
-    },
-    {
-      "id": "savno-revine-lago",
-      "comuni": [
-        "revine-lago"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 09:00 – 13:00 e 14:00 – 18:00; Mercoledì: 14:00 – 18:00; Giovedì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-salgareda",
-      "comuni": [
-        "salgareda"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00; Giovedì: 15:00 – 18:00; Venerdì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-san-fior",
-      "comuni": [
-        "san-fior"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Venerdì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-san-pietro-di-feletto",
-      "comuni": [
-        "san-pietro-di-feletto"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-san-polo-di-piave",
-      "comuni": [
-        "san-polo-di-piave"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Mercoledì: 09:00 - 13:00 e 14:00 - 18:00"
-    },
-    {
-      "id": "savno-santa-lucia-di-piave",
-      "comuni": [
-        "santa-lucia-di-piave"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00; Giovedì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-san-vendemiano",
-      "comuni": [
-        "san-vendemiano"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00 e 14:00 – 18:00; Giovedì: 14:00 – 18:00; Venerdì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-sarmede",
-      "comuni": [
-        "sarmede"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 14:00 – 18:00; Giovedì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-segusino",
-      "comuni": [
-        "segusino"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 14:30 – 18:00; Venerdì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-sernaglia-della-battaglia",
-      "comuni": [
-        "sernaglia-della-battaglia"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Martedì: 14:30 – 17:30; Mercoledì: 09:00 – 12:30; Giovedì: 09:00 – 12:30 e 14:30 – 18:00"
-    },
-    {
-      "id": "savno-tarzo",
-      "comuni": [
-        "tarzo"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Venerdì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-valdobbiadene",
-      "comuni": [
-        "valdobbiadene"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 14:30 – 18:00; Venerdì: 09:00 – 13:00"
-    },
-    {
-      "id": "savno-vazzola",
-      "comuni": [
-        "vazzola"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00 e 14:30 – 17:00"
-    },
-    {
-      "id": "savno-vidor",
-      "comuni": [
-        "vidor"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Giovedì: ogni 1° e 3° giovedì del mese dalle 09:00 alle 13:00"
-    },
-    {
-      "id": "savno-vittorio-veneto",
-      "comuni": [
-        "vittorio-veneto"
-      ],
-      "telefono": "800 098288",
-      "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
-      "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
-      "verificato": "2026-12-10",
-      "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 09:00 – 13:00 e 14:00 – 18:00; Mercoledì: 14:00 – 18:00; Giovedì: 09:00 – 13:00"
-    },
-    {
-      "id": "econet-acqui-terme",
-      "comuni": [
-        "acqui-terme"
-      ],
-      "telefono": "800 12 45 43",
-      "orari": "Lun–ven 09:00–13:00; lun–ven 14:30–17:00 con richiamata via risponditore automatico.",
-      "fonte": "https://www.econetsrl.eu/testi.php?id_testi=75",
-      "verificato": "2026-12-10"
-    }
-  ]
+ "schema": 1,
+ "aggiornato": "2026-12-10",
+ "nota": "Canali per segnalare un mancato ritiro. Il telefono è quello del gestore in ingombranti.json (numero verde, obbligatorio per ARERA); qui il modulo online ufficiale e gli orari del servizio clienti, dove li abbiamo trovati sul sito del gestore. Le voci sono legate per id a ingombranti.json.",
+ "gestori": [
+  {
+   "id": "cec",
+   "comuni": [
+    "beinette",
+    "bernezzo",
+    "busca",
+    "caraglio",
+    "castelletto-stura",
+    "centallo",
+    "cervasca",
+    "dronero",
+    "margarita",
+    "montanera",
+    "morozzo",
+    "pianfei"
+   ],
+   "telefono": "800 654300",
+   "modulo_url": "https://cecrifiuti.it/fai-un-reclamo/",
+   "fonte": "https://cecrifiuti.it/fai-un-reclamo/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "aprica-csea",
+   "comuni": [
+    "cavallerleone"
+   ],
+   "telefono": "800 365552",
+   "modulo_url": "https://www.apricaspa.it/it/cavallerleone/servizi/puliamo",
+   "fonte": "https://www.apricaspa.it/it/cavallerleone/servizi/puliamo | https://content.apricaspa.it/sites/default/files/2026-11/calendario-rd-cavallerleone.pdf",
+   "verificato": "2026-12-02"
+  },
+  {
+   "id": "coabser-cervere",
+   "comuni": [
+    "cervere"
+   ],
+   "telefono": "800 957 793 int. 13",
+   "modulo_url": "https://strweb.biz/sportello-online/",
+   "fonte": "https://strweb.biz/sportello-online/",
+   "verificato": "2026-12-02"
+  },
+  {
+   "id": "dolomiti-trento",
+   "telefono": "800 847 028",
+   "modulo_url": "https://dolomitiambiente.it/it/contatti",
+   "fonte": "https://dolomitiambiente.it/it/contatti",
+   "verificato": "2026-12-01"
+  },
+  {
+   "id": "zuwa-acquaviva-collecroce",
+   "telefono": "347 2193694",
+   "orari": "Lun–ven 08:30–17:00",
+   "modulo_url": "https://comune.acquavivacollecroce.cb.it/it/topics/gestione-rifiuti",
+   "fonte": "https://comune.acquavivacollecroce.cb.it/it/topics/gestione-rifiuti | https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/37/allegati/carta-dei-servizi.pdf | https://comune.acquavivacollecroce.cb.it/s3/37/allegati/ecocalendario-2027.pdf",
+   "verificato": "2026-12-01"
+  },
+  {
+   "id": "aprica-erbusco",
+   "telefono": "800 437678",
+   "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+   "modulo_url": "https://www.apricaspa.it/it/erbusco/servizi/segnalazioni",
+   "fonte": "https://www.apricaspa.it/it/erbusco/servizi/segnalazioni",
+   "verificato": "2026-12-01"
+  },
+  {
+   "id": "tsa-corciano",
+   "telefono": "800 23 91 95",
+   "orari": "Lun–ven 08:30–13:00 e 15:00–17:00; sab 08:30–12:30",
+   "modulo_url": "https://www.tsaweb.it/pagine/invio-reclami",
+   "fonte": "https://www.tsaweb.it/pagine/contatti-tsa-000",
+   "verificato": "2026-12-01"
+  },
+  {
+   "id": "tsa-paciano",
+   "telefono": "800 23 91 95",
+   "orari": "Lun–ven 08:30–13:00 e 15:00–17:00; sab 08:30–12:30",
+   "modulo_url": "https://www.tsaweb.it/pagine/invio-reclami",
+   "fonte": "https://www.tsaweb.it/pagine/contatti-tsa-000",
+   "verificato": "2026-12-01"
+  },
+  {
+   "id": "tsa-passignano",
+   "telefono": "800 23 91 95",
+   "orari": "Lun–ven 08:30–13:00 e 15:00–17:00; sab 08:30–12:30",
+   "modulo_url": "https://www.tsaweb.it/pagine/invio-reclami",
+   "fonte": "https://www.tsaweb.it/pagine/contatti-tsa-000",
+   "verificato": "2026-12-01"
+  },
+  {
+   "id": "tsa-tuoro",
+   "telefono": "800 23 91 95",
+   "orari": "Lun–ven 08:30–13:00 e 15:00–17:00; sab 08:30–12:30",
+   "modulo_url": "https://www.tsaweb.it/pagine/invio-reclami",
+   "fonte": "https://www.tsaweb.it/pagine/contatti-tsa-000",
+   "verificato": "2026-12-01"
+  },
+  {
+   "id": "anconambiente-sassoferrato",
+   "telefono": "800 680 800",
+   "orari": "Lun–ven 08:45–12:45",
+   "modulo_url": "https://www.anconambiente.it/invia-una-segnalazione-o-prenota-il-tuo-ritiro-gratuito/",
+   "fonte": "https://www.anconambiente.it/contact-center/",
+   "verificato": "2026-11-30"
+  },
+  {
+   "id": "seta",
+   "modulo_url": "https://www.setaspa.com/richieste-segnalazioni-e-disservizi",
+   "fonte": "https://www.setaspa.com/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–17:00"
+  },
+  {
+   "id": "coinger",
+   "modulo_url": "https://coinger.it/invia-richiesta/",
+   "fonte": "https://www.coinger.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–gio 8:30–13:00 e 14:00–17:00 · ven 8:30–13:00 e 14:00–16:00 · sab 8:30–13:30"
+  },
+  {
+   "id": "contarina",
+   "telefono": "800 07 66 11",
+   "modulo_url": "https://contarina.it/segnalazioni",
+   "fonte": "https://contarina.it/segnalazioni | https://contarina.it/contatti",
+   "verificato": "2026-12-01",
+   "orari": "lun–ven 8:30–18:00 · sab 8:30–13:00"
+  },
+  {
+   "id": "conservco",
+   "modulo_url": "https://www.conservco.it/it/segnalazione-disservizio/",
+   "fonte": "https://www.conservco.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "valpe",
+   "modulo_url": "https://valpeambiente.it/segnalazioni/",
+   "fonte": "https://www.valpeambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 8:30–18:00 · sab 8:30–13:00"
+  },
+  {
+   "id": "gelsia-ambiente",
+   "modulo_url": "https://www.gelsiambiente.it/contatti/",
+   "fonte": "https://www.gelsiambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 8:30–18:00 · sab 8:30–17:00"
+  },
+  {
+   "id": "garda-uno-calcinato",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-dello",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-gardone-riviera",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-gargnano",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-manerba-del-garda",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-manerbio",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-offlaga",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-padenghe-sul-garda",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-pontevico",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-pozzolengo",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-prevalle",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-puegnago-del-garda",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-san-felice-del-benaco",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-soiano-del-lago",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-toscolano-maderno",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-magasa",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-tignale",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-valvestino",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-calvagese-della-riviera",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-desenzano-del-garda",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-lonato-del-garda",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-polpenazze-del-garda",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-salo",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-tremosine-sul-garda",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-moniga-del-garda",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "garda-uno-verolanuova",
+   "modulo_url": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/segnalazioni-informazioni-reclami",
+   "fonte": "https://www.gardauno.it/",
+   "verificato": "2026-11-22"
+  },
+  {
+   "id": "cidiu",
+   "fonte": "https://cidiu.it/cidiu/numero-verde/",
+   "verificato": "2026-11-30",
+   "orari": "lun–gio 08:30–16:30 · ven 08:30–15:00",
+   "modulo_url": "https://cidiu.it/cidiu/numero-verde/"
+  },
+  {
+   "id": "silea",
+   "fonte": "https://www.sileaspa.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 8:30–12:30 e 13:00–17:30 · sab 8:30–12:30"
+  },
+  {
+   "id": "cem-ambiente-agrate-brianza",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-aicurzio",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-arcore",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-basiano",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-bellinzago-lombardo",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-bellusco",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-bernareggio",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-borgo-san-giovanni",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-brugherio",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-burago-di-molgora",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-busnago",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-bussero",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-cambiago",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-camparada",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-caponago",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-carnate",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-carpiano",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-carugate",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-casaletto-lodigiano",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-casalmaiocco",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-caselle-lurani",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-cassano-d-adda",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-cassina-de-pecchi",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-cavenago-di-brianza",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-cernusco-sul-naviglio",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-cerro-al-lambro",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-cervignano-d-adda",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-cologno-monzese",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-colturano",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-comazzo",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-concorezzo",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-cornate-d-adda",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-correzzana",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-dresano",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-gessate",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-gorgonzola",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-grezzago",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-inzago",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-lesmo",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-liscate",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-macherio",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-masate",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-massalengo",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-mediglia",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-melegnano",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-melzo",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-merlino",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-mezzago",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-mulazzano",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-ornago",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-pantigliate",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-paullo",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-pessano-con-bornago",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-pozzo-d-adda",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-pozzuolo-martesana",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-rodano",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-roncello",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-ronco-briantino",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-salerano-sul-lambro",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-san-zenone-al-lambro",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-sant-angelo-lodigiano",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-settala",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-sordio",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-sulbiate",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-torrevecchia-pia",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-trezzano-rosa",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-trezzo-sull-adda",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-tribiano",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-truccazzano",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-usmate-velate",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-vaprio-d-adda",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-vedano-al-lambro",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-vignate",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-villasanta",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-vimercate",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-vimodrone",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "cem-ambiente-vizzolo-predabissi",
+   "fonte": "https://www.cemambiente.it/",
+   "verificato": "2026-11-22",
+   "orari": "lun–ven 9:00–12:30 e 14:30–17:00 · sab 9:00–12:00"
+  },
+  {
+   "id": "aprica-torre-boldone",
+   "modulo_url": "https://www.apricaspa.it/it/torre-boldone/servizi/segnalazioni",
+   "fonte": "https://www.apricaspa.it/it/torre-boldone/servizi/segnalazioni",
+   "verificato": "2026-11-25"
+  },
+  {
+   "id": "aprica-montano-lucino",
+   "modulo_url": "https://www.apricaspa.it/it/montano-lucino/servizi/segnalazioni",
+   "fonte": "https://www.apricaspa.it/it/montano-lucino/servizi/segnalazioni",
+   "verificato": "2026-11-25"
+  },
+  {
+   "id": "aprica-nembro",
+   "modulo_url": "https://www.apricaspa.it/it/nembro/servizi/segnalazioni",
+   "fonte": "https://www.apricaspa.it/it/nembro/servizi/segnalazioni",
+   "verificato": "2026-11-25"
+  },
+  {
+   "id": "aprica-seriate",
+   "modulo_url": "https://www.apricaspa.it/it/seriate/servizi/segnalazioni",
+   "fonte": "https://www.apricaspa.it/it/seriate/servizi/segnalazioni",
+   "verificato": "2026-11-25"
+  },
+  {
+   "id": "amsa-settimo-milanese",
+   "modulo_url": "https://www.amsa.it/it/settimo-milanese/servizi/segnalazioni",
+   "fonte": "https://www.amsa.it/it/settimo-milanese/servizi/segnalazioni",
+   "verificato": "2026-11-30",
+   "telefono": "800 332 299"
+  },
+  {
+   "id": "servizi-comunali-martinengo",
+   "telefono": "800452616",
+   "orari": "Lun–ven 09:00–17:00, sab 09:00–12:00",
+   "fonte": "https://www.servizicomunali.it/area-cittadini/comune-di-martinengo/",
+   "verificato": "2026-11-25"
+  },
+  {
+   "id": "servizi-comunali-paratico",
+   "telefono": "800452616",
+   "orari": "Lun–ven 09:00–17:00, sab 09:00–12:00",
+   "fonte": "https://www.servizicomunali.it/area-cittadini/comune-di-paratico/",
+   "verificato": "2026-11-25"
+  },
+  {
+   "id": "servizi-comunali-sedrina",
+   "telefono": "800452616",
+   "orari": "Lun–ven 09:00–17:00, sab 09:00–12:00",
+   "fonte": "https://www.servizicomunali.it/area-cittadini/comune-di-sedrina/",
+   "verificato": "2026-11-25"
+  },
+  {
+   "id": "servizi-comunali-zogno",
+   "telefono": "800452616",
+   "orari": "Lun–ven 09:00–17:00, sab 09:00–12:00",
+   "fonte": "https://www.servizicomunali.it/area-cittadini/comune-zogno/",
+   "verificato": "2026-11-25"
+  },
+  {
+   "id": "aroba4-toritto",
+   "modulo_url": "https://www.teknoserviceitalia.com/richieste-e-segnalazioni/",
+   "fonte": "https://www.teknoserviceitalia.com/puglia/bari/toritto/",
+   "verificato": "2026-11-30",
+   "orari": "lun–ven 08:00–19:00 · sab 08:30–12:30"
+  },
+  {
+   "id": "raccolgo-minervino-murge",
+   "fonte": "https://ager.puglia.it/wp-content/uploads/2022/12/Carta_Servizi_-_Comune_di_Minervino_Murge_-_28_12_2022-11_04_36.pdf",
+   "verificato": "2026-11-30"
+  },
+  {
+   "id": "teknoservice-gambolo",
+   "modulo_url": "https://www.teknoserviceitalia.com/richieste-e-segnalazioni/",
+   "fonte": "https://www.comune.gambolo.pv.it/s3/3031/allegati/calendario-raccolta-rifiuti-2027.pdf",
+   "verificato": "2026-11-30",
+   "orari": "lun–ven 08:30–16:30 · sab 08:00–12:00"
+  },
+  {
+   "id": "aet-anzio",
+   "modulo_url": "https://comune.anzio.roma.it/segnalazione-disservizio",
+   "fonte": "https://comune.anzio.roma.it/node/11883 | https://aetspa.portaletrasparenza.net/download/attachment/1248/o_1huvjr5ctbkclom8hi1u2n2s8g.pdf",
+   "verificato": "2026-11-30"
+  },
+  {
+   "id": "viterbo-ambiente",
+   "comuni": [
+    "viterbo"
+   ],
+   "telefono": "0761 253997",
+   "fonte": "https://viterboambiente.net/pagine/centri-di-raccolta-comunali-viterbo",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "viterbo-ambiente-montefiascone",
+   "comuni": [
+    "montefiascone"
+   ],
+   "telefono": "0761 253997",
+   "fonte": "https://www.viterboambiente.net/MC-API/Risorse/StreamRisorsa.aspx?guid=536d6164-e223-4090-9631-940e785da425",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "agno-chiampo-ambiente",
+   "comuni": [
+    "altissimo",
+    "arzignano",
+    "brendola",
+    "brogliano",
+    "chiampo",
+    "cornedo-vicentino",
+    "creazzo",
+    "gambellara",
+    "montebello-vicentino",
+    "montecchio-maggiore",
+    "monteviale",
+    "montorso-vicentino",
+    "nogarole-vicentino",
+    "recoaro-terme",
+    "san-pietro-mussolino",
+    "sarego",
+    "sossano",
+    "sovizzo",
+    "trissino",
+    "valdagno",
+    "zermeghedo"
+   ],
+   "telefono": "800 959 366",
+   "fonte": "https://www.agnochiampoambiente.it/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "servizi-comunali",
+   "comuni": [
+    "adrara-san-martino",
+    "adrara-san-rocco",
+    "albano-sant-alessandro",
+    "albino",
+    "algua",
+    "antegnate",
+    "aviatico",
+    "azzano-san-paolo",
+    "baranzate",
+    "barbata",
+    "bedulita",
+    "berbenno",
+    "blello",
+    "boltiere",
+    "bracca",
+    "brumano",
+    "brusaporto",
+    "calcio",
+    "camerata-cornello",
+    "capizzone",
+    "capriolo",
+    "carobbio-degli-angeli",
+    "castelli-calepio",
+    "cavernago",
+    "cenate-sotto",
+    "cene",
+    "chiuduno",
+    "cisano-bergamasco",
+    "ciserano",
+    "cividate-al-piano",
+    "coccaglio",
+    "colere",
+    "cologne",
+    "cologno-al-serio",
+    "comun-nuovo",
+    "cornalba",
+    "corte-franca",
+    "costa-di-mezzate",
+    "costa-serina",
+    "costa-valle-imagna",
+    "covo",
+    "credaro",
+    "curno",
+    "dossena",
+    "fara-olivana-con-sola",
+    "fontanella",
+    "foresto-sparso",
+    "fuipiano-valle-imagna",
+    "gandosso",
+    "gorlago",
+    "grumello-del-monte",
+    "lenna",
+    "locatello",
+    "medolago",
+    "montello",
+    "mornico-al-serio",
+    "mozzo",
+    "oltre-il-colle",
+    "osio-sopra",
+    "osio-sotto",
+    "parzanica",
+    "pedrengo",
+    "pogliano-milanese",
+    "pognano",
+    "ponteranica",
+    "pontida",
+    "pontoglio",
+    "predore",
+    "pumenengo",
+    "roncobello",
+    "san-paolo-d-argon",
+    "sant-omobono-terme",
+    "sarnico",
+    "serina",
+    "solza",
+    "spirano",
+    "taleggio",
+    "tavernola-bergamasca",
+    "telgate",
+    "torre-de-roveri",
+    "torre-pallavicina",
+    "trescore-cremasco",
+    "ubiale-clanezzo",
+    "urago-d-oglio",
+    "val-brembilla",
+    "vedeseta",
+    "viadanica",
+    "vigolo",
+    "villongo",
+    "vilminore-di-scalve",
+    "zanica"
+   ],
+   "telefono": "800 452 616",
+   "fonte": "https://www.servizicomunali.it/area-cittadini/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "caruter-monforte",
+   "comuni": [
+    "monforte-san-giorgio"
+   ],
+   "telefono": "800 196868",
+   "fonte": "https://monforte-san-giorgio-api.municipiumapp.it/s3/4188/allegati/calendario-monforte-san-giorgio.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "messinaservizi",
+   "comuni": [
+    "messina"
+   ],
+   "telefono": "800 042 222",
+   "fonte": "https://www.messinaservizibenecomune.it/zone_cats/utenze-domestiche/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "impregico-palagiano",
+   "comuni": [
+    "palagiano"
+   ],
+   "telefono": "800 195 314",
+   "fonte": "https://comune.palagiano.ta.it/wp-content/uploads/2026/03/CALENDARIO-UTENZE-DOMESTICHE.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "green-attitude-caivano",
+   "comuni": [
+    "caivano"
+   ],
+   "telefono": "800 43 43 41",
+   "fonte": "https://comune.caivano.na.it/wp-content/uploads/2026/04/CALENDARIO-RACCOLTA-DIFFERENZIATA-IN-VIGORE-DAL-1-GIUGNO-2026-1.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "alia-figline",
+   "comuni": [
+    "figline-e-incisa-valdarno"
+   ],
+   "telefono": "800 888 333",
+   "fonte": "https://comunefiv.it/novita/passaggiotaric2026/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "minervino-di-lecce",
+   "comuni": [
+    "minervino-di-lecce"
+   ],
+   "telefono": "800 190 547",
+   "fonte": "https://comune.minervino.le.it/vivere-il-comune/territorio/raccolta-rifiuti/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "favara",
+   "comuni": [
+    "favara"
+   ],
+   "telefono": "347 702 7352",
+   "fonte": "https://comune.favara.ag.it/servizio/raccolta-differenziata-dei-rifiuti-solidi-urbani/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "saes-regalbuto",
+   "comuni": [
+    "regalbuto"
+   ],
+   "telefono": "0935 72112",
+   "fonte": "https://www.saes-rc.it/comuni/regalbuto/calendario-settimanale",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "saes-centuripe",
+   "comuni": [
+    "centuripe"
+   ],
+   "telefono": "0935 919405",
+   "fonte": "https://www.saes-rc.it/comuni/centuripe/calendario-settimanale",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "ecolandia-monreale",
+   "comuni": [
+    "monreale"
+   ],
+   "telefono": "095 713 9989",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/07/Calendario-Monreale-3.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "ecolandia-aci-bonaccorsi",
+   "comuni": [
+    "aci-bonaccorsi"
+   ],
+   "telefono": "800 596677",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/02/Calendario-Aci-Bonaccorsi-1.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "ecolandia-pedara",
+   "comuni": [
+    "pedara"
+   ],
+   "telefono": "800 596677",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/02/Calendario-Pedara-2026-6-2.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "ecolandia-piedimonte-etneo",
+   "comuni": [
+    "piedimonte-etneo"
+   ],
+   "telefono": "800 596677",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/07/Calendario-Piedimonte-Etneo-5-30.04.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "ecolandia-sant-agata-li-battiati",
+   "comuni": [
+    "sant-agata-li-battiati"
+   ],
+   "telefono": "800 596677",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/02/Calendario-SantAgata-li-Battiati-aggionato-2026.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "ecolandia-sant-alfio",
+   "comuni": [
+    "sant-alfio"
+   ],
+   "telefono": "800 596677",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/02/Calendario-Santalfio-2026-3-1.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "ecolandia-viagrande",
+   "comuni": [
+    "viagrande"
+   ],
+   "telefono": "800 596677",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/02/Calendario-Viagrande-aggiornato-2026.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "ecolandia-zafferana-etnea",
+   "comuni": [
+    "zafferana-etnea"
+   ],
+   "telefono": "800 596677",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/03/Calendario-Zafferana-Etnea-2026-1.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "ecolandia-linguaglossa",
+   "comuni": [
+    "linguaglossa"
+   ],
+   "telefono": "800 596677",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2026/02/def.-calendario-raccolta-Linguaglossa-11-11.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "ecolandia-fiumefreddo-di-sicilia",
+   "comuni": [
+    "fiumefreddo-di-sicilia"
+   ],
+   "telefono": "800 596677",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2025/07/Calendario-Fiumefreddo-2025-8.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "ecolandia-giardini-naxos",
+   "comuni": [
+    "giardini-naxos"
+   ],
+   "telefono": "800 596677",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2025/02/GIARDINI-NAXOS-calendario.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "ecolandia-milo",
+   "comuni": [
+    "milo"
+   ],
+   "telefono": "800 596677",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2025/02/CALENDARIO-MILO-2025.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "ecolandia-santa-venerina",
+   "comuni": [
+    "santa-venerina"
+   ],
+   "telefono": "800 596677",
+   "fonte": "https://ecolandiasrl.it/wp-content/uploads/2025/02/CALENDARIO-SANTA-VENERINA-2025-2-1.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "dusty-san-giovanni-la-punta",
+   "comuni": [
+    "san-giovanni-la-punta"
+   ],
+   "telefono": "800 164 722",
+   "fonte": "https://www.dusty.it/sangiovannilapunta/wp-content/uploads/sites/23/2026/10/calendario_san_giovanni_la_punta_-_zona_a.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "dusty-noto",
+   "comuni": [
+    "noto"
+   ],
+   "telefono": "800 164 722",
+   "fonte": "https://www.dusty.it/noto/wp-content/uploads/sites/46/2026/03/calendario_noto_ud.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "dusty-avola",
+   "comuni": [
+    "avola"
+   ],
+   "telefono": "800 164 722",
+   "fonte": "https://www.dusty.it/avola/wp-content/uploads/sites/19/2025/09/AVOLA__U.D._calendario.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "dusty-san-gregorio-di-catania",
+   "comuni": [
+    "san-gregorio-di-catania"
+   ],
+   "telefono": "800 164 722",
+   "fonte": "https://www.dusty.it/sangregoriodicatania/wp-content/uploads/sites/25/2024/09/calendario_san_gregorio_di_catania1.2.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "dusty-motta-sant-anastasia",
+   "comuni": [
+    "motta-sant-anastasia"
+   ],
+   "telefono": "800 164 722",
+   "fonte": "https://www.dusty.it/mottasantanastasia/wp-content/uploads/sites/21/2025/06/calendario_ud_motta_sant_anastasia.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "dmt-quarto",
+   "comuni": [
+    "quarto"
+   ],
+   "telefono": "800 689 611",
+   "fonte": "https://comune.quarto.na.it/download-file/2121",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "dusty-portopalo-di-capo-passero",
+   "comuni": [
+    "portopalo-di-capo-passero"
+   ],
+   "telefono": "800 164 722",
+   "fonte": "https://www.dusty.it/portopalodicapopassero/wp-content/uploads/sites/45/2025/03/calendario_ud_portopalo.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "sangalli-porto-torres",
+   "comuni": [
+    "porto-torres"
+   ],
+   "telefono": "800 408670",
+   "fonte": "https://www.portotorrespulita.it/images/calendars_pdf/porto_t_calendari_settimanali_UD.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "gial-alessano",
+   "comuni": [
+    "alessano"
+   ],
+   "telefono": "800 303333",
+   "fonte": "https://gialambiente.it/comune-di-alessano/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "gial-morciano-di-leuca",
+   "comuni": [
+    "morciano-di-leuca"
+   ],
+   "telefono": "800 303333",
+   "fonte": "https://gialambiente.it/comune-di-morciano/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "gial-salve",
+   "comuni": [
+    "salve"
+   ],
+   "telefono": "800 303333",
+   "fonte": "https://gialambiente.it/comune-di-salve/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "gial-tiggiano",
+   "comuni": [
+    "tiggiano"
+   ],
+   "telefono": "800 303333",
+   "fonte": "https://gialambiente.it/comune-di-tiggiano/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "gial-tricase",
+   "comuni": [
+    "tricase"
+   ],
+   "telefono": "800 303333",
+   "fonte": "https://gialambiente.it/comune-di-tricase/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "gial-alliste",
+   "comuni": [
+    "alliste"
+   ],
+   "telefono": "800 007 850",
+   "fonte": "https://gialambiente.it/comune-di-alliste/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "gial-gallipoli",
+   "comuni": [
+    "gallipoli"
+   ],
+   "telefono": "800 007 850",
+   "fonte": "https://gialambiente.it/comune-di-gallipoli/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "gial-racale",
+   "comuni": [
+    "racale"
+   ],
+   "telefono": "800 007 850",
+   "fonte": "https://gialambiente.it/comune-di-racale/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "gial-taviano",
+   "comuni": [
+    "taviano"
+   ],
+   "telefono": "800 007 850",
+   "fonte": "https://gialambiente.it/comune-di-taviano/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "gial-melissano",
+   "comuni": [
+    "melissano"
+   ],
+   "telefono": "800 007 850",
+   "fonte": "https://gialambiente.it/comune-di-melissano",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "gial-poggiardo",
+   "comuni": [
+    "poggiardo"
+   ],
+   "telefono": "800 959305",
+   "fonte": "https://gialambiente.it/comune-di-poggiardo/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "gial-san-nicandro-garganico",
+   "comuni": [
+    "san-nicandro-garganico"
+   ],
+   "telefono": "800 150078",
+   "fonte": "https://gialambiente.it/comune-di-san-nicandro/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "gial-margherita-di-savoia",
+   "comuni": [
+    "margherita-di-savoia"
+   ],
+   "telefono": "800 959305",
+   "fonte": "https://gialambiente.it/comune-di-margherita-di-savoia",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "gial-san-ferdinando-di-puglia",
+   "comuni": [
+    "san-ferdinando-di-puglia"
+   ],
+   "telefono": "800 959305",
+   "fonte": "https://gialambiente.it/comune-di-san-ferdinando/",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "salerno-pulita",
+   "comuni": [
+    "salerno"
+   ],
+   "telefono": "800 809303",
+   "fonte": "https://www.salernopulita.it/calendari_2022/Utenze_domestiche_Salerno_citta.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "irpiniambiente-montemiletto",
+   "comuni": [
+    "montemiletto"
+   ],
+   "telefono": "800 901628",
+   "fonte": "https://montemiletto-api.municipiumapp.it/s3/4384/allegati/prot_par-0006312-del-18-06-2026-documento-avviso-nuovo-calendario-rifiuti.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "sat-albenga",
+   "comuni": [
+    "albenga"
+   ],
+   "telefono": "800 966156",
+   "fonte": "https://www.satservizi.org/wp-content/uploads/2026/04/CALENDARIO-FRAZIONI-UTENZE-DOMESTICHE-DI-ALBENGA-2026.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "sat-finale-ligure",
+   "comuni": [
+    "finale-ligure"
+   ],
+   "telefono": "800 966156",
+   "fonte": "https://www.satservizi.org/wp-content/uploads/2026/10/calendario-NUOVO-FINALE-LIGURE-DOMESTICHE-mastelli-e-contenitori-cond-2026-3.1.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "sat-castelbianco",
+   "comuni": [
+    "castelbianco"
+   ],
+   "telefono": "800 966156",
+   "fonte": "https://www.satservizi.org/wp-content/uploads/2026/04/CASTELBIANCO-Calendario-A3-con-umido-2026.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "sat-balestrino",
+   "comuni": [
+    "balestrino"
+   ],
+   "telefono": "800 681626",
+   "fonte": "https://www.satservizi.org/wp-content/uploads/2026/10/Balestrino-Calendario-settimanale.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "sat-magliolo",
+   "comuni": [
+    "magliolo"
+   ],
+   "telefono": "800 681626",
+   "fonte": "https://www.satservizi.org/wp-content/uploads/2026/06/CALENDARIO-MAGLIOLO-REV.-2026-UD.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "sat-mioglia",
+   "comuni": [
+    "mioglia"
+   ],
+   "telefono": "800 966156",
+   "fonte": "https://www.satservizi.org/wp-content/uploads/2025/06/MIOGLIA-calendario-UD-1.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "sat-bardineto",
+   "comuni": [
+    "bardineto"
+   ],
+   "telefono": "800 966156",
+   "fonte": "https://www.satservizi.org/wp-content/uploads/2026/10/BARDINETO-CON-CARTA-INVERNALE-cal-2026-2027.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "sat-cairo-montenotte",
+   "comuni": [
+    "cairo-montenotte"
+   ],
+   "telefono": "800 681626",
+   "fonte": "https://www.satservizi.org/wp-content/uploads/2024/06/CAIRO-ZONA-A-per-Web.pdf",
+   "verificato": "2026-12-06"
+  },
+  {
+   "id": "econord-appiano-gentile",
+   "comuni": [
+    "appiano-gentile"
+   ],
+   "telefono": "800 178 973",
+   "fonte": "https://mycity.s3.sbg.io.cloud.ovh.net/5439573/APPIANO-GENTILE_CALENDARIO-A3-2027.pdf",
+   "verificato": "2026-12-08"
+  },
+  {
+   "id": "aemme-canegrate",
+   "comuni": [
+    "canegrate"
+   ],
+   "telefono": "800 19 63 63",
+   "fonte": "https://www.aemmelineaambiente.it/comuni/canegrate/segnalazioni-e-reclami",
+   "verificato": "2026-12-08"
+  },
+  {
+   "id": "pineco-pineto",
+   "comuni": [
+    "pineto"
+   ],
+   "telefono": "800 926 400",
+   "fonte": "https://www.comune.pineto.te.it/ocmultibinary/download/4907/87388/2/d7ce105364652870d53b801e7b6b6b80.pdf/file/Calendario%2BUtenze%2BDomestiche%2BPINETO.pdf",
+   "verificato": "2026-12-08"
+  },
+  {
+   "id": "seas-savona",
+   "comuni": [
+    "savona"
+   ],
+   "telefono": "800 453 562",
+   "fonte": "https://www.sea-s.it/",
+   "verificato": "2026-12-08"
+  },
+  {
+   "id": "cosir-cabras",
+   "comuni": [
+    "cabras"
+   ],
+   "telefono": "800 069 960",
+   "fonte": "https://www.comune.cabras.or.it/s3/1024/allegati/documento-pubblico/20260827-calendario-cabras-domestiche-zona-1-centro-ud.pdf",
+   "verificato": "2026-12-08"
+  },
+  {
+   "id": "cosir-sant-anna-arresi",
+   "comuni": [
+    "sant-anna-arresi"
+   ],
+   "telefono": "800 069 960",
+   "fonte": "https://www.cosir.org/wp-content/uploads/2026/10/20260914-Calendario-Comune-SantAnna-Arresi-Domestiche-Novembre-2026-Ottobre-2027.pdf",
+   "verificato": "2026-12-08"
+  },
+  {
+   "id": "cosir-santadi",
+   "comuni": [
+    "santadi"
+   ],
+   "telefono": "800 069 960",
+   "fonte": "https://www.cosir.org/wp-content/uploads/2026/10/20260914-Calendario-Santadi-Domestiche-Novembre-2026-Ottobre-2027.pdf",
+   "verificato": "2026-12-08"
+  },
+  {
+   "id": "cosir-baratili-san-pietro",
+   "comuni": [
+    "baratili-san-pietro"
+   ],
+   "telefono": "800 069 960",
+   "fonte": "https://www.cosir.org/wp-content/uploads/2026/09/20260827-Calendario-Baratili-San-Pietro-Domestiche.pdf",
+   "verificato": "2026-12-08"
+  },
+  {
+   "id": "cosir-villagrande-strisaili",
+   "comuni": [
+    "villagrande-strisaili"
+   ],
+   "telefono": "800 069 960",
+   "fonte": "https://www.cosir.org/wp-content/uploads/2026/07/20260727-Calendario-Villagrande-Strisaili-Luglio-2026-Giugno-2027.pdf",
+   "verificato": "2026-12-08"
+  },
+  {
+   "id": "rieco-caramanico-terme",
+   "comuni": [
+    "caramanico-terme"
+   ],
+   "telefono": "800 521 506",
+   "fonte": "https://caramanico-terme-api.municipiumapp.it/s3/1335/allegati/2026_2027_cal_30x43-5_caramanico-ud_da-settembre.pdf",
+   "verificato": "2026-12-08"
+  },
+  {
+   "id": "rieco-abbateggio",
+   "comuni": [
+    "abbateggio"
+   ],
+   "telefono": "800 521 506",
+   "fonte": "https://www.riecospa.it/comuni/abbateggio",
+   "verificato": "2026-12-08"
+  },
+  {
+   "id": "rieco-salle",
+   "comuni": [
+    "salle"
+   ],
+   "telefono": "800 521 506",
+   "fonte": "https://www.riecospa.it/comuni/salle",
+   "verificato": "2026-12-08"
+  },
+  {
+   "id": "rieco-sant-eufemia-a-maiella",
+   "comuni": [
+    "sant-eufemia-a-maiella"
+   ],
+   "telefono": "800 521 506",
+   "fonte": "https://www.riecospa.it/comuni/sant-eufemia-a-maiella",
+   "verificato": "2026-12-08"
+  },
+  {
+   "id": "poliservice-ancarano",
+   "comuni": [
+    "ancarano"
+   ],
+   "telefono": "800 111 616",
+   "fonte": "https://www.comune.ancarano.te.it/novita/notizie/novita_140.html",
+   "verificato": "2026-12-08"
+  },
+  {
+   "id": "diodoro-notaresco",
+   "comuni": [
+    "notaresco"
+   ],
+   "telefono": "800 127 644",
+   "fonte": "https://www.comune.notaresco.te.it/novita/notizie/eco-calendario-raccolta-rifiuti-anno-2027/",
+   "verificato": "2026-12-08"
+  },
+  {
+   "id": "geco-valbondione",
+   "comuni": [
+    "valbondione"
+   ],
+   "telefono": "0346 27788",
+   "fonte": "https://www.comune.valbondione.bg.it/s3/7565/allegati/valbondione-2027.pdf",
+   "verificato": "2026-12-08"
+  },
+  {
+   "id": "savno-cappella-maggiore",
+   "comuni": [
+    "cappella-maggiore"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 14:00 – 18:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-cessalto",
+   "comuni": [
+    "cessalto"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-chiarano",
+   "comuni": [
+    "chiarano"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello | https://www.savnoservizi.it/admin/downloadcalendari/download/451",
+   "verificato": "2026-12-10",
+   "orari": "Cessalto su appuntamento, mar 09:00–13:00. Motta di Livenza, mar 09:00–13:00 e gio 09:00–13:00 e 14:00–17:30. Oderzo, lun e ven 09:00–13:00, mer 09:00–13:00 e 15:00–18:00."
+  },
+  {
+   "id": "savno-cimadolmo",
+   "comuni": [
+    "cimadolmo"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-cison-di-valmarino",
+   "comuni": [
+    "cison-di-valmarino"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 14:00 – 18:00; Mercoledì: 9:00 – 13:00 e 14:00 – 17:30"
+  },
+  {
+   "id": "savno-codogne",
+   "comuni": [
+    "codogne"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Mercoledì: 09:00 – 13:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-colle-umberto",
+   "comuni": [
+    "colle-umberto"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 14:00 – 18:00; Mercoledì: 14:00 – 18:00"
+  },
+  {
+   "id": "savno-conegliano",
+   "comuni": [
+    "conegliano"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00 e 14:00 – 18:00; Giovedì: 14:00 – 18:00; Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-cordignano",
+   "comuni": [
+    "cordignano"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00; Giovedì: 14:30 – 18:00"
+  },
+  {
+   "id": "savno-farra-di-soligo",
+   "comuni": [
+    "farra-di-soligo"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 12:30; Venerdì: 09:00 – 12:30"
+  },
+  {
+   "id": "savno-follina",
+   "comuni": [
+    "follina"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 14:00 – 18:00; Mercoledì: 9:00 – 13:00 e 14:00 – 17:30"
+  },
+  {
+   "id": "savno-fontanelle",
+   "comuni": [
+    "fontanelle"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Mercoledì: 09:00 – 13:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-fregona",
+   "comuni": [
+    "fregona"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 14:00 – 18:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-gaiarine",
+   "comuni": [
+    "gaiarine"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 14:00 – 18:00"
+  },
+  {
+   "id": "savno-godega-di-sant-urbano",
+   "comuni": [
+    "godega-di-sant-urbano"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello | https://www.savnoservizi.it/admin/downloadcalendari/download/441",
+   "verificato": "2026-12-10",
+   "orari": "Cordignano su appuntamento, mar e mer 09:00–13:00, gio 14:30–18:00."
+  },
+  {
+   "id": "savno-gorgo-al-monticano",
+   "comuni": [
+    "gorgo-al-monticano"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00 e 15:00 – 18:00; Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-mansue",
+   "comuni": [
+    "mansue"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-mareno-di-piave",
+   "comuni": [
+    "mareno-di-piave"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-meduna-di-livenza",
+   "comuni": [
+    "meduna-di-livenza"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00; Giovedì: 09:00 – 13:00 e 14:00 – 17:30"
+  },
+  {
+   "id": "savno-miane",
+   "comuni": [
+    "miane"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 14:00 – 18:00; Mercoledì: 09:00 – 13:00 e 14:00 – 17:30"
+  },
+  {
+   "id": "savno-moriago-della-battaglia",
+   "comuni": [
+    "moriago-della-battaglia"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-motta-di-livenza",
+   "comuni": [
+    "motta-di-livenza"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00; Giovedì: 09:00 – 13:00 e 14:00 – 17:30"
+  },
+  {
+   "id": "savno-oderzo",
+   "comuni": [
+    "oderzo"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00 e 15:00 – 18:00; Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-ormelle",
+   "comuni": [
+    "ormelle"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Mercoledì: 09:00 - 13:00 e 14:00 - 18:00"
+  },
+  {
+   "id": "savno-orsago",
+   "comuni": [
+    "orsago"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Giovedì: 14:00 – 18:00"
+  },
+  {
+   "id": "savno-pieve-di-soligo",
+   "comuni": [
+    "pieve-di-soligo"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 14:30 – 17:30; Mercoledì: 09:00 – 12:30; Giovedì: 09:00 – 12:30 e 14:30 – 18:00"
+  },
+  {
+   "id": "savno-ponte-di-piave",
+   "comuni": [
+    "ponte-di-piave"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 15:00 – 18:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-portobuffole",
+   "comuni": [
+    "portobuffole"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-refrontolo",
+   "comuni": [
+    "refrontolo"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Mercoledì: ogni 2° e 4° mercoledì del mese dalle 14:00 alle 17:30"
+  },
+  {
+   "id": "savno-revine-lago",
+   "comuni": [
+    "revine-lago"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 09:00 – 13:00 e 14:00 – 18:00; Mercoledì: 14:00 – 18:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-salgareda",
+   "comuni": [
+    "salgareda"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00; Giovedì: 15:00 – 18:00; Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-san-fior",
+   "comuni": [
+    "san-fior"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-san-pietro-di-feletto",
+   "comuni": [
+    "san-pietro-di-feletto"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-san-polo-di-piave",
+   "comuni": [
+    "san-polo-di-piave"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Mercoledì: 09:00 - 13:00 e 14:00 - 18:00"
+  },
+  {
+   "id": "savno-santa-lucia-di-piave",
+   "comuni": [
+    "santa-lucia-di-piave"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-san-vendemiano",
+   "comuni": [
+    "san-vendemiano"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00 e 14:00 – 18:00; Giovedì: 14:00 – 18:00; Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-sarmede",
+   "comuni": [
+    "sarmede"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 14:00 – 18:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-segusino",
+   "comuni": [
+    "segusino"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 14:30 – 18:00; Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-sernaglia-della-battaglia",
+   "comuni": [
+    "sernaglia-della-battaglia"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 14:30 – 17:30; Mercoledì: 09:00 – 12:30; Giovedì: 09:00 – 12:30 e 14:30 – 18:00"
+  },
+  {
+   "id": "savno-tarzo",
+   "comuni": [
+    "tarzo"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-valdobbiadene",
+   "comuni": [
+    "valdobbiadene"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 14:30 – 18:00; Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-vazzola",
+   "comuni": [
+    "vazzola"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00 e 14:30 – 17:00"
+  },
+  {
+   "id": "savno-vidor",
+   "comuni": [
+    "vidor"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Giovedì: ogni 1° e 3° giovedì del mese dalle 09:00 alle 13:00"
+  },
+  {
+   "id": "savno-vittorio-veneto",
+   "comuni": [
+    "vittorio-veneto"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 09:00 – 13:00 e 14:00 – 18:00; Mercoledì: 14:00 – 18:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "econet-acqui-terme",
+   "comuni": [
+    "acqui-terme"
+   ],
+   "telefono": "800 12 45 43",
+   "orari": "Lun–ven 09:00–13:00; lun–ven 14:30–17:00 con richiamata via risponditore automatico.",
+   "fonte": "https://www.econetsrl.eu/testi.php?id_testi=75",
+   "verificato": "2026-12-10"
+  }
+ ]
 }
