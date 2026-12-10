@@ -38404,6 +38404,23 @@
           "valido_al": "2027-12-31"
         }
       ]
+    },
+    {
+      "id": "santa-vittoria-d-alba",
+      "nome": "Santa Vittoria d'Alba",
+      "provincia": "CN",
+      "gestore": "STR – Verde Gufo (CoAbSeR)",
+      "consorzio": "coabser",
+      "lat": 44.698641,
+      "lon": 7.937334,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/santa-vittoria-d-alba/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
