@@ -38319,6 +38319,91 @@
           "file": "comuni/pozzol-groppo/zona-unica.json"
         }
       ]
+    },
+    {
+      "id": "alluvioni-piovera",
+      "nome": "Alluvioni Piovera",
+      "provincia": "AL",
+      "gestore": "Gestione Ambiente S.p.A.",
+      "lat": 44.982464,
+      "lon": 8.752398,
+      "ecocentri": "ecocentri/gestione-ambiente-sale.json",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/alluvioni-piovera/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "alzano-scrivia",
+      "nome": "Alzano Scrivia",
+      "provincia": "AL",
+      "gestore": "Gestione Ambiente S.p.A.",
+      "lat": 45.018057,
+      "lon": 8.880649,
+      "ecocentri": "ecocentri/gestione-ambiente-sale.json",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/alzano-scrivia/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "guazzora",
+      "nome": "Guazzora",
+      "provincia": "AL",
+      "gestore": "Gestione Ambiente S.p.A.",
+      "lat": 45.0138,
+      "lon": 8.843573,
+      "ecocentri": "ecocentri/gestione-ambiente-sale.json",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/guazzora/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "isola-sant-antonio",
+      "nome": "Isola Sant'Antonio",
+      "provincia": "AL",
+      "gestore": "Gestione Ambiente S.p.A.",
+      "lat": 45.030501,
+      "lon": 8.848734,
+      "ecocentri": "ecocentri/gestione-ambiente-sale.json",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/isola-sant-antonio/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
+      "id": "molino-dei-torti",
+      "nome": "Molino dei Torti",
+      "provincia": "AL",
+      "gestore": "Gestione Ambiente S.p.A.",
+      "lat": 45.023436,
+      "lon": 8.892237,
+      "ecocentri": "ecocentri/gestione-ambiente-sale.json",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/molino-dei-torti/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {

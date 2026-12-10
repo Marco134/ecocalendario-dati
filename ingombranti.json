@@ -9847,6 +9847,31 @@
         "Book collection with the operator. Once confirmed, place items at street level by your address without obstructing access.",
         "Booking deadlines and item limits vary by municipality."
       ]
+    },
+    {
+      "id": "gestione-ambiente-ordinario",
+      "nome": "Gestione Ambiente S.p.A.",
+      "gestori": [],
+      "comuni": [
+        "alluvioni-piovera",
+        "alzano-scrivia",
+        "guazzora",
+        "isola-sant-antonio",
+        "molino-dei-torti"
+      ],
+      "telefono": "800 085 312",
+      "prenota_url": "https://www.gestioneambiente.net/nostre-attivita/4",
+      "prenotazione": false,
+      "fonte": "https://www.gestioneambiente.net/nostre-attivita/4",
+      "verificato": "2026-12-10",
+      "regole": [
+        "Ritiro gratuito su prenotazione di ingombranti e grandi elettrodomestici domestici. Massimo tre pezzi.",
+        "Conferire vicino al proprio civico il giorno e all’orario concordati. I piccoli elettrodomestici vanno ai centri di raccolta o ai contenitori R4."
+      ],
+      "regole_en": [
+        "Free booked collection of up to three bulky household items or large appliances.",
+        "Put items near your address at the agreed date and time. Use collection centres or R4 bins for small appliances."
+      ]
     }
   ]
 }

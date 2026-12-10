@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "aggiornato": "2026-12-10",
+  "gestore": "Gestione Ambiente S.p.A.",
+  "fonte": "https://www.gestioneambiente.net/nostre-attivita/20",
+  "numero_verde": "800 085 312",
+  "accesso": "Per i cittadini dei 33 comuni serviti da Gestione Ambiente, secondo il regolamento del centro.",
+  "centri": [
+    {
+      "id": "gestione-ambiente-sale",
+      "tipo": "raccolta",
+      "comune": "Sale",
+      "indirizzo": "Piazzale W. Churchill",
+      "per": "domestiche",
+      "orari": {
+        "2": [
+          [
+            "14:30",
+            "17:30"
+          ]
+        ],
+        "4": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "6": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "avviso": "Chiuso nei giorni festivi.",
+      "lat": 44.986456,
+      "lon": 8.806993
+    }
+  ]
+}
