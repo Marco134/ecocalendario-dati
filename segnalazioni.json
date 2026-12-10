@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "aggiornato": "2026-11-25",
+ "aggiornato": "2026-12-10",
  "nota": "Canali per segnalare un mancato ritiro. Il telefono è quello del gestore in ingombranti.json (numero verde, obbligatorio per ARERA); qui il modulo online ufficiale e gli orari del servizio clienti, dove li abbiamo trovati sul sito del gestore. Le voci sono legate per id a ingombranti.json.",
  "gestori": [
   {
@@ -1639,6 +1639,488 @@
    "telefono": "0346 27788",
    "fonte": "https://www.comune.valbondione.bg.it/s3/7565/allegati/valbondione-2027.pdf",
    "verificato": "2026-12-08"
+  },
+  {
+   "id": "savno-cappella-maggiore",
+   "comuni": [
+    "cappella-maggiore"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 14:00 – 18:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-cessalto",
+   "comuni": [
+    "cessalto"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-chiarano",
+   "comuni": [
+    "chiarano"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10"
+  },
+  {
+   "id": "savno-cimadolmo",
+   "comuni": [
+    "cimadolmo"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-cison-di-valmarino",
+   "comuni": [
+    "cison-di-valmarino"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 14:00 – 18:00; Mercoledì: 9:00 – 13:00 e 14:00 – 17:30"
+  },
+  {
+   "id": "savno-codogne",
+   "comuni": [
+    "codogne"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Mercoledì: 09:00 – 13:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-colle-umberto",
+   "comuni": [
+    "colle-umberto"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 14:00 – 18:00; Mercoledì: 14:00 – 18:00"
+  },
+  {
+   "id": "savno-conegliano",
+   "comuni": [
+    "conegliano"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00 e 14:00 – 18:00; Giovedì: 14:00 – 18:00; Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-cordignano",
+   "comuni": [
+    "cordignano"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00; Giovedì: 14:30 – 18:00"
+  },
+  {
+   "id": "savno-farra-di-soligo",
+   "comuni": [
+    "farra-di-soligo"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 12:30; Venerdì: 09:00 – 12:30"
+  },
+  {
+   "id": "savno-follina",
+   "comuni": [
+    "follina"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 14:00 – 18:00; Mercoledì: 9:00 – 13:00 e 14:00 – 17:30"
+  },
+  {
+   "id": "savno-fontanelle",
+   "comuni": [
+    "fontanelle"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Mercoledì: 09:00 – 13:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-fregona",
+   "comuni": [
+    "fregona"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 14:00 – 18:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-gaiarine",
+   "comuni": [
+    "gaiarine"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 14:00 – 18:00"
+  },
+  {
+   "id": "savno-godega-di-sant-urbano",
+   "comuni": [
+    "godega-di-sant-urbano"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10"
+  },
+  {
+   "id": "savno-gorgo-al-monticano",
+   "comuni": [
+    "gorgo-al-monticano"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00 e 15:00 – 18:00; Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-mansue",
+   "comuni": [
+    "mansue"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-mareno-di-piave",
+   "comuni": [
+    "mareno-di-piave"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-meduna-di-livenza",
+   "comuni": [
+    "meduna-di-livenza"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00; Giovedì: 09:00 – 13:00 e 14:00 – 17:30"
+  },
+  {
+   "id": "savno-miane",
+   "comuni": [
+    "miane"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 14:00 – 18:00; Mercoledì: 09:00 – 13:00 e 14:00 – 17:30"
+  },
+  {
+   "id": "savno-moriago-della-battaglia",
+   "comuni": [
+    "moriago-della-battaglia"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-motta-di-livenza",
+   "comuni": [
+    "motta-di-livenza"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00; Giovedì: 09:00 – 13:00 e 14:00 – 17:30"
+  },
+  {
+   "id": "savno-oderzo",
+   "comuni": [
+    "oderzo"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00 e 15:00 – 18:00; Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-ormelle",
+   "comuni": [
+    "ormelle"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Mercoledì: 09:00 - 13:00 e 14:00 - 18:00"
+  },
+  {
+   "id": "savno-orsago",
+   "comuni": [
+    "orsago"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Giovedì: 14:00 – 18:00"
+  },
+  {
+   "id": "savno-pieve-di-soligo",
+   "comuni": [
+    "pieve-di-soligo"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 14:30 – 17:30; Mercoledì: 09:00 – 12:30; Giovedì: 09:00 – 12:30 e 14:30 – 18:00"
+  },
+  {
+   "id": "savno-ponte-di-piave",
+   "comuni": [
+    "ponte-di-piave"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 15:00 – 18:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-portobuffole",
+   "comuni": [
+    "portobuffole"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-refrontolo",
+   "comuni": [
+    "refrontolo"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Mercoledì: ogni 2° e 4° mercoledì del mese dalle 14:00 alle 17:30"
+  },
+  {
+   "id": "savno-revine-lago",
+   "comuni": [
+    "revine-lago"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 09:00 – 13:00 e 14:00 – 18:00; Mercoledì: 14:00 – 18:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-salgareda",
+   "comuni": [
+    "salgareda"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00; Giovedì: 15:00 – 18:00; Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-san-fior",
+   "comuni": [
+    "san-fior"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-san-pietro-di-feletto",
+   "comuni": [
+    "san-pietro-di-feletto"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-san-polo-di-piave",
+   "comuni": [
+    "san-polo-di-piave"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Mercoledì: 09:00 - 13:00 e 14:00 - 18:00"
+  },
+  {
+   "id": "savno-santa-lucia-di-piave",
+   "comuni": [
+    "santa-lucia-di-piave"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-san-vendemiano",
+   "comuni": [
+    "san-vendemiano"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 09:00 – 13:00; Mercoledì: 09:00 – 13:00 e 14:00 – 18:00; Giovedì: 14:00 – 18:00; Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-sarmede",
+   "comuni": [
+    "sarmede"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Mercoledì: 14:00 – 18:00; Giovedì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-segusino",
+   "comuni": [
+    "segusino"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 14:30 – 18:00; Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-sernaglia-della-battaglia",
+   "comuni": [
+    "sernaglia-della-battaglia"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 14:30 – 17:30; Mercoledì: 09:00 – 12:30; Giovedì: 09:00 – 12:30 e 14:30 – 18:00"
+  },
+  {
+   "id": "savno-tarzo",
+   "comuni": [
+    "tarzo"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-valdobbiadene",
+   "comuni": [
+    "valdobbiadene"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 14:30 – 18:00; Venerdì: 09:00 – 13:00"
+  },
+  {
+   "id": "savno-vazzola",
+   "comuni": [
+    "vazzola"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Martedì: 09:00 – 13:00 e 14:30 – 17:00"
+  },
+  {
+   "id": "savno-vidor",
+   "comuni": [
+    "vidor"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Giovedì: ogni 1° e 3° giovedì del mese dalle 09:00 alle 13:00"
+  },
+  {
+   "id": "savno-vittorio-veneto",
+   "comuni": [
+    "vittorio-veneto"
+   ],
+   "telefono": "800 098288",
+   "modulo_url": "https://www.savnoservizi.it/it/segnalazioni",
+   "fonte": "https://www.savnoservizi.it/it/segnalazioni | https://www.savnoservizi.it/it/servizi/servizi-per-le-utenze/ecosportello",
+   "verificato": "2026-12-10",
+   "orari": "Ecosportello locale su appuntamento. Lunedì: 09:00 – 13:00; Martedì: 09:00 – 13:00 e 14:00 – 18:00; Mercoledì: 14:00 – 18:00; Giovedì: 09:00 – 13:00"
   }
  ]
 }
