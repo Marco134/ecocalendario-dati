@@ -6,7 +6,7 @@
  "zona": "Raccolta porta a porta · UND",
  "valido_dal": "2026-11-26",
  "valido_al": "2027-12-31",
- "fonte": "https://serviziambientali.idealservice.it/it/comuni/grotte-di-castro/calendario?tipologiaUtenza=non-domestica | https://serviziambientali.idealservice.it/it/comuni/grotte-di-castro/documenti/ | https://serviziambientali.idealservice.it/api/v0/public/files?entity=documenti:file&id=6 | Turni 2027, profilo 12: https://serviziambientali.idealservice.it/comuni/grotte-di-castro/calendario?tipologiaUtenza=non-domestica",
+ "fonte": "https://serviziambientali.idealservice.it/it/comuni/grotte-di-castro/calendario?tipologiaUtenza=non-domestica | https://serviziambientali.idealservice.it/it/comuni/grotte-di-castro/documenti/ | https://serviziambientali.idealservice.it/api/v0/public/files?entity=documenti:file&id=6 | Turni 2027, profilo 12: https://serviziambientali.idealservice.it/comuni/grotte-di-castro/calendario?tipologiaUtenza=non-domestica | Riscontro festivo https://serviziambientali.idealservice.it/comuni/grotte-di-castro/calendario?settimana=2026-12-21&tipologiaUtenza=non-domestica",
  "raccolte": {
   "2026-11-26": [
    "organico",
@@ -72,12 +72,12 @@
    "organico",
    "plastica"
   ],
-  "2026-12-25": [
-   "vetro"
-  ],
   "2026-12-26": [
    "carta",
    "organico"
+  ],
+  "2026-12-27": [
+   "vetro"
   ],
   "2026-12-29": [
    "indifferenziato",
@@ -875,6 +875,7 @@
  "note": [
   "Contattare Idealservice al 800 688 583.",
   "servizioclienti.grotte@idealservice.it",
-  "Per 8, 25 e 26 dicembre, Capodanno ed Epifania verificare gli avvisi aggiornati. Alcune griglie mostrano passaggi anche nei giorni festivi."
+  "Per 8, 25 e 26 dicembre, Capodanno ed Epifania verificare gli avvisi aggiornati. Alcune griglie mostrano passaggi anche nei giorni festivi.",
+  "Il calendario ufficiale Idealservice della settimana 21–27 dicembre 2026 non riporta ritiri ordinari il 25 dicembre. I turni del 24–27 dicembre del profilo 12 sono stati allineati."
  ]
 }

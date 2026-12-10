@@ -6,7 +6,7 @@
  "zona": "Raccolta porta a porta · UND",
  "valido_dal": "2026-11-26",
  "valido_al": "2027-12-31",
- "fonte": "https://serviziambientali.idealservice.it/it/comuni/cellere/calendario?tipologiaUtenza=non-domestica | https://serviziambientali.idealservice.it/it/comuni/cellere/documenti/ | https://serviziambientali.idealservice.it/api/v0/public/files?entity=documenti:file&id=19 | Turni 2027, profilo 28: https://serviziambientali.idealservice.it/comuni/cellere/calendario?tipologiaUtenza=non-domestica",
+ "fonte": "https://serviziambientali.idealservice.it/it/comuni/cellere/calendario?tipologiaUtenza=non-domestica | https://serviziambientali.idealservice.it/it/comuni/cellere/documenti/ | https://serviziambientali.idealservice.it/api/v0/public/files?entity=documenti:file&id=19 | Turni 2027, profilo 28: https://serviziambientali.idealservice.it/comuni/cellere/calendario?tipologiaUtenza=non-domestica | Riscontro festivo https://serviziambientali.idealservice.it/comuni/cellere/calendario?settimana=2026-12-21&tipologiaUtenza=non-domestica",
  "raccolte": {
   "2026-11-26": [
    "carta"
@@ -87,12 +87,12 @@
   "2026-12-24": [
    "carta"
   ],
-  "2026-12-25": [
-   "organico",
-   "vetro"
-  ],
   "2026-12-26": [
    "indifferenziato"
+  ],
+  "2026-12-27": [
+   "organico",
+   "vetro"
   ],
   "2026-12-28": [
    "organico"
@@ -1105,6 +1105,7 @@
   "servizioclienti.cellere@idealservice.it",
   "Il portale distingue Vetro e Vetro e lattine in alcune date. Per gli imballaggi metallici verificare la frazione indicata nella settimana specifica.",
   "Per 8, 25 e 26 dicembre, Capodanno ed Epifania verificare gli avvisi aggiornati. Alcune griglie mostrano passaggi anche nei giorni festivi.",
-  "Il portale riporta separatamente i turni dei tessili sanitari. Consultare il gestore."
+  "Il portale riporta separatamente i turni dei tessili sanitari. Consultare il gestore.",
+  "Il calendario ufficiale Idealservice della settimana 21–27 dicembre 2026 non riporta ritiri ordinari il 25 dicembre. I turni del 24–27 dicembre del profilo 28 sono stati allineati."
  ]
 }
