@@ -38421,6 +38421,30 @@
           "valido_al": "2027-12-31"
         }
       ]
+    },
+    {
+      "id": "oriolo-romano",
+      "nome": "Oriolo Romano",
+      "provincia": "VT",
+      "gestore": "GESENU",
+      "consorzio": "gesenu-oriolo-romano",
+      "lat": 42.159303,
+      "lon": 12.138349,
+      "zone_url": "https://www.gesenu.it/pagine/calendari-di-raccolta-oriolo-romano",
+      "zone": [
+        {
+          "id": "centro-urbano",
+          "nome": "Centro urbano",
+          "file": "comuni/oriolo-romano/zona-centro-urbano.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "area-rurale",
+          "nome": "Area rurale",
+          "file": "comuni/oriolo-romano/zona-area-rurale.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39230,6 +39254,11 @@
       "gestore": "ECE",
       "ecocentri": "ecocentri/ece-valfabbrica.json",
       "regole": "regole/ece-valfabbrica.json"
+    },
+    "gesenu-oriolo-romano": {
+      "nome": "GESENU · Oriolo Romano",
+      "gestore": "GESENU",
+      "ecocentri": "ecocentri/gesenu-oriolo-romano.json"
     }
   },
   "tipi_en": {
