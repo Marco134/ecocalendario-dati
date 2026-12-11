@@ -38445,6 +38445,23 @@
           "valido_al": "2027-12-31"
         }
       ]
+    },
+    {
+      "id": "basciano",
+      "nome": "Basciano",
+      "provincia": "TE",
+      "gestore": "Diodoro Ecologia",
+      "ecocentri": "ecocentri/diodoro-basciano.json",
+      "lat": 42.594401,
+      "lon": 13.739647,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/basciano/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {

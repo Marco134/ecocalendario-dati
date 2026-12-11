@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-10",
+  "aggiornato": "2026-12-11",
   "gestori": [
     {
       "id": "zuwa-acquaviva-collecroce",
@@ -9894,6 +9894,26 @@
         "Book collection for up to three medium-sized items. Tell GESENU their type and size.",
         "Place them in a public area on the previous evening. Reduce their volume and disassemble them if possible.",
         "Alternatively, use the San Baccano collection centre."
+      ]
+    },
+    {
+      "id": "diodoro-basciano",
+      "nome": "Diodoro Ecologia · Basciano",
+      "gestori": [],
+      "comuni": [
+        "basciano"
+      ],
+      "telefono": "800 717616",
+      "prenota_url": null,
+      "prenotazione": false,
+      "fonte": "https://www.diodoroecologia.it/wp-content/uploads/2026/11/Basciano-UD-2027.pdf",
+      "verificato": "2026-12-11",
+      "orari": "Lunedì–venerdì 09:00–13:00; da cellulare 085 8061058.",
+      "regole": [
+        "Servizio di prenotazione per le utenze domestiche. Chiamare per indicare tipologia e quantità da ritirare e farsi confermare data ed esposizione."
+      ],
+      "regole_en": [
+        "Households can call to book collection. Check the accepted items, quantity, date and placement instructions when booking."
       ]
     }
   ]
