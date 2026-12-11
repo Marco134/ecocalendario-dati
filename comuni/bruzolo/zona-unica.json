@@ -1,32 +1,188 @@
 {
- "schema": 1,
- "comune": "Bruzolo",
- "provincia": "TO",
- "gestore": "Acsel S.p.A.",
- "zona": "unica",
- "valido_dal": "2026-11-20",
- "valido_al": "2026-12-31",
- "esposizione": "Entro le 6 del giorno di raccolta o la sera precedente. L’indifferenziato si raccoglie anche nei festivi.",
- "esposizione_entro": "06:00",
- "fonte": "Calendario raccolta rifiuti 2026 Acsel – acselspa.it/wp-content/uploads/2025/12/BRUZOLO-2026.pdf",
- "raccolte": {
-  "2026-11-21": [
-   "indifferenziato"
-  ],
-  "2026-11-28": [
-   "indifferenziato"
-  ],
-  "2026-12-05": [
-   "indifferenziato"
-  ],
-  "2026-12-12": [
-   "indifferenziato"
-  ],
-  "2026-12-19": [
-   "indifferenziato"
-  ],
-  "2026-12-26": [
-   "indifferenziato"
-  ]
- }
+  "schema": 1,
+  "comune": "Bruzolo",
+  "provincia": "TO",
+  "gestore": "Acsel S.p.A.",
+  "zona": "unica",
+  "valido_dal": "2026-11-20",
+  "valido_al": "2027-12-31",
+  "esposizione": "Entro le 6 del giorno di raccolta o la sera precedente. L’indifferenziato si raccoglie anche nei festivi.",
+  "esposizione_entro": "06:00",
+  "fonte": "Calendario raccolta rifiuti 2026 Acsel – acselspa.it/wp-content/uploads/2025/12/BRUZOLO-2026.pdf | Calendario ufficiale 2027 Acsel: https://www.acselspa.it/wp-content/uploads/2026/12/BRUZOLO-2027.pdf",
+  "raccolte": {
+    "2026-11-21": [
+      "indifferenziato"
+    ],
+    "2026-11-28": [
+      "indifferenziato"
+    ],
+    "2026-12-05": [
+      "indifferenziato"
+    ],
+    "2026-12-12": [
+      "indifferenziato"
+    ],
+    "2026-12-19": [
+      "indifferenziato"
+    ],
+    "2026-12-26": [
+      "indifferenziato"
+    ],
+    "2027-01-02": [
+      "indifferenziato"
+    ],
+    "2027-01-09": [
+      "indifferenziato"
+    ],
+    "2027-01-16": [
+      "indifferenziato"
+    ],
+    "2027-01-23": [
+      "indifferenziato"
+    ],
+    "2027-01-30": [
+      "indifferenziato"
+    ],
+    "2027-02-06": [
+      "indifferenziato"
+    ],
+    "2027-02-13": [
+      "indifferenziato"
+    ],
+    "2027-02-20": [
+      "indifferenziato"
+    ],
+    "2027-02-27": [
+      "indifferenziato"
+    ],
+    "2027-03-06": [
+      "indifferenziato"
+    ],
+    "2027-03-13": [
+      "indifferenziato"
+    ],
+    "2027-03-20": [
+      "indifferenziato"
+    ],
+    "2027-03-27": [
+      "indifferenziato"
+    ],
+    "2027-04-03": [
+      "indifferenziato"
+    ],
+    "2027-04-10": [
+      "indifferenziato"
+    ],
+    "2027-04-17": [
+      "indifferenziato"
+    ],
+    "2027-04-24": [
+      "indifferenziato"
+    ],
+    "2027-05-01": [
+      "indifferenziato"
+    ],
+    "2027-05-08": [
+      "indifferenziato"
+    ],
+    "2027-05-15": [
+      "indifferenziato"
+    ],
+    "2027-05-22": [
+      "indifferenziato"
+    ],
+    "2027-05-29": [
+      "indifferenziato"
+    ],
+    "2027-06-05": [
+      "indifferenziato"
+    ],
+    "2027-06-12": [
+      "indifferenziato"
+    ],
+    "2027-06-19": [
+      "indifferenziato"
+    ],
+    "2027-06-26": [
+      "indifferenziato"
+    ],
+    "2027-07-03": [
+      "indifferenziato"
+    ],
+    "2027-07-10": [
+      "indifferenziato"
+    ],
+    "2027-07-17": [
+      "indifferenziato"
+    ],
+    "2027-07-24": [
+      "indifferenziato"
+    ],
+    "2027-07-31": [
+      "indifferenziato"
+    ],
+    "2027-08-07": [
+      "indifferenziato"
+    ],
+    "2027-08-14": [
+      "indifferenziato"
+    ],
+    "2027-08-21": [
+      "indifferenziato"
+    ],
+    "2027-08-28": [
+      "indifferenziato"
+    ],
+    "2027-09-04": [
+      "indifferenziato"
+    ],
+    "2027-09-11": [
+      "indifferenziato"
+    ],
+    "2027-09-18": [
+      "indifferenziato"
+    ],
+    "2027-09-25": [
+      "indifferenziato"
+    ],
+    "2027-10-02": [
+      "indifferenziato"
+    ],
+    "2027-10-09": [
+      "indifferenziato"
+    ],
+    "2027-10-16": [
+      "indifferenziato"
+    ],
+    "2027-10-23": [
+      "indifferenziato"
+    ],
+    "2027-10-30": [
+      "indifferenziato"
+    ],
+    "2027-11-06": [
+      "indifferenziato"
+    ],
+    "2027-11-13": [
+      "indifferenziato"
+    ],
+    "2027-11-20": [
+      "indifferenziato"
+    ],
+    "2027-11-27": [
+      "indifferenziato"
+    ],
+    "2027-12-04": [
+      "indifferenziato"
+    ],
+    "2027-12-11": [
+      "indifferenziato"
+    ],
+    "2027-12-18": [
+      "indifferenziato"
+    ],
+    "2027-12-25": [
+      "indifferenziato"
+    ]
+  }
 }
