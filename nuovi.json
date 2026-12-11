@@ -1,23 +1,35 @@
 [
  {
-  "regione": "Marche",
-  "gestore": "ASET",
-  "comuni": 11,
+  "regione": "Piemonte",
+  "gestore": "Acsel S.p.A.",
+  "comuni": 18,
   "trovati": [
    {
-    "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioCARTOCETOcartapap2027rev0.pdf",
-    "motivo": "CALENDARIO CARTOCETO CARTA 2027",
+    "url": "https://www.acselspa.it/wp-content/uploads/2026/12/ALMESE-2027.pdf",
+    "motivo": "2027",
     "nuovo": true
    },
    {
-    "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioFANOcartaUND2027rev0.pdf",
-    "motivo": "CALENDARIO FANO CARTA UTENZE NON DOMESTICHE 2027",
+    "url": "https://www.acselspa.it/wp-content/uploads/2026/12/AVIGLIANA-2027.pdf",
+    "motivo": "2027",
     "nuovo": true
    },
    {
-    "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioISOLADELPIANOcartapap2027rev0.pdf",
-    "motivo": "CALENDARIO ISOLA DEL PIANO CARTA 2027",
+    "url": "https://www.acselspa.it/wp-content/uploads/2026/12/BORGONE-2027.pdf",
+    "motivo": "2027",
     "nuovo": true
+   }
+  ]
+ },
+ {
+  "regione": "Piemonte",
+  "gestore": "ASP – Asti Servizi Pubblici",
+  "comuni": 1,
+  "trovati": [
+   {
+    "url": "https://asp.asti.it/wp-content/uploads/2026/11/cartello-raccolta-verde-inverno-2026-2027.pdf",
+    "motivo": "Raccolta di potature e ramaglie nel periodo invernale",
+    "nuovo": false
    }
   ]
  }

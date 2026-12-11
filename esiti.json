@@ -12,7 +12,7 @@
     "modificati": [],
     "controllati": 22,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    }
   ]
  },
@@ -29,7 +29,7 @@
     "modificati": [],
     "controllati": 7,
     "errori": 1,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    }
   ]
  },
@@ -46,7 +46,7 @@
     "modificati": [],
     "controllati": 57,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    }
   ]
  },
@@ -63,7 +63,7 @@
     "modificati": [],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Idealservice",
@@ -75,7 +75,7 @@
     "modificati": [],
     "controllati": 0,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "COSP Tecno Service",
@@ -87,7 +87,7 @@
     "modificati": [],
     "controllati": 0,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Ambiente Energia Territorio S.p.A. (AET)",
@@ -99,7 +99,7 @@
     "modificati": [],
     "controllati": 22,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:50 UTC"
    }
   ]
  },
@@ -116,7 +116,7 @@
     "modificati": [],
     "controllati": 238,
     "errori": 4,
-    "quando": "2026-12-10 20:53 UTC"
+    "quando": "2026-12-11 05:50 UTC"
    },
    {
     "gestore": "CEM Ambiente",
@@ -128,71 +128,19 @@
     "modificati": [],
     "controllati": 173,
     "errori": 0,
-    "quando": "2026-12-10 20:53 UTC"
+    "quando": "2026-12-11 05:50 UTC"
    },
    {
     "gestore": "Gelsia Ambiente",
     "comuni": 26,
     "zone": 76,
     "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://www.gelsiambiente.it/servizi-ai-comuni/barlassina/barlassina_calendario-2027_zona-a/",
-      "motivo": "Calendario 2027_zona A",
-      "nuovo": true
-     },
-     {
-      "url": "https://www.gelsiambiente.it/servizi-ai-comuni/barlassina/barlassina_calendario-2027_zona-b/",
-      "motivo": "Calendario 2027_zona B",
-      "nuovo": true
-     },
-     {
-      "url": "https://www.gelsiambiente.it/servizi-ai-comuni/barlassina/barlassina_calendario-2027_zona-c/",
-      "motivo": "Calendario 2027_zona C",
-      "nuovo": true
-     },
-     {
-      "url": "https://www.gelsiambiente.it/servizi-ai-comuni/biassono/biassono_calendario-2027/",
-      "motivo": "Calendario 2027",
-      "nuovo": true
-     },
-     {
-      "url": "https://www.gelsiambiente.it/servizi-ai-comuni/carate-brianza/carate_calendario-2027_zona-a/",
-      "motivo": "Calendario 2027_zona A",
-      "nuovo": true
-     },
-     {
-      "url": "https://www.gelsiambiente.it/servizi-ai-comuni/carate-brianza/carate_calendario-2027_zona-b/",
-      "motivo": "Calendario 2027_zona B",
-      "nuovo": true
-     },
-     {
-      "url": "https://www.gelsiambiente.it/servizi-ai-comuni/carate-brianza/carate_calendario-2027_zona-c/",
-      "motivo": "Calendario 2027_zona C",
-      "nuovo": true
-     },
-     {
-      "url": "https://www.gelsiambiente.it/servizi-ai-comuni/cogliate/cogliate_calendario-2027_zona-a/",
-      "motivo": "Calendario 2027_zona A",
-      "nuovo": true
-     },
-     {
-      "url": "https://www.gelsiambiente.it/servizi-ai-comuni/cogliate/cogliate_calendario-2027_zona-b/",
-      "motivo": "Calendario 2027_zona B",
-      "nuovo": true
-     },
-     {
-      "url": "https://www.gelsiambiente.it/servizi-ai-comuni/cogliate/cogliate_calendario-2027_zona-c/",
-      "motivo": "Calendario 2027_zona C",
-      "nuovo": true
-     }
-    ],
+    "stato": "non ancora",
+    "trovati": [],
     "modificati": [],
     "controllati": 36,
-    "errori": 0,
-    "quando": "2026-12-10 20:52 UTC",
-    "dal": "2026-12-09"
+    "errori": 4,
+    "quando": "2026-12-11 05:51 UTC"
    },
    {
     "gestore": "SECAM S.p.A.",
@@ -204,7 +152,7 @@
     "modificati": [],
     "controllati": 49,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Valle Camonica Servizi",
@@ -216,7 +164,7 @@
     "modificati": [],
     "controllati": 69,
     "errori": 0,
-    "quando": "2026-12-10 20:53 UTC"
+    "quando": "2026-12-11 05:50 UTC"
    },
    {
     "gestore": "Garda Uno",
@@ -228,7 +176,7 @@
     "modificati": [],
     "controllati": 24,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Silea S.p.A.",
@@ -240,7 +188,7 @@
     "modificati": [],
     "controllati": 18,
     "errori": 1,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Teknoservice S.r.l.",
@@ -252,7 +200,7 @@
     "modificati": [],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Mantova Ambiente",
@@ -263,8 +211,8 @@
     "trovati": [],
     "modificati": [],
     "controllati": 49,
-    "errori": 13,
-    "quando": "2026-12-10 20:53 UTC"
+    "errori": 11,
+    "quando": "2026-12-11 05:50 UTC"
    },
    {
     "gestore": "Mantova Ambiente S.r.l. e AMSA S.p.A.",
@@ -276,7 +224,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Val Cavallina Servizi",
@@ -288,7 +236,7 @@
     "modificati": [],
     "controllati": 38,
     "errori": 0,
-    "quando": "2026-12-10 20:53 UTC"
+    "quando": "2026-12-11 05:50 UTC"
    }
   ]
  },
@@ -305,53 +253,53 @@
      {
       "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioCARTOCETOcartapap2027rev0.pdf",
       "motivo": "CALENDARIO CARTOCETO CARTA 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioFANOcartaUND2027rev0.pdf",
       "motivo": "CALENDARIO FANO CARTA UTENZE NON DOMESTICHE 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioISOLADELPIANOcartapap2027rev0.pdf",
       "motivo": "CALENDARIO ISOLA DEL PIANO CARTA 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioMONTEFELCINOcartaUND2027rev0.pdf",
       "motivo": "CALENDARIO MONTEFELCINO CARTA UTENZE NON DOMESTICHE 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioSANTIPPOLITOcartaUND2027rev0.pdf",
       "motivo": "CALENDARIO SANT'IPPOLITO CARTA UTENZE NON DOMESTICHE 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-ecocalendarioCOLLIALMETAURO2027webversion.pdf",
       "motivo": "ECOCALENDARIO COLLI AL METAURO 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-ecocalendarioFOSSOMBRONE2027webversion.pdf",
       "motivo": "ECOCALENDARIO FOSSOMBRONE 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-ecocalendarioPERGOLA2027webversion.pdf",
       "motivo": "ECOCALENDARIO PERGOLA 2027",
-      "nuovo": true
+      "nuovo": false
      },
      {
       "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioMONDAVIOcartaUND2027rev0.pdf",
       "motivo": "CALENDARIO MONDAVIO CARTA UTENZE NON DOMESTICHE 2027",
-      "nuovo": true
+      "nuovo": false
      }
     ],
     "modificati": [],
     "controllati": 32,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC",
+    "quando": "2026-12-11 05:50 UTC",
     "dal": "2026-12-10"
    },
    {
@@ -364,7 +312,191 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
+   }
+  ]
+ },
+ {
+  "regione": "Piemonte",
+  "esiti": [
+   {
+    "gestore": "SCS – Società Canavesana Servizi",
+    "comuni": 56,
+    "zone": 84,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 56,
+    "errori": 0,
+    "quando": "2026-12-11 05:50 UTC"
+   },
+   {
+    "gestore": "STR – Verde Gufo (CoAbSeR)",
+    "comuni": 1,
+    "zone": 4,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 1,
+    "errori": 0,
+    "quando": "2026-12-11 05:49 UTC"
+   },
+   {
+    "gestore": "Acsel S.p.A.",
+    "comuni": 18,
+    "zone": 21,
+    "scadenza": "2026-12-31",
+    "stato": "uscito",
+    "trovati": [
+     {
+      "url": "https://www.acselspa.it/wp-content/uploads/2026/12/ALMESE-2027.pdf",
+      "motivo": "2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://www.acselspa.it/wp-content/uploads/2026/12/AVIGLIANA-2027.pdf",
+      "motivo": "2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://www.acselspa.it/wp-content/uploads/2026/12/BORGONE-2027.pdf",
+      "motivo": "2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://www.acselspa.it/wp-content/uploads/2026/12/BRUZOLO-2027.pdf",
+      "motivo": "2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://www.acselspa.it/wp-content/uploads/2026/12/BUSSOLENO-ZONA-1-2027.pdf",
+      "motivo": "Zona 1 – 2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://www.acselspa.it/wp-content/uploads/2026/12/BUSSOLENO-ZONA-2-2027.pdf",
+      "motivo": "Zona 2 – 2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://www.acselspa.it/wp-content/uploads/2026/12/CAPRIE-2027.pdf",
+      "motivo": "2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://www.acselspa.it/wp-content/uploads/2026/12/CASELETTE-2027.pdf",
+      "motivo": "2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://www.acselspa.it/wp-content/uploads/2026/12/CHIUSA-SAN-MICHELE-2027.pdf",
+      "motivo": "2027",
+      "nuovo": true
+     },
+     {
+      "url": "https://www.acselspa.it/wp-content/uploads/2026/12/CONDOVE-2027.pdf",
+      "motivo": "2027",
+      "nuovo": true
+     }
+    ],
+    "modificati": [],
+    "controllati": 1,
+    "errori": 0,
+    "quando": "2026-12-11 05:50 UTC",
+    "dal": "2026-12-11"
+   },
+   {
+    "gestore": "Teknoservice (Consorzio Canavesano Ambiente)",
+    "comuni": 47,
+    "zone": 62,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 16,
+    "errori": 0,
+    "quando": "2026-12-11 05:50 UTC"
+   },
+   {
+    "gestore": "CCS – Consorzio Chierese per i Servizi",
+    "comuni": 19,
+    "zone": 51,
+    "scadenza": "2026-12-31",
+    "stato": "irraggiungibile",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 1,
+    "errori": 1,
+    "quando": "2026-12-11 05:49 UTC"
+   },
+   {
+    "gestore": "ConSer VCO",
+    "comuni": 70,
+    "zone": 73,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 1,
+    "errori": 0,
+    "quando": "2026-12-11 05:49 UTC"
+   },
+   {
+    "gestore": "ASP – Asti Servizi Pubblici",
+    "comuni": 1,
+    "zone": 14,
+    "scadenza": "2026-12-31",
+    "stato": "uscito",
+    "trovati": [
+     {
+      "url": "https://asp.asti.it/wp-content/uploads/2026/11/cartello-raccolta-verde-inverno-2026-2027.pdf",
+      "motivo": "Raccolta di potature e ramaglie nel periodo invernale",
+      "nuovo": false
+     }
+    ],
+    "modificati": [],
+    "controllati": 8,
+    "errori": 0,
+    "quando": "2026-12-11 05:50 UTC",
+    "dal": "2026-12-11"
+   },
+   {
+    "gestore": "SETA S.p.A.",
+    "comuni": 31,
+    "zone": 71,
+    "scadenza": "2027-01-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 0,
+    "errori": 0,
+    "quando": "2026-12-11 05:49 UTC"
+   },
+   {
+    "gestore": "Aprica",
+    "comuni": 1,
+    "zone": 1,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 1,
+    "errori": 0,
+    "quando": "2026-12-11 05:49 UTC"
+   },
+   {
+    "gestore": "Cidiu S.p.A.",
+    "comuni": 2,
+    "zone": 13,
+    "scadenza": "2026-12-31",
+    "stato": "irraggiungibile",
+    "trovati": [],
+    "modificati": [],
+    "controllati": 4,
+    "errori": 4,
+    "quando": "2026-12-11 05:49 UTC"
    }
   ]
  },
@@ -381,7 +513,7 @@
     "modificati": [],
     "controllati": 18,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "ARO BA/2",
@@ -393,7 +525,7 @@
     "modificati": [],
     "controllati": 6,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Navita",
@@ -405,7 +537,7 @@
     "modificati": [],
     "controllati": 24,
     "errori": 1,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:50 UTC"
    },
    {
     "gestore": "Impregico",
@@ -417,7 +549,7 @@
     "modificati": [],
     "controllati": 4,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "AVR per l’Ambiente",
@@ -429,7 +561,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Teknoservice S.r.l.",
@@ -441,7 +573,7 @@
     "modificati": [],
     "controllati": 26,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:50 UTC"
    },
    {
     "gestore": "Raccolgo S.r.l.",
@@ -453,7 +585,7 @@
     "modificati": [],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Omnitech · Ciclat",
@@ -465,23 +597,19 @@
     "modificati": [],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Si.Eco S.p.A.",
     "comuni": 4,
     "zone": 5,
     "scadenza": "2026-12-31",
-    "stato": "modificato",
+    "stato": "non ancora",
     "trovati": [],
-    "modificati": [
-     "https://www.siecospa.it/web/wp-content/uploads/2021/06/Comune-Adelfia-Calendario-Utenze-domestiche_A5.pdf",
-     "https://www.siecospa.it/web/wp-content/uploads/2021/11/udund.pdf",
-     "https://www.siecospa.it/web/wp-content/uploads/2023/12/calendario-u.d.pdf"
-    ],
+    "modificati": [],
     "controllati": 11,
     "errori": 2,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Monteco",
@@ -493,7 +621,7 @@
     "modificati": [],
     "controllati": 25,
     "errori": 0,
-    "quando": "2026-12-10 20:53 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Multiservizi",
@@ -505,7 +633,7 @@
     "modificati": [],
     "controllati": 7,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "AMIU Puglia S.p.A.",
@@ -517,7 +645,7 @@
     "modificati": [],
     "controllati": 9,
     "errori": 1,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "ASM Molfetta S.r.l.",
@@ -529,25 +657,19 @@
     "modificati": [],
     "controllati": 4,
     "errori": 4,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Impresa Sangalli",
     "comuni": 1,
     "zone": 7,
     "scadenza": "2026-12-31",
-    "stato": "modificato",
+    "stato": "non ancora",
     "trovati": [],
-    "modificati": [
-     "https://www.canosadipugliapulita.it/images/calendars_pdf/Canosa_2026_Zona_3.pdf",
-     "https://www.canosadipugliapulita.it/images/calendars_pdf/Canosa_2026_Zona_4.pdf",
-     "https://www.canosadipugliapulita.it/images/calendars_pdf/Canosa_2026_Zona_1.pdf",
-     "https://www.canosadipugliapulita.it/images/calendars_pdf/Canosa_2026_Zona_2.pdf",
-     "https://www.canosadipugliapulita.it/images/calendars_pdf/Canosa_2026_Zona_5.pdf"
-    ],
+    "modificati": [],
     "controllati": 15,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Gial Ambiente",
@@ -559,21 +681,19 @@
     "modificati": [],
     "controllati": 15,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "AMIU Trani",
     "comuni": 1,
     "zone": 1,
     "scadenza": "2026-12-31",
-    "stato": "modificato",
+    "stato": "non ancora",
     "trovati": [],
-    "modificati": [
-     "https://amiutrani.it/wp-content/uploads/2021/05/A3-1-2.pdf"
-    ],
+    "modificati": [],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Bar.S.A.",
@@ -585,7 +705,7 @@
     "modificati": [],
     "controllati": 4,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Velia Ambiente",
@@ -597,7 +717,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Cogeir",
@@ -609,7 +729,7 @@
     "modificati": [],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Ciclat · Teknowaste",
@@ -621,7 +741,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 2,
-    "quando": "2026-12-10 20:53 UTC"
+    "quando": "2026-12-11 05:50 UTC"
    }
   ]
  },
@@ -638,7 +758,7 @@
     "modificati": [],
     "controllati": 9,
     "errori": 0,
-    "quando": "2026-12-10 20:53 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Gial Ambiente",
@@ -650,7 +770,7 @@
     "modificati": [],
     "controllati": 10,
     "errori": 0,
-    "quando": "2026-12-10 20:53 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    }
   ]
  },
@@ -667,7 +787,7 @@
     "modificati": [],
     "controllati": 86,
     "errori": 1,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Geofor S.p.A.",
@@ -678,8 +798,8 @@
     "trovati": [],
     "modificati": [],
     "controllati": 55,
-    "errori": 1,
-    "quando": "2026-12-10 20:53 UTC"
+    "errori": 0,
+    "quando": "2026-12-11 05:50 UTC"
    }
   ]
  },
@@ -696,7 +816,7 @@
     "modificati": [],
     "controllati": 43,
     "errori": 1,
-    "quando": "2026-12-10 20:53 UTC"
+    "quando": "2026-12-11 05:50 UTC"
    }
   ]
  },
@@ -713,7 +833,7 @@
     "modificati": [],
     "controllati": 19,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "TSA Trasimeno Servizi Ambientali",
@@ -725,7 +845,7 @@
     "modificati": [],
     "controllati": 35,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "Valle Umbra Servizi",
@@ -737,7 +857,7 @@
     "modificati": [],
     "controllati": 33,
     "errori": 1,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "GESENU",
@@ -749,7 +869,7 @@
     "modificati": [],
     "controllati": 5,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "GESENU per conto di Sogeco",
@@ -761,7 +881,7 @@
     "modificati": [],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    },
    {
     "gestore": "ECE",
@@ -773,7 +893,7 @@
     "modificati": [],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:49 UTC"
    }
   ]
  },
@@ -790,7 +910,7 @@
     "modificati": [],
     "controllati": 60,
     "errori": 0,
-    "quando": "2026-12-10 20:52 UTC"
+    "quando": "2026-12-11 05:50 UTC"
    },
    {
     "gestore": "Etra",
@@ -802,7 +922,7 @@
     "modificati": [],
     "controllati": 72,
     "errori": 0,
-    "quando": "2026-12-10 20:53 UTC"
+    "quando": "2026-12-11 05:50 UTC"
    }
   ]
  }
