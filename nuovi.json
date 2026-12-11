@@ -1,35 +1,79 @@
 [
  {
-  "regione": "Piemonte",
-  "gestore": "Acsel S.p.A.",
-  "comuni": 18,
+  "regione": "Lombardia",
+  "gestore": "Gelsia Ambiente",
+  "comuni": 26,
   "trovati": [
    {
-    "url": "https://www.acselspa.it/wp-content/uploads/2026/12/ALMESE-2027.pdf",
-    "motivo": "2027",
+    "url": "https://www.gelsiambiente.it/servizi-ai-comuni/barlassina/barlassina_calendario-2027_zona-a/",
+    "motivo": "Calendario 2027_zona A",
     "nuovo": true
    },
    {
-    "url": "https://www.acselspa.it/wp-content/uploads/2026/12/AVIGLIANA-2027.pdf",
-    "motivo": "2027",
+    "url": "https://www.gelsiambiente.it/servizi-ai-comuni/barlassina/barlassina_calendario-2027_zona-b/",
+    "motivo": "Calendario 2027_zona B",
     "nuovo": true
    },
    {
-    "url": "https://www.acselspa.it/wp-content/uploads/2026/12/BORGONE-2027.pdf",
-    "motivo": "2027",
+    "url": "https://www.gelsiambiente.it/servizi-ai-comuni/barlassina/barlassina_calendario-2027_zona-c/",
+    "motivo": "Calendario 2027_zona C",
     "nuovo": true
    }
   ]
  },
  {
   "regione": "Piemonte",
-  "gestore": "ASP – Asti Servizi Pubblici",
-  "comuni": 1,
+  "gestore": "Cidiu S.p.A.",
+  "comuni": 2,
   "trovati": [
    {
-    "url": "https://asp.asti.it/wp-content/uploads/2026/11/cartello-raccolta-verde-inverno-2026-2027.pdf",
-    "motivo": "Raccolta di potature e ramaglie nel periodo invernale",
+    "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf",
+    "motivo": "Costi e modalità di adesione, variazione o disdetta",
+    "nuovo": true
+   },
+   {
+    "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf",
+    "motivo": "Costi e modalità di adesione, variazione e disdetta",
+    "nuovo": true
+   },
+   {
+    "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf",
+    "motivo": "Calendario sfalci abbonamento intero – 2027",
     "nuovo": false
+   }
+  ]
+ },
+ {
+  "regione": "Sicilia",
+  "gestore": "Gial Ambiente",
+  "comuni": 8,
+  "trovati": [
+   {
+    "url": "https://gialambiente.it/wp-content/uploads/2026/12/CALENDARIO-RACCOLTA-2027-CORRETTO.pdf",
+    "motivo": "clicca qui",
+    "nuovo": true
+   },
+   {
+    "url": "https://gialambiente.it/wp-content/uploads/2026/12/CALENDARIO-UND-GENERALE-2027.pdf",
+    "motivo": "clicca qui",
+    "nuovo": true
+   }
+  ]
+ },
+ {
+  "regione": "Toscana",
+  "gestore": "Geofor S.p.A.",
+  "comuni": 20,
+  "trovati": [
+   {
+    "url": "https://www.geofor.it/wp-content/uploads/2026/12/VECCHIANO-CALENDARIO-PAP-2027-ESCLUSO-Z.A.-MIGLIARINO-E-MARINA-DI-VECCHIANO-con-ecomobile-e-Sfalci-CON-MAPPA.pdf",
+    "motivo": "clicca qui",
+    "nuovo": true
+   },
+   {
+    "url": "https://www.geofor.it/wp-content/uploads/2026/12/VECCHIANO-CALENDARIO-PAP-2027-Z.A.-MIGLIARINO-E-MARINA-DI-VECCHIANO-CON-SFALCI-ECOMOBILE-E-MAPPA.pdf",
+    "motivo": "clicca qui",
+    "nuovo": true
    }
   ]
  }

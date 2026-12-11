@@ -1,13 +1,13 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2026-12-11 05:49 UTC. Gestori con zone in scadenza entro 60 giorni: **63**.
+Ultimo giro: 2026-12-11 21:58 UTC. Gestori con zone in scadenza entro 60 giorni: **63**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
-| 🟢 uscito | 3 | 30 |
+| 🟢 uscito | 7 | 79 |
 | 🟡 modificato | 0 | 0 |
-| ⚪ non ancora | 56 | 946 |
-| 🔴 irraggiungibile | 4 | 23 |
+| ⚪ non ancora | 52 | 858 |
+| 🔴 irraggiungibile | 4 | 55 |
 
 🟢 uscito: trovato un link o un PDF con l'anno nuovo, **da verificare a mano** prima di trascrivere. 🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). 🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.
 
@@ -20,32 +20,32 @@ Ultimo giro: 2026-12-11 05:49 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Lombardia | SECAM S.p.A. | 51 | 53 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | Teknoservice (Consorzio Canavesano Ambiente) | 47 | 62 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Mantova Ambiente | 38 | 57 | 2026-12-31 | ⚪ non ancora |  |
-| Lombardia | Val Cavallina Servizi | 34 | 36 | 2026-12-31 | ⚪ non ancora |  |
+| Lombardia | Val Cavallina Servizi | 34 | 36 | 2026-12-31 | 🔴 irraggiungibile | 38/38 fonti senza risposta |
 | Toscana | Sei Toscana | 31 | 67 | 2026-12-31 | ⚪ non ancora |  |
-| Lombardia | Gelsia Ambiente | 26 | 76 | 2026-12-31 | ⚪ non ancora |  |
+| Lombardia | Gelsia Ambiente | 26 | 76 | 2026-12-31 | 🟢 uscito dal 2026-12-11 | [Calendario 2027_zona A](https://www.gelsiambiente.it/servizi-ai-comuni/barlassina/barlassina_calendario-2027_zona-a/)<br>[Calendario 2027_zona B](https://www.gelsiambiente.it/servizi-ai-comuni/barlassina/barlassina_calendario-2027_zona-b/)<br>[Calendario 2027_zona C](https://www.gelsiambiente.it/servizi-ai-comuni/barlassina/barlassina_calendario-2027_zona-c/)<br>[Calendario 2027](https://www.gelsiambiente.it/servizi-ai-comuni/biassono/biassono_calendario-2027/) |
 | Veneto | Veritas | 25 | 86 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | COSP Tecno Service | 24 | 45 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Garda Uno | 23 | 36 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | Valle Umbra Servizi | 22 | 37 | 2026-12-31 | ⚪ non ancora |  |
-| Toscana | Geofor S.p.A. | 20 | 52 | 2026-12-31 | ⚪ non ancora |  |
+| Toscana | Geofor S.p.A. | 20 | 52 | 2026-12-31 | 🟢 uscito dal 2026-12-11 | [clicca qui](https://www.geofor.it/wp-content/uploads/2026/12/VECCHIANO-CALENDARIO-PAP-2027-ESCLUSO-Z.A.-MIGLIARINO-E-MARINA-DI-VECCHIANO-con-ecomobile-e-Sfalci-CON-MAPPA.pdf)<br>[clicca qui](https://www.geofor.it/wp-content/uploads/2026/12/VECCHIANO-CALENDARIO-PAP-2027-Z.A.-MIGLIARINO-E-MARINA-DI-VECCHIANO-CON-SFALCI-ECOMOBILE-E-MAPPA.pdf) |
 | Piemonte | CCS – Consorzio Chierese per i Servizi | 19 | 51 | 2026-12-31 | 🔴 irraggiungibile | 1/1 fonti senza risposta |
 | Trentino-Alto Adige | Dolomiti Ambiente S.r.l. | 19 | 22 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | Acsel S.p.A. | 18 | 21 | 2026-12-31 | 🟢 uscito dal 2026-12-11 | [2027](https://www.acselspa.it/wp-content/uploads/2026/12/ALMESE-2027.pdf)<br>[2027](https://www.acselspa.it/wp-content/uploads/2026/12/AVIGLIANA-2027.pdf)<br>[2027](https://www.acselspa.it/wp-content/uploads/2026/12/BORGONE-2027.pdf)<br>[2027](https://www.acselspa.it/wp-content/uploads/2026/12/BRUZOLO-2027.pdf) |
 | Emilia-Romagna | Alea Ambiente | 13 | 56 | 2026-12-31 | ⚪ non ancora |  |
 | Marche | ASET | 11 | 36 | 2026-12-31 | 🟢 uscito dal 2026-12-10 | [CALENDARIO CARTOCETO CARTA 2027](https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioCARTOCETOcartapap2027rev0.pdf)<br>[CALENDARIO FANO CARTA UTENZE NON DOMESTICHE 2027](https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioFANOcartaUND2027rev0.pdf)<br>[CALENDARIO ISOLA DEL PIANO CARTA 2027](https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioISOLADELPIANOcartapap2027rev0.pdf)<br>[CALENDARIO MONTEFELCINO CARTA UTENZE NON DOMESTICHE 2027](https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioMONTEFELCINOcartaUND2027rev0.pdf) |
+| Piemonte | Acsel S.p.A. | 11 | 14 | 2026-12-31 | 🟢 uscito dal 2026-12-11 | [2027](https://www.acselspa.it/wp-content/uploads/2026/12/ALMESE-2027.pdf)<br>[2027](https://www.acselspa.it/wp-content/uploads/2026/12/AVIGLIANA-2027.pdf)<br>[2027](https://www.acselspa.it/wp-content/uploads/2026/12/BORGONE-2027.pdf)<br>[2027](https://www.acselspa.it/wp-content/uploads/2026/12/BRUZOLO-2027.pdf) |
 | Puglia | Teknoservice S.r.l. | 11 | 17 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Navita | 9 | 31 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Monteco | 9 | 24 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | TSA Trasimeno Servizi Ambientali | 9 | 35 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Silea S.p.A. | 8 | 17 | 2026-12-31 | ⚪ non ancora |  |
-| Sicilia | Gial Ambiente | 8 | 15 | 2026-12-31 | ⚪ non ancora |  |
+| Sicilia | Gial Ambiente | 8 | 15 | 2026-12-31 | 🟢 uscito dal 2026-12-11 | [clicca qui](https://gialambiente.it/wp-content/uploads/2026/12/CALENDARIO-RACCOLTA-2027-CORRETTO.pdf)<br>[clicca qui](https://gialambiente.it/wp-content/uploads/2026/12/CALENDARIO-UND-GENERALE-2027.pdf) |
 | Basilicata | Ecotrash Company S.r.l. | 7 | 7 | 2026-12-31 | ⚪ non ancora |  |
 | Sicilia | Impregico | 7 | 13 | 2026-12-31 | ⚪ non ancora |  |
 | Lazio | Idealservice | 4 | 4 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | SANB S.p.A. | 4 | 14 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Si.Eco S.p.A. | 4 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | ARO BA/2 | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🔴 irraggiungibile | 4/4 fonti senza risposta |
+| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-11 | [Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf) |
 | Puglia | Impregico | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Gial Ambiente | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Cogeir | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
