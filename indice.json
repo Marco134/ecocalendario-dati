@@ -38690,6 +38690,42 @@
         }
       ],
       "zone_url": "https://www.comune.fuscaldo.cs.it/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-07-at-08.52.13.jpeg"
+    },
+    {
+      "id": "gizzeria",
+      "nome": "Gizzeria",
+      "provincia": "CZ",
+      "gestore": "Igea S.r.l.",
+      "consorzio": "gizzeria",
+      "lat": 38.979987,
+      "lon": 16.203296,
+      "zone": [
+        {
+          "id": "marina",
+          "nome": "Marina di Gizzeria",
+          "file": "comuni/gizzeria/zona-marina.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "capoluogo",
+          "nome": "Gizzeria capoluogo",
+          "file": "comuni/gizzeria/zona-capoluogo.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "lido",
+          "nome": "Gizzeria Lido",
+          "file": "comuni/gizzeria/zona-lido.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "mortilla",
+          "nome": "Località Mortilla",
+          "file": "comuni/gizzeria/zona-mortilla.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.gizzeriaigea.it/media/attachments/2023/05/12/brochure-rd-gizzeria-modificato-02.03.23.pdf"
     }
   ],
   "consorzi": {
@@ -39572,6 +39608,12 @@
       "nome": "Calabra Maceri e Servizi · Fuscaldo",
       "gestore": "Calabra Maceri e Servizi",
       "ecocentri": "ecocentri/fuscaldo.json"
+    },
+    "gizzeria": {
+      "nome": "Igea S.r.l. · Gizzeria",
+      "gestore": "Igea S.r.l.",
+      "ecocentri": "ecocentri/gizzeria.json",
+      "regole": "regole/gizzeria.json"
     }
   },
   "tipi_en": {
