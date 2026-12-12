@@ -39377,6 +39377,30 @@
         }
       ],
       "zone_url": "https://comune.casalettospartano.sa.it/it/page/portale-della-trasparenza-tari"
+    },
+    {
+      "id": "castelfranci",
+      "nome": "Castelfranci",
+      "provincia": "AV",
+      "gestore": "Comune di Castelfranci",
+      "consorzio": "castelfranci",
+      "lat": 40.931317,
+      "lon": 15.043247,
+      "zone": [
+        {
+          "id": "urbana",
+          "nome": "Area urbana",
+          "file": "comuni/castelfranci/zona-urbana.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "extraurbana",
+          "nome": "Area extra urbana",
+          "file": "comuni/castelfranci/zona-extraurbana.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.comune.castelfranci.av.it/it/page/89099"
     }
   ],
   "consorzi": {
@@ -40472,6 +40496,11 @@
       "gestore": "SERGEMA S.C.S.",
       "ecocentri": "ecocentri/casaletto-spartano.json",
       "regole": "regole/casaletto-spartano.json"
+    },
+    "castelfranci": {
+      "nome": "Comune di Castelfranci · Castelfranci",
+      "gestore": "Comune di Castelfranci",
+      "ecocentri": "ecocentri/castelfranci.json"
     }
   },
   "tipi_en": {

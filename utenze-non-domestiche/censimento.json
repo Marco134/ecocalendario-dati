@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1864,
+  "totale": 1865,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19849,6 +19849,16 @@
       "gestore": "SERGEMA S.C.S.",
       "stato": "fonte_individuata",
       "fonte": "https://cloud.municipiumapp.it/s3/1470/allegati/tari/calendario_20-07-26_definitivo.pdf",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "castelfranci",
+      "nome": "Castelfranci",
+      "provincia": "AV",
+      "gestore": "Comune di Castelfranci",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.comune.castelfranci.av.it/s3/1649/allegati/immagini-e-pdf-news/calendario-area-extra-urbana-2026.pdf",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }
