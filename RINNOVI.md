@@ -1,13 +1,13 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2026-12-12 05:49 UTC. Gestori con zone in scadenza entro 60 giorni: **63**.
+Ultimo giro: 2026-12-12 20:44 UTC. Gestori con zone in scadenza entro 60 giorni: **101**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
-| 🟢 uscito | 6 | 53 |
+| 🟢 uscito | 7 | 54 |
 | 🟡 modificato | 0 | 0 |
-| ⚪ non ancora | 52 | 875 |
-| 🔴 irraggiungibile | 5 | 64 |
+| ⚪ non ancora | 89 | 971 |
+| 🔴 irraggiungibile | 5 | 23 |
 
 🟢 uscito: trovato un link o un PDF con l'anno nuovo, **da verificare a mano** prima di trascrivere. 🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). 🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.
 
@@ -20,7 +20,7 @@ Ultimo giro: 2026-12-12 05:49 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Lombardia | SECAM S.p.A. | 51 | 53 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | Teknoservice (Consorzio Canavesano Ambiente) | 47 | 62 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Mantova Ambiente | 38 | 57 | 2026-12-31 | ⚪ non ancora |  |
-| Lombardia | Val Cavallina Servizi | 34 | 36 | 2026-12-31 | 🔴 irraggiungibile | 38/38 fonti senza risposta |
+| Lombardia | Val Cavallina Servizi | 34 | 36 | 2026-12-31 | ⚪ non ancora |  |
 | Toscana | Sei Toscana | 31 | 67 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Gelsia Ambiente | 26 | 76 | 2026-12-31 | ⚪ non ancora |  |
 | Veneto | Veritas | 25 | 86 | 2026-12-31 | ⚪ non ancora |  |
@@ -36,21 +36,59 @@ Ultimo giro: 2026-12-12 05:49 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Puglia | Teknoservice S.r.l. | 11 | 17 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Navita | 9 | 31 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Monteco | 9 | 24 | 2026-12-31 | ⚪ non ancora |  |
-| Umbria | TSA Trasimeno Servizi Ambientali | 9 | 35 | 2026-12-31 | 🔴 irraggiungibile | 35/35 fonti senza risposta |
+| Umbria | TSA Trasimeno Servizi Ambientali | 9 | 35 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Silea S.p.A. | 8 | 17 | 2026-12-31 | ⚪ non ancora |  |
 | Sicilia | Gial Ambiente | 8 | 15 | 2026-12-31 | 🟢 uscito dal 2026-12-11 | [clicca qui](https://gialambiente.it/wp-content/uploads/2026/12/CALENDARIO-RACCOLTA-2027-CORRETTO.pdf)<br>[clicca qui](https://gialambiente.it/wp-content/uploads/2026/12/CALENDARIO-UND-GENERALE-2027.pdf) |
 | Basilicata | Ecotrash Company S.r.l. | 7 | 7 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Servizi Ecologici Marchese | 7 | 9 | 2026-12-31 | ⚪ non ancora |  |
 | Sicilia | Impregico | 7 | 13 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | E-koru S.r.l. | 4 | 4 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Muraca S.r.l. | 4 | 4 | 2026-12-31 | ⚪ non ancora |  |
 | Lazio | Idealservice | 4 | 4 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | SANB S.p.A. | 4 | 14 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Si.Eco S.p.A. | 4 | 5 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Company Service S.r.l. | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | ARO BA/2 | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-11 | [Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf) |
+| Calabria | M.I.A. Multiservizi Igiene Ambientale S.r.l. | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Tecnew S.r.l. | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | MEA · Manna Ecologia Ambiente | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | I.G.S. (Irpinia Global Service) | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-11 | [Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf) |
 | Puglia | Impregico | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Gial Ambiente | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Cogeir | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | GESENU | 2 | 8 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | ECE | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Ecoross S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | T.R.C. e Servizi | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Nuova Città Ecologica s.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Marchese Giosuè Servizi Ecologici | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Comune di Cittanova | 1 | 1 | 2026-12-31 | 🟢 uscito dal 2026-12-12 | [stesso indirizzo con 2027](https://www.comune.cittanova.rc.it/s3/2147/allegati/calendario-2027.pdf) |
+| Calabria | Calabra Maceri e Servizi | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Igea S.r.l. | 1 | 4 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Comune di Lappano | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | ITAL SERV. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Presila Cosentina S.p.A. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | SEA S.r.l. | 1 | 1 | 2026-12-31 | 🔴 irraggiungibile | 1/1 fonti senza risposta |
+| Calabria | Ecologia e Servizi S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Comune di Plataci | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Ecology Green S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Comune di San Ferdinando | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Comune di Santo Stefano di Rogliano | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Rocca S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Comune di Serra San Bruno | 1 | 1 | 2026-12-31 | 🔴 irraggiungibile | 1/1 fonti senza risposta |
+| Campania | Eco Service Soc. Coop. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Ecojunk S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Comune di Bonito | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Consorzio L’Igiene Urbana Evolution | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Comune di Arpaise | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Irpiniambiente | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Consorzio Campale Stabile | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | SERGEMA S.C.S. | 1 | 4 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Comune di Castelfranci | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Falcone Ecologia | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | EKA S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Lavorgna S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Lazio | Massimi Eco Soluzioni | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Lazio | COSP Tecno Service | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Lazio | Ambiente Energia Territorio S.p.A. (AET) | 1 | 17 | 2026-12-31 | ⚪ non ancora |  |
