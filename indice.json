@@ -38513,6 +38513,57 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "campo-calabro",
+      "nome": "Campo Calabro",
+      "provincia": "RC",
+      "gestore": "E-koru S.r.l.",
+      "consorzio": "campo-calabro",
+      "lat": 38.216069,
+      "lon": 15.659192,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/campo-calabro/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "san-giorgio-morgeto",
+      "nome": "San Giorgio Morgeto",
+      "provincia": "RC",
+      "gestore": "E-koru S.r.l.",
+      "consorzio": "san-giorgio-morgeto",
+      "lat": 38.386958,
+      "lon": 16.108164,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/san-giorgio-morgeto/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "villa-san-giovanni",
+      "nome": "Villa San Giovanni",
+      "provincia": "RC",
+      "gestore": "E-koru S.r.l.",
+      "consorzio": "villa-san-giovanni",
+      "lat": 38.220112,
+      "lon": 15.637381,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/villa-san-giovanni/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39342,6 +39393,21 @@
       "nome": "E-koru S.r.l. · Bruzzano Zeffirio",
       "gestore": "E-koru S.r.l.",
       "ecocentri": "ecocentri/bruzzano-zeffirio.json"
+    },
+    "campo-calabro": {
+      "nome": "E-koru S.r.l. · Campo Calabro",
+      "gestore": "E-koru S.r.l.",
+      "ecocentri": "ecocentri/campo-calabro.json"
+    },
+    "san-giorgio-morgeto": {
+      "nome": "E-koru S.r.l. · San Giorgio Morgeto",
+      "gestore": "E-koru S.r.l.",
+      "ecocentri": "ecocentri/san-giorgio-morgeto.json"
+    },
+    "villa-san-giovanni": {
+      "nome": "E-koru S.r.l. · Villa San Giovanni",
+      "gestore": "E-koru S.r.l.",
+      "ecocentri": "ecocentri/villa-san-giovanni.json"
     }
   },
   "tipi_en": {

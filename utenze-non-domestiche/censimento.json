@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "aggiornato": "2026-11-29",
+  "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1816,
+  "totale": 1820,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19381,6 +19381,36 @@
       "nota": "Prospetto 2027 per utenze commerciali e artigianali, verificato sulle parti visibili del PDF.",
       "valido_al": "2027-12-31",
       "zona_und": 1
+    },
+    {
+      "id": "campo-calabro",
+      "nome": "Campo Calabro",
+      "provincia": "RC",
+      "gestore": "E-koru S.r.l.",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.ekorusrl.it/userfiles/files/ECO-CALENDARIO-SETTIMANALE-CAMPO-CALABRO.pdf",
+      "nota": "Il calendario settimanale non precisa quali attività possono seguire i turni. Verificare con E-koru al numero 800 964 018.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "san-giorgio-morgeto",
+      "nome": "San Giorgio Morgeto",
+      "provincia": "RC",
+      "gestore": "E-koru S.r.l.",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.ekorusrl.it/userfiles/files/ECO-CALENDARIO-SETTIMANALE-SAN-GIORGIO-MORGETO.pdf",
+      "nota": "Il calendario settimanale non precisa quali attività possono seguire i turni. Verificare con E-koru al numero 800 964 018.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "villa-san-giovanni",
+      "nome": "Villa San Giovanni",
+      "provincia": "RC",
+      "gestore": "E-koru S.r.l.",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.ekorusrl.it/userfiles/files/ECO-CALENDARIO-SETTIMANALE-VILLA-S_-GIOVANNI.pdf",
+      "nota": "Il calendario settimanale non precisa quali attività possono seguire i turni. Verificare con E-koru al numero 800 964 018.",
+      "verificato": "2026-12-12"
     }
   ]
 }
