@@ -38479,6 +38479,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "bonifati",
+      "nome": "Bonifati",
+      "provincia": "CS",
+      "gestore": "T.R.C. e Servizi",
+      "consorzio": "bonifati",
+      "lat": 39.585296,
+      "lon": 15.900282,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/bonifati/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39298,6 +39315,11 @@
       "nome": "Ecoross S.r.l. · Acri",
       "gestore": "Ecoross S.r.l.",
       "ecocentri": "ecocentri/acri.json"
+    },
+    "bonifati": {
+      "nome": "T.R.C. e Servizi · Bonifati",
+      "gestore": "T.R.C. e Servizi",
+      "ecocentri": "ecocentri/bonifati.json"
     }
   },
   "tipi_en": {
