@@ -38930,6 +38930,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "nocera-terinese",
+      "nome": "Nocera Terinese",
+      "provincia": "CZ",
+      "gestore": "Muraca S.r.l.",
+      "consorzio": "nocera-terinese",
+      "lat": 39.036893,
+      "lon": 16.160718,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/nocera-terinese/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39888,6 +39905,12 @@
       "nome": "MEA · Manna Ecologia Ambiente · Palmi",
       "gestore": "MEA · Manna Ecologia Ambiente",
       "ecocentri": "ecocentri/palmi.json"
+    },
+    "nocera-terinese": {
+      "nome": "Muraca S.r.l. · Nocera Terinese",
+      "gestore": "Muraca S.r.l.",
+      "ecocentri": "ecocentri/nocera-terinese.json",
+      "regole": "regole/nocera-terinese.json"
     }
   },
   "tipi_en": {
