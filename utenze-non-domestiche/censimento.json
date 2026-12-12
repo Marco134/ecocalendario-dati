@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1825,
+  "totale": 1826,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19460,6 +19460,16 @@
       "stato": "calendario_verificato",
       "fonte": "https://comune.crucoli.kr.it/wp-content/uploads/2023/07/Nuovo_Calendario_Raccolta_Rifiuti.pdf",
       "nota": "Colonna specifica per utenze non domestiche commerciali.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "fiumefreddo-bruzio",
+      "nome": "Fiumefreddo Bruzio",
+      "provincia": "CS",
+      "gestore": "M.I.A. Multiservizi Igiene Ambientale S.r.l.",
+      "stato": "fonte_individuata",
+      "fonte": "http://www.comune.fiumefreddobruzio.cs.it/wp-content/uploads/2026/03/Calendario-raccoltadifferenziata-Fiumefreddo-Bruzio.pdf",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }
   ]

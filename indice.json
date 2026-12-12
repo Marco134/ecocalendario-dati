@@ -38649,6 +38649,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "fiumefreddo-bruzio",
+      "nome": "Fiumefreddo Bruzio",
+      "provincia": "CS",
+      "gestore": "M.I.A. Multiservizi Igiene Ambientale S.r.l.",
+      "consorzio": "fiumefreddo-bruzio",
+      "lat": 39.234427,
+      "lon": 16.069517,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/fiumefreddo-bruzio/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39521,6 +39538,11 @@
       "gestore": "Tecnew S.r.l.",
       "ecocentri": "ecocentri/crucoli.json",
       "regole": "regole/crucoli.json"
+    },
+    "fiumefreddo-bruzio": {
+      "nome": "M.I.A. Multiservizi Igiene Ambientale S.r.l. · Fiumefreddo Bruzio",
+      "gestore": "M.I.A. Multiservizi Igiene Ambientale S.r.l.",
+      "ecocentri": "ecocentri/fiumefreddo-bruzio.json"
     }
   },
   "tipi_en": {
