@@ -38581,6 +38581,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "castiglione-cosentino",
+      "nome": "Castiglione Cosentino",
+      "provincia": "CS",
+      "gestore": "Nuova Città Ecologica s.r.l.",
+      "consorzio": "castiglione-cosentino",
+      "lat": 39.351639,
+      "lon": 16.284431,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/castiglione-cosentino/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39431,6 +39448,11 @@
       "gestore": "M.I.A. Multiservizi Igiene Ambientale S.r.l.",
       "ecocentri": "ecocentri/buonvicino.json",
       "regole": "regole/buonvicino.json"
+    },
+    "castiglione-cosentino": {
+      "nome": "Nuova Città Ecologica s.r.l. · Castiglione Cosentino",
+      "gestore": "Nuova Città Ecologica s.r.l.",
+      "ecocentri": "ecocentri/castiglione-cosentino.json"
     }
   },
   "tipi_en": {

@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1821,
+  "totale": 1822,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19420,6 +19420,16 @@
       "stato": "fonte_individuata",
       "fonte": "https://comune.buonvicino.cs.it/wp-content/uploads/2026/10/prot_n_0005736_2026_Calendario-F_R-Buonvicino-1.pdf",
       "nota": "Il calendario comunale non specifica se le attività seguano le stesse frequenze. Chiedere conferma a M.I.A. allo 0984 463970.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "castiglione-cosentino",
+      "nome": "Castiglione Cosentino",
+      "provincia": "CS",
+      "gestore": "Nuova Città Ecologica s.r.l.",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.comune.castiglionecosentino.cs.it/s3/1786/media/img-20261130-wa0008.jpg",
+      "nota": "Calendario riservato alle famiglie. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }
   ]
