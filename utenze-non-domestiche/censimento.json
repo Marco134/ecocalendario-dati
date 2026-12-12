@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1835,
+  "totale": 1836,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19559,6 +19559,16 @@
       "gestore": "Servizi Ecologici Marchese",
       "stato": "fonte_individuata",
       "fonte": "https://www.servecomarchese.it/wp-content/uploads/2025/07/Calendari-Comuni-App-3.jpg",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "martirano",
+      "nome": "Martirano",
+      "provincia": "CZ",
+      "gestore": "Muraca S.r.l.",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.comune.martirano.cz.it/s3/3900/NewsAttachment/202409091028_Differenziata%20Martirano.pdf",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }

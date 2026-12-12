@@ -38845,6 +38845,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "martirano",
+      "nome": "Martirano",
+      "provincia": "CZ",
+      "gestore": "Muraca S.r.l.",
+      "consorzio": "martirano",
+      "lat": 39.081748,
+      "lon": 16.248479,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/martirano/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39774,6 +39791,12 @@
       "gestore": "Servizi Ecologici Marchese",
       "ecocentri": "ecocentri/melissa.json",
       "regole": "regole/melissa.json"
+    },
+    "martirano": {
+      "nome": "Muraca S.r.l. · Martirano",
+      "gestore": "Muraca S.r.l.",
+      "ecocentri": "ecocentri/martirano.json",
+      "regole": "regole/martirano.json"
     }
   },
   "tipi_en": {
