@@ -39307,6 +39307,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "atripalda",
+      "nome": "Atripalda",
+      "provincia": "AV",
+      "gestore": "Irpiniambiente",
+      "consorzio": "atripalda",
+      "lat": 40.920812,
+      "lon": 14.833499,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/atripalda/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40385,6 +40402,11 @@
       "gestore": "Comune di Arpaise",
       "ecocentri": "ecocentri/arpaise.json",
       "regole": "regole/arpaise.json"
+    },
+    "atripalda": {
+      "nome": "Irpiniambiente · Atripalda",
+      "gestore": "Irpiniambiente",
+      "ecocentri": "ecocentri/atripalda.json"
     }
   },
   "tipi_en": {
