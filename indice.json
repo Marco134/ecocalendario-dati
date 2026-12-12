@@ -39215,6 +39215,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "acerno",
+      "nome": "Acerno",
+      "provincia": "SA",
+      "gestore": "Eco Service Soc. Coop.",
+      "consorzio": "acerno",
+      "lat": 40.737713,
+      "lon": 15.056949,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/acerno/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40264,6 +40281,12 @@
       "gestore": "Tecnew S.r.l.",
       "ecocentri": "ecocentri/zambrone.json",
       "regole": "regole/zambrone.json"
+    },
+    "acerno": {
+      "nome": "Eco Service Soc. Coop. · Acerno",
+      "gestore": "Eco Service Soc. Coop.",
+      "ecocentri": "ecocentri/acerno.json",
+      "regole": "regole/acerno.json"
     }
   },
   "tipi_en": {

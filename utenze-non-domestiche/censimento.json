@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1856,
+  "totale": 1857,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19770,6 +19770,16 @@
       "stato": "calendario_verificato",
       "fonte": "https://www.comune.zambrone.vv.it/wp-content/uploads/2024/07/Utenze_commerciali.pdf",
       "nota": "Calendario specifico attività commerciali.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "acerno",
+      "nome": "Acerno",
+      "provincia": "SA",
+      "gestore": "Eco Service Soc. Coop.",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.comune.acerno.sa.it/wp-content/uploads/2026/04/fronte.jpg.jpeg",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }
   ]
