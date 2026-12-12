@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1845,
+  "totale": 1846,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19659,6 +19659,16 @@
       "gestore": "Comune di Plataci",
       "stato": "fonte_individuata",
       "fonte": "https://www.comune.plataci.cs.it/Dettaglionews?IDNews=406368",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "rocca-imperiale",
+      "nome": "Rocca Imperiale",
+      "provincia": "CS",
+      "gestore": "Ecology Green S.r.l.",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.comune.roccaimperiale.cs.it/portals/1868/SiscomArchivio/6/Calendario%20Raccolta%20Differenziata%202026.pdf",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }

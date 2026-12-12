@@ -39015,6 +39015,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "rocca-imperiale",
+      "nome": "Rocca Imperiale",
+      "provincia": "CS",
+      "gestore": "Ecology Green S.r.l.",
+      "consorzio": "rocca-imperiale",
+      "lat": 40.109711,
+      "lon": 16.580191,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/rocca-imperiale/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40001,6 +40018,11 @@
       "gestore": "Comune di Plataci",
       "ecocentri": "ecocentri/plataci.json",
       "regole": "regole/plataci.json"
+    },
+    "rocca-imperiale": {
+      "nome": "Ecology Green S.r.l. · Rocca Imperiale",
+      "gestore": "Ecology Green S.r.l.",
+      "ecocentri": "ecocentri/rocca-imperiale.json"
     }
   },
   "tipi_en": {
