@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1834,
+  "totale": 1835,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19549,6 +19549,16 @@
       "gestore": "Servizi Ecologici Marchese",
       "stato": "fonte_individuata",
       "fonte": "https://www.comune.mangone.cs.it/ocmultibinary/download/466/8005/2/07b66a6ccdbd37620e59fd4309a000c8.pdf/file/CALENDARIO%2BANNUALE%2BComune%2Bdi%2BMangone.pdf",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "melissa",
+      "nome": "Melissa",
+      "provincia": "KR",
+      "gestore": "Servizi Ecologici Marchese",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.servecomarchese.it/wp-content/uploads/2025/07/Calendari-Comuni-App-3.jpg",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }

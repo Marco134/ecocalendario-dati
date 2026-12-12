@@ -38828,6 +38828,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "melissa",
+      "nome": "Melissa",
+      "provincia": "KR",
+      "gestore": "Servizi Ecologici Marchese",
+      "consorzio": "melissa",
+      "lat": 39.307373,
+      "lon": 17.025987,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/melissa/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39751,6 +39768,12 @@
       "gestore": "Servizi Ecologici Marchese",
       "ecocentri": "ecocentri/mangone.json",
       "regole": "regole/mangone.json"
+    },
+    "melissa": {
+      "nome": "Servizi Ecologici Marchese · Melissa",
+      "gestore": "Servizi Ecologici Marchese",
+      "ecocentri": "ecocentri/melissa.json",
+      "regole": "regole/melissa.json"
     }
   },
   "tipi_en": {
