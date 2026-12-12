@@ -39273,6 +39273,23 @@
         }
       ],
       "zone_url": "https://mycity.s3.sbg.io.cloud.ovh.net/5478020/Rifiuti_Calendario.jpg"
+    },
+    {
+      "id": "brusciano",
+      "nome": "Brusciano",
+      "provincia": "NA",
+      "gestore": "Consorzio L’Igiene Urbana Evolution",
+      "consorzio": "brusciano",
+      "lat": 40.923212,
+      "lon": 14.423933,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/brusciano/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40339,6 +40356,12 @@
       "nome": "Comune di Bonito · Bonito",
       "gestore": "Comune di Bonito",
       "ecocentri": "ecocentri/bonito.json"
+    },
+    "brusciano": {
+      "nome": "Consorzio L’Igiene Urbana Evolution · Brusciano",
+      "gestore": "Consorzio L’Igiene Urbana Evolution",
+      "ecocentri": "ecocentri/brusciano.json",
+      "regole": "regole/brusciano.json"
     }
   },
   "tipi_en": {
