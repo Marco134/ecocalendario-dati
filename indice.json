@@ -38981,6 +38981,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "polia",
+      "nome": "Polia",
+      "provincia": "VV",
+      "gestore": "Ecologia e Servizi S.r.l.",
+      "consorzio": "polia",
+      "lat": 38.751183,
+      "lon": 16.3122,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/polia/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39955,6 +39972,12 @@
       "nome": "SEA S.r.l. · Petilia Policastro",
       "gestore": "SEA S.r.l.",
       "ecocentri": "ecocentri/petilia-policastro.json"
+    },
+    "polia": {
+      "nome": "Ecologia e Servizi S.r.l. · Polia",
+      "gestore": "Ecologia e Servizi S.r.l.",
+      "ecocentri": "ecocentri/polia.json",
+      "regole": "regole/polia.json"
     }
   },
   "tipi_en": {
