@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-11-28",
+  "aggiornato": "2026-12-12",
   "gestori": [
     {
       "id": "anconambiente-sassoferrato-und",
@@ -6949,6 +6949,26 @@
       "regole_en": [
         "The calendar lists free bulky-waste pickup booked with customer service: businesses should check the conditions on the operator’s website."
       ]
+    },
+    {
+      "id": "crucoli",
+      "nome": "Tecnew S.r.l.",
+      "gestori": [],
+      "comuni": [
+        "crucoli"
+      ],
+      "telefono": "328 0752614",
+      "tipo_numero": "telefono",
+      "prenota_url": null,
+      "prenotazione": false,
+      "regole": [
+        "Ritiro mensile a domicilio di ingombranti e RAEE su prenotazione. Telefonare lunedì, mercoledì e venerdì 10–12 oppure martedì e giovedì 16–18."
+      ],
+      "regole_en": [
+        "Book monthly bulky waste and appliance collection by phone on Mon, Wed and Fri 10:00–12:00 or Tue and Thu 16:00–18:00."
+      ],
+      "fonte": "https://comune.crucoli.kr.it/wp-content/uploads/2023/07/Nuovo_Calendario_Raccolta_Rifiuti.pdf",
+      "verificato": "2026-12-12"
     }
   ]
 }

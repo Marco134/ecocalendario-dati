@@ -27075,6 +27075,23 @@
           "valido_al": "2027-12-31"
         }
       ]
+    },
+    {
+      "id": "crucoli",
+      "nome": "Crucoli",
+      "provincia": "KR",
+      "gestore": "Tecnew S.r.l.",
+      "consorzio": "crucoli",
+      "lat": 39.423701,
+      "lon": 17.002308,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Attività commerciali",
+          "file": "comuni/crucoli/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -28056,6 +28073,12 @@
       "nome": "ECE · Valfabbrica",
       "gestore": "ECE",
       "ecocentri": "ecocentri/ece-valfabbrica-und.json"
+    },
+    "crucoli": {
+      "nome": "Tecnew S.r.l. · Crucoli",
+      "gestore": "Tecnew S.r.l.",
+      "ecocentri": "ecocentri/crucoli.json",
+      "regole": "regole/crucoli.json"
     }
   }
 }
