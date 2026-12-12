@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1857,
+  "totale": 1858,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19779,6 +19779,16 @@
       "gestore": "Eco Service Soc. Coop.",
       "stato": "fonte_individuata",
       "fonte": "https://www.comune.acerno.sa.it/wp-content/uploads/2026/04/fronte.jpg.jpeg",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "arpaia",
+      "nome": "Arpaia",
+      "provincia": "BN",
+      "gestore": "Ecojunk S.r.l.",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.comune.arpaia.bn.it/download/d6710b5328f246659095274d92accebb/CALENDARIO%20RIFIUTI.jpg?7526ea2ee37f5ee6bf30ddb19d107907",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }

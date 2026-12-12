@@ -39232,6 +39232,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "arpaia",
+      "nome": "Arpaia",
+      "provincia": "BN",
+      "gestore": "Ecojunk S.r.l.",
+      "consorzio": "arpaia",
+      "lat": 41.036126,
+      "lon": 14.546974,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/arpaia/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40287,6 +40304,12 @@
       "gestore": "Eco Service Soc. Coop.",
       "ecocentri": "ecocentri/acerno.json",
       "regole": "regole/acerno.json"
+    },
+    "arpaia": {
+      "nome": "Ecojunk S.r.l. · Arpaia",
+      "gestore": "Ecojunk S.r.l.",
+      "ecocentri": "ecocentri/arpaia.json",
+      "regole": "regole/arpaia.json"
     }
   },
   "tipi_en": {
