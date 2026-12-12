@@ -39130,6 +39130,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "santo-stefano-di-rogliano",
+      "nome": "Santo Stefano di Rogliano",
+      "provincia": "CS",
+      "gestore": "Comune di Santo Stefano di Rogliano",
+      "consorzio": "santo-stefano-di-rogliano",
+      "lat": 39.192492,
+      "lon": 16.318196,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/santo-stefano-di-rogliano/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40152,6 +40169,11 @@
       "gestore": "MEA · Manna Ecologia Ambiente",
       "ecocentri": "ecocentri/san-sostene.json",
       "regole": "regole/san-sostene.json"
+    },
+    "santo-stefano-di-rogliano": {
+      "nome": "Comune di Santo Stefano di Rogliano · Santo Stefano di Rogliano",
+      "gestore": "Comune di Santo Stefano di Rogliano",
+      "ecocentri": "ecocentri/santo-stefano-di-rogliano.json"
     }
   },
   "tipi_en": {

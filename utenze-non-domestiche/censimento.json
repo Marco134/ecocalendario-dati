@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1851,
+  "totale": 1852,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19720,6 +19720,16 @@
       "stato": "calendario_verificato",
       "fonte": "https://www.comune.sansostene.cz.it/dam/jcr:f1c4ef60-e57e-4278-abdb-d79c1083dfc0/Calendario_raccolta_2026(1).jpg",
       "nota": "Calendario esplicitamente condiviso con le utenze non domestiche fuori da luglio e agosto.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "santo-stefano-di-rogliano",
+      "nome": "Santo Stefano di Rogliano",
+      "provincia": "CS",
+      "gestore": "Comune di Santo Stefano di Rogliano",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.comune.santostefanodirogliano.cs.it/ocmultibinary/download/335/4998/4/8c127cff3602ddc30392568b039d7ba4.pdf/file/Calendario+Rifiuti+Santo+Stefano.pdf",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }
   ]
