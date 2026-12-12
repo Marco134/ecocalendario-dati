@@ -39469,6 +39469,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "foglianise",
+      "nome": "Foglianise",
+      "provincia": "BN",
+      "gestore": "Lavorgna S.r.l.",
+      "consorzio": "foglianise",
+      "lat": 41.160133,
+      "lon": 14.671322,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/foglianise/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40593,6 +40610,12 @@
       "gestore": "EKA S.r.l.",
       "ecocentri": "ecocentri/futani.json",
       "regole": "regole/futani.json"
+    },
+    "foglianise": {
+      "nome": "Lavorgna S.r.l. · Foglianise",
+      "gestore": "Lavorgna S.r.l.",
+      "ecocentri": "ecocentri/foglianise.json",
+      "regole": "regole/foglianise.json"
     }
   },
   "tipi_en": {
