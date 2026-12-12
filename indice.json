@@ -39401,6 +39401,23 @@
         }
       ],
       "zone_url": "https://www.comune.castelfranci.av.it/it/page/89099"
+    },
+    {
+      "id": "cautano",
+      "nome": "Cautano",
+      "provincia": "BN",
+      "gestore": "I.G.S. (Irpinia Global Service)",
+      "consorzio": "cautano",
+      "lat": 41.149313,
+      "lon": 14.638083,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/cautano/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40501,6 +40518,12 @@
       "nome": "Comune di Castelfranci · Castelfranci",
       "gestore": "Comune di Castelfranci",
       "ecocentri": "ecocentri/castelfranci.json"
+    },
+    "cautano": {
+      "nome": "I.G.S. (Irpinia Global Service) · Cautano",
+      "gestore": "I.G.S. (Irpinia Global Service)",
+      "ecocentri": "ecocentri/cautano.json",
+      "regole": "regole/cautano.json"
     }
   },
   "tipi_en": {

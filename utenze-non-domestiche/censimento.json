@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1865,
+  "totale": 1866,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19859,6 +19859,16 @@
       "gestore": "Comune di Castelfranci",
       "stato": "fonte_individuata",
       "fonte": "https://www.comune.castelfranci.av.it/s3/1649/allegati/immagini-e-pdf-news/calendario-area-extra-urbana-2026.pdf",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "cautano",
+      "nome": "Cautano",
+      "provincia": "BN",
+      "gestore": "I.G.S. (Irpinia Global Service)",
+      "stato": "fonte_individuata",
+      "fonte": "https://comune.cautano.bn.it/wp-content/uploads/2024/05/NUOVO-CALENDARIO-RACCOLTA-DIFFERENZIATA-DAL-1-LUGLIO-1.pdf",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }
