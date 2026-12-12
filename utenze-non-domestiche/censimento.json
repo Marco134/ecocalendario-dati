@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1860,
+  "totale": 1861,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19810,6 +19810,16 @@
       "stato": "calendario_verificato",
       "fonte": "https://www.consorzioigieneevolution.it/wp-content/uploads/2026/06/calendario-brusciano-UND2026_compressed.pdf",
       "nota": "Calendario UND con cartoni aggiuntivi al martedì.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "arpaise",
+      "nome": "Arpaise",
+      "provincia": "BN",
+      "gestore": "Comune di Arpaise",
+      "stato": "fonte_individuata",
+      "fonte": "https://comune.arpaise.bn.it/wp-content/uploads/2025/12/528e910e-f172-47a8-bbef-8223da568e9d.pdf",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }
   ]

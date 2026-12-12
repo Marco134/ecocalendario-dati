@@ -39290,6 +39290,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "arpaise",
+      "nome": "Arpaise",
+      "provincia": "BN",
+      "gestore": "Comune di Arpaise",
+      "consorzio": "arpaise",
+      "lat": 41.029817,
+      "lon": 14.744083,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/arpaise/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40362,6 +40379,12 @@
       "gestore": "Consorzio L’Igiene Urbana Evolution",
       "ecocentri": "ecocentri/brusciano.json",
       "regole": "regole/brusciano.json"
+    },
+    "arpaise": {
+      "nome": "Comune di Arpaise · Arpaise",
+      "gestore": "Comune di Arpaise",
+      "ecocentri": "ecocentri/arpaise.json",
+      "regole": "regole/arpaise.json"
     }
   },
   "tipi_en": {
