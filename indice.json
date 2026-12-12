@@ -39164,6 +39164,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "serra-san-bruno",
+      "nome": "Serra San Bruno",
+      "provincia": "VV",
+      "gestore": "Comune di Serra San Bruno",
+      "consorzio": "serra-san-bruno",
+      "lat": 38.574608,
+      "lon": 16.326074,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Centro abitato",
+          "file": "comuni/serra-san-bruno/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40196,6 +40213,11 @@
       "nome": "Rocca S.r.l. · San Mauro Marchesato",
       "gestore": "Rocca S.r.l.",
       "ecocentri": "ecocentri/san-mauro-marchesato.json"
+    },
+    "serra-san-bruno": {
+      "nome": "Comune di Serra San Bruno · Serra San Bruno",
+      "gestore": "Comune di Serra San Bruno",
+      "ecocentri": "ecocentri/serra-san-bruno.json"
     }
   },
   "tipi_en": {

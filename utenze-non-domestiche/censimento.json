@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1853,
+  "totale": 1854,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19739,6 +19739,16 @@
       "gestore": "Rocca S.r.l.",
       "stato": "fonte_individuata",
       "fonte": "https://roccasrl.it/wp-content/uploads/2024/07/locandina-san-mauro-marchesato-724x1024.jpg",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "serra-san-bruno",
+      "nome": "Serra San Bruno",
+      "provincia": "VV",
+      "gestore": "Comune di Serra San Bruno",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.comune.serrasanbruno.vv.it/wp-content/uploads/2025/08/Calendario-raccolta-rifiuti.pdf",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }
