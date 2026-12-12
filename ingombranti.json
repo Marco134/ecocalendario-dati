@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-11",
+  "aggiornato": "2026-12-12",
   "gestori": [
     {
       "id": "zuwa-acquaviva-collecroce",
@@ -9915,6 +9915,26 @@
       "regole_en": [
         "Households can call to book collection. Check the accepted items, quantity, date and placement instructions when booking."
       ]
+    },
+    {
+      "id": "acri",
+      "nome": "Ecoross S.r.l.",
+      "gestori": [],
+      "comuni": [
+        "acri"
+      ],
+      "telefono": "0983 565045",
+      "tipo_numero": "telefono",
+      "prenota_url": null,
+      "prenotazione": false,
+      "regole": [
+        "Prenotare il ritiro di ingombranti e RAEE per telefono o con Più Differenziata usando il codice utente della bolletta."
+      ],
+      "regole_en": [
+        "Book bulky waste and appliance collection by phone or through Più Differenziata using the customer code on your bill."
+      ],
+      "fonte": "https://www.comune.acri.cs.it/download/c8d6e15f7ba64e95afcb0fbc357db969/AVVISO%20CONFERIMENTO%20INDUMENTI%20-%20RAEE%20-%20OLI%20-%20INGOMBRANTI.pdf?57af5aa9af5a53635ae8fed33f57fe70",
+      "verificato": "2026-12-12"
     }
   ]
 }

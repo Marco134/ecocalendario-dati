@@ -38462,6 +38462,23 @@
           "valido_al": "2027-12-31"
         }
       ]
+    },
+    {
+      "id": "acri",
+      "nome": "Acri",
+      "provincia": "CS",
+      "gestore": "Ecoross S.r.l.",
+      "consorzio": "acri",
+      "lat": 39.493005,
+      "lon": 16.38495,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/acri/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39276,6 +39293,11 @@
       "nome": "GESENU · Oriolo Romano",
       "gestore": "GESENU",
       "ecocentri": "ecocentri/gesenu-oriolo-romano.json"
+    },
+    "acri": {
+      "nome": "Ecoross S.r.l. · Acri",
+      "gestore": "Ecoross S.r.l.",
+      "ecocentri": "ecocentri/acri.json"
     }
   },
   "tipi_en": {
