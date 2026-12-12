@@ -39249,6 +39249,30 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "bonito",
+      "nome": "Bonito",
+      "provincia": "AV",
+      "gestore": "Comune di Bonito",
+      "consorzio": "bonito",
+      "lat": 41.09772,
+      "lon": 15.001344,
+      "zone": [
+        {
+          "id": "centro",
+          "nome": "Centro urbano",
+          "file": "comuni/bonito/zona-centro.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "extraurbana",
+          "nome": "Zona extraurbana",
+          "file": "comuni/bonito/zona-extraurbana.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://mycity.s3.sbg.io.cloud.ovh.net/5478020/Rifiuti_Calendario.jpg"
     }
   ],
   "consorzi": {
@@ -40310,6 +40334,11 @@
       "gestore": "Ecojunk S.r.l.",
       "ecocentri": "ecocentri/arpaia.json",
       "regole": "regole/arpaia.json"
+    },
+    "bonito": {
+      "nome": "Comune di Bonito · Bonito",
+      "gestore": "Comune di Bonito",
+      "ecocentri": "ecocentri/bonito.json"
     }
   },
   "tipi_en": {

@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1858,
+  "totale": 1859,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19789,6 +19789,16 @@
       "gestore": "Ecojunk S.r.l.",
       "stato": "fonte_individuata",
       "fonte": "https://www.comune.arpaia.bn.it/download/d6710b5328f246659095274d92accebb/CALENDARIO%20RIFIUTI.jpg?7526ea2ee37f5ee6bf30ddb19d107907",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "bonito",
+      "nome": "Bonito",
+      "provincia": "AV",
+      "gestore": "Comune di Bonito",
+      "stato": "fonte_individuata",
+      "fonte": "https://mycity.s3.sbg.io.cloud.ovh.net/5478020/Rifiuti_Calendario.jpg",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }

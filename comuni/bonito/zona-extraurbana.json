@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "comune": "Bonito",
+  "provincia": "AV",
+  "gestore": "Comune di Bonito",
+  "zona": "Zona extraurbana",
+  "valido_dal": "2026-12-14",
+  "valido_al": "2026-12-31",
+  "fonte": "https://mycity.s3.sbg.io.cloud.ovh.net/5478020/Rifiuti_Calendario.jpg",
+  "esposizione": "Il calendario non indica l’orario di esposizione. Verificare sul sito del gestore.",
+  "raccolte": {
+    "2026-12-15": [
+      "indifferenziato"
+    ],
+    "2026-12-17": [
+      "plastica",
+      "organico"
+    ],
+    "2026-12-22": [
+      "indifferenziato"
+    ],
+    "2026-12-24": [
+      "plastica",
+      "organico"
+    ],
+    "2026-12-29": [
+      "indifferenziato"
+    ],
+    "2026-12-31": [
+      "plastica",
+      "organico"
+    ]
+  },
+  "note": [
+    "Il calendario settimanale non precisa variazioni festive. Confermare i turni di Natale e Santo Stefano.",
+    "Giovedì multimateriale plastica e metallo. Carta e cartone il sabato ogni 15 giorni senza data di partenza specificata."
+  ]
+}
