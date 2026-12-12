@@ -38964,6 +38964,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "petilia-policastro",
+      "nome": "Petilia Policastro",
+      "provincia": "KR",
+      "gestore": "SEA S.r.l.",
+      "consorzio": "petilia-policastro",
+      "lat": 39.10941,
+      "lon": 16.788654,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/petilia-policastro/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39933,6 +39950,11 @@
       "nome": "Servizi Ecologici Marchese · Piane Crati",
       "gestore": "Servizi Ecologici Marchese",
       "ecocentri": "ecocentri/piane-crati.json"
+    },
+    "petilia-policastro": {
+      "nome": "SEA S.r.l. · Petilia Policastro",
+      "gestore": "SEA S.r.l.",
+      "ecocentri": "ecocentri/petilia-policastro.json"
     }
   },
   "tipi_en": {
