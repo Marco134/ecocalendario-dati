@@ -39418,6 +39418,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "cerreto-sannita",
+      "nome": "Cerreto Sannita",
+      "provincia": "BN",
+      "gestore": "Falcone Ecologia",
+      "consorzio": "cerreto-sannita",
+      "lat": 41.284472,
+      "lon": 14.558945,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/cerreto-sannita/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40524,6 +40541,12 @@
       "gestore": "I.G.S. (Irpinia Global Service)",
       "ecocentri": "ecocentri/cautano.json",
       "regole": "regole/cautano.json"
+    },
+    "cerreto-sannita": {
+      "nome": "Falcone Ecologia · Cerreto Sannita",
+      "gestore": "Falcone Ecologia",
+      "ecocentri": "ecocentri/cerreto-sannita.json",
+      "regole": "regole/cerreto-sannita.json"
     }
   },
   "tipi_en": {

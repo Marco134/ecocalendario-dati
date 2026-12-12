@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1866,
+  "totale": 1867,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19869,6 +19869,16 @@
       "gestore": "I.G.S. (Irpinia Global Service)",
       "stato": "fonte_individuata",
       "fonte": "https://comune.cautano.bn.it/wp-content/uploads/2024/05/NUOVO-CALENDARIO-RACCOLTA-DIFFERENZIATA-DAL-1-LUGLIO-1.pdf",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "cerreto-sannita",
+      "nome": "Cerreto Sannita",
+      "provincia": "BN",
+      "gestore": "Falcone Ecologia",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.comune.cerretosannita.bn.it/download/1a13e18df70840ea866f9301aca79464/WhatsApp%20Image%202024-05-30%20at%2017.42.50.jpeg?ffec9cb1e741c4dcbe72465af850bcc8",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }
