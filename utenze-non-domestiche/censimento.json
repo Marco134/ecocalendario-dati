@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1836,
+  "totale": 1837,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19569,6 +19569,16 @@
       "gestore": "Muraca S.r.l.",
       "stato": "fonte_individuata",
       "fonte": "https://www.comune.martirano.cz.it/s3/3900/NewsAttachment/202409091028_Differenziata%20Martirano.pdf",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "luzzi",
+      "nome": "Luzzi",
+      "provincia": "CS",
+      "gestore": "Servizi Ecologici Marchese",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.servecomarchese.it/wp-content/uploads/2023/11/Guida-alla-raccolta-Luzzi-app.pdf",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }

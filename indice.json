@@ -38862,6 +38862,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "luzzi",
+      "nome": "Luzzi",
+      "provincia": "CS",
+      "gestore": "Servizi Ecologici Marchese",
+      "consorzio": "luzzi",
+      "lat": 39.446105,
+      "lon": 16.287255,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/luzzi/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39797,6 +39814,12 @@
       "gestore": "Muraca S.r.l.",
       "ecocentri": "ecocentri/martirano.json",
       "regole": "regole/martirano.json"
+    },
+    "luzzi": {
+      "nome": "Servizi Ecologici Marchese · Luzzi",
+      "gestore": "Servizi Ecologici Marchese",
+      "ecocentri": "ecocentri/luzzi.json",
+      "regole": "regole/luzzi.json"
     }
   },
   "tipi_en": {
