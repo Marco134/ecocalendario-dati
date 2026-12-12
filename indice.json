@@ -38743,6 +38743,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "lappano",
+      "nome": "Lappano",
+      "provincia": "CS",
+      "gestore": "Comune di Lappano",
+      "consorzio": "lappano",
+      "lat": 39.319506,
+      "lon": 16.312166,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/lappano/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39636,6 +39653,12 @@
       "nome": "Muraca S.r.l. · Laganadi",
       "gestore": "Muraca S.r.l.",
       "ecocentri": "ecocentri/laganadi.json"
+    },
+    "lappano": {
+      "nome": "Comune di Lappano · Lappano",
+      "gestore": "Comune di Lappano",
+      "ecocentri": "ecocentri/lappano.json",
+      "regole": "regole/lappano.json"
     }
   },
   "tipi_en": {
