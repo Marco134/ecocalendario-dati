@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1868,
+  "totale": 1869,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19890,6 +19890,16 @@
       "stato": "calendario_verificato",
       "fonte": "https://comune.dugenta.bn.it/wp-content/uploads/2024/06/Calendario-Rifiuti-2024.pdf",
       "nota": "Calendario esplicitamente condiviso con le utenze commerciali.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "futani",
+      "nome": "Futani",
+      "provincia": "SA",
+      "gestore": "EKA S.r.l.",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.comune.futani.sa.it/content/download/335/5865/file/cal-set-futani-2024.pdf",
+      "nota": "Calendario ufficiale per utenze commerciali.",
       "verificato": "2026-12-12"
     }
   ]

@@ -27262,6 +27262,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "futani",
+      "nome": "Futani",
+      "provincia": "SA",
+      "gestore": "EKA S.r.l.",
+      "consorzio": "futani",
+      "lat": 40.150703,
+      "lon": 15.323163,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Attività commerciali",
+          "file": "comuni/futani/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -28306,6 +28323,12 @@
       "gestore": "I.G.S. (Irpinia Global Service)",
       "ecocentri": "ecocentri/dugenta.json",
       "regole": "regole/dugenta.json"
+    },
+    "futani": {
+      "nome": "EKA S.r.l. · Futani",
+      "gestore": "EKA S.r.l.",
+      "ecocentri": "ecocentri/futani.json",
+      "regole": "regole/futani.json"
     }
   }
 }
