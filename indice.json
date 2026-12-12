@@ -39096,6 +39096,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "san-luca",
+      "nome": "San Luca",
+      "provincia": "RC",
+      "gestore": "Muraca S.r.l.",
+      "consorzio": "san-luca",
+      "lat": 38.148371,
+      "lon": 16.066002,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/san-luca/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40106,6 +40123,12 @@
       "gestore": "Servizi Ecologici Marchese",
       "ecocentri": "ecocentri/sangineto.json",
       "regole": "regole/sangineto.json"
+    },
+    "san-luca": {
+      "nome": "Muraca S.r.l. · San Luca",
+      "gestore": "Muraca S.r.l.",
+      "ecocentri": "ecocentri/san-luca.json",
+      "regole": "regole/san-luca.json"
     }
   },
   "tipi_en": {
