@@ -38879,6 +38879,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "conflenti",
+      "nome": "Conflenti",
+      "provincia": "CZ",
+      "gestore": "Company Service S.r.l.",
+      "consorzio": "conflenti",
+      "lat": 39.071689,
+      "lon": 16.284496,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/conflenti/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39820,6 +39837,12 @@
       "gestore": "Servizi Ecologici Marchese",
       "ecocentri": "ecocentri/luzzi.json",
       "regole": "regole/luzzi.json"
+    },
+    "conflenti": {
+      "nome": "Company Service S.r.l. · Conflenti",
+      "gestore": "Company Service S.r.l.",
+      "ecocentri": "ecocentri/conflenti.json",
+      "regole": "regole/conflenti.json"
     }
   },
   "tipi_en": {

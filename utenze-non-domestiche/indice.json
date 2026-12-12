@@ -27109,6 +27109,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "conflenti",
+      "nome": "Conflenti",
+      "provincia": "CZ",
+      "gestore": "Company Service S.r.l.",
+      "consorzio": "conflenti",
+      "lat": 39.071689,
+      "lon": 16.284496,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Attività commerciali",
+          "file": "comuni/conflenti/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -28102,6 +28119,12 @@
       "gestore": "Company Service S.r.l.",
       "ecocentri": "ecocentri/martirano-lombardo.json",
       "regole": "regole/martirano-lombardo.json"
+    },
+    "conflenti": {
+      "nome": "Company Service S.r.l. · Conflenti",
+      "gestore": "Company Service S.r.l.",
+      "ecocentri": "ecocentri/conflenti.json",
+      "regole": "regole/conflenti.json"
     }
   }
 }
