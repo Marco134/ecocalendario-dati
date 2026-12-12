@@ -39181,6 +39181,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "tarsia",
+      "nome": "Tarsia",
+      "provincia": "CS",
+      "gestore": "Servizi Ecologici Marchese",
+      "consorzio": "tarsia",
+      "lat": 39.6209,
+      "lon": 16.27169,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/tarsia/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40218,6 +40235,12 @@
       "nome": "Comune di Serra San Bruno · Serra San Bruno",
       "gestore": "Comune di Serra San Bruno",
       "ecocentri": "ecocentri/serra-san-bruno.json"
+    },
+    "tarsia": {
+      "nome": "Servizi Ecologici Marchese · Tarsia",
+      "gestore": "Servizi Ecologici Marchese",
+      "ecocentri": "ecocentri/tarsia.json",
+      "regole": "regole/tarsia.json"
     }
   },
   "tipi_en": {

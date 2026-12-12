@@ -27194,6 +27194,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "tarsia",
+      "nome": "Tarsia",
+      "provincia": "CS",
+      "gestore": "Servizi Ecologici Marchese",
+      "consorzio": "tarsia",
+      "lat": 39.6209,
+      "lon": 16.27169,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Utenze non domestiche",
+          "file": "comuni/tarsia/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -28215,6 +28232,12 @@
       "gestore": "MEA · Manna Ecologia Ambiente",
       "ecocentri": "ecocentri/san-sostene.json",
       "regole": "regole/san-sostene.json"
+    },
+    "tarsia": {
+      "nome": "Servizi Ecologici Marchese · Tarsia",
+      "gestore": "Servizi Ecologici Marchese",
+      "ecocentri": "ecocentri/tarsia.json",
+      "regole": "regole/tarsia.json"
     }
   }
 }
