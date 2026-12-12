@@ -38998,6 +38998,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "plataci",
+      "nome": "Plataci",
+      "provincia": "CS",
+      "gestore": "Comune di Plataci",
+      "consorzio": "plataci",
+      "lat": 39.900406,
+      "lon": 16.43199,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/plataci/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39978,6 +39995,12 @@
       "gestore": "Ecologia e Servizi S.r.l.",
       "ecocentri": "ecocentri/polia.json",
       "regole": "regole/polia.json"
+    },
+    "plataci": {
+      "nome": "Comune di Plataci · Plataci",
+      "gestore": "Comune di Plataci",
+      "ecocentri": "ecocentri/plataci.json",
+      "regole": "regole/plataci.json"
     }
   },
   "tipi_en": {
