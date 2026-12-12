@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1838,
+  "totale": 1839,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19585,6 +19585,16 @@
     {
       "id": "conflenti",
       "nome": "Conflenti",
+      "provincia": "CZ",
+      "gestore": "Company Service S.r.l.",
+      "stato": "calendario_verificato",
+      "fonte": "https://comune.martiranolombardo.cz.it/wp-content/uploads/2025/05/Calendario-Raccolta-Differenziata.pdf",
+      "nota": "Calendario esplicitamente condiviso con le utenze commerciali.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "motta-santa-lucia",
+      "nome": "Motta Santa Lucia",
       "provincia": "CZ",
       "gestore": "Company Service S.r.l.",
       "stato": "calendario_verificato",

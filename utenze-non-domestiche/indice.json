@@ -27126,6 +27126,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "motta-santa-lucia",
+      "nome": "Motta Santa Lucia",
+      "provincia": "CZ",
+      "gestore": "Company Service S.r.l.",
+      "consorzio": "motta-santa-lucia",
+      "lat": 39.09189,
+      "lon": 16.292396,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Attività commerciali",
+          "file": "comuni/motta-santa-lucia/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -28125,6 +28142,12 @@
       "gestore": "Company Service S.r.l.",
       "ecocentri": "ecocentri/conflenti.json",
       "regole": "regole/conflenti.json"
+    },
+    "motta-santa-lucia": {
+      "nome": "Company Service S.r.l. · Motta Santa Lucia",
+      "gestore": "Company Service S.r.l.",
+      "ecocentri": "ecocentri/motta-santa-lucia.json",
+      "regole": "regole/motta-santa-lucia.json"
     }
   }
 }
