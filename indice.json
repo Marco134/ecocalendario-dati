@@ -38811,6 +38811,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "mangone",
+      "nome": "Mangone",
+      "provincia": "CS",
+      "gestore": "Servizi Ecologici Marchese",
+      "consorzio": "mangone",
+      "lat": 39.205592,
+      "lon": 16.331996,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/mangone/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39728,6 +39745,12 @@
       "gestore": "Presila Cosentina S.p.A.",
       "ecocentri": "ecocentri/marzi.json",
       "regole": "regole/marzi.json"
+    },
+    "mangone": {
+      "nome": "Servizi Ecologici Marchese · Mangone",
+      "gestore": "Servizi Ecologici Marchese",
+      "ecocentri": "ecocentri/mangone.json",
+      "regole": "regole/mangone.json"
     }
   },
   "tipi_en": {
