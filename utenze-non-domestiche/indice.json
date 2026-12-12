@@ -27245,6 +27245,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "dugenta",
+      "nome": "Dugenta",
+      "provincia": "BN",
+      "gestore": "I.G.S. (Irpinia Global Service)",
+      "consorzio": "dugenta",
+      "lat": 41.132217,
+      "lon": 14.452431,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Attività commerciali",
+          "file": "comuni/dugenta/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -28283,6 +28300,12 @@
       "gestore": "Consorzio L’Igiene Urbana Evolution",
       "ecocentri": "ecocentri/brusciano.json",
       "regole": "regole/brusciano.json"
+    },
+    "dugenta": {
+      "nome": "I.G.S. (Irpinia Global Service) · Dugenta",
+      "gestore": "I.G.S. (Irpinia Global Service)",
+      "ecocentri": "ecocentri/dugenta.json",
+      "regole": "regole/dugenta.json"
     }
   }
 }
