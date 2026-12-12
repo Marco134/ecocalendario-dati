@@ -38598,6 +38598,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "cellara",
+      "nome": "Cellara",
+      "provincia": "CS",
+      "gestore": "Marchese Giosuè Servizi Ecologici",
+      "consorzio": "cellara",
+      "lat": 39.218492,
+      "lon": 16.334796,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/cellara/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39453,6 +39470,11 @@
       "nome": "Nuova Città Ecologica s.r.l. · Castiglione Cosentino",
       "gestore": "Nuova Città Ecologica s.r.l.",
       "ecocentri": "ecocentri/castiglione-cosentino.json"
+    },
+    "cellara": {
+      "nome": "Marchese Giosuè Servizi Ecologici · Cellara",
+      "gestore": "Marchese Giosuè Servizi Ecologici",
+      "ecocentri": "ecocentri/cellara.json"
     }
   },
   "tipi_en": {
