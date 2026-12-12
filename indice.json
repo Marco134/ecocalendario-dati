@@ -39147,6 +39147,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "san-mauro-marchesato",
+      "nome": "San Mauro Marchesato",
+      "provincia": "CS",
+      "gestore": "Rocca S.r.l.",
+      "consorzio": "san-mauro-marchesato",
+      "lat": 39.104406,
+      "lon": 16.924439,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/san-mauro-marchesato/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40174,6 +40191,11 @@
       "nome": "Comune di Santo Stefano di Rogliano · Santo Stefano di Rogliano",
       "gestore": "Comune di Santo Stefano di Rogliano",
       "ecocentri": "ecocentri/santo-stefano-di-rogliano.json"
+    },
+    "san-mauro-marchesato": {
+      "nome": "Rocca S.r.l. · San Mauro Marchesato",
+      "gestore": "Rocca S.r.l.",
+      "ecocentri": "ecocentri/san-mauro-marchesato.json"
     }
   },
   "tipi_en": {
