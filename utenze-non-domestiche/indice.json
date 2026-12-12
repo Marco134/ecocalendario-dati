@@ -27211,6 +27211,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "zambrone",
+      "nome": "Zambrone",
+      "provincia": "VV",
+      "gestore": "Tecnew S.r.l.",
+      "consorzio": "zambrone",
+      "lat": 38.69918,
+      "lon": 15.990094,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Attività commerciali",
+          "file": "comuni/zambrone/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -28238,6 +28255,11 @@
       "gestore": "Servizi Ecologici Marchese",
       "ecocentri": "ecocentri/tarsia.json",
       "regole": "regole/tarsia.json"
+    },
+    "zambrone": {
+      "nome": "Tecnew S.r.l. · Zambrone",
+      "gestore": "Tecnew S.r.l.",
+      "ecocentri": "ecocentri/zambrone.json"
     }
   }
 }

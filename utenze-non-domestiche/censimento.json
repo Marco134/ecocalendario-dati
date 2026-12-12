@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1855,
+  "totale": 1856,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19760,6 +19760,16 @@
       "stato": "calendario_verificato",
       "fonte": "https://www.servecomarchese.it/wp-content/uploads/2026/07/NUOVO-CALENDARIO-DI-RACCOLTA-TARSIA.jpg",
       "nota": "Sezione non domestica con vetro ogni sabato.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "zambrone",
+      "nome": "Zambrone",
+      "provincia": "VV",
+      "gestore": "Tecnew S.r.l.",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.comune.zambrone.vv.it/wp-content/uploads/2024/07/Utenze_commerciali.pdf",
+      "nota": "Calendario specifico attività commerciali.",
       "verificato": "2026-12-12"
     }
   ]
