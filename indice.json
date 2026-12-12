@@ -38913,6 +38913,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "palmi",
+      "nome": "Palmi",
+      "provincia": "RC",
+      "gestore": "MEA · Manna Ecologia Ambiente",
+      "consorzio": "palmi",
+      "lat": 38.357449,
+      "lon": 15.846565,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/palmi/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39866,6 +39883,11 @@
       "gestore": "Company Service S.r.l.",
       "ecocentri": "ecocentri/motta-santa-lucia.json",
       "regole": "regole/motta-santa-lucia.json"
+    },
+    "palmi": {
+      "nome": "MEA · Manna Ecologia Ambiente · Palmi",
+      "gestore": "MEA · Manna Ecologia Ambiente",
+      "ecocentri": "ecocentri/palmi.json"
     }
   },
   "tipi_en": {

@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1839,
+  "totale": 1840,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19600,6 +19600,16 @@
       "stato": "calendario_verificato",
       "fonte": "https://comune.martiranolombardo.cz.it/wp-content/uploads/2025/05/Calendario-Raccolta-Differenziata.pdf",
       "nota": "Calendario esplicitamente condiviso con le utenze commerciali.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "palmi",
+      "nome": "Palmi",
+      "provincia": "RC",
+      "gestore": "MEA · Manna Ecologia Ambiente",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.comune.palmi.rc.it/wp-content/uploads/2026/12/Grandi-Produttori-Dicembre-2026.pdf",
+      "nota": "Calendario specifico grandi produttori.",
       "verificato": "2026-12-12"
     }
   ]
