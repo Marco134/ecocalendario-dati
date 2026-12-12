@@ -27092,6 +27092,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "martirano-lombardo",
+      "nome": "Martirano Lombardo",
+      "provincia": "CZ",
+      "gestore": "Company Service S.r.l.",
+      "consorzio": "martirano-lombardo",
+      "lat": 39.074949,
+      "lon": 16.232759,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Attività commerciali",
+          "file": "comuni/martirano-lombardo/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -28079,6 +28096,12 @@
       "gestore": "Tecnew S.r.l.",
       "ecocentri": "ecocentri/crucoli.json",
       "regole": "regole/crucoli.json"
+    },
+    "martirano-lombardo": {
+      "nome": "Company Service S.r.l. · Martirano Lombardo",
+      "gestore": "Company Service S.r.l.",
+      "ecocentri": "ecocentri/martirano-lombardo.json",
+      "regole": "regole/martirano-lombardo.json"
     }
   }
 }

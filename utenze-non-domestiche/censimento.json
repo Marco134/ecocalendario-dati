@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1830,
+  "totale": 1831,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19510,6 +19510,16 @@
       "stato": "fonte_individuata",
       "fonte": "https://www.comune.lappano.cs.it/wp-content/uploads/2026/01/Calendario-Raccolta-Differenziata.pdf",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "martirano-lombardo",
+      "nome": "Martirano Lombardo",
+      "provincia": "CZ",
+      "gestore": "Company Service S.r.l.",
+      "stato": "calendario_verificato",
+      "fonte": "https://comune.martiranolombardo.cz.it/wp-content/uploads/2025/05/Calendario-Raccolta-Differenziata.pdf",
+      "nota": "Calendario esplicitamente condiviso con le utenze commerciali.",
       "verificato": "2026-12-12"
     }
   ]
