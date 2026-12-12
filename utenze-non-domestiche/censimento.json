@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1862,
+  "totale": 1863,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19830,6 +19830,16 @@
       "stato": "fonte_individuata",
       "fonte": "https://www.comune.atripalda.av.it/download/5376d7eb60eb40bba3ffdc8436656e1b/RACCOLTA%20DIFFERENZIATA-nuovo%20calendario.pdf",
       "nota": "Calendario riservato alle famiglie. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "calvanico",
+      "nome": "Calvanico",
+      "provincia": "SA",
+      "gestore": "Consorzio Campale Stabile",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.comune.calvanico.sa.it/it-it/download/calendario-della-raccolta-rifiuti-275148-31-1450-c2859130816440a4ab67d0ba43e0beab",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }
   ]

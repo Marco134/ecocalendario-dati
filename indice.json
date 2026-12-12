@@ -39324,6 +39324,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "calvanico",
+      "nome": "Calvanico",
+      "provincia": "SA",
+      "gestore": "Consorzio Campale Stabile",
+      "consorzio": "calvanico",
+      "lat": 40.775212,
+      "lon": 14.827944,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/calvanico/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40407,6 +40424,12 @@
       "nome": "Irpiniambiente · Atripalda",
       "gestore": "Irpiniambiente",
       "ecocentri": "ecocentri/atripalda.json"
+    },
+    "calvanico": {
+      "nome": "Consorzio Campale Stabile · Calvanico",
+      "gestore": "Consorzio Campale Stabile",
+      "ecocentri": "ecocentri/calvanico.json",
+      "regole": "regole/calvanico.json"
     }
   },
   "tipi_en": {
