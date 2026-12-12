@@ -38666,6 +38666,30 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "fuscaldo",
+      "nome": "Fuscaldo",
+      "provincia": "CS",
+      "gestore": "Calabra Maceri e Servizi",
+      "consorzio": "fuscaldo",
+      "lat": 39.414294,
+      "lon": 16.029787,
+      "zone": [
+        {
+          "id": "a",
+          "nome": "Zona A sopra SS18",
+          "file": "comuni/fuscaldo/zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "b",
+          "nome": "Zona B sotto SS18",
+          "file": "comuni/fuscaldo/zona-b.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.comune.fuscaldo.cs.it/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-07-at-08.52.13.jpeg"
     }
   ],
   "consorzi": {
@@ -39543,6 +39567,11 @@
       "nome": "M.I.A. Multiservizi Igiene Ambientale S.r.l. · Fiumefreddo Bruzio",
       "gestore": "M.I.A. Multiservizi Igiene Ambientale S.r.l.",
       "ecocentri": "ecocentri/fiumefreddo-bruzio.json"
+    },
+    "fuscaldo": {
+      "nome": "Calabra Maceri e Servizi · Fuscaldo",
+      "gestore": "Calabra Maceri e Servizi",
+      "ecocentri": "ecocentri/fuscaldo.json"
     }
   },
   "tipi_en": {

@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1826,
+  "totale": 1827,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19470,6 +19470,16 @@
       "stato": "fonte_individuata",
       "fonte": "http://www.comune.fiumefreddobruzio.cs.it/wp-content/uploads/2026/03/Calendario-raccoltadifferenziata-Fiumefreddo-Bruzio.pdf",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "fuscaldo",
+      "nome": "Fuscaldo",
+      "provincia": "CS",
+      "gestore": "Calabra Maceri e Servizi",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.comune.fuscaldo.cs.it/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-07-at-08.52.13.jpeg",
+      "nota": "Calendario riservato alle famiglie. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }
   ]
