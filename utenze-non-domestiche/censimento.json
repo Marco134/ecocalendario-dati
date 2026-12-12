@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1820,
+  "totale": 1821,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19410,6 +19410,16 @@
       "stato": "fonte_individuata",
       "fonte": "https://www.ekorusrl.it/userfiles/files/ECO-CALENDARIO-SETTIMANALE-VILLA-S_-GIOVANNI.pdf",
       "nota": "Il calendario settimanale non precisa quali attività possono seguire i turni. Verificare con E-koru al numero 800 964 018.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "buonvicino",
+      "nome": "Buonvicino",
+      "provincia": "CS",
+      "gestore": "M.I.A. Multiservizi Igiene Ambientale S.r.l.",
+      "stato": "fonte_individuata",
+      "fonte": "https://comune.buonvicino.cs.it/wp-content/uploads/2026/10/prot_n_0005736_2026_Calendario-F_R-Buonvicino-1.pdf",
+      "nota": "Il calendario comunale non specifica se le attività seguano le stesse frequenze. Chiedere conferma a M.I.A. allo 0984 463970.",
       "verificato": "2026-12-12"
     }
   ]

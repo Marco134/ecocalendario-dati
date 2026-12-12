@@ -38564,6 +38564,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "buonvicino",
+      "nome": "Buonvicino",
+      "provincia": "CS",
+      "gestore": "M.I.A. Multiservizi Igiene Ambientale S.r.l.",
+      "consorzio": "buonvicino",
+      "lat": 39.690177,
+      "lon": 15.883999,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/buonvicino/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39408,6 +39425,12 @@
       "nome": "E-koru S.r.l. · Villa San Giovanni",
       "gestore": "E-koru S.r.l.",
       "ecocentri": "ecocentri/villa-san-giovanni.json"
+    },
+    "buonvicino": {
+      "nome": "M.I.A. Multiservizi Igiene Ambientale S.r.l. · Buonvicino",
+      "gestore": "M.I.A. Multiservizi Igiene Ambientale S.r.l.",
+      "ecocentri": "ecocentri/buonvicino.json",
+      "regole": "regole/buonvicino.json"
     }
   },
   "tipi_en": {
