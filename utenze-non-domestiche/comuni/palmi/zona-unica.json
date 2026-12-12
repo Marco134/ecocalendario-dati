@@ -118,5 +118,38 @@
   "note": [
     "Nessuna raccolta 8, 25 e 26 dicembre. Plastica indica il multimateriale. Tessili, pannolini, ingombranti e sfalci solo su prenotazione. Farmaci scaduti e pile esauste nei contenitori presso farmacie e tabaccai.",
     "Cartone raccolto in tutte le date indicate, carta anche il 30. Legno il 5, 12 e 19 dicembre."
+  ],
+  "eccezioni": [
+    {
+      "data": "2026-12-08",
+      "tipo": "annullato",
+      "raccolta": "carta"
+    },
+    {
+      "data": "2026-12-25",
+      "tipo": "annullato",
+      "raccolta": "carta"
+    },
+    {
+      "data": "2026-12-25",
+      "tipo": "annullato",
+      "raccolta": "organico"
+    },
+    {
+      "data": "2026-12-25",
+      "tipo": "annullato",
+      "raccolta": "vetro"
+    },
+    {
+      "data": "2026-12-26",
+      "tipo": "annullato",
+      "raccolta": "carta"
+    },
+    {
+      "data": "2026-12-28",
+      "tipo": "spostato",
+      "raccolta": "plastica",
+      "da": "2026-12-26"
+    }
   ]
 }
