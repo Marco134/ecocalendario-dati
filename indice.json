@@ -39032,6 +39032,36 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "rogliano",
+      "nome": "Rogliano",
+      "provincia": "CS",
+      "gestore": "Servizi Ecologici Marchese",
+      "consorzio": "rogliano",
+      "lat": 39.178764,
+      "lon": 16.323409,
+      "zone": [
+        {
+          "id": "rogliano",
+          "nome": "Rogliano",
+          "file": "comuni/rogliano/zona-rogliano.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "balzata",
+          "nome": "Balzata",
+          "file": "comuni/rogliano/zona-balzata.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "saliano",
+          "nome": "Saliano",
+          "file": "comuni/rogliano/zona-saliano.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.servecomarchese.it/rogliano/"
     }
   ],
   "consorzi": {
@@ -40023,6 +40053,11 @@
       "nome": "Ecology Green S.r.l. · Rocca Imperiale",
       "gestore": "Ecology Green S.r.l.",
       "ecocentri": "ecocentri/rocca-imperiale.json"
+    },
+    "rogliano": {
+      "nome": "Servizi Ecologici Marchese · Rogliano",
+      "gestore": "Servizi Ecologici Marchese",
+      "ecocentri": "ecocentri/rogliano.json"
     }
   },
   "tipi_en": {
