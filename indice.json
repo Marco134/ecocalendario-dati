@@ -39341,6 +39341,42 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "casaletto-spartano",
+      "nome": "Casaletto Spartano",
+      "provincia": "SA",
+      "gestore": "SERGEMA S.C.S.",
+      "consorzio": "casaletto-spartano",
+      "lat": 40.150705,
+      "lon": 15.618669,
+      "zone": [
+        {
+          "id": "a",
+          "nome": "Zona A · Casaletto Spartano, Battaglia e case lungo la strada Sisamo-Fortino",
+          "file": "comuni/casaletto-spartano/zona-a.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "b-blu",
+          "nome": "Zona B · Chiapponi, Castagna Grossa, Doga, Varco delle Chiappe, Vallone Secco",
+          "file": "comuni/casaletto-spartano/zona-b-blu.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "b-gialla",
+          "nome": "Zona B · Pantanelle, Sisamo e contrade Montagna di Casaletto",
+          "file": "comuni/casaletto-spartano/zona-b-gialla.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "b-verde",
+          "nome": "Zona B · Serra dell’Edera, Conca, Marano, Mariolomeo, Affonnatore",
+          "file": "comuni/casaletto-spartano/zona-b-verde.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://comune.casalettospartano.sa.it/it/page/portale-della-trasparenza-tari"
     }
   ],
   "consorzi": {
@@ -40430,6 +40466,12 @@
       "gestore": "Consorzio Campale Stabile",
       "ecocentri": "ecocentri/calvanico.json",
       "regole": "regole/calvanico.json"
+    },
+    "casaletto-spartano": {
+      "nome": "SERGEMA S.C.S. · Casaletto Spartano",
+      "gestore": "SERGEMA S.C.S.",
+      "ecocentri": "ecocentri/casaletto-spartano.json",
+      "regole": "regole/casaletto-spartano.json"
     }
   },
   "tipi_en": {
