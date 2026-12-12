@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1831,
+  "totale": 1832,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19520,6 +19520,16 @@
       "stato": "calendario_verificato",
       "fonte": "https://comune.martiranolombardo.cz.it/wp-content/uploads/2025/05/Calendario-Raccolta-Differenziata.pdf",
       "nota": "Calendario esplicitamente condiviso con le utenze commerciali.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "molochio",
+      "nome": "Molochio",
+      "provincia": "RC",
+      "gestore": "ITAL SERV.",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.comune.molochio.rc.it/s3/4142/allegati/calendario-settimanale-in-vigore-dal-19-01-2026.pdf",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }
   ]

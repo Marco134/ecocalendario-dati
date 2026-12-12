@@ -38777,6 +38777,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "molochio",
+      "nome": "Molochio",
+      "provincia": "RC",
+      "gestore": "ITAL SERV.",
+      "consorzio": "molochio",
+      "lat": 38.308445,
+      "lon": 16.031862,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/molochio/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39682,6 +39699,12 @@
       "gestore": "Company Service S.r.l.",
       "ecocentri": "ecocentri/martirano-lombardo.json",
       "regole": "regole/martirano-lombardo.json"
+    },
+    "molochio": {
+      "nome": "ITAL SERV. · Molochio",
+      "gestore": "ITAL SERV.",
+      "ecocentri": "ecocentri/molochio.json",
+      "regole": "regole/molochio.json"
     }
   },
   "tipi_en": {
