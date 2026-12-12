@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1847,
+  "totale": 1848,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19679,6 +19679,16 @@
       "gestore": "Servizi Ecologici Marchese",
       "stato": "fonte_individuata",
       "fonte": "https://www.servecomarchese.it/rogliano/",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "san-ferdinando",
+      "nome": "San Ferdinando",
+      "provincia": "RC",
+      "gestore": "Comune di San Ferdinando",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.comune.sanferdinando.rc.it/s3/6178/allegati/istruzioni-differenziata-sanferdinando-1125.pdf",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }

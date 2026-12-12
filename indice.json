@@ -39062,6 +39062,23 @@
         }
       ],
       "zone_url": "https://www.servecomarchese.it/rogliano/"
+    },
+    {
+      "id": "san-ferdinando",
+      "nome": "San Ferdinando",
+      "provincia": "RC",
+      "gestore": "Comune di San Ferdinando",
+      "consorzio": "san-ferdinando",
+      "lat": 38.48317,
+      "lon": 15.916271,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/san-ferdinando/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40058,6 +40075,12 @@
       "nome": "Servizi Ecologici Marchese · Rogliano",
       "gestore": "Servizi Ecologici Marchese",
       "ecocentri": "ecocentri/rogliano.json"
+    },
+    "san-ferdinando": {
+      "nome": "Comune di San Ferdinando · San Ferdinando",
+      "gestore": "Comune di San Ferdinando",
+      "ecocentri": "ecocentri/san-ferdinando.json",
+      "regole": "regole/san-ferdinando.json"
     }
   },
   "tipi_en": {
