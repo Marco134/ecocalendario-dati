@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1823,
+  "totale": 1824,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19439,6 +19439,16 @@
       "gestore": "Marchese Giosuè Servizi Ecologici",
       "stato": "fonte_individuata",
       "fonte": "https://www.comune.cellara.cs.it/ocmultibinary/download/411/6658/1/dc4aa7b2431e4d06c9f216bead51a0b9.pdf/file/Calendario%2Braccolta%2Bdifferenziata.pdf",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "cittanova",
+      "nome": "Cittanova",
+      "provincia": "RC",
+      "gestore": "Comune di Cittanova",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.comune.cittanova.rc.it/s3/2147/allegati/calendario-2026.pdf",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }

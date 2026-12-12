@@ -38615,6 +38615,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "cittanova",
+      "nome": "Cittanova",
+      "provincia": "RC",
+      "gestore": "Comune di Cittanova",
+      "consorzio": "cittanova",
+      "lat": 38.353949,
+      "lon": 16.080602,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/cittanova/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39475,6 +39492,12 @@
       "nome": "Marchese Giosuè Servizi Ecologici · Cellara",
       "gestore": "Marchese Giosuè Servizi Ecologici",
       "ecocentri": "ecocentri/cellara.json"
+    },
+    "cittanova": {
+      "nome": "Comune di Cittanova · Cittanova",
+      "gestore": "Comune di Cittanova",
+      "ecocentri": "ecocentri/cittanova.json",
+      "regole": "regole/cittanova.json"
     }
   },
   "tipi_en": {
