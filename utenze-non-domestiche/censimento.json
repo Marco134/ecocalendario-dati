@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1832,
+  "totale": 1833,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19529,6 +19529,16 @@
       "gestore": "ITAL SERV.",
       "stato": "fonte_individuata",
       "fonte": "https://www.comune.molochio.rc.it/s3/4142/allegati/calendario-settimanale-in-vigore-dal-19-01-2026.pdf",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "marzi",
+      "nome": "Marzi",
+      "provincia": "CS",
+      "gestore": "Presila Cosentina S.p.A.",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.comune.marzi.cs.it/ocmultibinary/download/369/5678/1/27f34c4a7c04c437b39c49a21c8e0e6b.pdf/file/Opuscolo%2BDifferenziata.pdf",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }

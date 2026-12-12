@@ -38794,6 +38794,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "marzi",
+      "nome": "Marzi",
+      "provincia": "CS",
+      "gestore": "Presila Cosentina S.p.A.",
+      "consorzio": "marzi",
+      "lat": 39.170791,
+      "lon": 16.306396,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/marzi/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39705,6 +39722,12 @@
       "gestore": "ITAL SERV.",
       "ecocentri": "ecocentri/molochio.json",
       "regole": "regole/molochio.json"
+    },
+    "marzi": {
+      "nome": "Presila Cosentina S.p.A. · Marzi",
+      "gestore": "Presila Cosentina S.p.A.",
+      "ecocentri": "ecocentri/marzi.json",
+      "regole": "regole/marzi.json"
     }
   },
   "tipi_en": {
