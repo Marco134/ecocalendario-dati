@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1828,
+  "totale": 1829,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19489,6 +19489,16 @@
       "gestore": "Igea S.r.l.",
       "stato": "fonte_individuata",
       "fonte": "https://www.gizzeriaigea.it/media/attachments/2023/05/12/brochure-rd-gizzeria-modificato-02.03.23.pdf",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "laganadi",
+      "nome": "Laganadi",
+      "provincia": "RC",
+      "gestore": "Muraca S.r.l.",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.comune.laganadi.rc.it/wp-content/uploads/2024/07/Calendario-Differenziata.pdf",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }

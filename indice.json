@@ -38726,6 +38726,23 @@
         }
       ],
       "zone_url": "https://www.gizzeriaigea.it/media/attachments/2023/05/12/brochure-rd-gizzeria-modificato-02.03.23.pdf"
+    },
+    {
+      "id": "laganadi",
+      "nome": "Laganadi",
+      "provincia": "RC",
+      "gestore": "Muraca S.r.l.",
+      "consorzio": "laganadi",
+      "lat": 38.173369,
+      "lon": 15.741395,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/laganadi/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39614,6 +39631,11 @@
       "gestore": "Igea S.r.l.",
       "ecocentri": "ecocentri/gizzeria.json",
       "regole": "regole/gizzeria.json"
+    },
+    "laganadi": {
+      "nome": "Muraca S.r.l. · Laganadi",
+      "gestore": "Muraca S.r.l.",
+      "ecocentri": "ecocentri/laganadi.json"
     }
   },
   "tipi_en": {
