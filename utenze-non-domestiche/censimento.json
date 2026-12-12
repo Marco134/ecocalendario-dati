@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1848,
+  "totale": 1849,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19690,6 +19690,16 @@
       "stato": "fonte_individuata",
       "fonte": "https://www.comune.sanferdinando.rc.it/s3/6178/allegati/istruzioni-differenziata-sanferdinando-1125.pdf",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "sangineto",
+      "nome": "Sangineto",
+      "provincia": "CS",
+      "gestore": "Servizi Ecologici Marchese",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.servecomarchese.it/wp-content/uploads/2026/06/Calendario-estivo-Comune-di-Sangineto-1.pdf",
+      "nota": "UND estive dal 13 luglio al 12 settembre 2026, scadute. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }
   ]

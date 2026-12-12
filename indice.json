@@ -39079,6 +39079,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "sangineto",
+      "nome": "Sangineto",
+      "provincia": "CS",
+      "gestore": "Servizi Ecologici Marchese",
+      "consorzio": "sangineto",
+      "lat": 39.604797,
+      "lon": 15.914882,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/sangineto/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40081,6 +40098,11 @@
       "gestore": "Comune di San Ferdinando",
       "ecocentri": "ecocentri/san-ferdinando.json",
       "regole": "regole/san-ferdinando.json"
+    },
+    "sangineto": {
+      "nome": "Servizi Ecologici Marchese · Sangineto",
+      "gestore": "Servizi Ecologici Marchese",
+      "ecocentri": "ecocentri/sangineto.json"
     }
   },
   "tipi_en": {
