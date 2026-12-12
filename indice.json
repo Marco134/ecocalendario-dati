@@ -38496,6 +38496,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "bruzzano-zeffirio",
+      "nome": "Bruzzano Zeffirio",
+      "provincia": "RC",
+      "gestore": "E-koru S.r.l.",
+      "consorzio": "bruzzano-zeffirio",
+      "lat": 38.013268,
+      "lon": 16.082604,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/bruzzano-zeffirio/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -39320,6 +39337,11 @@
       "nome": "T.R.C. e Servizi · Bonifati",
       "gestore": "T.R.C. e Servizi",
       "ecocentri": "ecocentri/bonifati.json"
+    },
+    "bruzzano-zeffirio": {
+      "nome": "E-koru S.r.l. · Bruzzano Zeffirio",
+      "gestore": "E-koru S.r.l.",
+      "ecocentri": "ecocentri/bruzzano-zeffirio.json"
     }
   },
   "tipi_en": {
