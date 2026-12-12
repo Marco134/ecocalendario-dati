@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-12",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1841,
+  "totale": 1842,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19619,6 +19619,16 @@
       "gestore": "Muraca S.r.l.",
       "stato": "fonte_individuata",
       "fonte": "https://www.comune.noceraterinese.cz.it/nocerater/po/attachment_news.php?id=323",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-12"
+    },
+    {
+      "id": "piane-crati",
+      "nome": "Piane Crati",
+      "provincia": "CS",
+      "gestore": "Servizi Ecologici Marchese",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.servecomarchese.it/wp-content/uploads/2026/06/CALENDARIO-PIANE-CRATI-1-1.jpg",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-12"
     }
