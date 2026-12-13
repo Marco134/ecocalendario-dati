@@ -39826,6 +39826,30 @@
           "valido_al": "2027-01-31"
         }
       ]
+    },
+    {
+      "id": "somma-vesuviana",
+      "nome": "Somma Vesuviana",
+      "provincia": "NA",
+      "gestore": "Langella Mario",
+      "consorzio": "somma-vesuviana",
+      "lat": 40.871615,
+      "lon": 14.436142,
+      "zone": [
+        {
+          "id": "alta",
+          "nome": "Zona alta",
+          "file": "comuni/somma-vesuviana/zona-alta.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "bassa",
+          "nome": "Zona bassa",
+          "file": "comuni/somma-vesuviana/zona-bassa.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.comune.sommavesuviana.na.it/download/a4c65ff101d243d0b406a85e06f7180e/Nuovo%20calendario%20per%20il%20deposito%20dei%20rifiuti%20e%20informazioni%20sul%20servizio%20di%20raccolta.pdf?38c584c770cec1e176b03f289a44f3c0"
     }
   ],
   "consorzi": {
@@ -41076,6 +41100,12 @@
       "gestore": "Irpiniambiente",
       "ecocentri": "ecocentri/sant-angelo-all-esca.json",
       "regole": "regole/sant-angelo-all-esca.json"
+    },
+    "somma-vesuviana": {
+      "nome": "Langella Mario · Somma Vesuviana",
+      "gestore": "Langella Mario",
+      "ecocentri": "ecocentri/somma-vesuviana.json",
+      "regole": "regole/somma-vesuviana.json"
     }
   },
   "tipi_en": {
