@@ -40217,6 +40217,60 @@
         }
       ],
       "zone_url": "https://www.aimag.it/rifiuti/raccolta-rifiuti-come-funziona/raccolta-porta-a-porta-nel-comune-di-novi/"
+    },
+    {
+      "id": "concordia-sulla-secchia",
+      "nome": "Concordia sulla Secchia",
+      "provincia": "MO",
+      "gestore": "AIMAG",
+      "consorzio": "concordia-sulla-secchia",
+      "lat": 44.913174,
+      "lon": 10.983297,
+      "zone": [
+        {
+          "id": "area-urbana-centro",
+          "nome": "Area Urbana Centro",
+          "file": "comuni/concordia-sulla-secchia/zona-area-urbana-centro.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "area-urbana-esterna",
+          "nome": "Area Urbana Esterna",
+          "file": "comuni/concordia-sulla-secchia/zona-area-urbana-esterna.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "togliatti-vivaldi",
+          "nome": "Togliatti -Vivaldi",
+          "file": "comuni/concordia-sulla-secchia/zona-togliatti-vivaldi.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "zai",
+          "nome": "ZAI",
+          "file": "comuni/concordia-sulla-secchia/zona-zai.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "fossa-vallalta",
+          "nome": "Fossa Vallalta",
+          "file": "comuni/concordia-sulla-secchia/zona-fossa-vallalta.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "forese-est",
+          "nome": "Forese Est",
+          "file": "comuni/concordia-sulla-secchia/zona-forese-est.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "forese-ovest",
+          "nome": "Forese Ovest",
+          "file": "comuni/concordia-sulla-secchia/zona-forese-ovest.json",
+          "valido_al": "2027-11-30"
+        }
+      ],
+      "zone_url": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-nel-comune-di-concordia-sulla-secchia-con-sperimentazione-della-tariffa-puntuale/"
     }
   ],
   "consorzi": {
@@ -41545,6 +41599,12 @@
       "gestore": "AIMAG",
       "ecocentri": "ecocentri/novi-di-modena.json",
       "regole": "regole/novi-di-modena.json"
+    },
+    "concordia-sulla-secchia": {
+      "nome": "AIMAG · Concordia sulla Secchia",
+      "gestore": "AIMAG",
+      "ecocentri": "ecocentri/concordia-sulla-secchia.json",
+      "regole": "regole/concordia-sulla-secchia.json"
     }
   },
   "tipi_en": {
