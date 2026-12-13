@@ -39792,6 +39792,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "sant-angelo-a-cupolo",
+      "nome": "Sant'Angelo a Cupolo",
+      "provincia": "BN",
+      "gestore": "S.O.G.E.S.I. S.r.l.",
+      "consorzio": "sant-angelo-a-cupolo",
+      "lat": 41.069118,
+      "lon": 14.80374,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/sant-angelo-a-cupolo/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -41030,6 +41047,12 @@
       "gestore": "General Enterprise S.r.l.",
       "ecocentri": "ecocentri/san-rufo.json",
       "regole": "regole/san-rufo.json"
+    },
+    "sant-angelo-a-cupolo": {
+      "nome": "S.O.G.E.S.I. S.r.l. · Sant'Angelo a Cupolo",
+      "gestore": "S.O.G.E.S.I. S.r.l.",
+      "ecocentri": "ecocentri/sant-angelo-a-cupolo.json",
+      "regole": "regole/sant-angelo-a-cupolo.json"
     }
   },
   "tipi_en": {
