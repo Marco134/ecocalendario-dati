@@ -39775,6 +39775,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "san-rufo",
+      "nome": "San Rufo",
+      "provincia": "SA",
+      "gestore": "General Enterprise S.r.l.",
+      "consorzio": "san-rufo",
+      "lat": 40.43451,
+      "lon": 15.463662,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/san-rufo/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -41007,6 +41024,12 @@
       "gestore": "Lavorgna S.r.l.",
       "ecocentri": "ecocentri/san-lupo.json",
       "regole": "regole/san-lupo.json"
+    },
+    "san-rufo": {
+      "nome": "General Enterprise S.r.l. · San Rufo",
+      "gestore": "General Enterprise S.r.l.",
+      "ecocentri": "ecocentri/san-rufo.json",
+      "regole": "regole/san-rufo.json"
     }
   },
   "tipi_en": {
