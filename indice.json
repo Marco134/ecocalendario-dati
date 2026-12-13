@@ -39690,6 +39690,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "qualiano",
+      "nome": "Qualiano",
+      "provincia": "NA",
+      "gestore": "Qualiano Multiservizi S.r.l.",
+      "consorzio": "qualiano",
+      "lat": 40.918836,
+      "lon": 14.153611,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/qualiano/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40892,6 +40909,12 @@
       "gestore": "Offreda Servizi Ambientali",
       "ecocentri": "ecocentri/presenzano.json",
       "regole": "regole/presenzano.json"
+    },
+    "qualiano": {
+      "nome": "Qualiano Multiservizi S.r.l. · Qualiano",
+      "gestore": "Qualiano Multiservizi S.r.l.",
+      "ecocentri": "ecocentri/qualiano.json",
+      "regole": "regole/qualiano.json"
     }
   },
   "tipi_en": {
