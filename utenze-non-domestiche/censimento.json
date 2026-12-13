@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1895,
+  "totale": 1896,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20160,6 +20160,16 @@
       "stato": "fonte_individuata",
       "fonte": "https://mycity.s3.sbg.io.cloud.ovh.net/4978853/CALENDARIO-VENTICANO-%283%29.pdf",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "vico-equense",
+      "nome": "Vico Equense",
+      "provincia": "NA",
+      "gestore": "Supereco S.r.l.",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.superecosrl.com/public/storage/calendari/calendario%20Vico%20Eq%20utenze%20domestiche.pdf",
+      "nota": "Calendario riservato alle famiglie. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-13"
     }
   ]

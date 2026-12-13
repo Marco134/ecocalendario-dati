@@ -39918,6 +39918,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "vico-equense",
+      "nome": "Vico Equense",
+      "provincia": "NA",
+      "gestore": "Supereco S.r.l.",
+      "consorzio": "vico-equense",
+      "lat": 40.662296,
+      "lon": 14.426382,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/vico-equense/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -41198,6 +41215,12 @@
       "gestore": "Eco Service Soc. Coop.",
       "ecocentri": "ecocentri/venticano.json",
       "regole": "regole/venticano.json"
+    },
+    "vico-equense": {
+      "nome": "Supereco S.r.l. · Vico Equense",
+      "gestore": "Supereco S.r.l.",
+      "ecocentri": "ecocentri/vico-equense.json",
+      "regole": "regole/vico-equense.json"
     }
   },
   "tipi_en": {
