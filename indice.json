@@ -39867,6 +39867,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "striano",
+      "nome": "Striano",
+      "provincia": "NA",
+      "gestore": "DM Technology S.r.l.",
+      "consorzio": "striano",
+      "lat": 40.815855,
+      "lon": 14.576468,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/striano/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -41129,6 +41146,12 @@
       "gestore": "Ecovigilantes Onlus",
       "ecocentri": "ecocentri/sperone.json",
       "regole": "regole/sperone.json"
+    },
+    "striano": {
+      "nome": "DM Technology S.r.l. · Striano",
+      "gestore": "DM Technology S.r.l.",
+      "ecocentri": "ecocentri/striano.json",
+      "regole": "regole/striano.json"
     }
   },
   "tipi_en": {
