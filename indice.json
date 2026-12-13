@@ -40397,6 +40397,180 @@
         }
       ],
       "zone_url": "https://www.aimag.it/rifiuti/raccolta-rifiuti-come-funziona/raccolta-porta-a-porta-nel-comune-di-soliera/"
+    },
+    {
+      "id": "mirandola",
+      "nome": "Mirandola",
+      "provincia": "MO",
+      "gestore": "AIMAG",
+      "consorzio": "mirandola",
+      "lat": 44.887207,
+      "lon": 11.066106,
+      "zone": [
+        {
+          "id": "cividale-urbano",
+          "nome": "Cividale Urbano",
+          "file": "comuni/mirandola/zona-cividale-urbano.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "cividale-forese",
+          "nome": "Cividale Forese",
+          "file": "comuni/mirandola/zona-cividale-forese.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "mortizzuolo-urbano",
+          "nome": "Mortizzuolo Urbano",
+          "file": "comuni/mirandola/zona-mortizzuolo-urbano.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "mortizzuolo-forese",
+          "nome": "Mortizzuolo Forese",
+          "file": "comuni/mirandola/zona-mortizzuolo-forese.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "san-giacomo-crocicchio-zeni",
+          "nome": "San Giacomo Crocicchio Zeni",
+          "file": "comuni/mirandola/zona-san-giacomo-crocicchio-zeni.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "san-giacomo-forese",
+          "nome": "San Giacomo Forese",
+          "file": "comuni/mirandola/zona-san-giacomo-forese.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "san-martino-carano-urbano",
+          "nome": "San Martino Carano Urbano",
+          "file": "comuni/mirandola/zona-san-martino-carano-urbano.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "san-martino-carano-forese",
+          "nome": "San Martino Carano Forese",
+          "file": "comuni/mirandola/zona-san-martino-carano-forese.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "gavello-urbano",
+          "nome": "Gavello Urbano",
+          "file": "comuni/mirandola/zona-gavello-urbano.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "gavello-forese",
+          "nome": "Gavello Forese",
+          "file": "comuni/mirandola/zona-gavello-forese.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "san-martino-spino-urbano",
+          "nome": "San Martino Spino Urbano",
+          "file": "comuni/mirandola/zona-san-martino-spino-urbano.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "san-martino-spino-forese",
+          "nome": "San Martino Spino Forese",
+          "file": "comuni/mirandola/zona-san-martino-spino-forese.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "quarantoli-urbano",
+          "nome": "Quarantoli Urbano",
+          "file": "comuni/mirandola/zona-quarantoli-urbano.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "quarantoli-forese",
+          "nome": "Quarantoli Forese",
+          "file": "comuni/mirandola/zona-quarantoli-forese.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "tramuschio-urbano",
+          "nome": "Tramuschio Urbano",
+          "file": "comuni/mirandola/zona-tramuschio-urbano.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "tramuschio-forese",
+          "nome": "Tramuschio Forese",
+          "file": "comuni/mirandola/zona-tramuschio-forese.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "zai-2-giugno",
+          "nome": "ZAI 2 Giugno",
+          "file": "comuni/mirandola/zona-zai-2-giugno.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "zai-san-giacomo",
+          "nome": "ZAI San Giacomo",
+          "file": "comuni/mirandola/zona-zai-san-giacomo.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "zai-nord",
+          "nome": "ZAI Nord",
+          "file": "comuni/mirandola/zona-zai-nord.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "duomo-e-castello",
+          "nome": "Duomo e Castello",
+          "file": "comuni/mirandola/zona-duomo-e-castello.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "favorita",
+          "nome": "Favorita",
+          "file": "comuni/mirandola/zona-favorita.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "italia",
+          "nome": "Italia",
+          "file": "comuni/mirandola/zona-italia.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "lolli",
+          "nome": "Lolli",
+          "file": "comuni/mirandola/zona-lolli.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "mameli",
+          "nome": "Mameli",
+          "file": "comuni/mirandola/zona-mameli.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "scuole",
+          "nome": "Scuole",
+          "file": "comuni/mirandola/zona-scuole.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "spagnola",
+          "nome": "Spagnola",
+          "file": "comuni/mirandola/zona-spagnola.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "toti",
+          "nome": "Toti",
+          "file": "comuni/mirandola/zona-toti.json",
+          "valido_al": "2027-11-30"
+        }
+      ],
+      "zone_url": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-a-mirandola/"
     }
   ],
   "consorzi": {
@@ -41743,6 +41917,12 @@
       "gestore": "AIMAG",
       "ecocentri": "ecocentri/soliera.json",
       "regole": "regole/soliera.json"
+    },
+    "mirandola": {
+      "nome": "AIMAG · Mirandola",
+      "gestore": "AIMAG",
+      "ecocentri": "ecocentri/mirandola.json",
+      "regole": "regole/mirandola.json"
     }
   },
   "tipi_en": {
