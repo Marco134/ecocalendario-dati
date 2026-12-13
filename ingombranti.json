@@ -10087,7 +10087,7 @@
     },
     {
       "id": "cellara",
-      "nome": "Marchese Giosuè Servizi Ecologici",
+      "nome": "Servizi Ecologici Marchese",
       "gestori": [],
       "comuni": [
         "cellara"
@@ -10258,8 +10258,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE il secondo e quarto giovedì, massimo 3 pezzi per utenza. Prenotare lun–ven 09:00–12:00.",
-      "regole_en": "Bulky items and WEEE on the second and fourth Thursday, up to three items. Book Mon–Fri 09:00–12:00.",
+      "regole": [
+        "Ingombranti e RAEE il secondo e quarto giovedì, massimo 3 pezzi per utenza. Prenotare lun–ven 09:00–12:00."
+      ],
+      "regole_en": [
+        "Bulky items and WEEE on the second and fourth Thursday, up to three items. Book Mon–Fri 09:00–12:00."
+      ],
       "fonte": "https://comune.martiranolombardo.cz.it/wp-content/uploads/2025/05/Calendario-Raccolta-Differenziata.pdf",
       "verificato": "2026-12-12"
     },
@@ -10274,8 +10278,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Massimo 3 pezzi. Ritiro a domicilio su prenotazione telefonica mercoledì 09:00–12:00. Isola ecologica mercoledì 14:00–16:00 e sabato 09:00–11:00.",
-      "regole_en": "Up to three items. Book home pickup on Wednesday 09:00–12:00. Drop off Wed 14:00–16:00 or Sat 09:00–11:00.",
+      "regole": [
+        "Massimo 3 pezzi. Ritiro a domicilio su prenotazione telefonica mercoledì 09:00–12:00. Isola ecologica mercoledì 14:00–16:00 e sabato 09:00–11:00."
+      ],
+      "regole_en": [
+        "Up to three items. Book home pickup on Wednesday 09:00–12:00. Drop off Wed 14:00–16:00 or Sat 09:00–11:00."
+      ],
       "fonte": "https://www.comune.molochio.rc.it/s3/4142/allegati/calendario-settimanale-in-vigore-dal-19-01-2026.pdf",
       "verificato": "2026-12-12"
     },
@@ -10290,8 +10298,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE ogni mese esclusivamente su prenotazione.",
-      "regole_en": "Monthly collection of bulky waste and WEEE by appointment only.",
+      "regole": [
+        "Ingombranti e RAEE ogni mese esclusivamente su prenotazione."
+      ],
+      "regole_en": [
+        "Monthly collection of bulky waste and WEEE by appointment only."
+      ],
       "fonte": "https://www.comune.marzi.cs.it/ocmultibinary/download/369/5678/1/27f34c4a7c04c437b39c49a21c8e0e6b.pdf/file/Opuscolo%2BDifferenziata.pdf",
       "verificato": "2026-12-12"
     },
@@ -10306,8 +10318,12 @@
       "tipo_numero": "telefono",
       "prenota_url": "https://www.servecomarchese.it/mangone/prenotazione-dei-rifiuti-ingombranti-e-raee/",
       "prenotazione": true,
-      "regole": "Prenotare il ritiro gratuito a domicilio con il modulo online. Il gestore comunica la data.",
-      "regole_en": "Book free home collection online. The operator will confirm the date.",
+      "regole": [
+        "Prenotare il ritiro gratuito a domicilio con il modulo online. Il gestore comunica la data."
+      ],
+      "regole_en": [
+        "Book free home collection online. The operator will confirm the date."
+      ],
       "fonte": "https://www.comune.mangone.cs.it/ocmultibinary/download/466/8005/2/07b66a6ccdbd37620e59fd4309a000c8.pdf/file/CALENDARIO%2BANNUALE%2BComune%2Bdi%2BMangone.pdf",
       "verificato": "2026-12-12"
     },
@@ -10322,8 +10338,12 @@
       "tipo_numero": "telefono",
       "prenota_url": "https://www.servecomarchese.it/melissa/prenotazione-dei-rifiuti-ingombranti-e-raee/",
       "prenotazione": true,
-      "regole": "Prenotare il ritiro gratuito a domicilio con il modulo online. Il gestore comunica la data.",
-      "regole_en": "Book free home collection online. The operator will confirm the date.",
+      "regole": [
+        "Prenotare il ritiro gratuito a domicilio con il modulo online. Il gestore comunica la data."
+      ],
+      "regole_en": [
+        "Book free home collection online. The operator will confirm the date."
+      ],
       "fonte": "https://www.servecomarchese.it/wp-content/uploads/2025/07/Calendari-Comuni-App-3.jpg",
       "verificato": "2026-12-12"
     },
@@ -10338,8 +10358,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE il secondo giovedì del mese. Prenotare lun–ven 09:00–13:00, massimo 3 pezzi per utenza.",
-      "regole_en": "Bulky items and WEEE on the second Thursday. Book Mon–Fri 09:00–13:00, up to three items.",
+      "regole": [
+        "Ingombranti e RAEE il secondo giovedì del mese. Prenotare lun–ven 09:00–13:00, massimo 3 pezzi per utenza."
+      ],
+      "regole_en": [
+        "Bulky items and WEEE on the second Thursday. Book Mon–Fri 09:00–13:00, up to three items."
+      ],
       "fonte": "https://www.comune.martirano.cz.it/s3/3900/NewsAttachment/202409091028_Differenziata%20Martirano.pdf",
       "verificato": "2026-12-12"
     },
@@ -10354,8 +10378,12 @@
       "tipo_numero": "telefono",
       "prenota_url": "https://www.servecomarchese.it/luzzi/prenotazione-dei-rifiuti-ingombranti-e-raee/",
       "prenotazione": true,
-      "regole": "Prenotare il ritiro gratuito a domicilio con il modulo online. Il gestore comunica la data. Ingombranti e RAEE, massimo tre pezzi. Lun–ven 10:00–13:00, da cellulare 0984 948394.",
-      "regole_en": "Book free home collection online. The operator will confirm the date.",
+      "regole": [
+        "Prenotare il ritiro gratuito a domicilio con il modulo online. Il gestore comunica la data. Ingombranti e RAEE, massimo tre pezzi. Lun–ven 10:00–13:00, da cellulare 0984 948394."
+      ],
+      "regole_en": [
+        "Book free home collection online. The operator will confirm the date."
+      ],
       "fonte": "https://www.servecomarchese.it/wp-content/uploads/2023/11/Guida-alla-raccolta-Luzzi-app.pdf",
       "verificato": "2026-12-12"
     },
@@ -10370,8 +10398,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE il secondo e quarto giovedì, massimo 3 pezzi per utenza. Prenotare lun–ven 09:00–12:00.",
-      "regole_en": "Bulky items and WEEE on the second and fourth Thursday, up to three items. Book Mon–Fri 09:00–12:00.",
+      "regole": [
+        "Ingombranti e RAEE il secondo e quarto giovedì, massimo 3 pezzi per utenza. Prenotare lun–ven 09:00–12:00."
+      ],
+      "regole_en": [
+        "Bulky items and WEEE on the second and fourth Thursday, up to three items. Book Mon–Fri 09:00–12:00."
+      ],
       "fonte": "https://comune.martiranolombardo.cz.it/wp-content/uploads/2025/05/Calendario-Raccolta-Differenziata.pdf",
       "verificato": "2026-12-12"
     },
@@ -10386,8 +10418,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE il secondo e quarto giovedì, massimo 3 pezzi per utenza. Prenotare lun–ven 09:00–12:00.",
-      "regole_en": "Bulky items and WEEE on the second and fourth Thursday, up to three items. Book Mon–Fri 09:00–12:00.",
+      "regole": [
+        "Ingombranti e RAEE il secondo e quarto giovedì, massimo 3 pezzi per utenza. Prenotare lun–ven 09:00–12:00."
+      ],
+      "regole_en": [
+        "Bulky items and WEEE on the second and fourth Thursday, up to three items. Book Mon–Fri 09:00–12:00."
+      ],
       "fonte": "https://comune.martiranolombardo.cz.it/wp-content/uploads/2025/05/Calendario-Raccolta-Differenziata.pdf",
       "verificato": "2026-12-12"
     },
@@ -10402,8 +10438,12 @@
       "tipo_numero": "telefono",
       "prenota_url": "https://wa.me/393274197021",
       "prenotazione": true,
-      "regole": "Solo messaggi WhatsApp al 3274197021, niente chiamate. Indicare nome, cognome, indirizzo, codice fiscale, elenco e quantità dei pezzi. Attendere la data di esposizione. Il numero telefonico è il centralino comunale.",
-      "regole_en": "Text 3274197021 on WhatsApp only. Provide name, address, tax code and item quantities. Wait for confirmation. The phone number is the municipal switchboard.",
+      "regole": [
+        "Solo messaggi WhatsApp al 3274197021, niente chiamate. Indicare nome, cognome, indirizzo, codice fiscale, elenco e quantità dei pezzi. Attendere la data di esposizione. Il numero telefonico è il centralino comunale."
+      ],
+      "regole_en": [
+        "Text 3274197021 on WhatsApp only. Provide name, address, tax code and item quantities. Wait for confirmation. The phone number is the municipal switchboard."
+      ],
       "fonte": "https://www.comune.palmi.rc.it/wp-content/uploads/2026/12/Privati-Dicembre-2026.pdf",
       "verificato": "2026-12-12"
     },
@@ -10418,8 +10458,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Prenotazioni lun–ven 09:00–13:00. Ingombranti e RAEE il lunedì, anche il mercoledì solo da giugno ad agosto. Sfalci su prenotazione.",
-      "regole_en": "Book Mon–Fri 09:00–13:00. Bulky waste and WEEE on Mondays, also Wednesdays in June–August. Book garden waste separately.",
+      "regole": [
+        "Prenotazioni lun–ven 09:00–13:00. Ingombranti e RAEE il lunedì, anche il mercoledì solo da giugno ad agosto. Sfalci su prenotazione."
+      ],
+      "regole_en": [
+        "Book Mon–Fri 09:00–13:00. Bulky waste and WEEE on Mondays, also Wednesdays in June–August. Book garden waste separately."
+      ],
       "fonte": "https://www.comune.noceraterinese.cz.it/nocerater/po/attachment_news.php?id=323",
       "verificato": "2026-12-12"
     },
@@ -10434,8 +10478,12 @@
       "tipo_numero": "telefono",
       "prenota_url": "https://www.servecomarchese.it/ritiro-ingombranti-piane-crati/",
       "prenotazione": true,
-      "regole": "Modulo online intestato al titolare TARI. Massimo 3 pezzi complessivi tra ingombranti e RAEE.",
-      "regole_en": "Use the online form with the TARI account holder details. Up to three bulky items and appliances in total.",
+      "regole": [
+        "Modulo online intestato al titolare TARI. Massimo 3 pezzi complessivi tra ingombranti e RAEE."
+      ],
+      "regole_en": [
+        "Use the online form with the TARI account holder details. Up to three bulky items and appliances in total."
+      ],
       "fonte": "https://www.servecomarchese.it/wp-content/uploads/2026/06/CALENDARIO-PIANE-CRATI-1-1.jpg",
       "verificato": "2026-12-12"
     },
@@ -10450,8 +10498,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE il mercoledì solo su prenotazione, massimo 3 colli per utenza.",
-      "regole_en": "Bulky items and WEEE on Wednesdays by appointment only, up to three items.",
+      "regole": [
+        "Ingombranti e RAEE il mercoledì solo su prenotazione, massimo 3 colli per utenza."
+      ],
+      "regole_en": [
+        "Bulky items and WEEE on Wednesdays by appointment only, up to three items."
+      ],
       "fonte": "https://www.comune.petiliapolicastro.kr.it/wp-content/uploads/2024/02/Calendario-Raccolta-Differenziata.pdf",
       "verificato": "2026-12-12"
     },
@@ -10466,8 +10518,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti, RAEE e rifiuti ferrosi su prenotazione. Telefonare lunedì, mercoledì e venerdì 08:30–10:30.",
-      "regole_en": "Book bulky items, WEEE and scrap iron by calling Mon, Wed or Fri 08:30–10:30.",
+      "regole": [
+        "Ingombranti, RAEE e rifiuti ferrosi su prenotazione. Telefonare lunedì, mercoledì e venerdì 08:30–10:30."
+      ],
+      "regole_en": [
+        "Book bulky items, WEEE and scrap iron by calling Mon, Wed or Fri 08:30–10:30."
+      ],
       "fonte": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/5345/allegati/raccolta_differenziata.jpg",
       "verificato": "2026-12-12"
     },
@@ -10482,8 +10538,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": false,
-      "regole": "Contattare l’ufficio tecnico comunale per verificare le modalità di ritiro degli ingombranti. L’avviso non specifica il servizio.",
-      "regole_en": "Contact the municipal technical office to check bulky waste collection arrangements.",
+      "regole": [
+        "Contattare l’ufficio tecnico comunale per verificare le modalità di ritiro degli ingombranti. L’avviso non specifica il servizio."
+      ],
+      "regole_en": [
+        "Contact the municipal technical office to check bulky waste collection arrangements."
+      ],
       "fonte": "https://www.comune.plataci.cs.it/Dettaglionews?IDNews=406368",
       "verificato": "2026-12-12"
     },
@@ -10498,8 +10558,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": false,
-      "regole": "Numero verde Ecology Green per informazioni sul servizio porta a porta. Chiedere conferma delle modalità per gli ingombranti.",
-      "regole_en": "Contact Ecology Green to confirm bulky waste arrangements.",
+      "regole": [
+        "Numero verde Ecology Green per informazioni sul servizio porta a porta. Chiedere conferma delle modalità per gli ingombranti."
+      ],
+      "regole_en": [
+        "Contact Ecology Green to confirm bulky waste arrangements."
+      ],
       "fonte": "https://www.comune.roccaimperiale.cs.it/portals/1868/SiscomArchivio/6/Calendario%20Raccolta%20Differenziata%202026.pdf",
       "verificato": "2026-12-12"
     },
@@ -10514,8 +10578,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": false,
-      "regole": "Contattare il numero verde da rete fissa o 0984 948394 da cellulare per confermare il ritiro.",
-      "regole_en": "Call the freephone number from a landline or 0984 948394 from a mobile to check pickup arrangements.",
+      "regole": [
+        "Contattare il numero verde da rete fissa o 0984 948394 da cellulare per confermare il ritiro."
+      ],
+      "regole_en": [
+        "Call the freephone number from a landline or 0984 948394 from a mobile to check pickup arrangements."
+      ],
       "fonte": "https://www.servecomarchese.it/rogliano/",
       "verificato": "2026-12-12"
     },
@@ -10530,8 +10598,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": false,
-      "regole": "Per ingombranti e RAEE rivolgersi al servizio comunale di ritiro tramite il centralino.",
-      "regole_en": "Contact the municipal switchboard for bulky waste and WEEE collection.",
+      "regole": [
+        "Per ingombranti e RAEE rivolgersi al servizio comunale di ritiro tramite il centralino."
+      ],
+      "regole_en": [
+        "Contact the municipal switchboard for bulky waste and WEEE collection."
+      ],
       "fonte": "https://www.comune.sanferdinando.rc.it/s3/6178/allegati/istruzioni-differenziata-sanferdinando-1125.pdf",
       "verificato": "2026-12-12"
     },
@@ -10546,8 +10618,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE a domicilio su prenotazione lun–ven 10:00–13:00, da cellulare 0984 948394.",
-      "regole_en": "Book bulky waste and WEEE pickup Mon–Fri 10:00–13:00. Mobile callers use 0984 948394.",
+      "regole": [
+        "Ingombranti e RAEE a domicilio su prenotazione lun–ven 10:00–13:00, da cellulare 0984 948394."
+      ],
+      "regole_en": [
+        "Book bulky waste and WEEE pickup Mon–Fri 10:00–13:00. Mobile callers use 0984 948394."
+      ],
       "fonte": "https://www.servecomarchese.it/wp-content/uploads/2023/10/10.jpg",
       "verificato": "2026-12-12"
     },
@@ -10562,8 +10638,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Prenotazione presso gli uffici comunali. Il numero indicato è quello del Comune.",
-      "regole_en": "Book at the municipal offices. The number listed is the municipal switchboard.",
+      "regole": [
+        "Prenotazione presso gli uffici comunali. Il numero indicato è quello del Comune."
+      ],
+      "regole_en": [
+        "Book at the municipal offices. The number listed is the municipal switchboard."
+      ],
       "fonte": "https://www.comune.sanluca.rc.it/wp-content/uploads/2025/06/Calendario-SAN-LUCA.pdf",
       "verificato": "2026-12-12"
     },
@@ -10578,8 +10658,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti solo su prenotazione telefonica 09:00–12:00 e 15:00–16:00. Numero verde solo da rete fissa, ufficio di Maida 0961 030830. Anche i RAEE richiedono prenotazione.",
-      "regole_en": "Call 09:00–12:00 or 15:00–16:00 for bulky waste. Freephone from landlines only, Maida office 0961 030830. Book WEEE separately.",
+      "regole": [
+        "Ingombranti solo su prenotazione telefonica 09:00–12:00 e 15:00–16:00. Numero verde solo da rete fissa, ufficio di Maida 0961 030830. Anche i RAEE richiedono prenotazione."
+      ],
+      "regole_en": [
+        "Call 09:00–12:00 or 15:00–16:00 for bulky waste. Freephone from landlines only, Maida office 0961 030830. Book WEEE separately."
+      ],
       "fonte": "https://www.comune.sansostene.cz.it/dam/jcr:f1c4ef60-e57e-4278-abdb-d79c1083dfc0/Calendario_raccolta_2026(1).jpg",
       "verificato": "2026-12-12"
     },
@@ -10594,8 +10678,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": false,
-      "regole": "Contattare il centralino comunale per verificare le modalità di ritiro degli ingombranti.",
-      "regole_en": "Contact the municipal switchboard to check bulky waste collection arrangements.",
+      "regole": [
+        "Contattare il centralino comunale per verificare le modalità di ritiro degli ingombranti."
+      ],
+      "regole_en": [
+        "Contact the municipal switchboard to check bulky waste collection arrangements."
+      ],
       "fonte": "https://www.comune.santostefanodirogliano.cs.it/ocmultibinary/download/335/4998/4/8c127cff3602ddc30392568b039d7ba4.pdf/file/Calendario+Rifiuti+Santo+Stefano.pdf",
       "verificato": "2026-12-12"
     },
@@ -10610,8 +10698,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Prenotazione obbligatoria di ingombranti e RAEE tramite codice QR della locandina o numero verde. Informazioni lun–ven 09:00–12:00 e 15:00–17:00.",
-      "regole_en": "Book bulky waste and WEEE via the poster QR code or freephone. Information Mon–Fri 09:00–12:00 and 15:00–17:00.",
+      "regole": [
+        "Prenotazione obbligatoria di ingombranti e RAEE tramite codice QR della locandina o numero verde. Informazioni lun–ven 09:00–12:00 e 15:00–17:00."
+      ],
+      "regole_en": [
+        "Book bulky waste and WEEE via the poster QR code or freephone. Information Mon–Fri 09:00–12:00 and 15:00–17:00."
+      ],
       "fonte": "https://roccasrl.it/wp-content/uploads/2024/07/locandina-san-mauro-marchesato-724x1024.jpg",
       "verificato": "2026-12-12"
     },
@@ -10626,8 +10718,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ritiro gratuito a domicilio per residenti, massimo 3 pezzi inclusi RAEE. Telefonare lun–ven 09:00–12:00 e 16:00–18:00 indicando misure, quantità e indirizzo.",
-      "regole_en": "Free home pickup for residents, up to three items including WEEE. Call Mon–Fri 09:00–12:00 or 16:00–18:00 with size, quantity and address.",
+      "regole": [
+        "Ritiro gratuito a domicilio per residenti, massimo 3 pezzi inclusi RAEE. Telefonare lun–ven 09:00–12:00 e 16:00–18:00 indicando misure, quantità e indirizzo."
+      ],
+      "regole_en": [
+        "Free home pickup for residents, up to three items including WEEE. Call Mon–Fri 09:00–12:00 or 16:00–18:00 with size, quantity and address."
+      ],
       "fonte": "https://www.comune.serrasanbruno.vv.it/wp-content/uploads/2025/08/Calendario-raccolta-rifiuti.pdf",
       "verificato": "2026-12-12"
     },
@@ -10642,8 +10738,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE a domicilio, massimo 3 pezzi. Lun–ven 10:00–13:00, da cellulare 0984 948394.",
-      "regole_en": "Home collection of bulky waste and WEEE, up to three items. Mon–Fri 10:00–13:00, mobile callers 0984 948394.",
+      "regole": [
+        "Ingombranti e RAEE a domicilio, massimo 3 pezzi. Lun–ven 10:00–13:00, da cellulare 0984 948394."
+      ],
+      "regole_en": [
+        "Home collection of bulky waste and WEEE, up to three items. Mon–Fri 10:00–13:00, mobile callers 0984 948394."
+      ],
       "fonte": "https://www.servecomarchese.it/wp-content/uploads/2026/07/NUOVO-CALENDARIO-DI-RACCOLTA-TARSIA.jpg",
       "verificato": "2026-12-12"
     },
@@ -10658,8 +10758,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Contattare il servizio lunedì, mercoledì e venerdì 10:00–12:00, martedì e giovedì 16:00–18:00.",
-      "regole_en": "Call Mon, Wed and Fri 10:00–12:00 or Tue and Thu 16:00–18:00.",
+      "regole": [
+        "Contattare il servizio lunedì, mercoledì e venerdì 10:00–12:00, martedì e giovedì 16:00–18:00."
+      ],
+      "regole_en": [
+        "Call Mon, Wed and Fri 10:00–12:00 or Tue and Thu 16:00–18:00."
+      ],
       "fonte": "https://www.comune.zambrone.vv.it/wp-content/uploads/2024/07/Utenze_domestiche.pdf",
       "verificato": "2026-12-12"
     },
@@ -10674,8 +10778,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ritiro a domicilio di ingombranti, RAEE, indumenti, sfalci e potature. Prenotare lun–ven 09:00–12:00. Esclusi rifiuti da ristrutturazione.",
-      "regole_en": "Book bulky waste, WEEE, clothing and garden waste collection Mon–Fri 09:00–12:00. No renovation waste.",
+      "regole": [
+        "Ritiro a domicilio di ingombranti, RAEE, indumenti, sfalci e potature. Prenotare lun–ven 09:00–12:00. Esclusi rifiuti da ristrutturazione."
+      ],
+      "regole_en": [
+        "Book bulky waste, WEEE, clothing and garden waste collection Mon–Fri 09:00–12:00. No renovation waste."
+      ],
       "fonte": "https://www.comune.acerno.sa.it/wp-content/uploads/2026/04/fronte.jpg.jpeg",
       "verificato": "2026-12-12"
     },
@@ -10690,8 +10798,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": false,
-      "regole": "Centralino comunale. Verificare le modalità per gli ingombranti, non indicate nella locandina.",
-      "regole_en": "Contact the municipal switchboard to check bulky waste arrangements.",
+      "regole": [
+        "Centralino comunale. Verificare le modalità per gli ingombranti, non indicate nella locandina."
+      ],
+      "regole_en": [
+        "Contact the municipal switchboard to check bulky waste arrangements."
+      ],
       "fonte": "https://www.comune.arpaia.bn.it/download/d6710b5328f246659095274d92accebb/CALENDARIO%20RIFIUTI.jpg?7526ea2ee37f5ee6bf30ddb19d107907",
       "verificato": "2026-12-12"
     },
@@ -10706,8 +10818,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": false,
-      "regole": "Chiedere al Comune le modalità di ritiro degli ingombranti. Numero del centralino.",
-      "regole_en": "Contact the municipal switchboard for bulky waste information.",
+      "regole": [
+        "Chiedere al Comune le modalità di ritiro degli ingombranti. Numero del centralino."
+      ],
+      "regole_en": [
+        "Contact the municipal switchboard for bulky waste information."
+      ],
       "fonte": "https://mycity.s3.sbg.io.cloud.ovh.net/5478020/Rifiuti_Calendario.jpg",
       "verificato": "2026-12-12"
     },
@@ -10722,8 +10838,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti, RAEE e verde a domicilio su prenotazione lun–sab 08:30–13:00. Esporre nel giorno e orario concordati.",
-      "regole_en": "Book bulky waste, WEEE and green waste pickup Mon–Sat 08:30–13:00. Set out as agreed.",
+      "regole": [
+        "Ingombranti, RAEE e verde a domicilio su prenotazione lun–sab 08:30–13:00. Esporre nel giorno e orario concordati."
+      ],
+      "regole_en": [
+        "Book bulky waste, WEEE and green waste pickup Mon–Sat 08:30–13:00. Set out as agreed."
+      ],
       "fonte": "https://www.consorzioigieneevolution.it/wp-content/uploads/2026/06/calendario-brusciano-UD-2026_compressed.pdf",
       "verificato": "2026-12-12"
     },
@@ -10738,8 +10858,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE ultimo sabato del mese su prenotazione. Per il 26 dicembre attendere avviso comunale.",
-      "regole_en": "Book bulky waste and WEEE for the last Saturday. Check the municipal notice for 26 December.",
+      "regole": [
+        "Ingombranti e RAEE ultimo sabato del mese su prenotazione. Per il 26 dicembre attendere avviso comunale."
+      ],
+      "regole_en": [
+        "Book bulky waste and WEEE for the last Saturday. Check the municipal notice for 26 December."
+      ],
       "fonte": "https://comune.arpaise.bn.it/wp-content/uploads/2025/12/528e910e-f172-47a8-bbef-8223da568e9d.pdf",
       "verificato": "2026-12-12"
     },
@@ -10754,8 +10878,12 @@
       "tipo_numero": "telefono",
       "prenota_url": "https://irpiniambiente.it/ritiro-ingombranti-e-raee/",
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE su prenotazione telefonica o modulo online.",
-      "regole_en": "Book bulky waste and WEEE by phone or online.",
+      "regole": [
+        "Ingombranti e RAEE su prenotazione telefonica o modulo online."
+      ],
+      "regole_en": [
+        "Book bulky waste and WEEE by phone or online."
+      ],
       "fonte": "https://www.comune.atripalda.av.it/download/5376d7eb60eb40bba3ffdc8436656e1b/RACCOLTA%20DIFFERENZIATA-nuovo%20calendario.pdf",
       "verificato": "2026-12-12"
     },
@@ -10770,8 +10898,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti, RAEE e sfalci. Telefonare lun–ven 09:00–12:00 al numero verde o allo 0824 381670.",
-      "regole_en": "Call Mon–Fri 09:00–12:00 for bulky waste, WEEE or garden waste. Alternative number 0824 381670.",
+      "regole": [
+        "Ingombranti, RAEE e sfalci. Telefonare lun–ven 09:00–12:00 al numero verde o allo 0824 381670."
+      ],
+      "regole_en": [
+        "Call Mon–Fri 09:00–12:00 for bulky waste, WEEE or garden waste. Alternative number 0824 381670."
+      ],
       "fonte": "https://www.comune.calvanico.sa.it/it-it/download/calendario-della-raccolta-rifiuti-275148-31-1450-c2859130816440a4ab67d0ba43e0beab",
       "verificato": "2026-12-12"
     },
@@ -10786,8 +10918,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": false,
-      "regole": "Contattare SERGEMA per verificare come conferire gli ingombranti. Isola ecologica su prenotazione, lun–ven 09:30–12:30, anche al numero 800189474.",
-      "regole_en": "Contact SERGEMA for bulky waste instructions. Recycling centre by appointment, Mon–Fri 09:30–12:30, also on 800189474.",
+      "regole": [
+        "Contattare SERGEMA per verificare come conferire gli ingombranti. Isola ecologica su prenotazione, lun–ven 09:30–12:30, anche al numero 800189474."
+      ],
+      "regole_en": [
+        "Contact SERGEMA for bulky waste instructions. Recycling centre by appointment, Mon–Fri 09:30–12:30, also on 800189474."
+      ],
       "fonte": "https://cloud.municipiumapp.it/s3/1470/allegati/tari/calendario_20-07-26_definitivo.pdf",
       "verificato": "2026-12-12"
     },
@@ -10802,8 +10938,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ritiro ingombranti ed elettrodomestici il primo lunedì del mese su prenotazione.",
-      "regole_en": "Book bulky waste and appliance collection for the first Monday of the month.",
+      "regole": [
+        "Ritiro ingombranti ed elettrodomestici il primo lunedì del mese su prenotazione."
+      ],
+      "regole_en": [
+        "Book bulky waste and appliance collection for the first Monday of the month."
+      ],
       "fonte": "https://www.comune.castelfranci.av.it/s3/1649/allegati/immagini-e-pdf-news/calendario-area-extra-urbana-2026.pdf",
       "verificato": "2026-12-12"
     },
@@ -10818,8 +10958,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE su prenotazione, massimo 3 pezzi, quarto lunedì mattina del mese. Informazioni 09:00–13:00 e 15:30–17:00.",
-      "regole_en": "Book collection of up to three bulky items or WEEE on the fourth Monday morning. Information 09:00–13:00 and 15:30–17:00.",
+      "regole": [
+        "Ingombranti e RAEE su prenotazione, massimo 3 pezzi, quarto lunedì mattina del mese. Informazioni 09:00–13:00 e 15:30–17:00."
+      ],
+      "regole_en": [
+        "Book collection of up to three bulky items or WEEE on the fourth Monday morning. Information 09:00–13:00 and 15:30–17:00."
+      ],
       "fonte": "https://comune.cautano.bn.it/wp-content/uploads/2024/05/NUOVO-CALENDARIO-RACCOLTA-DIFFERENZIATA-DAL-1-LUGLIO-1.pdf",
       "verificato": "2026-12-12"
     },
@@ -10834,8 +10978,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE a domicilio il primo giovedì del mese. Prenotazione obbligatoria, massimo 3 pezzi. Anche 349 1676462 o info@falconeecologia.com.",
-      "regole_en": "Book up to 3 bulky items or WEEE for the first Thursday of the month. Alternative contact 349 1676462 or info@falconeecologia.com.",
+      "regole": [
+        "Ingombranti e RAEE a domicilio il primo giovedì del mese. Prenotazione obbligatoria, massimo 3 pezzi. Anche 349 1676462 o info@falconeecologia.com."
+      ],
+      "regole_en": [
+        "Book up to 3 bulky items or WEEE for the first Thursday of the month. Alternative contact 349 1676462 or info@falconeecologia.com."
+      ],
       "fonte": "https://www.comune.cerretosannita.bn.it/download/1a13e18df70840ea866f9301aca79464/WhatsApp%20Image%202024-05-30%20at%2017.42.50.jpeg?ffec9cb1e741c4dcbe72465af850bcc8",
       "verificato": "2026-12-12"
     },
@@ -10850,8 +10998,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE a domicilio su prenotazione, massimo 3 pezzi. Informazioni 09:00–13:00 e 15:30–17:00.",
-      "regole_en": "Book home collection of up to 3 bulky items or WEEE. Information 09:00–13:00 and 15:30–17:00.",
+      "regole": [
+        "Ingombranti e RAEE a domicilio su prenotazione, massimo 3 pezzi. Informazioni 09:00–13:00 e 15:30–17:00."
+      ],
+      "regole_en": [
+        "Book home collection of up to 3 bulky items or WEEE. Information 09:00–13:00 and 15:30–17:00."
+      ],
       "fonte": "https://comune.dugenta.bn.it/wp-content/uploads/2024/06/Calendario-Rifiuti-2024.pdf",
       "verificato": "2026-12-12"
     },
@@ -10866,8 +11018,12 @@
       "tipo_numero": "telefono",
       "prenota_url": "https://www.ekasrl.net/ingombranti-ritiro/",
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE al centro di raccolta oppure a domicilio su prenotazione. WhatsApp 345 5572973.",
-      "regole_en": "Take bulky waste and WEEE to the recycling centre or book home collection. WhatsApp 345 5572973.",
+      "regole": [
+        "Ingombranti e RAEE al centro di raccolta oppure a domicilio su prenotazione. WhatsApp 345 5572973."
+      ],
+      "regole_en": [
+        "Take bulky waste and WEEE to the recycling centre or book home collection. WhatsApp 345 5572973."
+      ],
       "fonte": "https://www.comune.futani.sa.it/content/download/335/5865/file/cal-set-futani-2024.pdf",
       "verificato": "2026-12-12"
     },
@@ -10882,8 +11038,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE all’ecocentro o a domicilio su prenotazione al numero verde.",
-      "regole_en": "Bring bulky items and WEEE to the recycling centre or book home collection.",
+      "regole": [
+        "Ingombranti e RAEE all’ecocentro o a domicilio su prenotazione al numero verde."
+      ],
+      "regole_en": [
+        "Bring bulky items and WEEE to the recycling centre or book home collection."
+      ],
       "fonte": "https://foglianise.lavorgnasrl.it/wp-content/uploads/2021/02/119_calendario_utenze_commerciali.pdf",
       "verificato": "2026-12-12"
     },
@@ -10898,8 +11058,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE gratuiti su prenotazione, massimo 3 pezzi per intervento. Chiamare lun–sab 11:00–17:00 o usare l’app Velia Ambiente.",
-      "regole_en": "Free bulky waste and WEEE collection by appointment, up to 3 items per visit. Call Mon–Sat 11:00–17:00 or use the Velia Ambiente app.",
+      "regole": [
+        "Ingombranti e RAEE gratuiti su prenotazione, massimo 3 pezzi per intervento. Chiamare lun–sab 11:00–17:00 o usare l’app Velia Ambiente."
+      ],
+      "regole_en": [
+        "Free bulky waste and WEEE collection by appointment, up to 3 items per visit. Call Mon–Sat 11:00–17:00 or use the Velia Ambiente app."
+      ],
       "fonte": "https://comune.melito.na.it/wp-content/uploads/2024/12/Calendario-di-raccolta-utenza-domestica.pdf",
       "verificato": "2026-12-13"
     },
@@ -10914,8 +11078,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Chiedere al centralino il servizio Ambiente. Ritiro a domicilio per cittadini in regola con la TARI. Comunicare numero e tipo di pezzi. Verificare costi oltre 3 m³ o per più ritiri in due mesi.",
-      "regole_en": "Ask the municipal switchboard for the Environment office. Citizens must be up to date with waste tax. Confirm fees above 3 m³ or for multiple pickups in two months.",
+      "regole": [
+        "Chiedere al centralino il servizio Ambiente. Ritiro a domicilio per cittadini in regola con la TARI. Comunicare numero e tipo di pezzi. Verificare costi oltre 3 m³ o per più ritiri in due mesi."
+      ],
+      "regole_en": [
+        "Ask the municipal switchboard for the Environment office. Citizens must be up to date with waste tax. Confirm fees above 3 m³ or for multiple pickups in two months."
+      ],
       "fonte": "https://comune.melizzano.bn.it/wp-content/uploads/2026/10/regolamento_ingombranti_2026_(1).pdf",
       "verificato": "2026-12-13"
     },
@@ -10930,8 +11098,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ultimo giovedì del mese su prenotazione, anche al numero 800189474 da rete fissa. Vietato il conferimento autonomo all’isola ecologica.",
-      "regole_en": "Book for the last Thursday of the month. Landline users can call 800189474. No direct drop-off at the recycling centre.",
+      "regole": [
+        "Ultimo giovedì del mese su prenotazione, anche al numero 800189474 da rete fissa. Vietato il conferimento autonomo all’isola ecologica."
+      ],
+      "regole_en": [
+        "Book for the last Thursday of the month. Landline users can call 800189474. No direct drop-off at the recycling centre."
+      ],
       "fonte": "https://comune.montesangiacomo.sa.it/wp-content/uploads/2026/07/3.1.D-Calendario-e-orari-raccolta.pdf",
       "verificato": "2026-12-13"
     },
@@ -10946,8 +11118,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE su prenotazione oppure all’isola ecologica, massimo 3 pezzi per categoria. Numero verde lun–ven 09:00–13:00, anche 0825 1728261.",
-      "regole_en": "Book bulky waste and WEEE or use the recycling centre, up to three items per category. Call Mon–Fri 09:00–13:00.",
+      "regole": [
+        "Ingombranti e RAEE su prenotazione oppure all’isola ecologica, massimo 3 pezzi per categoria. Numero verde lun–ven 09:00–13:00, anche 0825 1728261."
+      ],
+      "regole_en": [
+        "Book bulky waste and WEEE or use the recycling centre, up to three items per category. Call Mon–Fri 09:00–13:00."
+      ],
       "fonte": "https://cloud.municipiumapp.it/s3/20111/allegati/uffici-e-servizi/settore-urbanistica-ambiente-e-suap/raccolta-differenziata/calendario-di-conferimento-2026.pdf",
       "verificato": "2026-12-13"
     },
@@ -10962,8 +11138,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE all’isola ecologica o a domicilio il martedì su prenotazione. Numero verde lun–ven 09:00–17:30.",
-      "regole_en": "Take bulky waste and WEEE to the recycling centre or book Tuesday home collection. Call Mon–Fri 09:00–17:30.",
+      "regole": [
+        "Ingombranti e RAEE all’isola ecologica o a domicilio il martedì su prenotazione. Numero verde lun–ven 09:00–17:30."
+      ],
+      "regole_en": [
+        "Take bulky waste and WEEE to the recycling centre or book Tuesday home collection. Call Mon–Fri 09:00–17:30."
+      ],
       "fonte": "https://sarimambiente-arera.com/wp-content/uploads/2026/02/calendario-Montecorvino-Rovella_UTENZE-DOMESTICHE-2026.pdf",
       "verificato": "2026-12-13"
     },
@@ -10978,8 +11158,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Prenotare con Ecoleonardo il ritiro di mobili, ingombranti e RAEE. Non abbandonare i rifiuti in strada.",
-      "regole_en": "Book furniture, bulky waste and WEEE collection with Ecoleonardo. Do not leave items in the street.",
+      "regole": [
+        "Prenotare con Ecoleonardo il ritiro di mobili, ingombranti e RAEE. Non abbandonare i rifiuti in strada."
+      ],
+      "regole_en": [
+        "Book furniture, bulky waste and WEEE collection with Ecoleonardo. Do not leave items in the street."
+      ],
       "fonte": "https://comune.pagodelvallodilauro.av.it/novita/nuovo-calendario-della-raccolta-differenziata-dal-1-dicembre-2026-e-distribuzione-buste/",
       "verificato": "2026-12-13"
     },
@@ -10994,8 +11178,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ritiro gratuito di ingombranti, RAEE e sfalci di potatura su prenotazione. Telefonare lun–ven 09:00–12:30 e 15:00–17:00.",
-      "regole_en": "Book free bulky waste, WEEE and pruning waste collection. Call Mon–Fri 09:00–12:30 and 15:00–17:00.",
+      "regole": [
+        "Ritiro gratuito di ingombranti, RAEE e sfalci di potatura su prenotazione. Telefonare lun–ven 09:00–12:30 e 15:00–17:00."
+      ],
+      "regole_en": [
+        "Book free bulky waste, WEEE and pruning waste collection. Call Mon–Fri 09:00–12:30 and 15:00–17:00."
+      ],
       "fonte": "https://comune.paolisi.bn.it/wp-content/uploads/2024/05/cal_raccolta_paolisi.pdf",
       "verificato": "2026-12-13"
     },
@@ -11010,8 +11198,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti, RAEE, sfalci e potature su richiesta, anche allo 081 8952031. Sfalci e potature in piccoli fasci senza sacco.",
-      "regole_en": "Request bulky waste, WEEE or garden waste collection, also on 081 8952031. Tie pruning waste into small unbagged bundles.",
+      "regole": [
+        "Ingombranti, RAEE, sfalci e potature su richiesta, anche allo 081 8952031. Sfalci e potature in piccoli fasci senza sacco."
+      ],
+      "regole_en": [
+        "Request bulky waste, WEEE or garden waste collection, also on 081 8952031. Tie pruning waste into small unbagged bundles."
+      ],
       "fonte": "https://comune.pastorano.ce.it/wp-content/uploads/2024/01/Cal_Racc_Diff-1.pdf",
       "verificato": "2026-12-13"
     },
@@ -11026,8 +11218,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti mensili su prenotazione. RAEE ogni 15 giorni, confermare la data. Lun–ven 08:30–13:00 e 15:30–18:30, sab 08:30–12:30.",
-      "regole_en": "Book monthly bulky waste collection. Confirm fortnightly WEEE dates. Mon–Fri 08:30–13:00 and 15:30–18:30, Sat 08:30–12:30.",
+      "regole": [
+        "Ingombranti mensili su prenotazione. RAEE ogni 15 giorni, confermare la data. Lun–ven 08:30–13:00 e 15:30–18:30, sab 08:30–12:30."
+      ],
+      "regole_en": [
+        "Book monthly bulky waste collection. Confirm fortnightly WEEE dates. Mon–Fri 08:30–13:00 and 15:30–18:30, Sat 08:30–12:30."
+      ],
       "fonte": "https://mycity.s3.sbg.io.cloud.ovh.net/4618479/CALENDARIO-RACCOLTA-RIFIUTI.pdf",
       "verificato": "2026-12-13"
     },
@@ -11042,8 +11238,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Prenotare ingombranti, RAEE e verde lun–ven 09:00–12:00, mer anche 15:00–17:00, oppure scrivere a ingombrantipompei@win-ecology.it.",
-      "regole_en": "Book bulky items, WEEE and green waste Mon–Fri 09:00–12:00 or Wed 15:00–17:00, or email ingombrantipompei@win-ecology.it.",
+      "regole": [
+        "Prenotare ingombranti, RAEE e verde lun–ven 09:00–12:00, mer anche 15:00–17:00, oppure scrivere a ingombrantipompei@win-ecology.it."
+      ],
+      "regole_en": [
+        "Book bulky items, WEEE and green waste Mon–Fri 09:00–12:00 or Wed 15:00–17:00, or email ingombrantipompei@win-ecology.it."
+      ],
       "fonte": "https://www.win-ecology.it/wp-content/uploads/2022/01/CALENDARIO-UTENZE-DOMESTICHE.pdf",
       "verificato": "2026-12-13"
     },
@@ -11058,8 +11258,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": false,
-      "regole": "Contattare SARIM lun–ven 09:00–17:30 per verificare modalità e disponibilità del ritiro ingombranti.",
-      "regole_en": "Contact SARIM Mon–Fri 09:00–17:30 to confirm bulky waste collection arrangements.",
+      "regole": [
+        "Contattare SARIM lun–ven 09:00–17:30 per verificare modalità e disponibilità del ritiro ingombranti."
+      ],
+      "regole_en": [
+        "Contact SARIM Mon–Fri 09:00–17:30 to confirm bulky waste collection arrangements."
+      ],
       "fonte": "https://pontecagnanofaiano.iswebcloud.it/output_allegato.php?id=1428342",
       "verificato": "2026-12-13"
     },
@@ -11074,8 +11278,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Ingombranti e RAEE su prenotazione, massimo 3 pezzi per volta. Chiamare lun–ven 09:00–12:00.",
-      "regole_en": "Book collection of up to three bulky items or WEEE. Call Mon–Fri 09:00–12:00.",
+      "regole": [
+        "Ingombranti e RAEE su prenotazione, massimo 3 pezzi per volta. Chiamare lun–ven 09:00–12:00."
+      ],
+      "regole_en": [
+        "Book collection of up to three bulky items or WEEE. Call Mon–Fri 09:00–12:00."
+      ],
       "fonte": "https://www.comune.presenzano.ce.it/output_allegato.php?id=1422570",
       "verificato": "2026-12-13"
     },
@@ -11090,14 +11298,18 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": false,
-      "regole": "Consegnare mobili, armadi, divani, scrivanie, letti, materassi e RAEE all’isola ecologica di via Circumvallazione Esterna. Lun–sab 08:00–14:00.",
-      "regole_en": "Take furniture, mattresses and WEEE to the recycling centre in Via Circumvallazione Esterna. Mon–Sat 08:00–14:00.",
+      "regole": [
+        "Consegnare mobili, armadi, divani, scrivanie, letti, materassi e RAEE all’isola ecologica di via Circumvallazione Esterna. Lun–sab 08:00–14:00."
+      ],
+      "regole_en": [
+        "Take furniture, mattresses and WEEE to the recycling centre in Via Circumvallazione Esterna. Mon–Sat 08:00–14:00."
+      ],
       "fonte": "https://qualianomultiservizi.it/index.php/isola-ecologica-comunale/",
       "verificato": "2026-12-13"
     },
     {
       "id": "poggiomarino",
-      "nome": "L’Igiene Urbana Evolution",
+      "nome": "Consorzio L’Igiene Urbana Evolution",
       "gestori": [],
       "comuni": [
         "poggiomarino"
@@ -11106,8 +11318,12 @@
       "tipo_numero": "telefono",
       "prenota_url": null,
       "prenotazione": true,
-      "regole": "Prenotare ingombranti, RAEE e verde fino a 3 unità al numero verde lun–ven 09:00–13:00.",
-      "regole_en": "Book bulky waste, WEEE and green waste for up to three items. Call Mon–Fri 09:00–13:00.",
+      "regole": [
+        "Prenotare ingombranti, RAEE e verde fino a 3 unità al numero verde lun–ven 09:00–13:00."
+      ],
+      "regole_en": [
+        "Book bulky waste, WEEE and green waste for up to three items. Call Mon–Fri 09:00–13:00."
+      ],
       "fonte": "https://www.comune.poggiomarino.na.it/download/27ccb39aa7334bb3ac3933009b022539/20210716_utenze_domestiche_dal_04072021.pdf?e9a6138f8d6042f4d86333fb3c497ba0",
       "verificato": "2026-12-13"
     }
