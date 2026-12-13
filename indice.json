@@ -39622,6 +39622,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "polla",
+      "nome": "Polla",
+      "provincia": "SA",
+      "gestore": "General Enterprise S.r.l.",
+      "consorzio": "polla",
+      "lat": 40.517112,
+      "lon": 15.497962,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/polla/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40800,6 +40817,12 @@
       "gestore": "ECOCE S.r.l.",
       "ecocentri": "ecocentri/pastorano.json",
       "regole": "regole/pastorano.json"
+    },
+    "polla": {
+      "nome": "General Enterprise S.r.l. · Polla",
+      "gestore": "General Enterprise S.r.l.",
+      "ecocentri": "ecocentri/polla.json",
+      "regole": "regole/polla.json"
     }
   },
   "tipi_en": {
