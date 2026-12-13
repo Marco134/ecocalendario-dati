@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "comune": "Campogalliano",
+  "provincia": "MO",
+  "gestore": "AIMAG",
+  "zona": "Urbano Est e ZAI Sud",
+  "valido_dal": "2026-12-13",
+  "valido_al": "2027-03-31",
+  "fonte": "https://www.aimag.it/wp-content/uploads/2026/04/URBANO-EST-ZAI-SUD-UND.pdf",
+  "esposizione": "Esporre i contenitori la sera precedente il ritiro.",
+  "raccolte": {
+    "2026-12-14": [
+      "organico"
+    ],
+    "2026-12-16": [
+      "carta"
+    ],
+    "2026-12-17": [
+      "organico"
+    ],
+    "2026-12-18": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2026-12-21": [
+      "organico"
+    ],
+    "2026-12-24": [
+      "organico"
+    ],
+    "2026-12-26": [
+      "plastica"
+    ],
+    "2026-12-28": [
+      "organico"
+    ],
+    "2026-12-30": [
+      "carta"
+    ],
+    "2026-12-31": [
+      "organico"
+    ],
+    "2027-01-02": [
+      "indifferenziato",
+      "plastica",
+      "vetro"
+    ],
+    "2027-01-04": [
+      "organico"
+    ],
+    "2027-01-07": [
+      "organico"
+    ],
+    "2027-01-08": [
+      "plastica"
+    ],
+    "2027-01-11": [
+      "organico"
+    ],
+    "2027-01-13": [
+      "carta"
+    ],
+    "2027-01-14": [
+      "organico"
+    ],
+    "2027-01-15": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-01-18": [
+      "organico"
+    ],
+    "2027-01-21": [
+      "organico"
+    ],
+    "2027-01-22": [
+      "plastica"
+    ],
+    "2027-01-25": [
+      "organico"
+    ],
+    "2027-01-27": [
+      "carta"
+    ],
+    "2027-01-28": [
+      "organico"
+    ],
+    "2027-01-29": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-01-30": [
+      "vetro"
+    ],
+    "2027-02-01": [
+      "organico"
+    ],
+    "2027-02-04": [
+      "organico"
+    ],
+    "2027-02-05": [
+      "plastica"
+    ],
+    "2027-02-08": [
+      "organico"
+    ],
+    "2027-02-10": [
+      "carta"
+    ],
+    "2027-02-11": [
+      "organico"
+    ],
+    "2027-02-12": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-02-15": [
+      "organico"
+    ],
+    "2027-02-18": [
+      "organico"
+    ],
+    "2027-02-19": [
+      "plastica"
+    ],
+    "2027-02-22": [
+      "organico"
+    ],
+    "2027-02-24": [
+      "carta"
+    ],
+    "2027-02-25": [
+      "organico"
+    ],
+    "2027-02-26": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-02-27": [
+      "vetro"
+    ],
+    "2027-03-01": [
+      "organico"
+    ],
+    "2027-03-04": [
+      "organico"
+    ],
+    "2027-03-05": [
+      "plastica"
+    ],
+    "2027-03-08": [
+      "organico"
+    ],
+    "2027-03-10": [
+      "carta"
+    ],
+    "2027-03-11": [
+      "organico"
+    ],
+    "2027-03-12": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-03-15": [
+      "organico"
+    ],
+    "2027-03-18": [
+      "organico"
+    ],
+    "2027-03-19": [
+      "plastica"
+    ],
+    "2027-03-22": [
+      "organico"
+    ],
+    "2027-03-24": [
+      "carta"
+    ],
+    "2027-03-25": [
+      "organico"
+    ],
+    "2027-03-26": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-03-27": [
+      "vetro"
+    ],
+    "2027-03-29": [
+      "organico"
+    ]
+  },
+  "note": [
+    "Imballaggi leggeri in plastica, acciaio e alluminio nel sacco giallo.",
+    "Solo turni ordinari. Per i servizi aggiuntivi contattare AIMAG."
+  ],
+  "eccezioni": [
+    {
+      "data": "2026-12-26",
+      "tipo": "spostato",
+      "raccolta": "plastica",
+      "da": "2026-12-25"
+    },
+    {
+      "data": "2027-01-02",
+      "tipo": "spostato",
+      "raccolta": "indifferenziato",
+      "da": "2027-01-01"
+    },
+    {
+      "data": "2027-01-02",
+      "tipo": "spostato",
+      "raccolta": "plastica",
+      "da": "2027-01-01"
+    }
+  ]
+}

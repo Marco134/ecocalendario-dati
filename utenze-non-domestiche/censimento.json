@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1896,
+  "totale": 1897,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20170,6 +20170,16 @@
       "stato": "fonte_individuata",
       "fonte": "https://www.superecosrl.com/public/storage/calendari/calendario%20Vico%20Eq%20utenze%20domestiche.pdf",
       "nota": "Calendario riservato alle famiglie. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "campogalliano",
+      "nome": "Campogalliano",
+      "provincia": "MO",
+      "gestore": "AIMAG",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-e-tariffa-puntuale-nel-comune-di-campogalliano/",
+      "nota": "Calendari imprese distinti per zona, esclusi i servizi aggiuntivi su richiesta.",
       "verificato": "2026-12-13"
     }
   ]

@@ -39935,6 +39935,48 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "campogalliano",
+      "nome": "Campogalliano",
+      "provincia": "MO",
+      "gestore": "AIMAG",
+      "consorzio": "campogalliano",
+      "lat": 44.690512,
+      "lon": 10.840734,
+      "zone": [
+        {
+          "id": "forese-nord",
+          "nome": "Forese Nord",
+          "file": "comuni/campogalliano/zona-forese-nord.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "forese-ovest-e-sud",
+          "nome": "Forese Ovest e Sud",
+          "file": "comuni/campogalliano/zona-forese-ovest-e-sud.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "panzano-e-saliceto",
+          "nome": "Panzano e Saliceto",
+          "file": "comuni/campogalliano/zona-panzano-e-saliceto.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "urbano-est-e-zai-sud",
+          "nome": "Urbano Est e ZAI Sud",
+          "file": "comuni/campogalliano/zona-urbano-est-e-zai-sud.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "urbano-ovest-e-zai-nord",
+          "nome": "Urbano Ovest e ZAI Nord",
+          "file": "comuni/campogalliano/zona-urbano-ovest-e-zai-nord.json",
+          "valido_al": "2027-03-31"
+        }
+      ],
+      "zone_url": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-e-tariffa-puntuale-nel-comune-di-campogalliano/"
     }
   ],
   "consorzi": {
@@ -41221,6 +41263,12 @@
       "gestore": "Supereco S.r.l.",
       "ecocentri": "ecocentri/vico-equense.json",
       "regole": "regole/vico-equense.json"
+    },
+    "campogalliano": {
+      "nome": "AIMAG · Campogalliano",
+      "gestore": "AIMAG",
+      "ecocentri": "ecocentri/campogalliano.json",
+      "regole": "regole/campogalliano.json"
     }
   },
   "tipi_en": {
