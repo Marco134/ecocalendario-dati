@@ -39520,6 +39520,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "monte-san-giacomo",
+      "nome": "Monte San Giacomo",
+      "provincia": "SA",
+      "gestore": "SERGEMA S.C.S.",
+      "consorzio": "monte-san-giacomo",
+      "lat": 40.344409,
+      "lon": 15.540465,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/monte-san-giacomo/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40662,6 +40679,12 @@
       "gestore": "Ricicla S.r.l.",
       "ecocentri": "ecocentri/melizzano.json",
       "regole": "regole/melizzano.json"
+    },
+    "monte-san-giacomo": {
+      "nome": "SERGEMA S.C.S. · Monte San Giacomo",
+      "gestore": "SERGEMA S.C.S.",
+      "ecocentri": "ecocentri/monte-san-giacomo.json",
+      "regole": "regole/monte-san-giacomo.json"
     }
   },
   "tipi_en": {
