@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1877,
+  "totale": 1878,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19980,6 +19980,16 @@
       "stato": "fonte_individuata",
       "fonte": "https://comune.paolisi.bn.it/wp-content/uploads/2024/05/cal_raccolta_paolisi.pdf",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "pastorano",
+      "nome": "Pastorano",
+      "provincia": "CE",
+      "gestore": "ECOCE S.r.l.",
+      "stato": "fonte_individuata",
+      "fonte": "https://comune.pastorano.ce.it/wp-content/uploads/2024/01/Cal_Racc_Diff-1.pdf",
+      "nota": "Cartone commerciale il venerdì. Da verificare le altre frazioni. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-13"
     }
   ]
