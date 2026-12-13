@@ -27663,6 +27663,48 @@
         }
       ],
       "zone_url": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-nel-comune-di-san-possidonio-con-sperimentazione-della-tariffa-puntuale/"
+    },
+    {
+      "id": "san-prospero",
+      "nome": "San Prospero",
+      "provincia": "MO",
+      "gestore": "AIMAG",
+      "consorzio": "san-prospero",
+      "lat": 44.789671,
+      "lon": 11.0221,
+      "zone": [
+        {
+          "id": "chiletti-e-della-pace",
+          "nome": "Chiletti e della Pace",
+          "file": "comuni/san-prospero/zona-chiletti-e-della-pace.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "forese-est",
+          "nome": "Forese Est",
+          "file": "comuni/san-prospero/zona-forese-est.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "forese-ovest",
+          "nome": "Forese Ovest",
+          "file": "comuni/san-prospero/zona-forese-ovest.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "frazioni",
+          "nome": "Frazioni",
+          "file": "comuni/san-prospero/zona-frazioni.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "zai-canaletto",
+          "nome": "ZAI Canaletto",
+          "file": "comuni/san-prospero/zona-zai-canaletto.json",
+          "valido_al": "2027-11-30"
+        }
+      ],
+      "zone_url": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/comune-san-prospero-raccolta-porta-porta-applicazione-della-tariffa-puntuale/"
     }
   ],
   "consorzi": {
@@ -28815,6 +28857,12 @@
       "gestore": "AIMAG",
       "ecocentri": "ecocentri/san-possidonio.json",
       "regole": "regole/san-possidonio.json"
+    },
+    "san-prospero": {
+      "nome": "AIMAG · San Prospero",
+      "gestore": "AIMAG",
+      "ecocentri": "ecocentri/san-prospero.json",
+      "regole": "regole/san-prospero.json"
     }
   }
 }
