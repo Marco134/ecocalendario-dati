@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1891,
+  "totale": 1892,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20120,6 +20120,16 @@
       "stato": "fonte_individuata",
       "fonte": "https://www.comune.sommavesuviana.na.it/download/a4c65ff101d243d0b406a85e06f7180e/Nuovo%20calendario%20per%20il%20deposito%20dei%20rifiuti%20e%20informazioni%20sul%20servizio%20di%20raccolta.pdf?38c584c770cec1e176b03f289a44f3c0",
       "nota": "Vetro settimanale solo per bar e ristoranti. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "sperone",
+      "nome": "Sperone",
+      "provincia": "AV",
+      "gestore": "Ecovigilantes Onlus",
+      "stato": "fonte_individuata",
+      "fonte": "https://mycity.s3.sbg.io.cloud.ovh.net/5213293/Calendario-raccolta-differenziata-nel-Comune-di-Sperone.jpg",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-13"
     }
   ]
