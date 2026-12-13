@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "comune": "Carpi",
+  "provincia": "MO",
+  "gestore": "AIMAG",
+  "zona": "Cortile Forese",
+  "valido_dal": "2026-12-13",
+  "valido_al": "2027-03-31",
+  "fonte": "https://www.aimag.it/wp-content/uploads/2026/04/CORTILE-FORESE-UND.pdf",
+  "esposizione": "Esporre i contenitori la sera precedente il ritiro.",
+  "raccolte": {
+    "2026-12-14": [
+      "organico"
+    ],
+    "2026-12-18": [
+      "plastica",
+      "carta"
+    ],
+    "2026-12-21": [
+      "organico"
+    ],
+    "2026-12-22": [
+      "indifferenziato"
+    ],
+    "2026-12-28": [
+      "organico"
+    ],
+    "2026-12-29": [
+      "carta"
+    ],
+    "2026-12-31": [
+      "plastica"
+    ],
+    "2027-01-04": [
+      "organico"
+    ],
+    "2027-01-05": [
+      "indifferenziato",
+      "vetro"
+    ],
+    "2027-01-11": [
+      "organico"
+    ],
+    "2027-01-15": [
+      "plastica",
+      "carta"
+    ],
+    "2027-01-18": [
+      "organico"
+    ],
+    "2027-01-19": [
+      "indifferenziato"
+    ],
+    "2027-01-25": [
+      "organico"
+    ],
+    "2027-01-29": [
+      "plastica",
+      "carta"
+    ],
+    "2027-02-01": [
+      "organico"
+    ],
+    "2027-02-02": [
+      "indifferenziato",
+      "vetro"
+    ],
+    "2027-02-08": [
+      "organico"
+    ],
+    "2027-02-12": [
+      "plastica",
+      "carta"
+    ],
+    "2027-02-15": [
+      "organico"
+    ],
+    "2027-02-16": [
+      "indifferenziato"
+    ],
+    "2027-02-22": [
+      "organico"
+    ],
+    "2027-02-26": [
+      "plastica",
+      "carta"
+    ],
+    "2027-03-01": [
+      "organico"
+    ],
+    "2027-03-02": [
+      "indifferenziato",
+      "vetro"
+    ],
+    "2027-03-08": [
+      "organico"
+    ],
+    "2027-03-12": [
+      "plastica",
+      "carta"
+    ],
+    "2027-03-15": [
+      "organico"
+    ],
+    "2027-03-16": [
+      "indifferenziato"
+    ],
+    "2027-03-22": [
+      "organico"
+    ],
+    "2027-03-26": [
+      "plastica",
+      "carta"
+    ],
+    "2027-03-29": [
+      "organico"
+    ],
+    "2027-03-30": [
+      "indifferenziato",
+      "vetro"
+    ]
+  },
+  "note": [
+    "Imballaggi leggeri in plastica, acciaio e alluminio nel sacco giallo.",
+    "Solo turni ordinari. Per i servizi aggiuntivi contattare AIMAG."
+  ],
+  "eccezioni": [
+    {
+      "data": "2026-12-31",
+      "tipo": "spostato",
+      "raccolta": "plastica",
+      "da": "2027-01-01"
+    },
+    {
+      "data": "2026-12-29",
+      "tipo": "spostato",
+      "raccolta": "carta",
+      "da": "2027-01-01"
+    }
+  ]
+}

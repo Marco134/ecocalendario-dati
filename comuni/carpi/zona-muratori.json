@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "comune": "Carpi",
+  "provincia": "MO",
+  "gestore": "AIMAG",
+  "zona": "Muratori",
+  "valido_dal": "2026-12-13",
+  "valido_al": "2027-03-31",
+  "fonte": "https://www.aimag.it/wp-content/uploads/2026/04/MURATORI-UD.pdf",
+  "esposizione": "Esporre i contenitori la sera precedente il ritiro.",
+  "raccolte": {
+    "2026-12-14": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2026-12-15": [
+      "sfalci"
+    ],
+    "2026-12-17": [
+      "organico"
+    ],
+    "2026-12-18": [
+      "plastica"
+    ],
+    "2026-12-21": [
+      "organico"
+    ],
+    "2026-12-22": [
+      "vetro"
+    ],
+    "2026-12-24": [
+      "organico",
+      "plastica"
+    ],
+    "2026-12-28": [
+      "carta",
+      "organico",
+      "indifferenziato"
+    ],
+    "2026-12-31": [
+      "organico",
+      "plastica"
+    ],
+    "2027-01-04": [
+      "organico"
+    ],
+    "2027-01-05": [
+      "sfalci"
+    ],
+    "2027-01-07": [
+      "organico"
+    ],
+    "2027-01-08": [
+      "plastica",
+      "carta"
+    ],
+    "2027-01-11": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2027-01-12": [
+      "sfalci"
+    ],
+    "2027-01-14": [
+      "organico"
+    ],
+    "2027-01-15": [
+      "plastica"
+    ],
+    "2027-01-18": [
+      "organico"
+    ],
+    "2027-01-19": [
+      "sfalci",
+      "vetro"
+    ],
+    "2027-01-21": [
+      "organico"
+    ],
+    "2027-01-22": [
+      "plastica",
+      "carta"
+    ],
+    "2027-01-25": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2027-01-26": [
+      "sfalci"
+    ],
+    "2027-01-28": [
+      "organico"
+    ],
+    "2027-01-29": [
+      "plastica"
+    ],
+    "2027-02-01": [
+      "organico"
+    ],
+    "2027-02-02": [
+      "sfalci"
+    ],
+    "2027-02-04": [
+      "organico"
+    ],
+    "2027-02-05": [
+      "plastica",
+      "carta"
+    ],
+    "2027-02-08": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2027-02-09": [
+      "sfalci"
+    ],
+    "2027-02-11": [
+      "organico"
+    ],
+    "2027-02-12": [
+      "plastica"
+    ],
+    "2027-02-15": [
+      "organico"
+    ],
+    "2027-02-16": [
+      "sfalci",
+      "vetro"
+    ],
+    "2027-02-18": [
+      "organico"
+    ],
+    "2027-02-19": [
+      "plastica",
+      "carta"
+    ],
+    "2027-02-22": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2027-02-23": [
+      "sfalci"
+    ],
+    "2027-02-25": [
+      "organico"
+    ],
+    "2027-02-26": [
+      "plastica"
+    ],
+    "2027-03-01": [
+      "organico"
+    ],
+    "2027-03-02": [
+      "sfalci"
+    ],
+    "2027-03-04": [
+      "organico"
+    ],
+    "2027-03-05": [
+      "plastica",
+      "carta"
+    ],
+    "2027-03-08": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2027-03-09": [
+      "sfalci"
+    ],
+    "2027-03-11": [
+      "organico"
+    ],
+    "2027-03-12": [
+      "plastica"
+    ],
+    "2027-03-15": [
+      "organico"
+    ],
+    "2027-03-16": [
+      "sfalci",
+      "vetro"
+    ],
+    "2027-03-18": [
+      "organico"
+    ],
+    "2027-03-19": [
+      "plastica",
+      "carta"
+    ],
+    "2027-03-22": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2027-03-23": [
+      "sfalci"
+    ],
+    "2027-03-25": [
+      "organico"
+    ],
+    "2027-03-26": [
+      "plastica"
+    ],
+    "2027-03-29": [
+      "organico"
+    ],
+    "2027-03-30": [
+      "sfalci"
+    ]
+  },
+  "note": [
+    "Imballaggi leggeri in plastica, acciaio e alluminio nel sacco giallo.",
+    "Rifiuti sanitari solo su richiesta. Sfalci e potature sospesi dal 21 dicembre al 3 gennaio compresi."
+  ],
+  "eccezioni": [
+    {
+      "data": "2026-12-24",
+      "tipo": "spostato",
+      "raccolta": "plastica",
+      "da": "2026-12-25"
+    },
+    {
+      "data": "2026-12-28",
+      "tipo": "spostato",
+      "raccolta": "carta",
+      "da": "2026-12-25"
+    },
+    {
+      "data": "2026-12-31",
+      "tipo": "spostato",
+      "raccolta": "plastica",
+      "da": "2027-01-01"
+    }
+  ]
+}

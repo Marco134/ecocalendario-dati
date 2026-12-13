@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "comune": "Carpi",
+  "provincia": "MO",
+  "gestore": "AIMAG",
+  "zona": "Fossoli",
+  "valido_dal": "2026-12-13",
+  "valido_al": "2027-03-31",
+  "fonte": "https://www.aimag.it/wp-content/uploads/2026/04/FOSSOLI-UD.pdf",
+  "esposizione": "Esporre i contenitori la sera precedente il ritiro.",
+  "raccolte": {
+    "2026-12-15": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2026-12-17": [
+      "sfalci"
+    ],
+    "2026-12-18": [
+      "organico",
+      "plastica"
+    ],
+    "2026-12-22": [
+      "organico"
+    ],
+    "2026-12-24": [
+      "plastica"
+    ],
+    "2026-12-28": [
+      "carta"
+    ],
+    "2026-12-29": [
+      "organico",
+      "indifferenziato",
+      "vetro"
+    ],
+    "2026-12-31": [
+      "plastica"
+    ],
+    "2027-01-05": [
+      "organico"
+    ],
+    "2027-01-07": [
+      "sfalci"
+    ],
+    "2027-01-08": [
+      "organico",
+      "plastica",
+      "carta"
+    ],
+    "2027-01-12": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2027-01-14": [
+      "sfalci"
+    ],
+    "2027-01-15": [
+      "organico",
+      "plastica"
+    ],
+    "2027-01-19": [
+      "organico"
+    ],
+    "2027-01-21": [
+      "sfalci"
+    ],
+    "2027-01-22": [
+      "organico",
+      "plastica",
+      "carta"
+    ],
+    "2027-01-26": [
+      "organico",
+      "indifferenziato",
+      "vetro"
+    ],
+    "2027-01-28": [
+      "sfalci"
+    ],
+    "2027-01-29": [
+      "organico",
+      "plastica"
+    ],
+    "2027-02-02": [
+      "organico"
+    ],
+    "2027-02-04": [
+      "sfalci"
+    ],
+    "2027-02-05": [
+      "organico",
+      "plastica",
+      "carta"
+    ],
+    "2027-02-09": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2027-02-11": [
+      "sfalci"
+    ],
+    "2027-02-12": [
+      "organico",
+      "plastica"
+    ],
+    "2027-02-16": [
+      "organico"
+    ],
+    "2027-02-18": [
+      "sfalci"
+    ],
+    "2027-02-19": [
+      "organico",
+      "plastica",
+      "carta"
+    ],
+    "2027-02-23": [
+      "organico",
+      "indifferenziato",
+      "vetro"
+    ],
+    "2027-02-25": [
+      "sfalci"
+    ],
+    "2027-02-26": [
+      "organico",
+      "plastica"
+    ],
+    "2027-03-02": [
+      "organico"
+    ],
+    "2027-03-04": [
+      "sfalci"
+    ],
+    "2027-03-05": [
+      "organico",
+      "plastica",
+      "carta"
+    ],
+    "2027-03-09": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2027-03-11": [
+      "sfalci"
+    ],
+    "2027-03-12": [
+      "organico",
+      "plastica"
+    ],
+    "2027-03-16": [
+      "organico"
+    ],
+    "2027-03-18": [
+      "sfalci"
+    ],
+    "2027-03-19": [
+      "organico",
+      "plastica",
+      "carta"
+    ],
+    "2027-03-23": [
+      "organico",
+      "indifferenziato",
+      "vetro"
+    ],
+    "2027-03-25": [
+      "sfalci"
+    ],
+    "2027-03-26": [
+      "organico",
+      "plastica"
+    ],
+    "2027-03-30": [
+      "organico"
+    ]
+  },
+  "note": [
+    "Imballaggi leggeri in plastica, acciaio e alluminio nel sacco giallo.",
+    "Rifiuti sanitari solo su richiesta. Sfalci e potature sospesi dal 21 dicembre al 3 gennaio compresi."
+  ],
+  "eccezioni": [
+    {
+      "data": "2026-12-25",
+      "tipo": "annullato",
+      "raccolta": "organico"
+    },
+    {
+      "data": "2026-12-24",
+      "tipo": "spostato",
+      "raccolta": "plastica",
+      "da": "2026-12-25"
+    },
+    {
+      "data": "2026-12-28",
+      "tipo": "spostato",
+      "raccolta": "carta",
+      "da": "2026-12-25"
+    },
+    {
+      "data": "2027-01-01",
+      "tipo": "annullato",
+      "raccolta": "organico"
+    },
+    {
+      "data": "2026-12-31",
+      "tipo": "spostato",
+      "raccolta": "plastica",
+      "da": "2027-01-01"
+    }
+  ]
+}

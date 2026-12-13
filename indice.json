@@ -40571,6 +40571,282 @@
         }
       ],
       "zone_url": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-a-mirandola/"
+    },
+    {
+      "id": "carpi",
+      "nome": "Carpi",
+      "provincia": "MO",
+      "gestore": "AIMAG",
+      "consorzio": "carpi",
+      "lat": 44.78357,
+      "lon": 10.885452,
+      "zone": [
+        {
+          "id": "carducci-de-amicis",
+          "nome": "Carducci – De Amicis",
+          "file": "comuni/carpi/zona-carducci-de-amicis.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "mercato-coperto",
+          "nome": "Mercato Coperto",
+          "file": "comuni/carpi/zona-mercato-coperto.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "fassi",
+          "nome": "Fassi",
+          "file": "comuni/carpi/zona-fassi.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "castello-dei-corsi",
+          "nome": "Castello – Dei Corsi",
+          "file": "comuni/carpi/zona-castello-dei-corsi.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "duomo-rocca",
+          "nome": "Duomo – Rocca",
+          "file": "comuni/carpi/zona-duomo-rocca.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "san-francesco",
+          "nome": "San Francesco",
+          "file": "comuni/carpi/zona-san-francesco.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "adamello-graziosi",
+          "nome": "Adamello – Graziosi",
+          "file": "comuni/carpi/zona-adamello-graziosi.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "gioberti",
+          "nome": "Gioberti",
+          "file": "comuni/carpi/zona-gioberti.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "bonasi-costituzione-cavatamoro-esterna",
+          "nome": "Bonasi – Costituzione – Cavata-Moro Esterna",
+          "file": "comuni/carpi/zona-bonasi-costituzione-cavatamoro-esterna.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "brunelleschi",
+          "nome": "Brunelleschi",
+          "file": "comuni/carpi/zona-brunelleschi.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "cattani",
+          "nome": "Cattani",
+          "file": "comuni/carpi/zona-cattani.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "cuneo",
+          "nome": "Cuneo",
+          "file": "comuni/carpi/zona-cuneo.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "repubblica",
+          "nome": "Repubblica",
+          "file": "comuni/carpi/zona-repubblica.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "de-sanctis",
+          "nome": "De Sanctis",
+          "file": "comuni/carpi/zona-de-sanctis.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "fortunato",
+          "nome": "Fortunato",
+          "file": "comuni/carpi/zona-fortunato.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "giovanni-xxiii",
+          "nome": "Giovanni XXIII",
+          "file": "comuni/carpi/zona-giovanni-xxiii.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "leopardi",
+          "nome": "Leopardi",
+          "file": "comuni/carpi/zona-leopardi.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "lincoln",
+          "nome": "Lincoln",
+          "file": "comuni/carpi/zona-lincoln.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "longhena",
+          "nome": "Longhena",
+          "file": "comuni/carpi/zona-longhena.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "iv-novembre",
+          "nome": "IV Novembre",
+          "file": "comuni/carpi/zona-iv-novembre.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "san-bernardino",
+          "nome": "San Bernardino",
+          "file": "comuni/carpi/zona-san-bernardino.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "molinari",
+          "nome": "Molinari",
+          "file": "comuni/carpi/zona-molinari.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "messori-guastalla",
+          "nome": "Messori Guastalla",
+          "file": "comuni/carpi/zona-messori-guastalla.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "mozart",
+          "nome": "Mozart",
+          "file": "comuni/carpi/zona-mozart.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "muratori",
+          "nome": "Muratori",
+          "file": "comuni/carpi/zona-muratori.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "nuova-ponente",
+          "nome": "Nuova Ponente",
+          "file": "comuni/carpi/zona-nuova-ponente.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "pezzana-villa-glori",
+          "nome": "Pezzana – Villa Glori",
+          "file": "comuni/carpi/zona-pezzana-villa-glori.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "prampolini",
+          "nome": "Prampolini",
+          "file": "comuni/carpi/zona-prampolini.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "ramazzini-due-ponti",
+          "nome": "Ramazzini – Due Ponti",
+          "file": "comuni/carpi/zona-ramazzini-due-ponti.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "roosevelt",
+          "nome": "Roosevelt",
+          "file": "comuni/carpi/zona-roosevelt.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "san-giorgio",
+          "nome": "San Giorgio",
+          "file": "comuni/carpi/zona-san-giorgio.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "marx",
+          "nome": "Marx",
+          "file": "comuni/carpi/zona-marx.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "zai-chimica-zai-morbidina",
+          "nome": "ZAI Chimica – ZAI Morbidina",
+          "file": "comuni/carpi/zona-zai-chimica-zai-morbidina.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "zai-cibeno",
+          "nome": "ZAI Cibeno",
+          "file": "comuni/carpi/zona-zai-cibeno.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "zai-commercio",
+          "nome": "ZAI Commercio",
+          "file": "comuni/carpi/zona-zai-commercio.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "zai-quartirolo",
+          "nome": "ZAI Quartirolo",
+          "file": "comuni/carpi/zona-zai-quartirolo.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "santa-croce-gargallo-e-cantone",
+          "nome": "Santa Croce, Gargallo e Cantone",
+          "file": "comuni/carpi/zona-santa-croce-gargallo-e-cantone.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "budrione-e-migliarina",
+          "nome": "Budrione e Migliarina",
+          "file": "comuni/carpi/zona-budrione-e-migliarina.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "fossoli",
+          "nome": "Fossoli",
+          "file": "comuni/carpi/zona-fossoli.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "fossoli-zai",
+          "nome": "Fossoli ZAI",
+          "file": "comuni/carpi/zona-fossoli-zai.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "cortile-e-san-marino",
+          "nome": "Cortile e San Marino",
+          "file": "comuni/carpi/zona-cortile-e-san-marino.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "cortile-forese",
+          "nome": "Cortile Forese",
+          "file": "comuni/carpi/zona-cortile-forese.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "forese-nord",
+          "nome": "Forese Nord",
+          "file": "comuni/carpi/zona-forese-nord.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "forese-sud",
+          "nome": "Forese Sud",
+          "file": "comuni/carpi/zona-forese-sud.json",
+          "valido_al": "2027-03-31"
+        }
+      ],
+      "zone_url": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-nel-territorio-di-carpi/"
     }
   ],
   "consorzi": {
@@ -41923,6 +42199,12 @@
       "gestore": "AIMAG",
       "ecocentri": "ecocentri/mirandola.json",
       "regole": "regole/mirandola.json"
+    },
+    "carpi": {
+      "nome": "AIMAG · Carpi",
+      "gestore": "AIMAG",
+      "ecocentri": "ecocentri/carpi.json",
+      "regole": "regole/carpi.json"
     }
   },
   "tipi_en": {

@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "comune": "Carpi",
+  "provincia": "MO",
+  "gestore": "AIMAG",
+  "zona": "San Bernardino",
+  "valido_dal": "2026-12-13",
+  "valido_al": "2027-03-31",
+  "fonte": "https://www.aimag.it/wp-content/uploads/2026/04/SAN-BERNANRDINO-UnD.pdf",
+  "esposizione": "Esporre i contenitori la sera precedente il ritiro.",
+  "raccolte": {
+    "2026-12-14": [
+      "carta"
+    ],
+    "2026-12-15": [
+      "organico",
+      "plastica"
+    ],
+    "2026-12-18": [
+      "organico"
+    ],
+    "2026-12-22": [
+      "organico",
+      "plastica"
+    ],
+    "2026-12-23": [
+      "indifferenziato"
+    ],
+    "2026-12-26": [
+      "vetro"
+    ],
+    "2026-12-28": [
+      "carta"
+    ],
+    "2026-12-29": [
+      "organico",
+      "plastica"
+    ],
+    "2027-01-05": [
+      "organico",
+      "plastica"
+    ],
+    "2027-01-08": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2027-01-11": [
+      "carta"
+    ],
+    "2027-01-12": [
+      "organico",
+      "plastica"
+    ],
+    "2027-01-15": [
+      "organico"
+    ],
+    "2027-01-19": [
+      "organico",
+      "plastica"
+    ],
+    "2027-01-22": [
+      "organico",
+      "indifferenziato",
+      "vetro"
+    ],
+    "2027-01-25": [
+      "carta"
+    ],
+    "2027-01-26": [
+      "organico",
+      "plastica"
+    ],
+    "2027-01-29": [
+      "organico"
+    ],
+    "2027-02-02": [
+      "organico",
+      "plastica"
+    ],
+    "2027-02-05": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2027-02-08": [
+      "carta"
+    ],
+    "2027-02-09": [
+      "organico",
+      "plastica"
+    ],
+    "2027-02-12": [
+      "organico"
+    ],
+    "2027-02-16": [
+      "organico",
+      "plastica"
+    ],
+    "2027-02-19": [
+      "organico",
+      "indifferenziato",
+      "vetro"
+    ],
+    "2027-02-22": [
+      "carta"
+    ],
+    "2027-02-23": [
+      "organico",
+      "plastica"
+    ],
+    "2027-02-26": [
+      "organico"
+    ],
+    "2027-03-02": [
+      "organico",
+      "plastica"
+    ],
+    "2027-03-05": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2027-03-08": [
+      "carta"
+    ],
+    "2027-03-09": [
+      "organico",
+      "plastica"
+    ],
+    "2027-03-12": [
+      "organico"
+    ],
+    "2027-03-16": [
+      "organico",
+      "plastica"
+    ],
+    "2027-03-19": [
+      "organico",
+      "indifferenziato",
+      "vetro"
+    ],
+    "2027-03-22": [
+      "carta"
+    ],
+    "2027-03-23": [
+      "organico",
+      "plastica"
+    ],
+    "2027-03-26": [
+      "organico"
+    ],
+    "2027-03-30": [
+      "organico",
+      "plastica"
+    ]
+  },
+  "note": [
+    "Imballaggi leggeri in plastica, acciaio e alluminio nel sacco giallo.",
+    "Solo turni ordinari. Per i servizi aggiuntivi contattare AIMAG."
+  ],
+  "eccezioni": [
+    {
+      "data": "2026-12-25",
+      "tipo": "annullato",
+      "raccolta": "organico"
+    },
+    {
+      "data": "2026-12-23",
+      "tipo": "spostato",
+      "raccolta": "indifferenziato",
+      "da": "2026-12-25"
+    },
+    {
+      "data": "2026-12-26",
+      "tipo": "spostato",
+      "raccolta": "vetro",
+      "da": "2026-12-25"
+    },
+    {
+      "data": "2027-01-01",
+      "tipo": "annullato",
+      "raccolta": "organico"
+    }
+  ]
+}
