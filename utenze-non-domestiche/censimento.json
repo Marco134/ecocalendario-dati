@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1874,
+  "totale": 1875,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19950,6 +19950,16 @@
       "stato": "calendario_verificato",
       "fonte": "https://cloud.municipiumapp.it/s3/20111/allegati/uffici-e-servizi/settore-urbanistica-ambiente-e-suap/raccolta-differenziata/calendario-di-conferimento-2026.pdf",
       "nota": "Calendario esplicitamente condiviso con le utenze commerciali.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "montecorvino-rovella",
+      "nome": "Montecorvino Rovella",
+      "provincia": "SA",
+      "gestore": "SARIM",
+      "stato": "calendario_verificato",
+      "fonte": "https://sarimambiente-arera.com/wp-content/uploads/2026/02/calendario-Montecorvino-Rovella_UND-2026.pdf",
+      "nota": "Calendario distinto per utenze non domestiche.",
       "verificato": "2026-12-13"
     }
   ]

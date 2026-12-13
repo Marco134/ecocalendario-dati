@@ -27347,6 +27347,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "montecorvino-rovella",
+      "nome": "Montecorvino Rovella",
+      "provincia": "SA",
+      "gestore": "SARIM",
+      "consorzio": "montecorvino-rovella",
+      "lat": 40.695913,
+      "lon": 14.976105,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Attività commerciali",
+          "file": "comuni/montecorvino-rovella/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -28421,6 +28438,12 @@
       "gestore": "DM Technology",
       "ecocentri": "ecocentri/montoro.json",
       "regole": "regole/montoro.json"
+    },
+    "montecorvino-rovella": {
+      "nome": "SARIM · Montecorvino Rovella",
+      "gestore": "SARIM",
+      "ecocentri": "ecocentri/montecorvino-rovella.json",
+      "regole": "regole/montecorvino-rovella.json"
     }
   }
 }
