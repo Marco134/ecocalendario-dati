@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1884,
+  "totale": 1885,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20050,6 +20050,16 @@
       "stato": "calendario_verificato",
       "fonte": "https://www.comune.poggiomarino.na.it/download/0508e5974b77419db9d44f4ef7d33ea0/20210716_utenze_commerciali_dal_04072021.pdf?e9a6138f8d6042f4d86333fb3c497ba0",
       "nota": "Calendario commerciale distinto verificato.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "roccapiemonte",
+      "nome": "Roccapiemonte",
+      "provincia": "SA",
+      "gestore": "Green Attitude S.r.l.",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.comune.roccapiemonte.sa.it/download/82b95105de934044b3846b98907a37b6/Roccapiemonte%20%20UD.pdf?5bbae0d375631b407f78833003c8f9fe",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-13"
     }
   ]

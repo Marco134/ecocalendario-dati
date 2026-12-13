@@ -39724,6 +39724,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "roccapiemonte",
+      "nome": "Roccapiemonte",
+      "provincia": "SA",
+      "gestore": "Green Attitude S.r.l.",
+      "consorzio": "roccapiemonte",
+      "lat": 40.762465,
+      "lon": 14.692375,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/roccapiemonte/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40938,6 +40955,12 @@
       "gestore": "Consorzio L’Igiene Urbana Evolution",
       "ecocentri": "ecocentri/poggiomarino.json",
       "regole": "regole/poggiomarino.json"
+    },
+    "roccapiemonte": {
+      "nome": "Green Attitude S.r.l. · Roccapiemonte",
+      "gestore": "Green Attitude S.r.l.",
+      "ecocentri": "ecocentri/roccapiemonte.json",
+      "regole": "regole/roccapiemonte.json"
     }
   },
   "tipi_en": {
