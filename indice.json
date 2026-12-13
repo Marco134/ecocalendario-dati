@@ -39809,6 +39809,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "sant-angelo-all-esca",
+      "nome": "Sant'Angelo all'Esca",
+      "provincia": "AV",
+      "gestore": "Irpiniambiente",
+      "consorzio": "sant-angelo-all-esca",
+      "lat": 41.006618,
+      "lon": 14.993045,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/sant-angelo-all-esca/zona-unica.json",
+          "valido_al": "2027-01-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -41053,6 +41070,12 @@
       "gestore": "S.O.G.E.S.I. S.r.l.",
       "ecocentri": "ecocentri/sant-angelo-a-cupolo.json",
       "regole": "regole/sant-angelo-a-cupolo.json"
+    },
+    "sant-angelo-all-esca": {
+      "nome": "Irpiniambiente · Sant'Angelo all'Esca",
+      "gestore": "Irpiniambiente",
+      "ecocentri": "ecocentri/sant-angelo-all-esca.json",
+      "regole": "regole/sant-angelo-all-esca.json"
     }
   },
   "tipi_en": {

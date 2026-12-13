@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1889,
+  "totale": 1890,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20100,6 +20100,16 @@
       "stato": "fonte_individuata",
       "fonte": "https://comune.santangeloacupolo.bn.it/wp-content/uploads/2025/03/d)%20calendario%20e%20orari%20raccolta.pdf",
       "nota": "Vetro settimanale solo per bar e ristoranti. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "sant-angelo-all-esca",
+      "nome": "Sant'Angelo all'Esca",
+      "provincia": "AV",
+      "gestore": "Irpiniambiente",
+      "stato": "fonte_individuata",
+      "fonte": "http://comune.santangeloallesca.av.it/wp-content/uploads/2026/07/EcoCalendario2026.pdf",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-13"
     }
   ]
