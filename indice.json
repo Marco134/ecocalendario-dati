@@ -39571,6 +39571,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "pago-del-vallo-di-lauro",
+      "nome": "Pago del Vallo di Lauro",
+      "provincia": "AV",
+      "gestore": "Ecoleonardo SpA",
+      "consorzio": "pago-del-vallo-di-lauro",
+      "lat": 40.897213,
+      "lon": 14.607638,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/pago-del-vallo-di-lauro/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40731,6 +40748,12 @@
       "gestore": "SARIM",
       "ecocentri": "ecocentri/montecorvino-rovella.json",
       "regole": "regole/montecorvino-rovella.json"
+    },
+    "pago-del-vallo-di-lauro": {
+      "nome": "Ecoleonardo SpA · Pago del Vallo di Lauro",
+      "gestore": "Ecoleonardo SpA",
+      "ecocentri": "ecocentri/pago-del-vallo-di-lauro.json",
+      "regole": "regole/pago-del-vallo-di-lauro.json"
     }
   },
   "tipi_en": {

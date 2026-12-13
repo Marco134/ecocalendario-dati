@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1875,
+  "totale": 1876,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19960,6 +19960,16 @@
       "stato": "calendario_verificato",
       "fonte": "https://sarimambiente-arera.com/wp-content/uploads/2026/02/calendario-Montecorvino-Rovella_UND-2026.pdf",
       "nota": "Calendario distinto per utenze non domestiche.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "pago-del-vallo-di-lauro",
+      "nome": "Pago del Vallo di Lauro",
+      "provincia": "AV",
+      "gestore": "Ecoleonardo SpA",
+      "stato": "fonte_individuata",
+      "fonte": "https://comune.pagodelvallodilauro.av.it/novita/nuovo-calendario-della-raccolta-differenziata-dal-1-dicembre-2026-e-distribuzione-buste/",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-13"
     }
   ]
