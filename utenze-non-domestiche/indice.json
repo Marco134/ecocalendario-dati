@@ -27449,6 +27449,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "san-lupo",
+      "nome": "San Lupo",
+      "provincia": "BN",
+      "gestore": "Lavorgna S.r.l.",
+      "consorzio": "san-lupo",
+      "lat": 41.260105,
+      "lon": 14.635629,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Attività commerciali",
+          "file": "comuni/san-lupo/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -28559,6 +28576,12 @@
       "gestore": "Lavorgna S.r.l.",
       "ecocentri": "ecocentri/san-lorenzello.json",
       "regole": "regole/san-lorenzello.json"
+    },
+    "san-lupo": {
+      "nome": "Lavorgna S.r.l. · San Lupo",
+      "gestore": "Lavorgna S.r.l.",
+      "ecocentri": "ecocentri/san-lupo.json",
+      "regole": "regole/san-lupo.json"
     }
   }
 }

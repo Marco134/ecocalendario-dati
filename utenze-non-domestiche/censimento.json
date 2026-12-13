@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1886,
+  "totale": 1887,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20069,6 +20069,16 @@
       "gestore": "Lavorgna S.r.l.",
       "stato": "calendario_verificato",
       "fonte": "https://sanlorenzello.lavorgnasrl.it/wp-content/uploads/2026/06/san_lorenzello_calendario_UND.pdf",
+      "nota": "Calendario separato per le attività.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "san-lupo",
+      "nome": "San Lupo",
+      "provincia": "BN",
+      "gestore": "Lavorgna S.r.l.",
+      "stato": "calendario_verificato",
+      "fonte": "https://sanlupo.lavorgnasrl.it/wp-content/uploads/2023/03/119_calendario-utenze-commerciali-san-lupo.pdf",
       "nota": "Calendario separato per le attività.",
       "verificato": "2026-12-13"
     }
