@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1880,
+  "totale": 1881,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20009,6 +20009,16 @@
       "gestore": "Win Ecology",
       "stato": "calendario_verificato",
       "fonte": "https://www.win-ecology.it/wp-content/uploads/2022/01/CALENDARIO-UTENZE-COMMERCIALI.pdf",
+      "nota": "Calendario commerciale distinto verificato.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "pontecagnano-faiano",
+      "nome": "Pontecagnano Faiano",
+      "provincia": "SA",
+      "gestore": "SARIM",
+      "stato": "calendario_verificato",
+      "fonte": "https://pontecagnanofaiano.iswebcloud.it/output_allegato.php?id=1428343",
       "nota": "Calendario commerciale distinto verificato.",
       "verificato": "2026-12-13"
     }

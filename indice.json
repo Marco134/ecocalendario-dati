@@ -39656,6 +39656,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "pontecagnano-faiano",
+      "nome": "Pontecagnano Faiano",
+      "provincia": "SA",
+      "gestore": "SARIM",
+      "consorzio": "pontecagnano-faiano",
+      "lat": 40.640904,
+      "lon": 14.881882,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/pontecagnano-faiano/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40846,6 +40863,12 @@
       "gestore": "Win Ecology",
       "ecocentri": "ecocentri/pompei.json",
       "regole": "regole/pompei.json"
+    },
+    "pontecagnano-faiano": {
+      "nome": "SARIM · Pontecagnano Faiano",
+      "gestore": "SARIM",
+      "ecocentri": "ecocentri/pontecagnano-faiano.json",
+      "regole": "regole/pontecagnano-faiano.json"
     }
   },
   "tipi_en": {
