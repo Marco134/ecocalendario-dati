@@ -41309,6 +41309,60 @@
         }
       ],
       "zone_url": "https://www.geovest.it/anzola-cittadini/"
+    },
+    {
+      "id": "castel-maggiore",
+      "nome": "Castel Maggiore",
+      "provincia": "BO",
+      "gestore": "GEOVEST",
+      "consorzio": "castel-maggiore",
+      "lat": 44.575685,
+      "lon": 11.36481,
+      "zone": [
+        {
+          "id": "zona-1",
+          "nome": "Zona 1",
+          "file": "comuni/castel-maggiore/zona-zona-1.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-2",
+          "nome": "Zona 2",
+          "file": "comuni/castel-maggiore/zona-zona-2.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-3",
+          "nome": "Zona 3",
+          "file": "comuni/castel-maggiore/zona-zona-3.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-4",
+          "nome": "Zona 4",
+          "file": "comuni/castel-maggiore/zona-zona-4.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-5",
+          "nome": "Zona 5",
+          "file": "comuni/castel-maggiore/zona-zona-5.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-6",
+          "nome": "Zona 6",
+          "file": "comuni/castel-maggiore/zona-zona-6.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-industriale",
+          "nome": "Zona industriale",
+          "file": "comuni/castel-maggiore/zona-zona-industriale.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.geovest.it/castel-maggiore-cittadini/"
     }
   ],
   "consorzi": {
@@ -42781,6 +42835,12 @@
       "gestore": "GEOVEST",
       "ecocentri": "ecocentri/anzola-dell-emilia.json",
       "regole": "regole/anzola-dell-emilia.json"
+    },
+    "castel-maggiore": {
+      "nome": "GEOVEST · Castel Maggiore",
+      "gestore": "GEOVEST",
+      "ecocentri": "ecocentri/castel-maggiore.json",
+      "regole": "regole/castel-maggiore.json"
     }
   },
   "tipi_en": {

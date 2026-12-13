@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1927,
+  "totale": 1928,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20479,6 +20479,16 @@
       "gestore": "GEOVEST",
       "stato": "calendario_verificato",
       "fonte": "https://www.geovest.it/anzola-imprese/",
+      "nota": "Regole per aziende presenti nel calendario di zona. Esclusi servizi su prenotazione.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "castel-maggiore",
+      "nome": "Castel Maggiore",
+      "provincia": "BO",
+      "gestore": "GEOVEST",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.geovest.it/castel-maggiore-imprese/",
       "nota": "Regole per aziende presenti nel calendario di zona. Esclusi servizi su prenotazione.",
       "verificato": "2026-12-13"
     }
