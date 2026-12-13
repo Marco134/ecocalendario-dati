@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1917,
+  "totale": 1926,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20375,6 +20375,96 @@
     {
       "id": "masi-torello",
       "nome": "Masi Torello",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.clarambiente.it/porta-a-porta/ecocalendari/",
+      "nota": "PDF di zona confrontati con API CLARA, inclusi i turni per attività ed esclusi quelli riservati ai bar.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "mesola",
+      "nome": "Mesola",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.clarambiente.it/porta-a-porta/ecocalendari/",
+      "nota": "PDF di zona confrontati con API CLARA, inclusi i turni per attività ed esclusi quelli riservati ai bar.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "ostellato",
+      "nome": "Ostellato",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.clarambiente.it/porta-a-porta/ecocalendari/",
+      "nota": "PDF di zona confrontati con API CLARA, inclusi i turni per attività ed esclusi quelli riservati ai bar.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "poggio-renatico",
+      "nome": "Poggio Renatico",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.clarambiente.it/porta-a-porta/ecocalendari/",
+      "nota": "PDF di zona confrontati con API CLARA, inclusi i turni per attività ed esclusi quelli riservati ai bar.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "portomaggiore",
+      "nome": "Portomaggiore",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.clarambiente.it/porta-a-porta/ecocalendari/",
+      "nota": "PDF di zona confrontati con API CLARA, inclusi i turni per attività ed esclusi quelli riservati ai bar.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "riva-del-po",
+      "nome": "Riva del Po",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.clarambiente.it/porta-a-porta/ecocalendari/",
+      "nota": "PDF di zona confrontati con API CLARA, inclusi i turni per attività ed esclusi quelli riservati ai bar.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "terre-del-reno",
+      "nome": "Terre del Reno",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.clarambiente.it/porta-a-porta/ecocalendari/",
+      "nota": "PDF di zona confrontati con API CLARA, inclusi i turni per attività ed esclusi quelli riservati ai bar.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "tresignana",
+      "nome": "Tresignana",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.clarambiente.it/porta-a-porta/ecocalendari/",
+      "nota": "PDF di zona confrontati con API CLARA, inclusi i turni per attività ed esclusi quelli riservati ai bar.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "vigarano-mainarda",
+      "nome": "Vigarano Mainarda",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.clarambiente.it/porta-a-porta/ecocalendari/",
+      "nota": "PDF di zona confrontati con API CLARA, inclusi i turni per attività ed esclusi quelli riservati ai bar.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "voghiera",
+      "nome": "Voghiera",
       "provincia": "FE",
       "gestore": "CLARA",
       "stato": "calendario_verificato",

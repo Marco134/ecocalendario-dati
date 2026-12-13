@@ -41075,6 +41075,192 @@
         }
       ],
       "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
+    },
+    {
+      "id": "mesola",
+      "nome": "Mesola",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "consorzio": "mesola",
+      "lat": 44.920782,
+      "lon": 12.229224,
+      "zone": [
+        {
+          "id": "z25",
+          "nome": "Z25 · Mesola",
+          "file": "comuni/mesola/zona-z25.json",
+          "valido_al": "2027-06-30"
+        }
+      ],
+      "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
+    },
+    {
+      "id": "ostellato",
+      "nome": "Ostellato",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "consorzio": "ostellato",
+      "lat": 44.745678,
+      "lon": 11.943521,
+      "zone": [
+        {
+          "id": "z31",
+          "nome": "Z31 · Ostellato",
+          "file": "comuni/ostellato/zona-z31.json",
+          "valido_al": "2027-06-30"
+        }
+      ],
+      "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
+    },
+    {
+      "id": "poggio-renatico",
+      "nome": "Poggio Renatico",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "consorzio": "poggio-renatico",
+      "lat": 44.765974,
+      "lon": 11.490111,
+      "zone": [
+        {
+          "id": "z09",
+          "nome": "Z09 · Poggio Renatico capoluogo",
+          "file": "comuni/poggio-renatico/zona-z09.json",
+          "valido_al": "2027-06-30"
+        },
+        {
+          "id": "z10",
+          "nome": "Z10 · Poggio Renatico forese",
+          "file": "comuni/poggio-renatico/zona-z10.json",
+          "valido_al": "2027-06-30"
+        },
+        {
+          "id": "z08pf",
+          "nome": "Z08PF · Poggio Renatico frazioni",
+          "file": "comuni/poggio-renatico/zona-z08pf.json",
+          "valido_al": "2027-06-30"
+        }
+      ],
+      "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
+    },
+    {
+      "id": "portomaggiore",
+      "nome": "Portomaggiore",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "consorzio": "portomaggiore",
+      "lat": 44.699258,
+      "lon": 11.804078,
+      "zone": [
+        {
+          "id": "z33",
+          "nome": "Z33 · Portomaggiore zona 1 (capoluogo)",
+          "file": "comuni/portomaggiore/zona-z33.json",
+          "valido_al": "2027-06-30"
+        },
+        {
+          "id": "z34",
+          "nome": "Z34 · Portomaggiore zona 2 (capoluogo)",
+          "file": "comuni/portomaggiore/zona-z34.json",
+          "valido_al": "2027-06-30"
+        }
+      ],
+      "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
+    },
+    {
+      "id": "riva-del-po",
+      "nome": "Riva del Po",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "consorzio": "riva-del-po",
+      "lat": 44.96047,
+      "lon": 11.894394,
+      "zone": [
+        {
+          "id": "z15",
+          "nome": "Z15 · Riva del Po",
+          "file": "comuni/riva-del-po/zona-z15.json",
+          "valido_al": "2027-06-30"
+        }
+      ],
+      "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
+    },
+    {
+      "id": "terre-del-reno",
+      "nome": "Terre del Reno",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "consorzio": "terre-del-reno",
+      "lat": 44.812155,
+      "lon": 11.404388,
+      "zone": [
+        {
+          "id": "z07",
+          "nome": "Z07 · Sant'Agostino, San Carlo e Dosso",
+          "file": "comuni/terre-del-reno/zona-z07.json",
+          "valido_al": "2027-06-30"
+        },
+        {
+          "id": "z08mi",
+          "nome": "Z08MI · Mirabello",
+          "file": "comuni/terre-del-reno/zona-z08mi.json",
+          "valido_al": "2027-06-30"
+        }
+      ],
+      "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
+    },
+    {
+      "id": "tresignana",
+      "nome": "Tresignana",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "consorzio": "tresignana",
+      "lat": 44.828937,
+      "lon": 11.878917,
+      "zone": [
+        {
+          "id": "z21",
+          "nome": "Z21 · Tresignana",
+          "file": "comuni/tresignana/zona-z21.json",
+          "valido_al": "2027-06-30"
+        }
+      ],
+      "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
+    },
+    {
+      "id": "vigarano-mainarda",
+      "nome": "Vigarano Mainarda",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "consorzio": "vigarano-mainarda",
+      "lat": 44.843422,
+      "lon": 11.494436,
+      "zone": [
+        {
+          "id": "z14",
+          "nome": "Z14 · Vigarano Mainarda",
+          "file": "comuni/vigarano-mainarda/zona-z14.json",
+          "valido_al": "2027-06-30"
+        }
+      ],
+      "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
+    },
+    {
+      "id": "voghiera",
+      "nome": "Voghiera",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "consorzio": "voghiera",
+      "lat": 44.759074,
+      "lon": 11.751132,
+      "zone": [
+        {
+          "id": "z32",
+          "nome": "Z32 · Masi Torello e Voghiera",
+          "file": "comuni/voghiera/zona-z32.json",
+          "valido_al": "2027-06-30"
+        }
+      ],
+      "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
     }
   ],
   "consorzi": {
@@ -42487,6 +42673,60 @@
       "gestore": "CLARA",
       "ecocentri": "ecocentri/masi-torello.json",
       "regole": "regole/masi-torello.json"
+    },
+    "mesola": {
+      "nome": "CLARA · Mesola",
+      "gestore": "CLARA",
+      "ecocentri": "ecocentri/mesola.json",
+      "regole": "regole/mesola.json"
+    },
+    "ostellato": {
+      "nome": "CLARA · Ostellato",
+      "gestore": "CLARA",
+      "ecocentri": "ecocentri/ostellato.json",
+      "regole": "regole/ostellato.json"
+    },
+    "poggio-renatico": {
+      "nome": "CLARA · Poggio Renatico",
+      "gestore": "CLARA",
+      "ecocentri": "ecocentri/poggio-renatico.json",
+      "regole": "regole/poggio-renatico.json"
+    },
+    "portomaggiore": {
+      "nome": "CLARA · Portomaggiore",
+      "gestore": "CLARA",
+      "ecocentri": "ecocentri/portomaggiore.json",
+      "regole": "regole/portomaggiore.json"
+    },
+    "riva-del-po": {
+      "nome": "CLARA · Riva del Po",
+      "gestore": "CLARA",
+      "ecocentri": "ecocentri/riva-del-po.json",
+      "regole": "regole/riva-del-po.json"
+    },
+    "terre-del-reno": {
+      "nome": "CLARA · Terre del Reno",
+      "gestore": "CLARA",
+      "ecocentri": "ecocentri/terre-del-reno.json",
+      "regole": "regole/terre-del-reno.json"
+    },
+    "tresignana": {
+      "nome": "CLARA · Tresignana",
+      "gestore": "CLARA",
+      "ecocentri": "ecocentri/tresignana.json",
+      "regole": "regole/tresignana.json"
+    },
+    "vigarano-mainarda": {
+      "nome": "CLARA · Vigarano Mainarda",
+      "gestore": "CLARA",
+      "ecocentri": "ecocentri/vigarano-mainarda.json",
+      "regole": "regole/vigarano-mainarda.json"
+    },
+    "voghiera": {
+      "nome": "CLARA · Voghiera",
+      "gestore": "CLARA",
+      "ecocentri": "ecocentri/voghiera.json",
+      "regole": "regole/voghiera.json"
     }
   },
   "tipi_en": {
