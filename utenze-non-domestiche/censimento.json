@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1893,
+  "totale": 1894,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20140,6 +20140,16 @@
       "stato": "calendario_verificato",
       "fonte": "https://www.dmtsrl.it/wp-content/uploads/2025/05/Calendario-Striano-UND_05_25.pdf",
       "nota": "Calendario separato per attività commerciali, con esposizione 23:00–02:00.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "torre-del-greco",
+      "nome": "Torre del Greco",
+      "provincia": "NA",
+      "gestore": "Velia Ambiente",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.buttoltorredelgreco.it/i-calendari/",
+      "nota": "Due calendari distinti per comparto food e attività assimilabili.",
       "verificato": "2026-12-13"
     }
   ]

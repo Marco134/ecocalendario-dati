@@ -27483,6 +27483,30 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "torre-del-greco",
+      "nome": "Torre del Greco",
+      "provincia": "NA",
+      "gestore": "Velia Ambiente",
+      "consorzio": "torre-del-greco",
+      "lat": 40.787921,
+      "lon": 14.368281,
+      "zone": [
+        {
+          "id": "food",
+          "nome": "Comparto alimentare",
+          "file": "comuni/torre-del-greco/zona-food.json",
+          "valido_al": "2026-12-31"
+        },
+        {
+          "id": "assimilabili",
+          "nome": "Attività assimilabili alle domestiche",
+          "file": "comuni/torre-del-greco/zona-assimilabili.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://www.buttoltorredelgreco.it/i-calendari/"
     }
   ],
   "consorzi": {
@@ -28605,6 +28629,12 @@
       "gestore": "DM Technology S.r.l.",
       "ecocentri": "ecocentri/striano.json",
       "regole": "regole/striano.json"
+    },
+    "torre-del-greco": {
+      "nome": "Velia Ambiente · Torre del Greco",
+      "gestore": "Velia Ambiente",
+      "ecocentri": "ecocentri/torre-del-greco.json",
+      "regole": "regole/torre-del-greco.json"
     }
   }
 }
