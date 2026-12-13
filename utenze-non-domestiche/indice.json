@@ -27705,6 +27705,48 @@
         }
       ],
       "zone_url": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/comune-san-prospero-raccolta-porta-porta-applicazione-della-tariffa-puntuale/"
+    },
+    {
+      "id": "medolla",
+      "nome": "Medolla",
+      "provincia": "MO",
+      "gestore": "AIMAG",
+      "consorzio": "medolla",
+      "lat": 44.846673,
+      "lon": 11.0676,
+      "zone": [
+        {
+          "id": "genova",
+          "nome": "Genova",
+          "file": "comuni/medolla/zona-genova.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "roma",
+          "nome": "Roma",
+          "file": "comuni/medolla/zona-roma.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "san-matteo",
+          "nome": "San Matteo",
+          "file": "comuni/medolla/zona-san-matteo.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "zai-bruino",
+          "nome": "ZAI-Bruino",
+          "file": "comuni/medolla/zona-zai-bruino.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "forese",
+          "nome": "Forese",
+          "file": "comuni/medolla/zona-forese.json",
+          "valido_al": "2027-11-30"
+        }
+      ],
+      "zone_url": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-a-medolla/"
     }
   ],
   "consorzi": {
@@ -28863,6 +28905,12 @@
       "gestore": "AIMAG",
       "ecocentri": "ecocentri/san-prospero.json",
       "regole": "regole/san-prospero.json"
+    },
+    "medolla": {
+      "nome": "AIMAG · Medolla",
+      "gestore": "AIMAG",
+      "ecocentri": "ecocentri/medolla.json",
+      "regole": "regole/medolla.json"
     }
   }
 }
