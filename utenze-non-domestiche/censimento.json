@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1881,
+  "totale": 1882,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20020,6 +20020,16 @@
       "stato": "calendario_verificato",
       "fonte": "https://pontecagnanofaiano.iswebcloud.it/output_allegato.php?id=1428343",
       "nota": "Calendario commerciale distinto verificato.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "presenzano",
+      "nome": "Presenzano",
+      "provincia": "CE",
+      "gestore": "Offreda Servizi Ambientali",
+      "stato": "fonte_individuata",
+      "fonte": "https://www.comune.presenzano.ce.it/output_allegato.php?id=1422570",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-13"
     }
   ]

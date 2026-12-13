@@ -39673,6 +39673,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "presenzano",
+      "nome": "Presenzano",
+      "provincia": "CE",
+      "gestore": "Offreda Servizi Ambientali",
+      "consorzio": "presenzano",
+      "lat": 41.376619,
+      "lon": 14.07642,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/presenzano/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40869,6 +40886,12 @@
       "gestore": "SARIM",
       "ecocentri": "ecocentri/pontecagnano-faiano.json",
       "regole": "regole/pontecagnano-faiano.json"
+    },
+    "presenzano": {
+      "nome": "Offreda Servizi Ambientali · Presenzano",
+      "gestore": "Offreda Servizi Ambientali",
+      "ecocentri": "ecocentri/presenzano.json",
+      "regole": "regole/presenzano.json"
     }
   },
   "tipi_en": {
