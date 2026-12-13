@@ -27591,6 +27591,42 @@
         }
       ],
       "zone_url": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-e-tariffa-puntuale-nel-comune-di-camposanto/"
+    },
+    {
+      "id": "cavezzo",
+      "nome": "Cavezzo",
+      "provincia": "MO",
+      "gestore": "AIMAG",
+      "consorzio": "cavezzo",
+      "lat": 44.8365,
+      "lon": 11.029435,
+      "zone": [
+        {
+          "id": "area-urbana-nord",
+          "nome": "Area Urbana Nord",
+          "file": "comuni/cavezzo/zona-area-urbana-nord.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "area-urbana-sud-e-zai",
+          "nome": "Area Urbana Sud e ZAI",
+          "file": "comuni/cavezzo/zona-area-urbana-sud-e-zai.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "ponte-motta-santanna",
+          "nome": "Ponte Motta – Sant’anna",
+          "file": "comuni/cavezzo/zona-ponte-motta-santanna.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "forese",
+          "nome": "Forese",
+          "file": "comuni/cavezzo/zona-forese.json",
+          "valido_al": "2027-11-30"
+        }
+      ],
+      "zone_url": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-nel-comune-di-cavezzo-con-sperimentazione-della-tariffa-puntuale/"
     }
   ],
   "consorzi": {
@@ -28731,6 +28767,12 @@
       "gestore": "AIMAG",
       "ecocentri": "ecocentri/camposanto.json",
       "regole": "regole/camposanto.json"
+    },
+    "cavezzo": {
+      "nome": "AIMAG · Cavezzo",
+      "gestore": "AIMAG",
+      "ecocentri": "ecocentri/cavezzo.json",
+      "regole": "regole/cavezzo.json"
     }
   }
 }
