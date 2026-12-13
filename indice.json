@@ -39537,6 +39537,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "montoro",
+      "nome": "Montoro",
+      "provincia": "AV",
+      "gestore": "DM Technology",
+      "consorzio": "montoro",
+      "lat": 40.832876,
+      "lon": 14.791777,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/montoro/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40685,6 +40702,12 @@
       "gestore": "SERGEMA S.C.S.",
       "ecocentri": "ecocentri/monte-san-giacomo.json",
       "regole": "regole/monte-san-giacomo.json"
+    },
+    "montoro": {
+      "nome": "DM Technology · Montoro",
+      "gestore": "DM Technology",
+      "ecocentri": "ecocentri/montoro.json",
+      "regole": "regole/montoro.json"
     }
   },
   "tipi_en": {
