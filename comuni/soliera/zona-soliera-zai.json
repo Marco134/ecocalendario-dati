@@ -1,0 +1,244 @@
+{
+  "schema": 1,
+  "comune": "Soliera",
+  "provincia": "MO",
+  "gestore": "AIMAG",
+  "zona": "Soliera ZAI",
+  "valido_dal": "2026-12-13",
+  "valido_al": "2027-03-31",
+  "fonte": "https://www.aimag.it/wp-content/uploads/2026/04/ZAI-SOLIERA-UD.pdf",
+  "esposizione": "Esporre i contenitori la sera precedente il ritiro.",
+  "raccolte": {
+    "2026-12-14": [
+      "sfalci"
+    ],
+    "2026-12-16": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2026-12-18": [
+      "plastica"
+    ],
+    "2026-12-19": [
+      "organico"
+    ],
+    "2026-12-22": [
+      "plastica"
+    ],
+    "2026-12-23": [
+      "organico"
+    ],
+    "2026-12-26": [
+      "organico"
+    ],
+    "2026-12-28": [
+      "carta"
+    ],
+    "2026-12-30": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2026-12-31": [
+      "vetro"
+    ],
+    "2027-01-02": [
+      "organico"
+    ],
+    "2027-01-04": [
+      "plastica",
+      "sfalci"
+    ],
+    "2027-01-06": [
+      "organico"
+    ],
+    "2027-01-08": [
+      "plastica",
+      "carta"
+    ],
+    "2027-01-09": [
+      "organico"
+    ],
+    "2027-01-11": [
+      "sfalci"
+    ],
+    "2027-01-13": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2027-01-15": [
+      "plastica"
+    ],
+    "2027-01-16": [
+      "organico"
+    ],
+    "2027-01-18": [
+      "sfalci"
+    ],
+    "2027-01-20": [
+      "organico"
+    ],
+    "2027-01-22": [
+      "plastica",
+      "carta"
+    ],
+    "2027-01-23": [
+      "organico"
+    ],
+    "2027-01-25": [
+      "sfalci"
+    ],
+    "2027-01-27": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2027-01-28": [
+      "vetro"
+    ],
+    "2027-01-29": [
+      "plastica"
+    ],
+    "2027-01-30": [
+      "organico"
+    ],
+    "2027-02-01": [
+      "sfalci"
+    ],
+    "2027-02-03": [
+      "organico"
+    ],
+    "2027-02-05": [
+      "plastica",
+      "carta"
+    ],
+    "2027-02-06": [
+      "organico"
+    ],
+    "2027-02-08": [
+      "sfalci"
+    ],
+    "2027-02-10": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2027-02-12": [
+      "plastica"
+    ],
+    "2027-02-13": [
+      "organico"
+    ],
+    "2027-02-15": [
+      "sfalci"
+    ],
+    "2027-02-17": [
+      "organico"
+    ],
+    "2027-02-19": [
+      "plastica",
+      "carta"
+    ],
+    "2027-02-20": [
+      "organico"
+    ],
+    "2027-02-22": [
+      "sfalci"
+    ],
+    "2027-02-24": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2027-02-25": [
+      "vetro"
+    ],
+    "2027-02-26": [
+      "plastica"
+    ],
+    "2027-02-27": [
+      "organico"
+    ],
+    "2027-03-01": [
+      "sfalci"
+    ],
+    "2027-03-03": [
+      "organico"
+    ],
+    "2027-03-05": [
+      "plastica",
+      "carta"
+    ],
+    "2027-03-06": [
+      "organico"
+    ],
+    "2027-03-08": [
+      "sfalci"
+    ],
+    "2027-03-10": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2027-03-12": [
+      "plastica"
+    ],
+    "2027-03-13": [
+      "organico"
+    ],
+    "2027-03-15": [
+      "sfalci"
+    ],
+    "2027-03-17": [
+      "organico"
+    ],
+    "2027-03-19": [
+      "plastica",
+      "carta"
+    ],
+    "2027-03-20": [
+      "organico"
+    ],
+    "2027-03-22": [
+      "sfalci"
+    ],
+    "2027-03-24": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2027-03-25": [
+      "vetro"
+    ],
+    "2027-03-26": [
+      "plastica"
+    ],
+    "2027-03-27": [
+      "organico"
+    ],
+    "2027-03-29": [
+      "sfalci"
+    ],
+    "2027-03-31": [
+      "organico"
+    ]
+  },
+  "note": [
+    "Imballaggi leggeri in plastica, acciaio e alluminio nel sacco giallo.",
+    "Rifiuti sanitari solo su richiesta. Sfalci e potature sospesi dal 21 dicembre al 3 gennaio compresi."
+  ],
+  "eccezioni": [
+    {
+      "data": "2026-12-22",
+      "tipo": "spostato",
+      "raccolta": "plastica",
+      "da": "2026-12-25"
+    },
+    {
+      "data": "2026-12-28",
+      "tipo": "spostato",
+      "raccolta": "carta",
+      "da": "2026-12-25"
+    },
+    {
+      "data": "2027-01-04",
+      "tipo": "spostato",
+      "raccolta": "plastica",
+      "da": "2027-01-01"
+    }
+  ]
+}

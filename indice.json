@@ -40325,6 +40325,78 @@
         }
       ],
       "zone_url": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-e-tariffa-puntuale-nel-comune-di-san-felice-sul-panaro/"
+    },
+    {
+      "id": "soliera",
+      "nome": "Soliera",
+      "provincia": "MO",
+      "gestore": "AIMAG",
+      "consorzio": "soliera",
+      "lat": 44.738103,
+      "lon": 10.924393,
+      "zone": [
+        {
+          "id": "soliera-centro",
+          "nome": "Soliera Centro",
+          "file": "comuni/soliera/zona-soliera-centro.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "soliera-est-via-arginetto",
+          "nome": "Soliera Est Via Arginetto",
+          "file": "comuni/soliera/zona-soliera-est-via-arginetto.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "soliera-nord-via-grandi",
+          "nome": "Soliera Nord Via Grandi",
+          "file": "comuni/soliera/zona-soliera-nord-via-grandi.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "soliera-zai",
+          "nome": "Soliera ZAI",
+          "file": "comuni/soliera/zona-soliera-zai.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "appalto-via-croce-lama",
+          "nome": "Appalto Via Croce – Lama",
+          "file": "comuni/soliera/zona-appalto-via-croce-lama.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "limidi",
+          "nome": "Limidi",
+          "file": "comuni/soliera/zona-limidi.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "sozzigalli",
+          "nome": "Sozzigalli",
+          "file": "comuni/soliera/zona-sozzigalli.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "zai-limidi",
+          "nome": "ZAI Limidi",
+          "file": "comuni/soliera/zona-zai-limidi.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "forese-nord",
+          "nome": "Forese Nord",
+          "file": "comuni/soliera/zona-forese-nord.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "forese-sud",
+          "nome": "Forese Sud",
+          "file": "comuni/soliera/zona-forese-sud.json",
+          "valido_al": "2027-03-31"
+        }
+      ],
+      "zone_url": "https://www.aimag.it/rifiuti/raccolta-rifiuti-come-funziona/raccolta-porta-a-porta-nel-comune-di-soliera/"
     }
   ],
   "consorzi": {
@@ -41665,6 +41737,12 @@
       "gestore": "AIMAG",
       "ecocentri": "ecocentri/san-felice-sul-panaro.json",
       "regole": "regole/san-felice-sul-panaro.json"
+    },
+    "soliera": {
+      "nome": "AIMAG · Soliera",
+      "gestore": "AIMAG",
+      "ecocentri": "ecocentri/soliera.json",
+      "regole": "regole/soliera.json"
     }
   },
   "tipi_en": {
