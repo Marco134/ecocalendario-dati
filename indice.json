@@ -40055,6 +40055,42 @@
         }
       ],
       "zone_url": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-nel-comune-di-cavezzo-con-sperimentazione-della-tariffa-puntuale/"
+    },
+    {
+      "id": "san-possidonio",
+      "nome": "San Possidonio",
+      "provincia": "MO",
+      "gestore": "AIMAG",
+      "consorzio": "san-possidonio",
+      "lat": 44.892089,
+      "lon": 10.996136,
+      "zone": [
+        {
+          "id": "area-urbana-nord",
+          "nome": "Area Urbana Nord",
+          "file": "comuni/san-possidonio/zona-area-urbana-nord.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "area-urbana-sud",
+          "nome": "Area Urbana Sud",
+          "file": "comuni/san-possidonio/zona-area-urbana-sud.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "zai",
+          "nome": "ZAI",
+          "file": "comuni/san-possidonio/zona-zai.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "forese",
+          "nome": "Forese",
+          "file": "comuni/san-possidonio/zona-forese.json",
+          "valido_al": "2027-11-30"
+        }
+      ],
+      "zone_url": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-nel-comune-di-san-possidonio-con-sperimentazione-della-tariffa-puntuale/"
     }
   ],
   "consorzi": {
@@ -41359,6 +41395,12 @@
       "gestore": "AIMAG",
       "ecocentri": "ecocentri/cavezzo.json",
       "regole": "regole/cavezzo.json"
+    },
+    "san-possidonio": {
+      "nome": "AIMAG · San Possidonio",
+      "gestore": "AIMAG",
+      "ecocentri": "ecocentri/san-possidonio.json",
+      "regole": "regole/san-possidonio.json"
     }
   },
   "tipi_en": {

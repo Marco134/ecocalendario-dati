@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1899,
+  "totale": 1900,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20199,6 +20199,16 @@
       "gestore": "AIMAG",
       "stato": "calendario_verificato",
       "fonte": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-nel-comune-di-cavezzo-con-sperimentazione-della-tariffa-puntuale/",
+      "nota": "Calendari imprese distinti per zona, esclusi i servizi aggiuntivi su richiesta.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "san-possidonio",
+      "nome": "San Possidonio",
+      "provincia": "MO",
+      "gestore": "AIMAG",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-nel-comune-di-san-possidonio-con-sperimentazione-della-tariffa-puntuale/",
       "nota": "Calendari imprese distinti per zona, esclusi i servizi aggiuntivi su richiesta.",
       "verificato": "2026-12-13"
     }
