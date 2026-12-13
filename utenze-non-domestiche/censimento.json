@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1904,
+  "totale": 1905,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20249,6 +20249,16 @@
       "gestore": "AIMAG",
       "stato": "calendario_verificato",
       "fonte": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-nel-comune-di-concordia-sulla-secchia-con-sperimentazione-della-tariffa-puntuale/",
+      "nota": "Calendari imprese distinti per zona, esclusi i servizi aggiuntivi su richiesta.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "san-felice-sul-panaro",
+      "nome": "San Felice sul Panaro",
+      "provincia": "MO",
+      "gestore": "AIMAG",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-e-tariffa-puntuale-nel-comune-di-san-felice-sul-panaro/",
       "nota": "Calendari imprese distinti per zona, esclusi i servizi aggiuntivi su richiesta.",
       "verificato": "2026-12-13"
     }
