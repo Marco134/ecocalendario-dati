@@ -27549,6 +27549,48 @@
         }
       ],
       "zone_url": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-e-tariffa-puntuale-nel-comune-di-campogalliano/"
+    },
+    {
+      "id": "camposanto",
+      "nome": "Camposanto",
+      "provincia": "MO",
+      "gestore": "AIMAG",
+      "consorzio": "camposanto",
+      "lat": 44.790101,
+      "lon": 11.137808,
+      "zone": [
+        {
+          "id": "don-minzoni",
+          "nome": "Don Minzoni",
+          "file": "comuni/camposanto/zona-don-minzoni.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "forese-est",
+          "nome": "Forese Est",
+          "file": "comuni/camposanto/zona-forese-est.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "forese-ovest",
+          "nome": "Forese Ovest",
+          "file": "comuni/camposanto/zona-forese-ovest.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "panaro",
+          "nome": "Panaro",
+          "file": "comuni/camposanto/zona-panaro.json",
+          "valido_al": "2027-11-30"
+        },
+        {
+          "id": "zai",
+          "nome": "ZAI",
+          "file": "comuni/camposanto/zona-zai.json",
+          "valido_al": "2027-11-30"
+        }
+      ],
+      "zone_url": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-e-tariffa-puntuale-nel-comune-di-camposanto/"
     }
   ],
   "consorzi": {
@@ -28683,6 +28725,12 @@
       "gestore": "AIMAG",
       "ecocentri": "ecocentri/campogalliano.json",
       "regole": "regole/campogalliano.json"
+    },
+    "camposanto": {
+      "nome": "AIMAG · Camposanto",
+      "gestore": "AIMAG",
+      "ecocentri": "ecocentri/camposanto.json",
+      "regole": "regole/camposanto.json"
     }
   }
 }
