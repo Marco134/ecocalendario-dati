@@ -27313,6 +27313,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "melizzano",
+      "nome": "Melizzano",
+      "provincia": "BN",
+      "gestore": "Ricicla S.r.l.",
+      "consorzio": "melizzano",
+      "lat": 41.16057,
+      "lon": 14.50531,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Attività commerciali",
+          "file": "comuni/melizzano/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -28375,6 +28392,12 @@
       "gestore": "Velia Ambiente",
       "ecocentri": "ecocentri/melito-di-napoli.json",
       "regole": "regole/melito-di-napoli.json"
+    },
+    "melizzano": {
+      "nome": "Ricicla S.r.l. · Melizzano",
+      "gestore": "Ricicla S.r.l.",
+      "ecocentri": "ecocentri/melizzano.json",
+      "regole": "regole/melizzano.json"
     }
   }
 }

@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1871,
+  "totale": 1872,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19919,6 +19919,16 @@
       "gestore": "Velia Ambiente",
       "stato": "calendario_verificato",
       "fonte": "https://comune.melito.na.it/wp-content/uploads/2024/12/Calendario-di-raccolta-utenza-commerciale.pdf",
+      "nota": "Calendario ufficiale applicabile alle attività. Verificare ingombranti UND.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "melizzano",
+      "nome": "Melizzano",
+      "provincia": "BN",
+      "gestore": "Ricicla S.r.l.",
+      "stato": "calendario_verificato",
+      "fonte": "https://comune.melizzano.bn.it/wp-content/uploads/2026/10/7375ed25-42b4-4e4f-bf74-3e499729e6fc.pdf",
       "nota": "Calendario ufficiale applicabile alle attività. Verificare ingombranti UND.",
       "verificato": "2026-12-13"
     }
