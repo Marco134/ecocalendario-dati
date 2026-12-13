@@ -28923,6 +28923,48 @@
         }
       ],
       "zone_url": "https://www.geovest.it/castel-maggiore-imprese/"
+    },
+    {
+      "id": "argelato",
+      "nome": "Argelato",
+      "provincia": "BO",
+      "gestore": "GEOVEST",
+      "consorzio": "argelato",
+      "lat": 44.64157,
+      "lon": 11.34781,
+      "zone": [
+        {
+          "id": "argelato-malacappa-casadio-volta-reno",
+          "nome": "Argelato Malacappa Casadio Volta Reno",
+          "file": "comuni/argelato/zona-argelato-malacappa-casadio-volta-reno.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "funo",
+          "nome": "Funo",
+          "file": "comuni/argelato/zona-funo.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "forese",
+          "nome": "Forese",
+          "file": "comuni/argelato/zona-forese.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-industriale-argelato",
+          "nome": "Zona industriale Argelato",
+          "file": "comuni/argelato/zona-zona-industriale-argelato.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-industriale-funo",
+          "nome": "Zona industriale Funo",
+          "file": "comuni/argelato/zona-zona-industriale-funo.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.geovest.it/argelato-imprese/"
     }
   ],
   "consorzi": {
@@ -30243,6 +30285,12 @@
       "gestore": "GEOVEST",
       "ecocentri": "ecocentri/castel-maggiore.json",
       "regole": "regole/castel-maggiore.json"
+    },
+    "argelato": {
+      "nome": "GEOVEST · Argelato",
+      "gestore": "GEOVEST",
+      "ecocentri": "ecocentri/argelato.json",
+      "regole": "regole/argelato.json"
     }
   }
 }
