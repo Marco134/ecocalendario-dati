@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1894,
+  "totale": 1895,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20150,6 +20150,16 @@
       "stato": "calendario_verificato",
       "fonte": "https://www.buttoltorredelgreco.it/i-calendari/",
       "nota": "Due calendari distinti per comparto food e attività assimilabili.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "venticano",
+      "nome": "Venticano",
+      "provincia": "AV",
+      "gestore": "Eco Service Soc. Coop.",
+      "stato": "fonte_individuata",
+      "fonte": "https://mycity.s3.sbg.io.cloud.ovh.net/4978853/CALENDARIO-VENTICANO-%283%29.pdf",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-13"
     }
   ]

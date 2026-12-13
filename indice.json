@@ -39901,6 +39901,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "venticano",
+      "nome": "Venticano",
+      "provincia": "AV",
+      "gestore": "Eco Service Soc. Coop.",
+      "consorzio": "venticano",
+      "lat": 41.049124,
+      "lon": 14.917637,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/venticano/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -41175,6 +41192,12 @@
       "gestore": "Velia Ambiente",
       "ecocentri": "ecocentri/torre-del-greco.json",
       "regole": "regole/torre-del-greco.json"
+    },
+    "venticano": {
+      "nome": "Eco Service Soc. Coop. · Venticano",
+      "gestore": "Eco Service Soc. Coop.",
+      "ecocentri": "ecocentri/venticano.json",
+      "regole": "regole/venticano.json"
     }
   },
   "tipi_en": {
