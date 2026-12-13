@@ -1,13 +1,13 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2026-12-12 20:44 UTC. Gestori con zone in scadenza entro 60 giorni: **101**.
+Ultimo giro: 2026-12-13 04:21 UTC. Gestori con zone in scadenza entro 60 giorni: **101**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
-| 🟢 uscito | 7 | 54 |
+| 🟢 uscito | 6 | 52 |
 | 🟡 modificato | 0 | 0 |
-| ⚪ non ancora | 89 | 971 |
-| 🔴 irraggiungibile | 5 | 23 |
+| ⚪ non ancora | 88 | 969 |
+| 🔴 irraggiungibile | 7 | 27 |
 
 🟢 uscito: trovato un link o un PDF con l'anno nuovo, **da verificare a mano** prima di trascrivere. 🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). 🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.
 
@@ -49,11 +49,11 @@ Ultimo giro: 2026-12-12 20:44 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Puglia | Si.Eco S.p.A. | 4 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | Company Service S.r.l. | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | ARO BA/2 | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
-| Calabria | M.I.A. Multiservizi Igiene Ambientale S.r.l. | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | M.I.A. Multiservizi Igiene Ambientale S.r.l. | 2 | 2 | 2026-12-31 | 🔴 irraggiungibile | 2/2 fonti senza risposta |
 | Calabria | Tecnew S.r.l. | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | MEA · Manna Ecologia Ambiente | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | I.G.S. (Irpinia Global Service) | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-11 | [Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf) |
+| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🔴 irraggiungibile | 4/4 fonti senza risposta |
 | Puglia | Impregico | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Gial Ambiente | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Cogeir | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
