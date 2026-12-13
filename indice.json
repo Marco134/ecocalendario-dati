@@ -41261,6 +41261,54 @@
         }
       ],
       "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
+    },
+    {
+      "id": "anzola-dell-emilia",
+      "nome": "Anzola dell'Emilia",
+      "provincia": "BO",
+      "gestore": "GEOVEST",
+      "consorzio": "anzola-dell-emilia",
+      "lat": 44.546684,
+      "lon": 11.193326,
+      "zone": [
+        {
+          "id": "zona-1",
+          "nome": "Zona 1",
+          "file": "comuni/anzola-dell-emilia/zona-zona-1.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-2",
+          "nome": "Zona 2",
+          "file": "comuni/anzola-dell-emilia/zona-zona-2.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-3",
+          "nome": "Zona 3",
+          "file": "comuni/anzola-dell-emilia/zona-zona-3.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-4",
+          "nome": "Zona 4",
+          "file": "comuni/anzola-dell-emilia/zona-zona-4.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-5",
+          "nome": "Zona 5",
+          "file": "comuni/anzola-dell-emilia/zona-zona-5.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-industriale",
+          "nome": "Zona industriale",
+          "file": "comuni/anzola-dell-emilia/zona-zona-industriale.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.geovest.it/anzola-cittadini/"
     }
   ],
   "consorzi": {
@@ -42727,6 +42775,12 @@
       "gestore": "CLARA",
       "ecocentri": "ecocentri/voghiera.json",
       "regole": "regole/voghiera.json"
+    },
+    "anzola-dell-emilia": {
+      "nome": "GEOVEST · Anzola dell'Emilia",
+      "gestore": "GEOVEST",
+      "ecocentri": "ecocentri/anzola-dell-emilia.json",
+      "regole": "regole/anzola-dell-emilia.json"
     }
   },
   "tipi_en": {
