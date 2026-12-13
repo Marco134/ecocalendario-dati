@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "comune": "Agazzano",
+  "provincia": "PC",
+  "gestore": "Iren Ambiente",
+  "zona": "Zona unica",
+  "valido_dal": "2026-12-13",
+  "valido_al": "2026-12-31",
+  "fonte": "https://net.irenambiente.it/restv1/api/media/download/df8d2c5e39dfe5959f0ba5512e792cb40209cfc91abedb3515015851129837ce",
+  "esposizione": "Esporre dalle 21 della sera precedente entro le 6. Ritirare entro le 19. Residuo solo a contenitore pieno. Natale: esporre domenica 27 dicembre invece del 25. Vetro e plastica con barattolame in contenitori stradali separati. Cartone commerciale mercoledì dalle 8. Vetro giovedì solo per utenze abilitate.",
+  "raccolte": {
+    "2026-12-15": [
+      "organico"
+    ],
+    "2026-12-18": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2026-12-22": [
+      "organico",
+      "carta"
+    ],
+    "2026-12-27": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2026-12-29": [
+      "organico"
+    ]
+  },
+  "eccezioni": [
+    {
+      "data": "2026-12-27",
+      "tipo": "spostato",
+      "raccolta": "organico",
+      "da": "2026-12-25"
+    },
+    {
+      "data": "2026-12-27",
+      "tipo": "spostato",
+      "raccolta": "indifferenziato",
+      "da": "2026-12-25"
+    }
+  ]
+}

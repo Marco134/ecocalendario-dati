@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "comune": "Alseno",
+  "provincia": "PC",
+  "gestore": "Iren Ambiente",
+  "zona": "Zona unica",
+  "valido_dal": "2026-12-13",
+  "valido_al": "2026-12-31",
+  "fonte": "https://net.irenambiente.it/restv1/api/media/download/1ff301b64c4db2540b2826c7ab4dcaf9c77cd05054e558734c88e0a93b87547f",
+  "esposizione": "Esporre dalle 21 della sera precedente entro le 6. Ritirare entro le 19. Residuo solo a contenitore pieno. Natale: esporre domenica 27 dicembre invece del 25. Vetro e plastica con barattolame in contenitori stradali separati.",
+  "raccolte": {
+    "2026-12-15": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2026-12-18": [
+      "organico"
+    ],
+    "2026-12-21": [
+      "sfalci"
+    ],
+    "2026-12-22": [
+      "organico",
+      "indifferenziato"
+    ],
+    "2026-12-23": [
+      "carta"
+    ],
+    "2026-12-27": [
+      "organico"
+    ],
+    "2026-12-29": [
+      "organico",
+      "indifferenziato"
+    ]
+  },
+  "eccezioni": [
+    {
+      "data": "2026-12-27",
+      "tipo": "spostato",
+      "raccolta": "organico",
+      "da": "2026-12-25"
+    }
+  ]
+}

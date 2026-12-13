@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1929,
+  "totale": 1932,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20500,6 +20500,36 @@
       "stato": "calendario_verificato",
       "fonte": "https://www.geovest.it/argelato-imprese/",
       "nota": "Calendari pubblicati nella sezione Imprese per i soli rifiuti domestici. Esclusi servizi aziendali dedicati.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "agazzano",
+      "nome": "Agazzano",
+      "provincia": "PC",
+      "gestore": "Iren Ambiente",
+      "stato": "calendario_verificato",
+      "fonte": "https://net.irenambiente.it/restv1/api/media/download/df8d2c5e39dfe5959f0ba5512e792cb40209cfc91abedb3515015851129837ce",
+      "nota": "Calendario TT di base. Cartone commerciale mercoledì dalle 8. Vetro giovedì solo per utenze abilitate.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "alseno",
+      "nome": "Alseno",
+      "provincia": "PC",
+      "gestore": "Iren Ambiente",
+      "stato": "calendario_verificato",
+      "fonte": "https://net.irenambiente.it/restv1/api/media/download/1ff301b64c4db2540b2826c7ab4dcaf9c77cd05054e558734c88e0a93b87547f",
+      "nota": "Calendario TT di base. Carta e cartone commerciali ripiegati ogni mercoledì entro le 8. Vetro venerdì solo per utenze abilitate, con recupero natalizio il 27.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "besenzone",
+      "nome": "Besenzone",
+      "provincia": "PC",
+      "gestore": "Iren Ambiente",
+      "stato": "calendario_verificato",
+      "fonte": "https://net.irenambiente.it/restv1/api/media/download/694dbb0a0476ced8ee30e4839f72f02229674e4025195186e1c4b0d11def94fc",
+      "nota": "Calendario TT di base. Cartone commerciale giovedì dalle 8.",
       "verificato": "2026-12-13"
     }
   ]

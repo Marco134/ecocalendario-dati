@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "nome": "Agazzano",
+  "fonte": "https://net.irenambiente.it/restv1/api/media/download/df8d2c5e39dfe5959f0ba5512e792cb40209cfc91abedb3515015851129837ce",
+  "voci": {
+    "tetra pak": {
+      "dove": "carta",
+      "nota": "Con carta e cartone."
+    },
+    "cartoni per bevande": {
+      "dove": "carta",
+      "nota": "Con carta e cartone."
+    },
+    "barattolame": {
+      "dove": "plastica",
+      "nota": "Con gli imballaggi in plastica nel contenitore stradale dedicato."
+    },
+    "vetro": {
+      "dove": "vetro",
+      "nota": "Contenitore stradale per il vetro."
+    },
+    "sfalci": {
+      "dove": "sfalci",
+      "nota": "Contenitori stradali per il vegetale."
+    }
+  }
+}

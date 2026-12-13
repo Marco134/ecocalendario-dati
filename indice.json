@@ -41405,6 +41405,60 @@
         }
       ],
       "zone_url": "https://www.geovest.it/argelato-cittadini/"
+    },
+    {
+      "id": "agazzano",
+      "nome": "Agazzano",
+      "provincia": "PC",
+      "gestore": "Iren Ambiente",
+      "consorzio": "agazzano",
+      "lat": 44.94437,
+      "lon": 9.517685,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/agazzano/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://net.irenambiente.it/restv1/api/media/download/df8d2c5e39dfe5959f0ba5512e792cb40209cfc91abedb3515015851129837ce"
+    },
+    {
+      "id": "alseno",
+      "nome": "Alseno",
+      "provincia": "PC",
+      "gestore": "Iren Ambiente",
+      "consorzio": "alseno",
+      "lat": 44.898364,
+      "lon": 9.961374,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/alseno/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://net.irenambiente.it/restv1/api/media/download/1ff301b64c4db2540b2826c7ab4dcaf9c77cd05054e558734c88e0a93b87547f"
+    },
+    {
+      "id": "besenzone",
+      "nome": "Besenzone",
+      "provincia": "PC",
+      "gestore": "Iren Ambiente",
+      "consorzio": "besenzone",
+      "lat": 44.986432,
+      "lon": 9.954909,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Zona unica",
+          "file": "comuni/besenzone/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ],
+      "zone_url": "https://net.irenambiente.it/restv1/api/media/download/694dbb0a0476ced8ee30e4839f72f02229674e4025195186e1c4b0d11def94fc"
     }
   ],
   "consorzi": {
@@ -42889,6 +42943,24 @@
       "gestore": "GEOVEST",
       "ecocentri": "ecocentri/argelato.json",
       "regole": "regole/argelato.json"
+    },
+    "agazzano": {
+      "nome": "Iren Ambiente · Agazzano",
+      "gestore": "Iren Ambiente",
+      "ecocentri": "ecocentri/agazzano.json",
+      "regole": "regole/agazzano.json"
+    },
+    "alseno": {
+      "nome": "Iren Ambiente · Alseno",
+      "gestore": "Iren Ambiente",
+      "ecocentri": "ecocentri/alseno.json",
+      "regole": "regole/alseno.json"
+    },
+    "besenzone": {
+      "nome": "Iren Ambiente · Besenzone",
+      "gestore": "Iren Ambiente",
+      "ecocentri": "ecocentri/besenzone.json",
+      "regole": "regole/besenzone.json"
     }
   },
   "tipi_en": {
