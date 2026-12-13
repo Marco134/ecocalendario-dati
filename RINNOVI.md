@@ -1,13 +1,13 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2026-12-13 04:21 UTC. Gestori con zone in scadenza entro 60 giorni: **101**.
+Ultimo giro: 2026-12-13 19:56 UTC. Gestori con zone in scadenza entro 60 giorni: **117**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
-| 🟢 uscito | 6 | 52 |
-| 🟡 modificato | 0 | 0 |
-| ⚪ non ancora | 88 | 969 |
-| 🔴 irraggiungibile | 7 | 27 |
+| 🟢 uscito | 8 | 80 |
+| 🟡 modificato | 1 | 11 |
+| ⚪ non ancora | 102 | 928 |
+| 🔴 irraggiungibile | 6 | 57 |
 
 🟢 uscito: trovato un link o un PDF con l'anno nuovo, **da verificare a mano** prima di trascrivere. 🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). 🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.
 
@@ -20,9 +20,9 @@ Ultimo giro: 2026-12-13 04:21 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Lombardia | SECAM S.p.A. | 51 | 53 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | Teknoservice (Consorzio Canavesano Ambiente) | 47 | 62 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Mantova Ambiente | 38 | 57 | 2026-12-31 | ⚪ non ancora |  |
-| Lombardia | Val Cavallina Servizi | 34 | 36 | 2026-12-31 | ⚪ non ancora |  |
+| Lombardia | Val Cavallina Servizi | 34 | 36 | 2026-12-31 | 🔴 irraggiungibile | 38/38 fonti senza risposta |
 | Toscana | Sei Toscana | 31 | 67 | 2026-12-31 | ⚪ non ancora |  |
-| Lombardia | Gelsia Ambiente | 26 | 76 | 2026-12-31 | ⚪ non ancora |  |
+| Lombardia | Gelsia Ambiente | 26 | 76 | 2026-12-31 | 🟢 uscito dal 2026-12-13 | [Calendario 2027_zona A](https://www.gelsiambiente.it/servizi-ai-comuni/carate-brianza/carate_calendario-2027_zona-a/)<br>[Calendario 2027_zona B](https://www.gelsiambiente.it/servizi-ai-comuni/carate-brianza/carate_calendario-2027_zona-b/)<br>[Calendario 2027_zona C](https://www.gelsiambiente.it/servizi-ai-comuni/carate-brianza/carate_calendario-2027_zona-c/)<br>[Calendario 2027_zona A](https://www.gelsiambiente.it/servizi-ai-comuni/barlassina/barlassina_calendario-2027_zona-a/) |
 | Veneto | Veritas | 25 | 86 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | COSP Tecno Service | 24 | 45 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Garda Uno | 23 | 36 | 2026-12-31 | ⚪ non ancora |  |
@@ -33,14 +33,14 @@ Ultimo giro: 2026-12-13 04:21 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Emilia-Romagna | Alea Ambiente | 13 | 56 | 2026-12-31 | ⚪ non ancora |  |
 | Marche | ASET | 11 | 36 | 2026-12-31 | 🟢 uscito dal 2026-12-10 | [CALENDARIO CARTOCETO CARTA 2027](https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioCARTOCETOcartapap2027rev0.pdf)<br>[CALENDARIO FANO CARTA UTENZE NON DOMESTICHE 2027](https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioFANOcartaUND2027rev0.pdf)<br>[CALENDARIO ISOLA DEL PIANO CARTA 2027](https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioISOLADELPIANOcartapap2027rev0.pdf)<br>[CALENDARIO MONTEFELCINO CARTA UTENZE NON DOMESTICHE 2027](https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioMONTEFELCINOcartaUND2027rev0.pdf) |
 | Piemonte | Acsel S.p.A. | 11 | 14 | 2026-12-31 | 🟢 uscito dal 2026-12-11 | [2027](https://www.acselspa.it/wp-content/uploads/2026/12/ALMESE-2027.pdf)<br>[2027](https://www.acselspa.it/wp-content/uploads/2026/12/AVIGLIANA-2027.pdf)<br>[2027](https://www.acselspa.it/wp-content/uploads/2026/12/BORGONE-2027.pdf)<br>[2027](https://www.acselspa.it/wp-content/uploads/2026/12/BRUZOLO-2027.pdf) |
-| Puglia | Teknoservice S.r.l. | 11 | 17 | 2026-12-31 | ⚪ non ancora |  |
+| Puglia | Teknoservice S.r.l. | 11 | 17 | 2026-12-31 | 🟡 modificato | [PDF cambiato](https://teknoserviceitalia.b-cdn.net/wp-content/uploads/2026/01/2026-Calendario-Grumo-Appula-AROBA-2026-29.7-%C3%97-21-cm.pdf)<br>[PDF cambiato](https://teknoserviceitalia.b-cdn.net/wp-content/uploads/2026/01/2026-Calendario-Toritto-AROBA-2026-29.7-%C3%97-21-cm.pdf)<br>[PDF cambiato](https://teknoserviceitalia.b-cdn.net/wp-content/uploads/2026/01/2026-Calendario-Cassano-delle-murge-AROBA-2026.pdf) |
 | Puglia | Navita | 9 | 31 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Monteco | 9 | 24 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | TSA Trasimeno Servizi Ambientali | 9 | 35 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Servizi Ecologici Marchese | 8 | 10 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Silea S.p.A. | 8 | 17 | 2026-12-31 | ⚪ non ancora |  |
 | Sicilia | Gial Ambiente | 8 | 15 | 2026-12-31 | 🟢 uscito dal 2026-12-11 | [clicca qui](https://gialambiente.it/wp-content/uploads/2026/12/CALENDARIO-RACCOLTA-2027-CORRETTO.pdf)<br>[clicca qui](https://gialambiente.it/wp-content/uploads/2026/12/CALENDARIO-UND-GENERALE-2027.pdf) |
 | Basilicata | Ecotrash Company S.r.l. | 7 | 7 | 2026-12-31 | ⚪ non ancora |  |
-| Calabria | Servizi Ecologici Marchese | 7 | 9 | 2026-12-31 | ⚪ non ancora |  |
 | Sicilia | Impregico | 7 | 13 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | E-koru S.r.l. | 4 | 4 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | Muraca S.r.l. | 4 | 4 | 2026-12-31 | ⚪ non ancora |  |
@@ -48,12 +48,21 @@ Ultimo giro: 2026-12-13 04:21 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Puglia | SANB S.p.A. | 4 | 14 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Si.Eco S.p.A. | 4 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | Company Service S.r.l. | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Lavorgna S.r.l. | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
+| Emilia-Romagna | Iren Ambiente | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | ARO BA/2 | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
-| Calabria | M.I.A. Multiservizi Igiene Ambientale S.r.l. | 2 | 2 | 2026-12-31 | 🔴 irraggiungibile | 2/2 fonti senza risposta |
+| Calabria | M.I.A. Multiservizi Igiene Ambientale S.r.l. | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | Tecnew S.r.l. | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | MEA · Manna Ecologia Ambiente | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Eco Service Soc. Coop. | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Consorzio L’Igiene Urbana Evolution | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Irpiniambiente | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | SERGEMA S.C.S. | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | I.G.S. (Irpinia Global Service) | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🔴 irraggiungibile | 4/4 fonti senza risposta |
+| Campania | Velia Ambiente | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | SARIM | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | General Enterprise S.r.l. | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-13 | [Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf)<br>[Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Calendario sfalci abbonamento ridotto – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_ridotto_sfalci2027.pdf) |
 | Puglia | Impregico | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Gial Ambiente | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Cogeir | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
@@ -62,7 +71,6 @@ Ultimo giro: 2026-12-13 04:21 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Calabria | Ecoross S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | T.R.C. e Servizi | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | Nuova Città Ecologica s.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
-| Calabria | Marchese Giosuè Servizi Ecologici | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | Comune di Cittanova | 1 | 1 | 2026-12-31 | 🟢 uscito dal 2026-12-12 | [stesso indirizzo con 2027](https://www.comune.cittanova.rc.it/s3/2147/allegati/calendario-2027.pdf) |
 | Calabria | Calabra Maceri e Servizi | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | Igea S.r.l. | 1 | 4 | 2026-12-31 | ⚪ non ancora |  |
@@ -77,18 +85,26 @@ Ultimo giro: 2026-12-13 04:21 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Calabria | Comune di Santo Stefano di Rogliano | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | Rocca S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | Comune di Serra San Bruno | 1 | 1 | 2026-12-31 | 🔴 irraggiungibile | 1/1 fonti senza risposta |
-| Campania | Eco Service Soc. Coop. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | Ecojunk S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | Comune di Bonito | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
-| Campania | Consorzio L’Igiene Urbana Evolution | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | Comune di Arpaise | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
-| Campania | Irpiniambiente | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | Consorzio Campale Stabile | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
-| Campania | SERGEMA S.C.S. | 1 | 4 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | Comune di Castelfranci | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | Falcone Ecologia | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | EKA S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
-| Campania | Lavorgna S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Ricicla S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | DM Technology | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Ecoleonardo SpA | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | CZETA SpA | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | ECOCE S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Win Ecology | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Offreda Servizi Ambientali | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Qualiano Multiservizi S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | S.O.G.E.S.I. S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Langella Mario | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Ecovigilantes Onlus | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | DM Technology S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Supereco S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Lazio | Massimi Eco Soluzioni | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Lazio | COSP Tecno Service | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Lazio | Ambiente Energia Territorio S.p.A. (AET) | 1 | 17 | 2026-12-31 | ⚪ non ancora |  |
