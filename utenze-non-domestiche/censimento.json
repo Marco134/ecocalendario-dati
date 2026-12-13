@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1876,
+  "totale": 1877,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19969,6 +19969,16 @@
       "gestore": "Ecoleonardo SpA",
       "stato": "fonte_individuata",
       "fonte": "https://comune.pagodelvallodilauro.av.it/novita/nuovo-calendario-della-raccolta-differenziata-dal-1-dicembre-2026-e-distribuzione-buste/",
+      "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "paolisi",
+      "nome": "Paolisi",
+      "provincia": "BN",
+      "gestore": "CZETA SpA",
+      "stato": "fonte_individuata",
+      "fonte": "https://comune.paolisi.bn.it/wp-content/uploads/2024/05/cal_raccolta_paolisi.pdf",
       "nota": "Calendario senza indicazioni esplicite per le attività. Verificare il servizio UND separatamente.",
       "verificato": "2026-12-13"
     }

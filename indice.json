@@ -39588,6 +39588,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "paolisi",
+      "nome": "Paolisi",
+      "provincia": "BN",
+      "gestore": "CZETA SpA",
+      "consorzio": "paolisi",
+      "lat": 41.037084,
+      "lon": 14.578152,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/paolisi/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40754,6 +40771,12 @@
       "gestore": "Ecoleonardo SpA",
       "ecocentri": "ecocentri/pago-del-vallo-di-lauro.json",
       "regole": "regole/pago-del-vallo-di-lauro.json"
+    },
+    "paolisi": {
+      "nome": "CZETA SpA · Paolisi",
+      "gestore": "CZETA SpA",
+      "ecocentri": "ecocentri/paolisi.json",
+      "regole": "regole/paolisi.json"
     }
   },
   "tipi_en": {
