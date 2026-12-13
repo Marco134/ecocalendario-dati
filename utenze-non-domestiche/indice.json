@@ -27296,6 +27296,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "melito-di-napoli",
+      "nome": "Melito di Napoli",
+      "provincia": "NA",
+      "gestore": "Velia Ambiente",
+      "consorzio": "melito-di-napoli",
+      "lat": 40.920511,
+      "lon": 14.230029,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Attività commerciali",
+          "file": "comuni/melito-di-napoli/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -28352,6 +28369,12 @@
       "gestore": "Lavorgna S.r.l.",
       "ecocentri": "ecocentri/foglianise.json",
       "regole": "regole/foglianise.json"
+    },
+    "melito-di-napoli": {
+      "nome": "Velia Ambiente · Melito di Napoli",
+      "gestore": "Velia Ambiente",
+      "ecocentri": "ecocentri/melito-di-napoli.json",
+      "regole": "regole/melito-di-napoli.json"
     }
   }
 }

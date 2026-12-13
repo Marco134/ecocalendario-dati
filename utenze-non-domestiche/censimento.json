@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-12",
+  "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1870,
+  "totale": 1871,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19911,6 +19911,16 @@
       "fonte": "https://foglianise.lavorgnasrl.it/wp-content/uploads/2021/02/119_calendario_utenze_commerciali.pdf",
       "nota": "Calendario ufficiale per utenze commerciali.",
       "verificato": "2026-12-12"
+    },
+    {
+      "id": "melito-di-napoli",
+      "nome": "Melito di Napoli",
+      "provincia": "NA",
+      "gestore": "Velia Ambiente",
+      "stato": "calendario_verificato",
+      "fonte": "https://comune.melito.na.it/wp-content/uploads/2024/12/Calendario-di-raccolta-utenza-commerciale.pdf",
+      "nota": "Calendario ufficiale applicabile alle attività. Verificare ingombranti UND.",
+      "verificato": "2026-12-13"
     }
   ]
 }

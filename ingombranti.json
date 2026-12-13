@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-12",
+  "aggiornato": "2026-12-13",
   "gestori": [
     {
       "id": "zuwa-acquaviva-collecroce",
@@ -10886,6 +10886,22 @@
       "regole_en": "Bring bulky items and WEEE to the recycling centre or book home collection.",
       "fonte": "https://foglianise.lavorgnasrl.it/wp-content/uploads/2021/02/119_calendario_utenze_commerciali.pdf",
       "verificato": "2026-12-12"
+    },
+    {
+      "id": "melito-di-napoli",
+      "nome": "Velia Ambiente",
+      "gestori": [],
+      "comuni": [
+        "melito-di-napoli"
+      ],
+      "telefono": "800 993998",
+      "tipo_numero": "telefono",
+      "prenota_url": null,
+      "prenotazione": true,
+      "regole": "Ingombranti e RAEE gratuiti su prenotazione, massimo 3 pezzi per intervento. Chiamare lun–sab 11:00–17:00 o usare l’app Velia Ambiente.",
+      "regole_en": "Free bulky waste and WEEE collection by appointment, up to 3 items per visit. Call Mon–Sat 11:00–17:00 or use the Velia Ambiente app.",
+      "fonte": "https://comune.melito.na.it/wp-content/uploads/2024/12/Calendario-di-raccolta-utenza-domestica.pdf",
+      "verificato": "2026-12-13"
     }
   ]
 }
