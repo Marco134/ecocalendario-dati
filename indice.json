@@ -39741,6 +39741,23 @@
           "valido_al": "2027-12-31"
         }
       ]
+    },
+    {
+      "id": "san-lorenzello",
+      "nome": "San Lorenzello",
+      "provincia": "BN",
+      "gestore": "Lavorgna S.r.l.",
+      "consorzio": "san-lorenzello",
+      "lat": 41.277366,
+      "lon": 14.542832,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/san-lorenzello/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40961,6 +40978,12 @@
       "gestore": "Green Attitude S.r.l.",
       "ecocentri": "ecocentri/roccapiemonte.json",
       "regole": "regole/roccapiemonte.json"
+    },
+    "san-lorenzello": {
+      "nome": "Lavorgna S.r.l. · San Lorenzello",
+      "gestore": "Lavorgna S.r.l.",
+      "ecocentri": "ecocentri/san-lorenzello.json",
+      "regole": "regole/san-lorenzello.json"
     }
   },
   "tipi_en": {

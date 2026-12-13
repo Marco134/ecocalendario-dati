@@ -27432,6 +27432,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "san-lorenzello",
+      "nome": "San Lorenzello",
+      "provincia": "BN",
+      "gestore": "Lavorgna S.r.l.",
+      "consorzio": "san-lorenzello",
+      "lat": 41.277366,
+      "lon": 14.542832,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Attività commerciali",
+          "file": "comuni/san-lorenzello/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -28536,6 +28553,12 @@
       "gestore": "Consorzio L’Igiene Urbana Evolution",
       "ecocentri": "ecocentri/poggiomarino.json",
       "regole": "regole/poggiomarino.json"
+    },
+    "san-lorenzello": {
+      "nome": "Lavorgna S.r.l. · San Lorenzello",
+      "gestore": "Lavorgna S.r.l.",
+      "ecocentri": "ecocentri/san-lorenzello.json",
+      "regole": "regole/san-lorenzello.json"
     }
   }
 }
