@@ -27747,6 +27747,48 @@
         }
       ],
       "zone_url": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-a-medolla/"
+    },
+    {
+      "id": "novi-di-modena",
+      "nome": "Novi di Modena",
+      "provincia": "MO",
+      "gestore": "AIMAG",
+      "consorzio": "novi-di-modena",
+      "lat": 44.893439,
+      "lon": 10.901254,
+      "zone": [
+        {
+          "id": "novi-urbano",
+          "nome": "Novi Urbano",
+          "file": "comuni/novi-di-modena/zona-novi-urbano.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "zai-novi",
+          "nome": "ZAI Novi",
+          "file": "comuni/novi-di-modena/zona-zai-novi.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "rovereto-santantonio-e-zai",
+          "nome": "Rovereto, Sant’Antonio e ZAI",
+          "file": "comuni/novi-di-modena/zona-rovereto-santantonio-e-zai.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "area-forese-nord",
+          "nome": "Area Forese Nord",
+          "file": "comuni/novi-di-modena/zona-area-forese-nord.json",
+          "valido_al": "2027-03-31"
+        },
+        {
+          "id": "area-forese-sud",
+          "nome": "Area Forese Sud",
+          "file": "comuni/novi-di-modena/zona-area-forese-sud.json",
+          "valido_al": "2027-03-31"
+        }
+      ],
+      "zone_url": "https://www.aimag.it/rifiuti/raccolta-rifiuti-come-funziona/raccolta-porta-a-porta-nel-comune-di-novi/"
     }
   ],
   "consorzi": {
@@ -28911,6 +28953,12 @@
       "gestore": "AIMAG",
       "ecocentri": "ecocentri/medolla.json",
       "regole": "regole/medolla.json"
+    },
+    "novi-di-modena": {
+      "nome": "AIMAG · Novi di Modena",
+      "gestore": "AIMAG",
+      "ecocentri": "ecocentri/novi-di-modena.json",
+      "regole": "regole/novi-di-modena.json"
     }
   }
 }

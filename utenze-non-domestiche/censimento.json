@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1902,
+  "totale": 1903,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20229,6 +20229,16 @@
       "gestore": "AIMAG",
       "stato": "calendario_verificato",
       "fonte": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-a-medolla/",
+      "nota": "Calendari imprese distinti per zona, esclusi i servizi aggiuntivi su richiesta.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "novi-di-modena",
+      "nome": "Novi di Modena",
+      "provincia": "MO",
+      "gestore": "AIMAG",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.aimag.it/rifiuti/raccolta-rifiuti-come-funziona/raccolta-porta-a-porta-nel-comune-di-novi/",
       "nota": "Calendari imprese distinti per zona, esclusi i servizi aggiuntivi su richiesta.",
       "verificato": "2026-12-13"
     }
