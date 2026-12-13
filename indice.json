@@ -40847,6 +40847,234 @@
         }
       ],
       "zone_url": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-nel-territorio-di-carpi/"
+    },
+    {
+      "id": "bondeno",
+      "nome": "Bondeno",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "consorzio": "bondeno",
+      "lat": 44.886177,
+      "lon": 11.410807,
+      "zone": [
+        {
+          "id": "z11",
+          "nome": "Z11 · Bondeno capoluogo",
+          "file": "comuni/bondeno/zona-z11.json",
+          "valido_al": "2027-06-30"
+        },
+        {
+          "id": "z13",
+          "nome": "Z13 · Bondeno forese",
+          "file": "comuni/bondeno/zona-z13.json",
+          "valido_al": "2027-06-30"
+        },
+        {
+          "id": "z12",
+          "nome": "Z12 · Bondeno frazioni",
+          "file": "comuni/bondeno/zona-z12.json",
+          "valido_al": "2027-06-30"
+        }
+      ],
+      "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
+    },
+    {
+      "id": "cento",
+      "nome": "Cento",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "consorzio": "cento",
+      "lat": 44.72744,
+      "lon": 11.290303,
+      "zone": [
+        {
+          "id": "z01",
+          "nome": "Z01 · Cento Z01 (centro storico) utenze domestiche",
+          "file": "comuni/cento/zona-z01.json",
+          "valido_al": "2027-06-30"
+        },
+        {
+          "id": "z02",
+          "nome": "Z02 · Cintura urbana del capoluogo",
+          "file": "comuni/cento/zona-z02.json",
+          "valido_al": "2027-06-30"
+        },
+        {
+          "id": "z03",
+          "nome": "Z03 · Cento Z03 (centri abitati di Renazzo e Corporeno)",
+          "file": "comuni/cento/zona-z03.json",
+          "valido_al": "2027-06-30"
+        },
+        {
+          "id": "z05",
+          "nome": "Z05 · Cento zone Z05 (centri abitati di XII Morelli, Bevilacqua, Molino Albergati)",
+          "file": "comuni/cento/zona-z05.json",
+          "valido_al": "2027-06-30"
+        },
+        {
+          "id": "z06",
+          "nome": "Z06 · Cento zone Z06 (frazioni nord)",
+          "file": "comuni/cento/zona-z06.json",
+          "valido_al": "2027-06-30"
+        }
+      ],
+      "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
+    },
+    {
+      "id": "codigoro",
+      "nome": "Codigoro",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "consorzio": "codigoro",
+      "lat": 44.831581,
+      "lon": 12.109524,
+      "zone": [
+        {
+          "id": "z22",
+          "nome": "Z22 · Codigoro zona 1",
+          "file": "comuni/codigoro/zona-z22.json",
+          "valido_al": "2027-06-30"
+        },
+        {
+          "id": "z23",
+          "nome": "Z23 · Codigoro zona 2",
+          "file": "comuni/codigoro/zona-z23.json",
+          "valido_al": "2027-06-30"
+        },
+        {
+          "id": "z24",
+          "nome": "Z24 · Codigoro zona 3",
+          "file": "comuni/codigoro/zona-z24.json",
+          "valido_al": "2027-06-30"
+        }
+      ],
+      "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
+    },
+    {
+      "id": "copparo",
+      "nome": "Copparo",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "consorzio": "copparo",
+      "lat": 44.894183,
+      "lon": 11.827889,
+      "zone": [
+        {
+          "id": "z18",
+          "nome": "Z18 · Copparo zona 1 (capoluogo)",
+          "file": "comuni/copparo/zona-z18.json",
+          "valido_al": "2027-06-30"
+        },
+        {
+          "id": "z19",
+          "nome": "Z19 · Copparo zona 2 (frazioni)",
+          "file": "comuni/copparo/zona-z19.json",
+          "valido_al": "2027-06-30"
+        }
+      ],
+      "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
+    },
+    {
+      "id": "fiscaglia",
+      "nome": "Fiscaglia",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "consorzio": "fiscaglia",
+      "lat": 44.794133,
+      "lon": 12.029515,
+      "zone": [
+        {
+          "id": "z27",
+          "nome": "Z27 · Fiscaglia zona 1 (Migliarino-Migliaro)",
+          "file": "comuni/fiscaglia/zona-z27.json",
+          "valido_al": "2027-06-30"
+        },
+        {
+          "id": "z28",
+          "nome": "Z28 · Fiscaglia zona 2 (Migliarino)",
+          "file": "comuni/fiscaglia/zona-z28.json",
+          "valido_al": "2027-06-30"
+        },
+        {
+          "id": "z29",
+          "nome": "Z29 · Fiscaglia zona 3 (Massa Fiscaglia)",
+          "file": "comuni/fiscaglia/zona-z29.json",
+          "valido_al": "2027-06-30"
+        }
+      ],
+      "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
+    },
+    {
+      "id": "goro",
+      "nome": "Goro",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "consorzio": "goro",
+      "lat": 44.850883,
+      "lon": 12.294927,
+      "zone": [
+        {
+          "id": "z26",
+          "nome": "Z26 · Goro",
+          "file": "comuni/goro/zona-z26.json",
+          "valido_al": "2027-06-30"
+        }
+      ],
+      "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
+    },
+    {
+      "id": "jolanda-di-savoia",
+      "nome": "Jolanda di Savoia",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "consorzio": "jolanda-di-savoia",
+      "lat": 44.882408,
+      "lon": 11.979349,
+      "zone": [
+        {
+          "id": "z20",
+          "nome": "Z20 · Jolanda di Savoia",
+          "file": "comuni/jolanda-di-savoia/zona-z20.json",
+          "valido_al": "2027-06-30"
+        }
+      ],
+      "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
+    },
+    {
+      "id": "lagosanto",
+      "nome": "Lagosanto",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "consorzio": "lagosanto",
+      "lat": 44.76198,
+      "lon": 12.142825,
+      "zone": [
+        {
+          "id": "z30",
+          "nome": "Z30 · Lagosanto",
+          "file": "comuni/lagosanto/zona-z30.json",
+          "valido_al": "2027-06-30"
+        }
+      ],
+      "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
+    },
+    {
+      "id": "masi-torello",
+      "nome": "Masi Torello",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "consorzio": "masi-torello",
+      "lat": 44.794578,
+      "lon": 11.801817,
+      "zone": [
+        {
+          "id": "z32",
+          "nome": "Z32 · Masi Torello e Voghiera",
+          "file": "comuni/masi-torello/zona-z32.json",
+          "valido_al": "2027-06-30"
+        }
+      ],
+      "zone_url": "https://www.clarambiente.it/porta-a-porta/ecocalendari/"
     }
   ],
   "consorzi": {
@@ -42205,6 +42433,60 @@
       "gestore": "AIMAG",
       "ecocentri": "ecocentri/carpi.json",
       "regole": "regole/carpi.json"
+    },
+    "bondeno": {
+      "nome": "CLARA · Bondeno",
+      "gestore": "CLARA",
+      "ecocentri": "ecocentri/bondeno.json",
+      "regole": "regole/bondeno.json"
+    },
+    "cento": {
+      "nome": "CLARA · Cento",
+      "gestore": "CLARA",
+      "ecocentri": "ecocentri/cento.json",
+      "regole": "regole/cento.json"
+    },
+    "codigoro": {
+      "nome": "CLARA · Codigoro",
+      "gestore": "CLARA",
+      "ecocentri": "ecocentri/codigoro.json",
+      "regole": "regole/codigoro.json"
+    },
+    "copparo": {
+      "nome": "CLARA · Copparo",
+      "gestore": "CLARA",
+      "ecocentri": "ecocentri/copparo.json",
+      "regole": "regole/copparo.json"
+    },
+    "fiscaglia": {
+      "nome": "CLARA · Fiscaglia",
+      "gestore": "CLARA",
+      "ecocentri": "ecocentri/fiscaglia.json",
+      "regole": "regole/fiscaglia.json"
+    },
+    "goro": {
+      "nome": "CLARA · Goro",
+      "gestore": "CLARA",
+      "ecocentri": "ecocentri/goro.json",
+      "regole": "regole/goro.json"
+    },
+    "jolanda-di-savoia": {
+      "nome": "CLARA · Jolanda di Savoia",
+      "gestore": "CLARA",
+      "ecocentri": "ecocentri/jolanda-di-savoia.json",
+      "regole": "regole/jolanda-di-savoia.json"
+    },
+    "lagosanto": {
+      "nome": "CLARA · Lagosanto",
+      "gestore": "CLARA",
+      "ecocentri": "ecocentri/lagosanto.json",
+      "regole": "regole/lagosanto.json"
+    },
+    "masi-torello": {
+      "nome": "CLARA · Masi Torello",
+      "gestore": "CLARA",
+      "ecocentri": "ecocentri/masi-torello.json",
+      "regole": "regole/masi-torello.json"
     }
   },
   "tipi_en": {

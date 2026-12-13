@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1908,
+  "totale": 1917,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20290,6 +20290,96 @@
       "stato": "calendario_verificato",
       "fonte": "https://www.aimag.it/rifiuti/raccolta-porta-a-porta/raccolta-porta-a-porta-nel-territorio-di-carpi/",
       "nota": "Calendari imprese distinti per zona, esclusi i servizi aggiuntivi su richiesta.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "bondeno",
+      "nome": "Bondeno",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.clarambiente.it/porta-a-porta/ecocalendari/",
+      "nota": "PDF di zona confrontati con API CLARA, inclusi i turni per attività ed esclusi quelli riservati ai bar.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "cento",
+      "nome": "Cento",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.clarambiente.it/porta-a-porta/ecocalendari/",
+      "nota": "PDF di zona confrontati con API CLARA, inclusi i turni per attività ed esclusi quelli riservati ai bar.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "codigoro",
+      "nome": "Codigoro",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.clarambiente.it/porta-a-porta/ecocalendari/",
+      "nota": "PDF di zona confrontati con API CLARA, inclusi i turni per attività ed esclusi quelli riservati ai bar.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "copparo",
+      "nome": "Copparo",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.clarambiente.it/porta-a-porta/ecocalendari/",
+      "nota": "PDF di zona confrontati con API CLARA, inclusi i turni per attività ed esclusi quelli riservati ai bar.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "fiscaglia",
+      "nome": "Fiscaglia",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.clarambiente.it/porta-a-porta/ecocalendari/",
+      "nota": "PDF di zona confrontati con API CLARA, inclusi i turni per attività ed esclusi quelli riservati ai bar.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "goro",
+      "nome": "Goro",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.clarambiente.it/porta-a-porta/ecocalendari/",
+      "nota": "PDF di zona confrontati con API CLARA, inclusi i turni per attività ed esclusi quelli riservati ai bar.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "jolanda-di-savoia",
+      "nome": "Jolanda di Savoia",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.clarambiente.it/porta-a-porta/ecocalendari/",
+      "nota": "PDF di zona confrontati con API CLARA, inclusi i turni per attività ed esclusi quelli riservati ai bar.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "lagosanto",
+      "nome": "Lagosanto",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.clarambiente.it/porta-a-porta/ecocalendari/",
+      "nota": "PDF di zona confrontati con API CLARA, inclusi i turni per attività ed esclusi quelli riservati ai bar.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "masi-torello",
+      "nome": "Masi Torello",
+      "provincia": "FE",
+      "gestore": "CLARA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.clarambiente.it/porta-a-porta/ecocalendari/",
+      "nota": "PDF di zona confrontati con API CLARA, inclusi i turni per attività ed esclusi quelli riservati ai bar.",
       "verificato": "2026-12-13"
     }
   ]
