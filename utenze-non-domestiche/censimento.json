@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1879,
+  "totale": 1880,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -19999,6 +19999,16 @@
       "gestore": "General Enterprise S.r.l.",
       "stato": "calendario_verificato",
       "fonte": "https://mycity.s3.sbg.io.cloud.ovh.net/4618479/CALENDARIO-RACCOLTA-RIFIUTI.pdf",
+      "nota": "Calendario commerciale distinto verificato.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "pompei",
+      "nome": "Pompei",
+      "provincia": "NA",
+      "gestore": "Win Ecology",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.win-ecology.it/wp-content/uploads/2022/01/CALENDARIO-UTENZE-COMMERCIALI.pdf",
       "nota": "Calendario commerciale distinto verificato.",
       "verificato": "2026-12-13"
     }

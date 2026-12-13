@@ -27381,6 +27381,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "pompei",
+      "nome": "Pompei",
+      "provincia": "NA",
+      "gestore": "Win Ecology",
+      "consorzio": "pompei",
+      "lat": 40.749127,
+      "lon": 14.500642,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Attività commerciali",
+          "file": "comuni/pompei/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -28467,6 +28484,12 @@
       "gestore": "General Enterprise S.r.l.",
       "ecocentri": "ecocentri/polla.json",
       "regole": "regole/polla.json"
+    },
+    "pompei": {
+      "nome": "Win Ecology · Pompei",
+      "gestore": "Win Ecology",
+      "ecocentri": "ecocentri/pompei.json",
+      "regole": "regole/pompei.json"
     }
   }
 }
