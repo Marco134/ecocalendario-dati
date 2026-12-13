@@ -2,7 +2,7 @@
   "schema": 1,
   "aggiornato": "2026-12-13",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1883,
+  "totale": 1884,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20040,6 +20040,16 @@
       "stato": "fonte_individuata",
       "fonte": "https://qualianomultiservizi.it/file/calendario_conferimento.pdf",
       "nota": "Calendario riservato alle famiglie. Verificare il servizio UND separatamente.",
+      "verificato": "2026-12-13"
+    },
+    {
+      "id": "poggiomarino",
+      "nome": "Poggiomarino",
+      "provincia": "NA",
+      "gestore": "L’Igiene Urbana Evolution",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.comune.poggiomarino.na.it/download/0508e5974b77419db9d44f4ef7d33ea0/20210716_utenze_commerciali_dal_04072021.pdf?e9a6138f8d6042f4d86333fb3c497ba0",
+      "nota": "Calendario commerciale distinto verificato.",
       "verificato": "2026-12-13"
     }
   ]

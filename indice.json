@@ -39707,6 +39707,23 @@
           "valido_al": "2026-12-31"
         }
       ]
+    },
+    {
+      "id": "poggiomarino",
+      "nome": "Poggiomarino",
+      "provincia": "NA",
+      "gestore": "L’Igiene Urbana Evolution",
+      "consorzio": "poggiomarino",
+      "lat": 40.803111,
+      "lon": 14.539037,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "unica",
+          "file": "comuni/poggiomarino/zona-unica.json",
+          "valido_al": "2026-12-31"
+        }
+      ]
     }
   ],
   "consorzi": {
@@ -40915,6 +40932,12 @@
       "gestore": "Qualiano Multiservizi S.r.l.",
       "ecocentri": "ecocentri/qualiano.json",
       "regole": "regole/qualiano.json"
+    },
+    "poggiomarino": {
+      "nome": "L’Igiene Urbana Evolution · Poggiomarino",
+      "gestore": "L’Igiene Urbana Evolution",
+      "ecocentri": "ecocentri/poggiomarino.json",
+      "regole": "regole/poggiomarino.json"
     }
   },
   "tipi_en": {
