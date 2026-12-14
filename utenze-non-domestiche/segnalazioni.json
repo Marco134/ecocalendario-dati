@@ -1,689 +1,1092 @@
 {
- "schema": 1,
- "aggiornato": "2026-11-26",
- "gestori": [
-  {
-   "id": "cec-und",
-   "comuni": [
-    "beinette",
-    "bernezzo",
-    "borgo-san-dalmazzo",
-    "busca",
-    "caraglio",
-    "castelletto-stura",
-    "centallo",
-    "cervasca",
-    "cuneo",
-    "dronero",
-    "margarita",
-    "montanera",
-    "morozzo",
-    "pianfei",
-    "roccavione"
-   ],
-   "telefono": "800 654300",
-   "modulo_url": "https://cecrifiuti.it/fai-un-reclamo/",
-   "fonte": "https://cecrifiuti.it/fai-un-reclamo/",
-   "verificato": "2026-12-06"
-  },
-  {
-   "id": "tsa-corciano-und",
-   "telefono": "800 23 91 95",
-   "orari": "Lun–ven 08:30–13:00 e 15:00–17:00; sab 08:30–12:30",
-   "modulo_url": "https://www.tsaweb.it/pagine/invio-reclami",
-   "fonte": "https://www.tsaweb.it/pagine/contatti-tsa-000",
-   "verificato": "2026-12-01"
-  },
-  {
-   "id": "tsa-paciano-und",
-   "telefono": "800 23 91 95",
-   "orari": "Lun–ven 08:30–13:00 e 15:00–17:00; sab 08:30–12:30",
-   "modulo_url": "https://www.tsaweb.it/pagine/invio-reclami",
-   "fonte": "https://www.tsaweb.it/pagine/contatti-tsa-000",
-   "verificato": "2026-12-01"
-  },
-  {
-   "id": "tsa-passignano-und",
-   "telefono": "800 23 91 95",
-   "orari": "Lun–ven 08:30–13:00 e 15:00–17:00; sab 08:30–12:30",
-   "modulo_url": "https://www.tsaweb.it/pagine/invio-reclami",
-   "fonte": "https://www.tsaweb.it/pagine/contatti-tsa-000",
-   "verificato": "2026-12-01"
-  },
-  {
-   "id": "anconambiente-sassoferrato-und",
-   "telefono": "800 680 800",
-   "orari": "Lun–ven 08:45–12:45",
-   "modulo_url": "https://www.anconambiente.it/invia-una-segnalazione-o-prenota-il-tuo-ritiro-gratuito/",
-   "fonte": "https://www.anconambiente.it/contact-center/",
-   "verificato": "2026-11-30"
-  },
-  {
-   "id": "cosp-orvietano",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-orvieto/#wpcf7-f261582-p260788-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-orvieto/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-acquasparta",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-acquasparta/#wpcf7-f262602-p260611-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-acquasparta/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-allerona",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-allerona/#wpcf7-f261582-p260632-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-allerona/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-alviano",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-alviano/#wpcf7-f261449-p260638-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-alviano/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-amelia",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-amelia/#wpcf7-f262602-p174-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-amelia/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-attigliano",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-attigliano/#wpcf7-f262602-p260649-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-attigliano/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-avigliano-umbro",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-avigliano-umbro/#wpcf7-f262602-p260671-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-avigliano-umbro/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-baschi",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-baschi/#wpcf7-f261582-p260675-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-baschi/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-castel-giorgio",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-castel-giorgio/#wpcf7-f261582-p260680-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-castel-giorgio/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-castel-viscardo",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-castel-viscardo/#wpcf7-f261582-p260688-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-castel-viscardo/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-fabro",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-fabro/#wpcf7-f261582-p260709-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-fabro/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-ficulle",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-ficulle/#wpcf7-f261582-p260719-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-ficulle/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-giove",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-giove/#wpcf7-f261449-p260723-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-giove/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-lugnano-in-teverina",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-lugnano-in-teverina/#wpcf7-f262602-p260733-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-lugnano-in-teverina/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-montecastrilli",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-montecastrilli/#wpcf7-f262602-p260760-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-montecastrilli/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-montecchio",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-montecchio/#wpcf7-f261582-p260770-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-montecchio/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-montegabbione",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-montegabbione/#wpcf7-f261582-p260776-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-montegabbione/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-monteleone-d-orvieto",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-monteleone-d-orvieto/#wpcf7-f261582-p260782-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-monteleone-d-orvieto/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-parrano",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-parrano/#wpcf7-f261582-p260817-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-parrano/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-penna-in-teverina",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-penna-in-teverina/#wpcf7-f262602-p260828-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-penna-in-teverina/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-porano",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-porano/#wpcf7-f261582-p260834-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-porano/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-san-gemini",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-san-gemini/#wpcf7-f262602-p260840-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-san-gemini/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosp-und-stroncone",
-   "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-stroncone/#wpcf7-f262602-p260852-o1",
-   "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
-   "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-stroncone/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cosir-marmilla",
-   "modulo_url": "https://www.cosir.org/raccolta-differenziata/servizi/segnalazioni/",
-   "orari": "lun–sab 09:00–14:00",
-   "fonte": "https://www.cosir.org/raccolta-differenziata/comune/marmilla/ | https://egov.halleysardegna.com/setzu/zf/index.php/trasparenza-rifiuti/index/download-allegato/allegato/25",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "geofor-und-pisa",
-   "telefono": "800959095",
-   "modulo_url": "https://sportello.geofor.it/Login.aspx?ReturnUrl=%2f",
-   "orari": "lun–ven 08:30–17:00",
-   "fonte": "https://www.geofor.it/pisa/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "dolomiti-und-vallagarina",
-   "telefono": "800847028",
-   "orari": "lun–gio 08:00–16:45, ven 08:00–12:25",
-   "fonte": "https://dolomitiambiente.it/it/mori/non-domestica/faq | https://www.dolomitiambiente.it/vfm/Documenti/Vallagarina/CARTA_DEI_SERVIZI_DA-VALLAGARINA.pdf",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "dolomiti-und-trento",
-   "telefono": "800847028",
-   "modulo_url": "https://dolomitiambiente.it/it/contatti",
-   "fonte": "https://dolomitiambiente.it/it/contatti",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "dolomiti-und-rovereto",
-   "telefono": "800847028",
-   "modulo_url": "https://dolomitiambiente.it/it/contatti",
-   "fonte": "https://dolomitiambiente.it/it/contatti",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "alea-ambiente-und",
-   "telefono": "800689898",
-   "modulo_url": "https://www.alea-ambiente.it/contatti/",
-   "orari": "Lun–ven 08:30–18:00, sab 08:30–13:00. Festivi esclusi.",
-   "fonte": "https://www.alea-ambiente.it/contatti/ | https://www.alea-ambiente.it/raccolta-porta-a-porta/utenze-non-domestiche/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "asm-und-est",
-   "telefono": "0862 4459299",
-   "orari": "Lun–ven 08:30–13:30 e 14:30–17:30",
-   "fonte": "https://www.asmaq.it/contatti | https://www.asmaq.it/segnalazioni",
-   "modulo_url": "https://www.asmaq.it/segnalazioni",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "asm-und-pizzoli",
-   "telefono": "0862 4459299",
-   "orari": "Lun–ven 08:30–13:30 e 14:30–17:30",
-   "fonte": "https://www.asmaq.it/contatti | https://www.asmaq.it/segnalazioni",
-   "modulo_url": "https://www.asmaq.it/segnalazioni",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "asm-und-montereale",
-   "telefono": "0862 4459299",
-   "orari": "Lun–ven 08:30–13:30 e 14:30–17:30",
-   "fonte": "https://www.asmaq.it/contatti | https://www.asmaq.it/segnalazioni",
-   "modulo_url": "https://www.asmaq.it/segnalazioni",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "aset-und",
-   "telefono": "800 997 474",
-   "orari": "Lun–ven 08:00–20:00, sab 08:00–13:00",
-   "fonte": "https://www.asetservizi.it/numeri-utili/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "aset-und-pergola",
-   "telefono": "800 997 474",
-   "orari": "Lun–ven 08:00–20:00, sab 08:00–13:00",
-   "fonte": "https://www.asetservizi.it/numeri-utili/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "servizi-comunali-und-martinengo",
-   "telefono": "800 452 616",
-   "orari": "Lun–ven 09:00–17:00, sab 09:00–12:00",
-   "fonte": "https://www.servizicomunali.it/area-cittadini/comune-di-martinengo/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "servizi-comunali-und-paratico",
-   "telefono": "800 452 616",
-   "orari": "Lun–ven 09:00–17:00, sab 09:00–12:00",
-   "fonte": "https://www.servizicomunali.it/area-cittadini/comune-di-paratico/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "servizi-comunali-und-sedrina",
-   "telefono": "800 452 616",
-   "orari": "Lun–ven 09:00–17:00, sab 09:00–12:00",
-   "fonte": "https://www.servizicomunali.it/area-cittadini/comune-di-sedrina/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "servizi-comunali-und-zogno",
-   "telefono": "800 452 616",
-   "orari": "Lun–ven 09:00–17:00, sab 09:00–12:00",
-   "fonte": "https://www.servizicomunali.it/area-cittadini/comune-zogno/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "val-cavallina-servizi-und",
-   "telefono": "800 401 106",
-   "fonte": "https://www.vcsonline.it/faq/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "cem-ambiente-und",
-   "telefono": "800 342 266",
-   "orari": "Lun–ven 09:00–12:30 e 14:30–17:00",
-   "fonte": "https://www.cemambiente.it/per-le-aziende/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "garda-uno-und",
-   "telefono": "800 033 955",
-   "orari": "Lun–ven 08:00–20:00, sab 08:00–13:00",
-   "fonte": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/come-funziona-nel-tuo-comune",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "gelsia-und",
-   "telefono": "800 445 964",
-   "orari": "Lun–ven 08:30–18:00, sab 08:30–13:00",
-   "fonte": "https://www.gelsiambiente.it/servizi/piattaforme-ecologiche/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "scs-und",
-   "telefono": "800 159 040",
-   "orari": "Lun–ven 09:00–12:00 e 13:30–16:00",
-   "fonte": "https://scsivrea.it/calendario-raccolta-rifiuti-per-utenze-non-domestiche/",
-   "verificato": "2026-11-25"
-  },
-  {
-   "id": "coinger-und",
-   "telefono": "800 35 95 95",
-   "orari": "Lun–gio 08:30–13:00 e 14:00–17:00, ven 08:30–13:00 e 14:00–16:00, sab 08:30–13:30",
-   "fonte": "https://coinger.it/per-le-aziende/",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "conser-vco-und",
-   "telefono": "800 33 50 60",
-   "orari": "Lun–ven 09:00–13:00 e 14:30–17:00",
-   "fonte": "https://www.conservco.it/it/contatti/",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "str-coabser-und",
-   "comuni": [
-    "alba",
-    "baldissero-d-alba",
-    "barbaresco",
-    "barolo",
-    "bene-vagienna",
-    "bra",
-    "canale",
-    "castagnito",
-    "castellinaldo-d-alba",
-    "castiglione-falletto",
-    "castiglione-tinella",
-    "ceresole-alba",
-    "cervere",
-    "cherasco",
-    "corneliano-d-alba",
-    "cossano-belbo",
-    "diano-d-alba",
-    "govone",
-    "grinzane-cavour",
-    "guarene",
-    "la-morra",
-    "magliano-alfieri",
-    "mango",
-    "marene",
-    "monchiero",
-    "monforte-d-alba",
-    "monta",
-    "montaldo-roero",
-    "montelupo-albese",
-    "monteu-roero",
-    "monticello-d-alba",
-    "narzole",
-    "neive",
-    "neviglie",
-    "novello",
-    "piobesi-d-alba",
-    "pocapaglia",
-    "priocca",
-    "roddi",
-    "roddino",
-    "rodello",
-    "salmour",
-    "sanfre",
-    "santo-stefano-belbo",
-    "santo-stefano-roero",
-    "serralunga-d-alba",
-    "sinio",
-    "sommariva-del-bosco",
-    "sommariva-perno",
-    "treiso",
-    "trezzo-tinella",
-    "verduno",
-    "vezza-d-alba"
-   ],
-   "telefono": "800 957 793",
-   "orari": "Lun–sab 10:00–13:00, lun–ven 15:00–18:00",
-   "fonte": "https://strweb.biz/sportello-online/",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "secam-und",
-   "telefono": "800 919 106",
-   "orari": "Lun–ven 08:30–12:30 e 14:00–17:00",
-   "fonte": "https://www.secam.net",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "contarina-und",
-   "modulo_url": "https://contarina.it/segnalazioni",
-   "telefono": "800 07 66 11",
-   "orari": "Lun–ven 08:30–18:00 e sab 08:30–13:00",
-   "fonte": "https://contarina.it/segnalazioni | https://contarina.it/contatti",
-   "verificato": "2026-12-01"
-  },
-  {
-   "id": "tekno-cca-und",
-   "telefono": "800 079 960",
-   "orari": "Lun–ven 08:00–17:00 e sab 08:00–12:00 secondo il libretto di ottobre 2026",
-   "fonte": "https://teknoserviceitalia.b-cdn.net/wp-content/uploads/2026/10/LIBRETTO-INFORMATIVO-CCA-NUOVO-7.pdf",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "acea-pinerolese-und",
-   "telefono": "800 774 749",
-   "orari": "Numero ambientale del bacino, sempre attivo secondo il Consorzio",
-   "verificato": "2026-11-26",
-   "fonte": "https://www.aceapinerolese.it/contatti/ | https://consorzioaceapinerolese.it/Menu?IDDettaglio=297345"
-  },
-  {
-   "id": "mantova-ambiente-und",
-   "telefono": "800 473 165",
-   "verificato": "2026-11-26",
-   "fonte": "https://static.mantovaambiente.it/5d/07/citybin_pieghevole_istruzioni_und_2026-web.pdf | https://www.comune.mantova.it/it/vivere/centro-di-raccolta-via-visi | https://www.comune.mantova.it/index.php/it/vivere/760944?category_id=401835"
-  },
-  {
-   "id": "mantova-ambiente-porto-und",
-   "telefono": "800 473 165",
-   "verificato": "2026-11-26",
-   "fonte": "https://asep.it/contenuti/125865/piazza-ecologica | https://porto-mantovano-api.municipiumapp.it/s3/5450/allegati/ufficio-tecnico/porto-mantovano_ma-calendario2026_multi_04-web.pdf | https://www.comune.mantova.it/index.php/it/vivere/760944?category_id=401835"
-  },
-  {
-   "id": "mantova-ambiente-und-bagnolo-san-vito",
-   "telefono": "800 473 165",
-   "fonte": "https://www.comune.bagnolosanvito.mn.it/it/vivere/734852 | https://www.comune.bagnolosanvito.mn.it/s3/468/allegati/bagnolo-san-vito_ma-calendario2026_mono_00-web.pdf | https://mantovaambiente.it/comuni/bagnolo-san-vito",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-borgo-mantovano",
-   "telefono": "800 473 165",
-   "fonte": "https://comune.borgomantovano.mn.it/documenti/2937904/raccolta-differenziata | https://mycity.s3.sbg.io.cloud.ovh.net/4862887/Borgo-Mantovano_MA-calendario2026_mono_02-WEB.pdf | https://mantovaambiente.it/comuni/borgo-mantovano-1",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-gonzaga",
-   "telefono": "800 473 165",
-   "fonte": "https://comune.gonzaga.mn.it/it/vivere/746546 | https://gonzaga-api.municipiumapp.it/s3/3188/allegati/gonzaga_ma-calendario2026_mono_04-web.pdf | https://mantovaambiente.it/comuni/gonzaga",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-pegognaga",
-   "telefono": "800 473 165",
-   "fonte": "https://www.comune.pegognaga.mn.it/vivere_il_comune/luoghi/luogo_26.html | https://static.mantovaambiente.it/39/88/pegognaga_ma-calendario2026_mono_00-web.pdf | https://mantovaambiente.it/comuni/pegognaga",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-roncoferraro",
-   "telefono": "800 473 165",
-   "fonte": "https://www.comune.roncoferraro.mn.it/c020052/po/attachment_news.php?id=963 | https://static.mantovaambiente.it/03/69/roncoferraro_ma-calendario2026_mono_00-web.pdf | https://mantovaambiente.it/comuni/roncoferraro",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-volta-mantovana",
-   "telefono": "800 473 165",
-   "fonte": "https://www.anticorruzione.it/documents/91439/0/Prot_Par0000409del11-01-2024-AllegatoDELIBERA_Num_61__Allegato1_RelazioneillustrativagestioneservizipubbliciVoltacc.pdf/8ca98883-7141-9032-04b6-76bb803e46ce?t=1706118860380 | https://www.comune.volta.mn.it/novita/notizie/novita_49.html | https://mantovaambiente.it/comuni/volta-mantovana",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-asola",
-   "telefono": "800 473 165",
-   "fonte": "https://www.comune.asola.mn.it/wp-content/uploads/2024/03/REGOLAMENTO-DEL-CENTRO-DI-RACCOLTA-RIFIUTI-1.pdf | https://static.mantovaambiente.it/c3/a5/asola_ma-calendario2026_mono_01-web.pdf | https://mantovaambiente.it/comuni/asola",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-casalromano",
-   "telefono": "800 473 165",
-   "fonte": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308050f700&nome=192689_DIMUNIC-09mn17b911d.pdf | https://comune.casalromano.mn.it/it-it/download/calendario-2026-458677-4-1693-bc93a4ec301aaffaca4f003826f892d8 | https://mantovaambiente.it/comuni/casalromano",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-gazzuolo",
-   "telefono": "800 473 165",
-   "fonte": "https://gazzuolo-api.municipiumapp.it/s3/3076/allegati/dlc_delibera_04-05-2024_10-04-36.pdf | https://www.comune.gazzuolo.mn.it/s3/3076/allegati/gazzuolo_ma-calendario2026_mono_01-web.pdf | https://mantovaambiente.it/comuni/gazzuolo",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-sabbioneta",
-   "telefono": "800 473 165",
-   "fonte": "https://sabbioneta.e-pal.it/L190/atto/download/94067?activePage=22&idSezione=70&search=&sort= | https://www.comune.sabbioneta.mn.it/s3/20149/allegati/sabbioneta_ma-calendario2026_mono_03-web.pdf | https://mantovaambiente.it/comuni/sabbioneta",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-castel-dario",
-   "telefono": "800 473 165",
-   "fonte": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/1591/allegati/regolamento-centro-di-raccolta-castel-d-ario.pdf | https://static.mantovaambiente.it/29/0e/casteldario_ma-calendario2026_multi_21x21_00-web.pdf | https://mantovaambiente.it/comuni/casteldario",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-marmirolo",
-   "telefono": "800 473 165",
-   "fonte": "https://comune.marmirolo.mn.it/it/vivere/735517 | https://comune.marmirolo.mn.it/s3/3876/allegati/marmirolo_ma-calendario2026-25_mono_02-web.pdf | https://mantovaambiente.it/comuni/marmirolo",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-poggio-rusco",
-   "telefono": "800 473 165",
-   "fonte": "https://mycity.s3.sbg.io.cloud.ovh.net/3621831/Regolamento-del-Centro-di-Raccolta-Rev.0-30_11_23_Parte1.pdf | https://static.mantovaambiente.it/64/81/poggiorusco_ma-calendario2026_multi_21x21_01-web.pdf | https://mantovaambiente.it/comuni/poggio-rusco",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-ponti-sul-mincio",
-   "telefono": "800 473 165",
-   "fonte": "https://istituzionale.comune.pontisulmincio.mn.it/c020044/zf/index.php/atti-generali/index/download-file/atto/2/voce/43 | https://static.mantovaambiente.it/b1/f3/ponti-sul-mincio_ma-calendario2026_mono_01-web.pdf | https://mantovaambiente.it/comuni/ponti-sul-mincio",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-roverbella",
-   "telefono": "800 473 165",
-   "fonte": "https://www.comune.roverbella.mn.it/dam/jcr%3A76a098c3-fa30-400f-8a30-5b3cad871690/Regolamento%20di%20gestione%20dei%20rifiuti%20.pdf | https://www.comune.roverbella.mn.it/dam/jcr%3Acad63371-664e-4423-8b82-a66449c466bd/Roverbella_MA-calendario2026_mono_01-WEB.pdf | https://mantovaambiente.it/comuni/roverbella",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-san-giorgio-bigarello",
-   "telefono": "800 473 165",
-   "fonte": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/6213/allegati/argomenti/ambiente/rifiuti/regolamento-dei-centri-di-raccolta_2023-mod.pdf | https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/6213/allegati/argomenti/ambiente/2026_ecocalendario.pdf | https://mantovaambiente.it/comuni/san-giorgio-e-bigarello",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-acquanegra-sul-chiese",
-   "telefono": "800 473 165",
-   "fonte": "https://www.halleyweb.com/c020001/po/attachment_news.php?id=763 | https://mycity.s3.sbg.io.cloud.ovh.net/4873822/Raccolta-differenziata-2026.pdf | https://mantovaambiente.it/comuni/acquanegra-sul-chiese",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-bozzolo",
-   "telefono": "800 473 165",
-   "fonte": "https://www.comune.sanmartinodallargine.mn.it/s3/6299/allegati/regolamento-del-centro-di-raccolta-rifiuti-di-bozzolo.pdf | https://www.comune.bozzolo.mn.it/s3/873/allegati/bozzolo_ma-calendario2026_mono_02-web.pdf | https://mantovaambiente.it/comuni/bozzolo",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-ceresara",
-   "telefono": "800 473 165",
-   "fonte": "https://comune.ceresara.mn.it/wp-content/uploads/2024/01/Regolamento-del-Centro-di-Raccolta_CERESARA.pdf | https://comune.ceresara.mn.it/wp-content/uploads/2025/12/Ceresara_MA-calendario2026_mono_02-WEB.pdf | https://mantovaambiente.it/comuni/ceresara",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-rivarolo-mantovano",
-   "telefono": "800 473 165",
-   "fonte": "https://rivarolo-mantovano-api.municipiumapp.it/s3/5774/allegati/regolamento-del-centro-di-raccolta.pdf | https://static.mantovaambiente.it/ad/a3/rivarolo_ma-calendario2026_multi_21x21_00-web.pdf | https://mantovaambiente.it/comuni/rivarolo-mantovano",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-san-martino-dallargine",
-   "telefono": "800 473 165",
-   "fonte": "https://www.comune.sanmartinodallargine.mn.it/index.php/it/documenti_pubblici/regolamento-del-centro-raccolta-rifiuti-di-bozzolo | https://www.comune.sanmartinodallargine.mn.it/s3/6299/allegati/ecocalendario-2026.pdf | https://mantovaambiente.it/comuni/san-martino-dall-argine",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-casalmoro",
-   "telefono": "800 473 165",
-   "fonte": "https://www.comune.casalmoro.mn.it/en-us/download/81-regolamento-gestione-rifiuti-pdf-29754-5-1717-456de4ff89f58b6fa68abb34295566e5 | https://www.comune.casalmoro.mn.it/it-it/download/ecocalendario-2026-458098-4-1717-9d6a8e5a0c1849841aa143f191417992 | https://mantovaambiente.it/comuni/casalmoro",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-casaloldo",
-   "telefono": "800 473 165",
-   "fonte": "https://www.comune.casaloldo.mn.it/it/vivere/centro-di-raccolta | https://static.mantovaambiente.it/4a/96/casaloldo_ma-calendario2026_mono_01-web.pdf | https://mantovaambiente.it/comuni/casaloldo",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "mantova-ambiente-und-solferino",
-   "telefono": "800 473 165",
-   "fonte": "https://www.comune.solferino.mn.it/attachments/article/835/Solferino_MA-calendario2026_multi_01-WEB.pdf | https://www.comune.solferino.mn.it/attachments/article/835/Solferino_MA-calendario2026_multi_01-WEB.pdf | https://mantovaambiente.it/comuni/solferino",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "cisa-und",
-   "telefono": "800 071 302",
-   "orari": "Punto informativo lun–ven 09:00–13:00 e 14:00–15:00",
-   "fonte": "https://www.cisaweb.info/it-it/servizi-/servizi/ingombranti | https://www.cisaweb.info/it-it/download/calendario-2026-27-zona-a-ex-zone-1-2-e-3-3711-89-20059-b1fbe062b973aef888ae70b3178cffb9 | https://www.cisaweb.info/it-it/download/eco-guida-versione-2025-4740-89-20059-44b50b0792138fc230bdfbaadc3917ed | https://www.cisaweb.info/it-it/servizi-/servizi/ecostazioni",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "acsel-und",
-   "telefono": "800 497 052",
-   "fonte": "https://www.acselspa.it/servizi-di-raccolta-rifiuti/",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "valle-camonica-servizi-und",
-   "telefono": "800 905 522",
-   "orari": "Lun–ven 08:00–20:00 e sab 08:00–13:00",
-   "fonte": "https://vallecamonicaservizi.it/contatti/",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "seta-cb16-und",
-   "telefono": "800 401 692",
-   "orari": "Lun–ven 09:00–12:30 e 14:00–17:00",
-   "modulo_url": "https://www.setaspa.com/richieste-segnalazioni-e-disservizi",
-   "fonte": "https://www.setaspa.com/contatti",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "medio-novarese-und",
-   "telefono": "800 810 310",
-   "fonte": "https://www.medionovareseambiente.com/contatti.html",
-   "verificato": "2026-11-26"
-  },
-  {
-   "id": "aroba4-toritto-und",
-   "modulo_url": "https://www.teknoserviceitalia.com/richieste-e-segnalazioni/",
-   "fonte": "https://www.teknoserviceitalia.com/puglia/bari/toritto/",
-   "verificato": "2026-11-30",
-   "orari": "lun–ven 08:00–19:00 · sab 08:30–12:30"
-  },
-  {
-   "id": "cidiu-und-druento",
-   "fonte": "https://cidiu.it/cidiu/numero-verde/",
-   "modulo_url": "https://cidiu.it/cidiu/numero-verde/",
-   "verificato": "2026-11-30",
-   "orari": "lun–gio 08:30–16:30 · ven 08:30–15:00"
-  },
-  {
-   "id": "teknoservice-gambolo-und",
-   "modulo_url": "https://www.teknoserviceitalia.com/richieste-e-segnalazioni/",
-   "fonte": "https://www.comune.gambolo.pv.it/s3/3031/allegati/calendario-raccolta-rifiuti-2027.pdf",
-   "verificato": "2026-11-30",
-   "orari": "lun–ven 08:30–16:30 · sab 08:00–12:00"
-  },
-  {
-   "id": "aet-anzio-und",
-   "modulo_url": "https://comune.anzio.roma.it/segnalazione-disservizio",
-   "fonte": "https://comune.anzio.roma.it/node/11883 | https://aetspa.portaletrasparenza.net/download/attachment/1248/o_1huvjr5ctbkclom8hi1u2n2s8g.pdf",
-   "verificato": "2026-11-30"
-  }
- ]
+  "schema": 1,
+  "aggiornato": "2026-12-14",
+  "gestori": [
+    {
+      "id": "cec-und",
+      "comuni": [
+        "beinette",
+        "bernezzo",
+        "borgo-san-dalmazzo",
+        "busca",
+        "caraglio",
+        "castelletto-stura",
+        "centallo",
+        "cervasca",
+        "cuneo",
+        "dronero",
+        "margarita",
+        "montanera",
+        "morozzo",
+        "pianfei",
+        "roccavione"
+      ],
+      "telefono": "800 654300",
+      "modulo_url": "https://cecrifiuti.it/fai-un-reclamo/",
+      "fonte": "https://cecrifiuti.it/fai-un-reclamo/",
+      "verificato": "2026-12-06"
+    },
+    {
+      "id": "tsa-corciano-und",
+      "telefono": "800 23 91 95",
+      "orari": "Lun–ven 08:30–13:00 e 15:00–17:00; sab 08:30–12:30",
+      "modulo_url": "https://www.tsaweb.it/pagine/invio-reclami",
+      "fonte": "https://www.tsaweb.it/pagine/contatti-tsa-000",
+      "verificato": "2026-12-01"
+    },
+    {
+      "id": "tsa-paciano-und",
+      "telefono": "800 23 91 95",
+      "orari": "Lun–ven 08:30–13:00 e 15:00–17:00; sab 08:30–12:30",
+      "modulo_url": "https://www.tsaweb.it/pagine/invio-reclami",
+      "fonte": "https://www.tsaweb.it/pagine/contatti-tsa-000",
+      "verificato": "2026-12-01"
+    },
+    {
+      "id": "tsa-passignano-und",
+      "telefono": "800 23 91 95",
+      "orari": "Lun–ven 08:30–13:00 e 15:00–17:00; sab 08:30–12:30",
+      "modulo_url": "https://www.tsaweb.it/pagine/invio-reclami",
+      "fonte": "https://www.tsaweb.it/pagine/contatti-tsa-000",
+      "verificato": "2026-12-01"
+    },
+    {
+      "id": "anconambiente-sassoferrato-und",
+      "telefono": "800 680 800",
+      "orari": "Lun–ven 08:45–12:45",
+      "modulo_url": "https://www.anconambiente.it/invia-una-segnalazione-o-prenota-il-tuo-ritiro-gratuito/",
+      "fonte": "https://www.anconambiente.it/contact-center/",
+      "verificato": "2026-11-30"
+    },
+    {
+      "id": "cosp-orvietano",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-orvieto/#wpcf7-f261582-p260788-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-orvieto/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-acquasparta",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-acquasparta/#wpcf7-f262602-p260611-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-acquasparta/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-allerona",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-allerona/#wpcf7-f261582-p260632-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-allerona/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-alviano",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-alviano/#wpcf7-f261449-p260638-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-alviano/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-amelia",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-amelia/#wpcf7-f262602-p174-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-amelia/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-attigliano",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-attigliano/#wpcf7-f262602-p260649-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-attigliano/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-avigliano-umbro",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-avigliano-umbro/#wpcf7-f262602-p260671-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-avigliano-umbro/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-baschi",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-baschi/#wpcf7-f261582-p260675-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-baschi/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-castel-giorgio",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-castel-giorgio/#wpcf7-f261582-p260680-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-castel-giorgio/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-castel-viscardo",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-castel-viscardo/#wpcf7-f261582-p260688-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-castel-viscardo/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-fabro",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-fabro/#wpcf7-f261582-p260709-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-fabro/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-ficulle",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-ficulle/#wpcf7-f261582-p260719-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-ficulle/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-giove",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-giove/#wpcf7-f261449-p260723-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-giove/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-lugnano-in-teverina",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-lugnano-in-teverina/#wpcf7-f262602-p260733-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-lugnano-in-teverina/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-montecastrilli",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-montecastrilli/#wpcf7-f262602-p260760-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-montecastrilli/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-montecchio",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-montecchio/#wpcf7-f261582-p260770-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-montecchio/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-montegabbione",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-montegabbione/#wpcf7-f261582-p260776-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-montegabbione/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-monteleone-d-orvieto",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-monteleone-d-orvieto/#wpcf7-f261582-p260782-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-monteleone-d-orvieto/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-parrano",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-parrano/#wpcf7-f261582-p260817-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-parrano/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-penna-in-teverina",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-penna-in-teverina/#wpcf7-f262602-p260828-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-penna-in-teverina/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-porano",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-porano/#wpcf7-f261582-p260834-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-porano/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-san-gemini",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-san-gemini/#wpcf7-f262602-p260840-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-san-gemini/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosp-und-stroncone",
+      "modulo_url": "https://www.cosptecnoservice.it/raccolta-differenziata-stroncone/#wpcf7-f262602-p260852-o1",
+      "orari": "lun–ven 09:00–13:00 e 14:00–17:00",
+      "fonte": "https://www.cosptecnoservice.it/raccolta-differenziata-stroncone/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cosir-marmilla",
+      "modulo_url": "https://www.cosir.org/raccolta-differenziata/servizi/segnalazioni/",
+      "orari": "lun–sab 09:00–14:00",
+      "fonte": "https://www.cosir.org/raccolta-differenziata/comune/marmilla/ | https://egov.halleysardegna.com/setzu/zf/index.php/trasparenza-rifiuti/index/download-allegato/allegato/25",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "geofor-und-pisa",
+      "telefono": "800959095",
+      "modulo_url": "https://sportello.geofor.it/Login.aspx?ReturnUrl=%2f",
+      "orari": "lun–ven 08:30–17:00",
+      "fonte": "https://www.geofor.it/pisa/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "dolomiti-und-vallagarina",
+      "telefono": "800847028",
+      "orari": "lun–gio 08:00–16:45, ven 08:00–12:25",
+      "fonte": "https://dolomitiambiente.it/it/mori/non-domestica/faq | https://www.dolomitiambiente.it/vfm/Documenti/Vallagarina/CARTA_DEI_SERVIZI_DA-VALLAGARINA.pdf",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "dolomiti-und-trento",
+      "telefono": "800847028",
+      "modulo_url": "https://dolomitiambiente.it/it/contatti",
+      "fonte": "https://dolomitiambiente.it/it/contatti",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "dolomiti-und-rovereto",
+      "telefono": "800847028",
+      "modulo_url": "https://dolomitiambiente.it/it/contatti",
+      "fonte": "https://dolomitiambiente.it/it/contatti",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "alea-ambiente-und",
+      "telefono": "800689898",
+      "modulo_url": "https://www.alea-ambiente.it/contatti/",
+      "orari": "Lun–ven 08:30–18:00, sab 08:30–13:00. Festivi esclusi.",
+      "fonte": "https://www.alea-ambiente.it/contatti/ | https://www.alea-ambiente.it/raccolta-porta-a-porta/utenze-non-domestiche/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "asm-und-est",
+      "telefono": "0862 4459299",
+      "orari": "Lun–ven 08:30–13:30 e 14:30–17:30",
+      "fonte": "https://www.asmaq.it/contatti | https://www.asmaq.it/segnalazioni",
+      "modulo_url": "https://www.asmaq.it/segnalazioni",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "asm-und-pizzoli",
+      "telefono": "0862 4459299",
+      "orari": "Lun–ven 08:30–13:30 e 14:30–17:30",
+      "fonte": "https://www.asmaq.it/contatti | https://www.asmaq.it/segnalazioni",
+      "modulo_url": "https://www.asmaq.it/segnalazioni",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "asm-und-montereale",
+      "telefono": "0862 4459299",
+      "orari": "Lun–ven 08:30–13:30 e 14:30–17:30",
+      "fonte": "https://www.asmaq.it/contatti | https://www.asmaq.it/segnalazioni",
+      "modulo_url": "https://www.asmaq.it/segnalazioni",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "aset-und",
+      "telefono": "800 997 474",
+      "orari": "Lun–ven 08:00–20:00, sab 08:00–13:00",
+      "fonte": "https://www.asetservizi.it/numeri-utili/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "aset-und-pergola",
+      "telefono": "800 997 474",
+      "orari": "Lun–ven 08:00–20:00, sab 08:00–13:00",
+      "fonte": "https://www.asetservizi.it/numeri-utili/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "servizi-comunali-und-martinengo",
+      "telefono": "800 452 616",
+      "orari": "Lun–ven 09:00–17:00, sab 09:00–12:00",
+      "fonte": "https://www.servizicomunali.it/area-cittadini/comune-di-martinengo/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "servizi-comunali-und-paratico",
+      "telefono": "800 452 616",
+      "orari": "Lun–ven 09:00–17:00, sab 09:00–12:00",
+      "fonte": "https://www.servizicomunali.it/area-cittadini/comune-di-paratico/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "servizi-comunali-und-sedrina",
+      "telefono": "800 452 616",
+      "orari": "Lun–ven 09:00–17:00, sab 09:00–12:00",
+      "fonte": "https://www.servizicomunali.it/area-cittadini/comune-di-sedrina/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "servizi-comunali-und-zogno",
+      "telefono": "800 452 616",
+      "orari": "Lun–ven 09:00–17:00, sab 09:00–12:00",
+      "fonte": "https://www.servizicomunali.it/area-cittadini/comune-zogno/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "val-cavallina-servizi-und",
+      "telefono": "800 401 106",
+      "fonte": "https://www.vcsonline.it/faq/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "cem-ambiente-und",
+      "telefono": "800 342 266",
+      "orari": "Lun–ven 09:00–12:30 e 14:30–17:00",
+      "fonte": "https://www.cemambiente.it/per-le-aziende/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "garda-uno-und",
+      "telefono": "800 033 955",
+      "orari": "Lun–ven 08:00–20:00, sab 08:00–13:00",
+      "fonte": "https://www.gardauno.it/it/servizi/igiene-urbana/raccolta-differenziata/come-funziona-nel-tuo-comune",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "gelsia-und",
+      "telefono": "800 445 964",
+      "orari": "Lun–ven 08:30–18:00, sab 08:30–13:00",
+      "fonte": "https://www.gelsiambiente.it/servizi/piattaforme-ecologiche/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "scs-und",
+      "telefono": "800 159 040",
+      "orari": "Lun–ven 09:00–12:00 e 13:30–16:00",
+      "fonte": "https://scsivrea.it/calendario-raccolta-rifiuti-per-utenze-non-domestiche/",
+      "verificato": "2026-11-25"
+    },
+    {
+      "id": "coinger-und",
+      "telefono": "800 35 95 95",
+      "orari": "Lun–gio 08:30–13:00 e 14:00–17:00, ven 08:30–13:00 e 14:00–16:00, sab 08:30–13:30",
+      "fonte": "https://coinger.it/per-le-aziende/",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "conser-vco-und",
+      "telefono": "800 33 50 60",
+      "orari": "Lun–ven 09:00–13:00 e 14:30–17:00",
+      "fonte": "https://www.conservco.it/it/contatti/",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "str-coabser-und",
+      "comuni": [
+        "alba",
+        "baldissero-d-alba",
+        "barbaresco",
+        "barolo",
+        "bene-vagienna",
+        "bra",
+        "canale",
+        "castagnito",
+        "castellinaldo-d-alba",
+        "castiglione-falletto",
+        "castiglione-tinella",
+        "ceresole-alba",
+        "cervere",
+        "cherasco",
+        "corneliano-d-alba",
+        "cossano-belbo",
+        "diano-d-alba",
+        "govone",
+        "grinzane-cavour",
+        "guarene",
+        "la-morra",
+        "magliano-alfieri",
+        "mango",
+        "marene",
+        "monchiero",
+        "monforte-d-alba",
+        "monta",
+        "montaldo-roero",
+        "montelupo-albese",
+        "monteu-roero",
+        "monticello-d-alba",
+        "narzole",
+        "neive",
+        "neviglie",
+        "novello",
+        "piobesi-d-alba",
+        "pocapaglia",
+        "priocca",
+        "roddi",
+        "roddino",
+        "rodello",
+        "salmour",
+        "sanfre",
+        "santo-stefano-belbo",
+        "santo-stefano-roero",
+        "serralunga-d-alba",
+        "sinio",
+        "sommariva-del-bosco",
+        "sommariva-perno",
+        "treiso",
+        "trezzo-tinella",
+        "verduno",
+        "vezza-d-alba"
+      ],
+      "telefono": "800 957 793",
+      "orari": "Lun–sab 10:00–13:00, lun–ven 15:00–18:00",
+      "fonte": "https://strweb.biz/sportello-online/",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "secam-und",
+      "telefono": "800 919 106",
+      "orari": "Lun–ven 08:30–12:30 e 14:00–17:00",
+      "fonte": "https://www.secam.net",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "contarina-und",
+      "modulo_url": "https://contarina.it/segnalazioni",
+      "telefono": "800 07 66 11",
+      "orari": "Lun–ven 08:30–18:00 e sab 08:30–13:00",
+      "fonte": "https://contarina.it/segnalazioni | https://contarina.it/contatti",
+      "verificato": "2026-12-01"
+    },
+    {
+      "id": "tekno-cca-und",
+      "telefono": "800 079 960",
+      "orari": "Lun–ven 08:00–17:00 e sab 08:00–12:00 secondo il libretto di ottobre 2026",
+      "fonte": "https://teknoserviceitalia.b-cdn.net/wp-content/uploads/2026/10/LIBRETTO-INFORMATIVO-CCA-NUOVO-7.pdf",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "acea-pinerolese-und",
+      "telefono": "800 774 749",
+      "orari": "Numero ambientale del bacino, sempre attivo secondo il Consorzio",
+      "verificato": "2026-11-26",
+      "fonte": "https://www.aceapinerolese.it/contatti/ | https://consorzioaceapinerolese.it/Menu?IDDettaglio=297345"
+    },
+    {
+      "id": "mantova-ambiente-und",
+      "telefono": "800 473 165",
+      "verificato": "2026-11-26",
+      "fonte": "https://static.mantovaambiente.it/5d/07/citybin_pieghevole_istruzioni_und_2026-web.pdf | https://www.comune.mantova.it/it/vivere/centro-di-raccolta-via-visi | https://www.comune.mantova.it/index.php/it/vivere/760944?category_id=401835"
+    },
+    {
+      "id": "mantova-ambiente-porto-und",
+      "telefono": "800 473 165",
+      "verificato": "2026-11-26",
+      "fonte": "https://asep.it/contenuti/125865/piazza-ecologica | https://porto-mantovano-api.municipiumapp.it/s3/5450/allegati/ufficio-tecnico/porto-mantovano_ma-calendario2026_multi_04-web.pdf | https://www.comune.mantova.it/index.php/it/vivere/760944?category_id=401835"
+    },
+    {
+      "id": "mantova-ambiente-und-bagnolo-san-vito",
+      "telefono": "800 473 165",
+      "fonte": "https://www.comune.bagnolosanvito.mn.it/it/vivere/734852 | https://www.comune.bagnolosanvito.mn.it/s3/468/allegati/bagnolo-san-vito_ma-calendario2026_mono_00-web.pdf | https://mantovaambiente.it/comuni/bagnolo-san-vito",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-borgo-mantovano",
+      "telefono": "800 473 165",
+      "fonte": "https://comune.borgomantovano.mn.it/documenti/2937904/raccolta-differenziata | https://mycity.s3.sbg.io.cloud.ovh.net/4862887/Borgo-Mantovano_MA-calendario2026_mono_02-WEB.pdf | https://mantovaambiente.it/comuni/borgo-mantovano-1",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-gonzaga",
+      "telefono": "800 473 165",
+      "fonte": "https://comune.gonzaga.mn.it/it/vivere/746546 | https://gonzaga-api.municipiumapp.it/s3/3188/allegati/gonzaga_ma-calendario2026_mono_04-web.pdf | https://mantovaambiente.it/comuni/gonzaga",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-pegognaga",
+      "telefono": "800 473 165",
+      "fonte": "https://www.comune.pegognaga.mn.it/vivere_il_comune/luoghi/luogo_26.html | https://static.mantovaambiente.it/39/88/pegognaga_ma-calendario2026_mono_00-web.pdf | https://mantovaambiente.it/comuni/pegognaga",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-roncoferraro",
+      "telefono": "800 473 165",
+      "fonte": "https://www.comune.roncoferraro.mn.it/c020052/po/attachment_news.php?id=963 | https://static.mantovaambiente.it/03/69/roncoferraro_ma-calendario2026_mono_00-web.pdf | https://mantovaambiente.it/comuni/roncoferraro",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-volta-mantovana",
+      "telefono": "800 473 165",
+      "fonte": "https://www.anticorruzione.it/documents/91439/0/Prot_Par0000409del11-01-2024-AllegatoDELIBERA_Num_61__Allegato1_RelazioneillustrativagestioneservizipubbliciVoltacc.pdf/8ca98883-7141-9032-04b6-76bb803e46ce?t=1706118860380 | https://www.comune.volta.mn.it/novita/notizie/novita_49.html | https://mantovaambiente.it/comuni/volta-mantovana",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-asola",
+      "telefono": "800 473 165",
+      "fonte": "https://www.comune.asola.mn.it/wp-content/uploads/2024/03/REGOLAMENTO-DEL-CENTRO-DI-RACCOLTA-RIFIUTI-1.pdf | https://static.mantovaambiente.it/c3/a5/asola_ma-calendario2026_mono_01-web.pdf | https://mantovaambiente.it/comuni/asola",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-casalromano",
+      "telefono": "800 473 165",
+      "fonte": "https://www1.finanze.gov.it/finanze2/dipartimentopolitichefiscali/fiscalitalocale/nuova_at/download_lib.php?key=0900f2308050f700&nome=192689_DIMUNIC-09mn17b911d.pdf | https://comune.casalromano.mn.it/it-it/download/calendario-2026-458677-4-1693-bc93a4ec301aaffaca4f003826f892d8 | https://mantovaambiente.it/comuni/casalromano",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-gazzuolo",
+      "telefono": "800 473 165",
+      "fonte": "https://gazzuolo-api.municipiumapp.it/s3/3076/allegati/dlc_delibera_04-05-2024_10-04-36.pdf | https://www.comune.gazzuolo.mn.it/s3/3076/allegati/gazzuolo_ma-calendario2026_mono_01-web.pdf | https://mantovaambiente.it/comuni/gazzuolo",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-sabbioneta",
+      "telefono": "800 473 165",
+      "fonte": "https://sabbioneta.e-pal.it/L190/atto/download/94067?activePage=22&idSezione=70&search=&sort= | https://www.comune.sabbioneta.mn.it/s3/20149/allegati/sabbioneta_ma-calendario2026_mono_03-web.pdf | https://mantovaambiente.it/comuni/sabbioneta",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-castel-dario",
+      "telefono": "800 473 165",
+      "fonte": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/1591/allegati/regolamento-centro-di-raccolta-castel-d-ario.pdf | https://static.mantovaambiente.it/29/0e/casteldario_ma-calendario2026_multi_21x21_00-web.pdf | https://mantovaambiente.it/comuni/casteldario",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-marmirolo",
+      "telefono": "800 473 165",
+      "fonte": "https://comune.marmirolo.mn.it/it/vivere/735517 | https://comune.marmirolo.mn.it/s3/3876/allegati/marmirolo_ma-calendario2026-25_mono_02-web.pdf | https://mantovaambiente.it/comuni/marmirolo",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-poggio-rusco",
+      "telefono": "800 473 165",
+      "fonte": "https://mycity.s3.sbg.io.cloud.ovh.net/3621831/Regolamento-del-Centro-di-Raccolta-Rev.0-30_11_23_Parte1.pdf | https://static.mantovaambiente.it/64/81/poggiorusco_ma-calendario2026_multi_21x21_01-web.pdf | https://mantovaambiente.it/comuni/poggio-rusco",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-ponti-sul-mincio",
+      "telefono": "800 473 165",
+      "fonte": "https://istituzionale.comune.pontisulmincio.mn.it/c020044/zf/index.php/atti-generali/index/download-file/atto/2/voce/43 | https://static.mantovaambiente.it/b1/f3/ponti-sul-mincio_ma-calendario2026_mono_01-web.pdf | https://mantovaambiente.it/comuni/ponti-sul-mincio",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-roverbella",
+      "telefono": "800 473 165",
+      "fonte": "https://www.comune.roverbella.mn.it/dam/jcr%3A76a098c3-fa30-400f-8a30-5b3cad871690/Regolamento%20di%20gestione%20dei%20rifiuti%20.pdf | https://www.comune.roverbella.mn.it/dam/jcr%3Acad63371-664e-4423-8b82-a66449c466bd/Roverbella_MA-calendario2026_mono_01-WEB.pdf | https://mantovaambiente.it/comuni/roverbella",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-san-giorgio-bigarello",
+      "telefono": "800 473 165",
+      "fonte": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/6213/allegati/argomenti/ambiente/rifiuti/regolamento-dei-centri-di-raccolta_2023-mod.pdf | https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/6213/allegati/argomenti/ambiente/2026_ecocalendario.pdf | https://mantovaambiente.it/comuni/san-giorgio-e-bigarello",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-acquanegra-sul-chiese",
+      "telefono": "800 473 165",
+      "fonte": "https://www.halleyweb.com/c020001/po/attachment_news.php?id=763 | https://mycity.s3.sbg.io.cloud.ovh.net/4873822/Raccolta-differenziata-2026.pdf | https://mantovaambiente.it/comuni/acquanegra-sul-chiese",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-bozzolo",
+      "telefono": "800 473 165",
+      "fonte": "https://www.comune.sanmartinodallargine.mn.it/s3/6299/allegati/regolamento-del-centro-di-raccolta-rifiuti-di-bozzolo.pdf | https://www.comune.bozzolo.mn.it/s3/873/allegati/bozzolo_ma-calendario2026_mono_02-web.pdf | https://mantovaambiente.it/comuni/bozzolo",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-ceresara",
+      "telefono": "800 473 165",
+      "fonte": "https://comune.ceresara.mn.it/wp-content/uploads/2024/01/Regolamento-del-Centro-di-Raccolta_CERESARA.pdf | https://comune.ceresara.mn.it/wp-content/uploads/2025/12/Ceresara_MA-calendario2026_mono_02-WEB.pdf | https://mantovaambiente.it/comuni/ceresara",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-rivarolo-mantovano",
+      "telefono": "800 473 165",
+      "fonte": "https://rivarolo-mantovano-api.municipiumapp.it/s3/5774/allegati/regolamento-del-centro-di-raccolta.pdf | https://static.mantovaambiente.it/ad/a3/rivarolo_ma-calendario2026_multi_21x21_00-web.pdf | https://mantovaambiente.it/comuni/rivarolo-mantovano",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-san-martino-dallargine",
+      "telefono": "800 473 165",
+      "fonte": "https://www.comune.sanmartinodallargine.mn.it/index.php/it/documenti_pubblici/regolamento-del-centro-raccolta-rifiuti-di-bozzolo | https://www.comune.sanmartinodallargine.mn.it/s3/6299/allegati/ecocalendario-2026.pdf | https://mantovaambiente.it/comuni/san-martino-dall-argine",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-casalmoro",
+      "telefono": "800 473 165",
+      "fonte": "https://www.comune.casalmoro.mn.it/en-us/download/81-regolamento-gestione-rifiuti-pdf-29754-5-1717-456de4ff89f58b6fa68abb34295566e5 | https://www.comune.casalmoro.mn.it/it-it/download/ecocalendario-2026-458098-4-1717-9d6a8e5a0c1849841aa143f191417992 | https://mantovaambiente.it/comuni/casalmoro",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-casaloldo",
+      "telefono": "800 473 165",
+      "fonte": "https://www.comune.casaloldo.mn.it/it/vivere/centro-di-raccolta | https://static.mantovaambiente.it/4a/96/casaloldo_ma-calendario2026_mono_01-web.pdf | https://mantovaambiente.it/comuni/casaloldo",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "mantova-ambiente-und-solferino",
+      "telefono": "800 473 165",
+      "fonte": "https://www.comune.solferino.mn.it/attachments/article/835/Solferino_MA-calendario2026_multi_01-WEB.pdf | https://www.comune.solferino.mn.it/attachments/article/835/Solferino_MA-calendario2026_multi_01-WEB.pdf | https://mantovaambiente.it/comuni/solferino",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "cisa-und",
+      "telefono": "800 071 302",
+      "orari": "Punto informativo lun–ven 09:00–13:00 e 14:00–15:00",
+      "fonte": "https://www.cisaweb.info/it-it/servizi-/servizi/ingombranti | https://www.cisaweb.info/it-it/download/calendario-2026-27-zona-a-ex-zone-1-2-e-3-3711-89-20059-b1fbe062b973aef888ae70b3178cffb9 | https://www.cisaweb.info/it-it/download/eco-guida-versione-2025-4740-89-20059-44b50b0792138fc230bdfbaadc3917ed | https://www.cisaweb.info/it-it/servizi-/servizi/ecostazioni",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "acsel-und",
+      "telefono": "800 497 052",
+      "fonte": "https://www.acselspa.it/servizi-di-raccolta-rifiuti/",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "valle-camonica-servizi-und",
+      "telefono": "800 905 522",
+      "orari": "Lun–ven 08:00–20:00 e sab 08:00–13:00",
+      "fonte": "https://vallecamonicaservizi.it/contatti/",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "seta-cb16-und",
+      "telefono": "800 401 692",
+      "orari": "Lun–ven 09:00–12:30 e 14:00–17:00",
+      "modulo_url": "https://www.setaspa.com/richieste-segnalazioni-e-disservizi",
+      "fonte": "https://www.setaspa.com/contatti",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "medio-novarese-und",
+      "telefono": "800 810 310",
+      "fonte": "https://www.medionovareseambiente.com/contatti.html",
+      "verificato": "2026-11-26"
+    },
+    {
+      "id": "aroba4-toritto-und",
+      "modulo_url": "https://www.teknoserviceitalia.com/richieste-e-segnalazioni/",
+      "fonte": "https://www.teknoserviceitalia.com/puglia/bari/toritto/",
+      "verificato": "2026-11-30",
+      "orari": "lun–ven 08:00–19:00 · sab 08:30–12:30"
+    },
+    {
+      "id": "cidiu-und-druento",
+      "fonte": "https://cidiu.it/cidiu/numero-verde/",
+      "modulo_url": "https://cidiu.it/cidiu/numero-verde/",
+      "verificato": "2026-11-30",
+      "orari": "lun–gio 08:30–16:30 · ven 08:30–15:00"
+    },
+    {
+      "id": "teknoservice-gambolo-und",
+      "modulo_url": "https://www.teknoserviceitalia.com/richieste-e-segnalazioni/",
+      "fonte": "https://www.comune.gambolo.pv.it/s3/3031/allegati/calendario-raccolta-rifiuti-2027.pdf",
+      "verificato": "2026-11-30",
+      "orari": "lun–ven 08:30–16:30 · sab 08:00–12:00"
+    },
+    {
+      "id": "aet-anzio-und",
+      "modulo_url": "https://comune.anzio.roma.it/segnalazione-disservizio",
+      "fonte": "https://comune.anzio.roma.it/node/11883 | https://aetspa.portaletrasparenza.net/download/attachment/1248/o_1huvjr5ctbkclom8hi1u2n2s8g.pdf",
+      "verificato": "2026-11-30"
+    },
+    {
+      "id": "torre-del-greco",
+      "comuni": [
+        "torre-del-greco"
+      ],
+      "telefono": "800 993984",
+      "fonte": "https://www.buttoltorredelgreco.it/ritiro-ingombranti/ | https://www.buttoltorredelgreco.it/2026/05/21/attivo-il-numero-per-le-segnalazioni/",
+      "verificato": "2026-12-14",
+      "modulo_url": "https://www.buttoltorredelgreco.it/le-tue-segnalazioni/"
+    },
+    {
+      "id": "campogalliano",
+      "comuni": [
+        "campogalliano"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "camposanto",
+      "comuni": [
+        "camposanto"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "cavezzo",
+      "comuni": [
+        "cavezzo"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "san-possidonio",
+      "comuni": [
+        "san-possidonio"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "san-prospero",
+      "comuni": [
+        "san-prospero"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "medolla",
+      "comuni": [
+        "medolla"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "novi-di-modena",
+      "comuni": [
+        "novi-di-modena"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "concordia-sulla-secchia",
+      "comuni": [
+        "concordia-sulla-secchia"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "san-felice-sul-panaro",
+      "comuni": [
+        "san-felice-sul-panaro"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "soliera",
+      "comuni": [
+        "soliera"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "mirandola",
+      "comuni": [
+        "mirandola"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "carpi",
+      "comuni": [
+        "carpi"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "bondeno",
+      "comuni": [
+        "bondeno"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "cento",
+      "comuni": [
+        "cento"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "codigoro",
+      "comuni": [
+        "codigoro"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "copparo",
+      "comuni": [
+        "copparo"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "fiscaglia",
+      "comuni": [
+        "fiscaglia"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "goro",
+      "comuni": [
+        "goro"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "jolanda-di-savoia",
+      "comuni": [
+        "jolanda-di-savoia"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "lagosanto",
+      "comuni": [
+        "lagosanto"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "masi-torello",
+      "comuni": [
+        "masi-torello"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "mesola",
+      "comuni": [
+        "mesola"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "ostellato",
+      "comuni": [
+        "ostellato"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "poggio-renatico",
+      "comuni": [
+        "poggio-renatico"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "portomaggiore",
+      "comuni": [
+        "portomaggiore"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "riva-del-po",
+      "comuni": [
+        "riva-del-po"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "terre-del-reno",
+      "comuni": [
+        "terre-del-reno"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "tresignana",
+      "comuni": [
+        "tresignana"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "vigarano-mainarda",
+      "comuni": [
+        "vigarano-mainarda"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "voghiera",
+      "comuni": [
+        "voghiera"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "anzola-dell-emilia",
+      "comuni": [
+        "anzola-dell-emilia"
+      ],
+      "telefono": "800 276650",
+      "fonte": "https://www.geovest.it/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8:45–12:45, mar e gio anche 14–16:30. Sab 8:45–12:45 solo mancate raccolte",
+      "modulo_url": "https://www.geovest.it/segnalazioni/"
+    },
+    {
+      "id": "castel-maggiore",
+      "comuni": [
+        "castel-maggiore"
+      ],
+      "telefono": "800 276650",
+      "fonte": "https://www.geovest.it/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8:45–12:45, mar e gio anche 14–16:30. Sab 8:45–12:45 solo mancate raccolte",
+      "modulo_url": "https://www.geovest.it/segnalazioni/"
+    },
+    {
+      "id": "argelato",
+      "comuni": [
+        "argelato"
+      ],
+      "telefono": "800 276650",
+      "fonte": "https://www.geovest.it/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8:45–12:45, mar e gio anche 14–16:30. Sab 8:45–12:45 solo mancate raccolte",
+      "modulo_url": "https://www.geovest.it/segnalazioni/"
+    },
+    {
+      "id": "agazzano",
+      "comuni": [
+        "agazzano"
+      ],
+      "telefono": "800 212607",
+      "fonte": "https://net.irenambiente.it/restv1/api/media/download/df8d2c5e39dfe5959f0ba5512e792cb40209cfc91abedb3515015851129837ce",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–18, sab 8–13"
+    },
+    {
+      "id": "alseno",
+      "comuni": [
+        "alseno"
+      ],
+      "telefono": "800 212607",
+      "fonte": "https://net.irenambiente.it/restv1/api/media/download/1ff301b64c4db2540b2826c7ab4dcaf9c77cd05054e558734c88e0a93b87547f",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–18, sab 8–13"
+    },
+    {
+      "id": "besenzone",
+      "comuni": [
+        "besenzone"
+      ],
+      "telefono": "800 212607",
+      "fonte": "https://net.irenambiente.it/restv1/api/media/download/694dbb0a0476ced8ee30e4839f72f02229674e4025195186e1c4b0d11def94fc",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–18, sab 8–13"
+    }
+  ]
 }

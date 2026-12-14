@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-10",
+  "aggiornato": "2026-12-14",
   "nota": "Canali per segnalare un mancato ritiro. Il telefono è quello del gestore in ingombranti.json (numero verde, obbligatorio per ARERA); qui il modulo online ufficiale e gli orari del servizio clienti, dove li abbiamo trovati sul sito del gestore. Le voci sono legate per id a ingombranti.json.",
   "gestori": [
     {
@@ -2175,6 +2175,409 @@
       "url": "https://www.gestioneambiente.net/azienda/contatti",
       "fonte": "https://www.gestioneambiente.net/azienda/contatti",
       "verificato": "2026-12-10"
+    },
+    {
+      "id": "torre-del-greco",
+      "comuni": [
+        "torre-del-greco"
+      ],
+      "telefono": "800 993984",
+      "fonte": "https://www.buttoltorredelgreco.it/ritiro-ingombranti/ | https://www.buttoltorredelgreco.it/2026/05/21/attivo-il-numero-per-le-segnalazioni/",
+      "verificato": "2026-12-14",
+      "modulo_url": "https://www.buttoltorredelgreco.it/le-tue-segnalazioni/"
+    },
+    {
+      "id": "campogalliano",
+      "comuni": [
+        "campogalliano"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "camposanto",
+      "comuni": [
+        "camposanto"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "cavezzo",
+      "comuni": [
+        "cavezzo"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "san-possidonio",
+      "comuni": [
+        "san-possidonio"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "san-prospero",
+      "comuni": [
+        "san-prospero"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "medolla",
+      "comuni": [
+        "medolla"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "novi-di-modena",
+      "comuni": [
+        "novi-di-modena"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "concordia-sulla-secchia",
+      "comuni": [
+        "concordia-sulla-secchia"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "san-felice-sul-panaro",
+      "comuni": [
+        "san-felice-sul-panaro"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "soliera",
+      "comuni": [
+        "soliera"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "mirandola",
+      "comuni": [
+        "mirandola"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "carpi",
+      "comuni": [
+        "carpi"
+      ],
+      "telefono": "800 018 405",
+      "fonte": "https://www.aimag.it/contatti/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–20, sab 8–13 feriali",
+      "modulo_url": "https://www.aimag.it/reclami-e-richiesta-di-informazioni/"
+    },
+    {
+      "id": "bondeno",
+      "comuni": [
+        "bondeno"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "cento",
+      "comuni": [
+        "cento"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "codigoro",
+      "comuni": [
+        "codigoro"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "copparo",
+      "comuni": [
+        "copparo"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "fiscaglia",
+      "comuni": [
+        "fiscaglia"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "goro",
+      "comuni": [
+        "goro"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "jolanda-di-savoia",
+      "comuni": [
+        "jolanda-di-savoia"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "lagosanto",
+      "comuni": [
+        "lagosanto"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "masi-torello",
+      "comuni": [
+        "masi-torello"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "mesola",
+      "comuni": [
+        "mesola"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "ostellato",
+      "comuni": [
+        "ostellato"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "poggio-renatico",
+      "comuni": [
+        "poggio-renatico"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "portomaggiore",
+      "comuni": [
+        "portomaggiore"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "riva-del-po",
+      "comuni": [
+        "riva-del-po"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "terre-del-reno",
+      "comuni": [
+        "terre-del-reno"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "tresignana",
+      "comuni": [
+        "tresignana"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "vigarano-mainarda",
+      "comuni": [
+        "vigarano-mainarda"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "voghiera",
+      "comuni": [
+        "voghiera"
+      ],
+      "telefono": "800 881 133",
+      "fonte": "https://www.clarambiente.it/parla-con-clara/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 9–15",
+      "modulo_url": "https://portaleclara.dbw.ies.it/"
+    },
+    {
+      "id": "anzola-dell-emilia",
+      "comuni": [
+        "anzola-dell-emilia"
+      ],
+      "telefono": "800 276650",
+      "fonte": "https://www.geovest.it/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8:45–12:45, mar e gio anche 14–16:30. Sab 8:45–12:45 solo mancate raccolte",
+      "modulo_url": "https://www.geovest.it/segnalazioni/"
+    },
+    {
+      "id": "castel-maggiore",
+      "comuni": [
+        "castel-maggiore"
+      ],
+      "telefono": "800 276650",
+      "fonte": "https://www.geovest.it/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8:45–12:45, mar e gio anche 14–16:30. Sab 8:45–12:45 solo mancate raccolte",
+      "modulo_url": "https://www.geovest.it/segnalazioni/"
+    },
+    {
+      "id": "argelato",
+      "comuni": [
+        "argelato"
+      ],
+      "telefono": "800 276650",
+      "fonte": "https://www.geovest.it/",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8:45–12:45, mar e gio anche 14–16:30. Sab 8:45–12:45 solo mancate raccolte",
+      "modulo_url": "https://www.geovest.it/segnalazioni/"
+    },
+    {
+      "id": "agazzano",
+      "comuni": [
+        "agazzano"
+      ],
+      "telefono": "800 212607",
+      "fonte": "https://net.irenambiente.it/restv1/api/media/download/df8d2c5e39dfe5959f0ba5512e792cb40209cfc91abedb3515015851129837ce",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–18, sab 8–13"
+    },
+    {
+      "id": "alseno",
+      "comuni": [
+        "alseno"
+      ],
+      "telefono": "800 212607",
+      "fonte": "https://net.irenambiente.it/restv1/api/media/download/1ff301b64c4db2540b2826c7ab4dcaf9c77cd05054e558734c88e0a93b87547f",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–18, sab 8–13"
+    },
+    {
+      "id": "besenzone",
+      "comuni": [
+        "besenzone"
+      ],
+      "telefono": "800 212607",
+      "fonte": "https://net.irenambiente.it/restv1/api/media/download/694dbb0a0476ced8ee30e4839f72f02229674e4025195186e1c4b0d11def94fc",
+      "verificato": "2026-12-14",
+      "orari": "Lun–ven 8–18, sab 8–13"
     }
   ]
 }
