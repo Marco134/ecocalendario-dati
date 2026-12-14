@@ -29019,6 +29019,54 @@
         }
       ],
       "zone_url": "https://net.irenambiente.it/restv1/api/media/download/694dbb0a0476ced8ee30e4839f72f02229674e4025195186e1c4b0d11def94fc"
+    },
+    {
+      "id": "aprilia",
+      "nome": "Aprilia",
+      "provincia": "LT",
+      "gestore": "Progetto Ambiente SpA",
+      "consorzio": "aprilia",
+      "lat": 41.594202,
+      "lon": 12.648576,
+      "zone": [
+        {
+          "id": "zona-1",
+          "nome": "Zona 1",
+          "file": "comuni/aprilia/zona-zona-1.json",
+          "valido_al": "2027-02-28"
+        },
+        {
+          "id": "zona-2",
+          "nome": "Zona 2",
+          "file": "comuni/aprilia/zona-zona-2.json",
+          "valido_al": "2027-02-28"
+        },
+        {
+          "id": "zona-3",
+          "nome": "Zona 3",
+          "file": "comuni/aprilia/zona-zona-3.json",
+          "valido_al": "2027-02-28"
+        },
+        {
+          "id": "zona-4",
+          "nome": "Zona 4",
+          "file": "comuni/aprilia/zona-zona-4.json",
+          "valido_al": "2027-02-28"
+        },
+        {
+          "id": "zona-5",
+          "nome": "Zona 5",
+          "file": "comuni/aprilia/zona-zona-5.json",
+          "valido_al": "2027-02-28"
+        },
+        {
+          "id": "zona-6",
+          "nome": "Zona 6",
+          "file": "comuni/aprilia/zona-zona-6.json",
+          "valido_al": "2027-02-28"
+        }
+      ],
+      "zone_url": "https://www.progettoambientespa.it/zone/"
     }
   ],
   "consorzi": {
@@ -30363,6 +30411,12 @@
       "gestore": "Iren Ambiente",
       "ecocentri": "ecocentri/besenzone.json",
       "regole": "regole/besenzone.json"
+    },
+    "aprilia": {
+      "nome": "Progetto Ambiente SpA",
+      "gestore": "Progetto Ambiente SpA",
+      "ecocentri": "ecocentri/aprilia.json",
+      "regole": "regole/aprilia.json"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-13",
+  "aggiornato": "2026-12-14",
   "gestori": [
     {
       "id": "anconambiente-sassoferrato-und",
@@ -8085,6 +8085,26 @@
       ],
       "fonte": "https://net.irenambiente.it/restv1/api/media/download/694dbb0a0476ced8ee30e4839f72f02229674e4025195186e1c4b0d11def94fc",
       "verificato": "2026-12-13"
+    },
+    {
+      "id": "aprilia",
+      "nome": "Progetto Ambiente SpA",
+      "gestori": [],
+      "comuni": [
+        "aprilia"
+      ],
+      "telefono": "800 066 006",
+      "tipo_numero": "numero_verde",
+      "prenota_url": "https://www.progettoambientespa.it/rifiuti-ingombranti/",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro gratuito su richiesta esclusivamente online. Un ritiro al mese, massimo 5 pezzi. Esporre a piano strada solo nella data concordata. Per le attività verificare prima i requisiti."
+      ],
+      "regole_en": [
+        "Free pickup by online request only, once a month, up to 5 items. Set out at street level on the agreed date. Businesses should check eligibility first."
+      ],
+      "fonte": "https://www.progettoambientespa.it/rifiuti-ingombranti/",
+      "verificato": "2026-12-14"
     }
   ]
 }

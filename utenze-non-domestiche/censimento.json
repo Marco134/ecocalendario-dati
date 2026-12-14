@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-13",
+  "aggiornato": "2026-12-14",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
-  "totale": 1932,
+  "totale": 1933,
   "comuni": [
     {
       "id": "acquaviva-collecroce",
@@ -20531,6 +20531,16 @@
       "fonte": "https://net.irenambiente.it/restv1/api/media/download/694dbb0a0476ced8ee30e4839f72f02229674e4025195186e1c4b0d11def94fc",
       "nota": "Calendario TT di base. Cartone commerciale giovedì dalle 8.",
       "verificato": "2026-12-13"
+    },
+    {
+      "id": "aprilia",
+      "nome": "Aprilia",
+      "provincia": "LT",
+      "gestore": "Progetto Ambiente SpA",
+      "stato": "calendario_verificato",
+      "fonte": "https://www.progettoambientespa.it/zone/",
+      "nota": "Il gestore dichiara la copertura del 100% di cittadini e attività commerciali. Sei calendari ordinari per zona. Esclusi servizi dedicati e a richiesta.",
+      "verificato": "2026-12-14"
     }
   ]
 }
