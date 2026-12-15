@@ -1,13 +1,13 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2026-12-14 22:38 UTC. Gestori con zone in scadenza entro 60 giorni: **117**.
+Ultimo giro: 2026-12-15 10:00 UTC. Gestori con zone in scadenza entro 60 giorni: **117**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
-| 🟢 uscito | 8 | 110 |
-| 🟡 modificato | 1 | 2 |
-| ⚪ non ancora | 103 | 941 |
-| 🔴 irraggiungibile | 5 | 23 |
+| 🟢 uscito | 9 | 136 |
+| 🟡 modificato | 0 | 0 |
+| ⚪ non ancora | 102 | 916 |
+| 🔴 irraggiungibile | 6 | 24 |
 
 🟢 uscito: trovato un link o un PDF con l'anno nuovo, **da verificare a mano** prima di trascrivere. 🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). 🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.
 
@@ -16,13 +16,13 @@ Ultimo giro: 2026-12-14 22:38 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Puglia | ASM Molfetta S.r.l. | 1 | 2 | 2026-12-22 | 🔴 irraggiungibile | 4/4 fonti senza risposta |
 | Lombardia | Aprica | 126 | 177 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | ConSer VCO | 70 | 73 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | SCS – Società Canavesana Servizi | 56 | 84 | 2026-12-31 | 🟢 uscito dal 2026-12-14 | [Calendario della Raccolta 2027](https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Albiano.pdf)<br>[Calendario della Raccolta 2027](https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Azeglio.pdf)<br>[Calendario della Raccolta 2027](https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Andrate.pdf)<br>[Calendario della raccolta 2027](https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Aglie.pdf) |
+| Piemonte | SCS – Società Canavesana Servizi | 56 | 84 | 2026-12-31 | 🟢 uscito dal 2026-12-14 | [Calendario della Raccolta 2027](https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Albiano.pdf)<br>[Calendario della Raccolta 2027](https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Baldissero.pdf)<br>[Calendario della Raccolta 2027](https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Azeglio.pdf)<br>[Calendario della raccolta 2027](https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Aglie.pdf) |
 | Lombardia | SECAM S.p.A. | 51 | 53 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | Teknoservice (Consorzio Canavesano Ambiente) | 47 | 62 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Mantova Ambiente | 38 | 57 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Val Cavallina Servizi | 34 | 36 | 2026-12-31 | ⚪ non ancora |  |
 | Toscana | Sei Toscana | 31 | 67 | 2026-12-31 | ⚪ non ancora |  |
-| Lombardia | Gelsia Ambiente | 26 | 76 | 2026-12-31 | ⚪ non ancora |  |
+| Lombardia | Gelsia Ambiente | 26 | 76 | 2026-12-31 | 🟢 uscito dal 2026-12-15 | [Calendario 2027_zona A](https://www.gelsiambiente.it/servizi-ai-comuni/carate-brianza/carate_calendario-2027_zona-a/)<br>[Calendario 2027_zona B](https://www.gelsiambiente.it/servizi-ai-comuni/carate-brianza/carate_calendario-2027_zona-b/)<br>[Calendario 2027_zona C](https://www.gelsiambiente.it/servizi-ai-comuni/carate-brianza/carate_calendario-2027_zona-c/)<br>[Calendario 2027_zona A](https://www.gelsiambiente.it/servizi-ai-comuni/barlassina/barlassina_calendario-2027_zona-a/) |
 | Veneto | Veritas | 25 | 86 | 2026-12-31 | ⚪ non ancora |  |
 | Umbria | COSP Tecno Service | 24 | 45 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Garda Uno | 23 | 36 | 2026-12-31 | ⚪ non ancora |  |
@@ -52,7 +52,7 @@ Ultimo giro: 2026-12-14 22:38 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Emilia-Romagna | Iren Ambiente | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | ARO BA/2 | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | M.I.A. Multiservizi Igiene Ambientale S.r.l. | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
-| Calabria | Tecnew S.r.l. | 2 | 2 | 2026-12-31 | 🟡 modificato | [PDF cambiato](https://comune.crucoli.kr.it/wp-content/uploads/2023/07/Nuovo_Calendario_Raccolta_Rifiuti.pdf) |
+| Calabria | Tecnew S.r.l. | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | MEA · Manna Ecologia Ambiente | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | Eco Service Soc. Coop. | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | Consorzio L’Igiene Urbana Evolution | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
@@ -74,7 +74,7 @@ Ultimo giro: 2026-12-14 22:38 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Calabria | Comune di Cittanova | 1 | 1 | 2026-12-31 | 🟢 uscito dal 2026-12-12 | [stesso indirizzo con 2027](https://www.comune.cittanova.rc.it/s3/2147/allegati/calendario-2027.pdf) |
 | Calabria | Calabra Maceri e Servizi | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | Igea S.r.l. | 1 | 4 | 2026-12-31 | ⚪ non ancora |  |
-| Calabria | Comune di Lappano | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Calabria | Comune di Lappano | 1 | 1 | 2026-12-31 | 🔴 irraggiungibile | 1/1 fonti senza risposta |
 | Calabria | ITAL SERV. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | Presila Cosentina S.p.A. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | SEA S.r.l. | 1 | 1 | 2026-12-31 | 🔴 irraggiungibile | 1/1 fonti senza risposta |
