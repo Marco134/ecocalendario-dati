@@ -1,12 +1,12 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2026-12-16 15:58 UTC. Gestori con zone in scadenza entro 60 giorni: **117**.
+Ultimo giro: 2026-12-16 21:00 UTC. Gestori con zone in scadenza entro 60 giorni: **117**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
 | 🟢 uscito | 9 | 136 |
-| 🟡 modificato | 0 | 0 |
-| ⚪ non ancora | 101 | 915 |
+| 🟡 modificato | 10 | 14 |
+| ⚪ non ancora | 91 | 901 |
 | 🔴 irraggiungibile | 7 | 25 |
 
 🟢 uscito: trovato un link o un PDF con l'anno nuovo, **da verificare a mano** prima di trascrivere. 🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). 🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.
@@ -16,7 +16,7 @@ Ultimo giro: 2026-12-16 15:58 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Puglia | ASM Molfetta S.r.l. | 1 | 2 | 2026-12-22 | 🔴 irraggiungibile | 4/4 fonti senza risposta |
 | Lombardia | Aprica | 126 | 177 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | ConSer VCO | 70 | 73 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | SCS – Società Canavesana Servizi | 56 | 84 | 2026-12-31 | 🟢 uscito dal 2026-12-14 | [Calendario della raccolta 2027](https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Aglie.pdf)<br>[Calendario della Raccolta 2027](https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Azeglio.pdf)<br>[Calendario della Raccolta 2027](https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Andrate.pdf)<br>[Calendario della Raccolta 2027](https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Baldissero.pdf) |
+| Piemonte | SCS – Società Canavesana Servizi | 56 | 84 | 2026-12-31 | 🟢 uscito dal 2026-12-14 | [Calendario della Raccolta 2027](https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Albiano.pdf)<br>[Calendario della Raccolta 2027](https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Azeglio.pdf)<br>[Calendario della Raccolta 2027](https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Bairo.pdf)<br>[Calendario della Raccolta 2027](https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Andrate.pdf) |
 | Lombardia | SECAM S.p.A. | 51 | 53 | 2026-12-31 | ⚪ non ancora |  |
 | Piemonte | Teknoservice (Consorzio Canavesano Ambiente) | 47 | 62 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Mantova Ambiente | 38 | 57 | 2026-12-31 | ⚪ non ancora |  |
@@ -48,7 +48,7 @@ Ultimo giro: 2026-12-16 15:58 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Puglia | SANB S.p.A. | 4 | 14 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Si.Eco S.p.A. | 4 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | Company Service S.r.l. | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
-| Campania | Lavorgna S.r.l. | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Lavorgna S.r.l. | 3 | 3 | 2026-12-31 | 🟡 modificato | [PDF cambiato](https://sanlupo.lavorgnasrl.it/wp-content/uploads/2023/03/119_calendario-utenze-domestiche-san-lupo.pdf)<br>[PDF cambiato](https://foglianise.lavorgnasrl.it/wp-content/uploads/2021/02/119_calendario_utenze_domestiche.pdf)<br>[PDF cambiato](https://sanlorenzello.lavorgnasrl.it/wp-content/uploads/2026/06/san_lorenzello_calendario_UD.pdf) |
 | Emilia-Romagna | Iren Ambiente | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | ARO BA/2 | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
 | Calabria | M.I.A. Multiservizi Igiene Ambientale S.r.l. | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
@@ -58,11 +58,11 @@ Ultimo giro: 2026-12-16 15:58 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Campania | Consorzio L’Igiene Urbana Evolution | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | Irpiniambiente | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | SERGEMA S.C.S. | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
-| Campania | I.G.S. (Irpinia Global Service) | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
-| Campania | Velia Ambiente | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | I.G.S. (Irpinia Global Service) | 2 | 2 | 2026-12-31 | 🟡 modificato | [PDF cambiato](https://comune.dugenta.bn.it/wp-content/uploads/2024/06/Calendario-Rifiuti-2024.pdf) |
+| Campania | Velia Ambiente | 2 | 2 | 2026-12-31 | 🟡 modificato | [PDF cambiato](https://comune.melito.na.it/wp-content/uploads/2024/12/Calendario-di-raccolta-utenza-domestica.pdf) |
 | Campania | SARIM | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | General Enterprise S.r.l. | 2 | 2 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-16 | [Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf) |
+| Piemonte | Cidiu S.p.A. | 2 | 13 | 2026-12-31 | 🟢 uscito dal 2026-12-16 | [Costi e modalità di adesione, variazione e disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf)<br>[Costi e modalità di adesione, variazione o disdetta](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_intero_sfalci2027.pdf)<br>[Calendario sfalci abbonamento intero – 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf) |
 | Puglia | Impregico | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Gial Ambiente | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Cogeir | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
@@ -87,24 +87,24 @@ Ultimo giro: 2026-12-16 15:58 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Calabria | Comune di Serra San Bruno | 1 | 1 | 2026-12-31 | 🔴 irraggiungibile | 1/1 fonti senza risposta |
 | Campania | Ecojunk S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | Comune di Bonito | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
-| Campania | Comune di Arpaise | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Comune di Arpaise | 1 | 1 | 2026-12-31 | 🟡 modificato | [PDF cambiato](https://comune.arpaise.bn.it/wp-content/uploads/2025/12/528e910e-f172-47a8-bbef-8223da568e9d.pdf) |
 | Campania | Consorzio Campale Stabile | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | Comune di Castelfranci | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | Falcone Ecologia | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | EKA S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
-| Campania | Ricicla S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Ricicla S.r.l. | 1 | 1 | 2026-12-31 | 🟡 modificato | [PDF cambiato](https://comune.melizzano.bn.it/wp-content/uploads/2026/10/7375ed25-42b4-4e4f-bf74-3e499729e6fc.pdf) |
 | Campania | DM Technology | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | Ecoleonardo SpA | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
-| Campania | CZETA SpA | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
-| Campania | ECOCE S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | CZETA SpA | 1 | 1 | 2026-12-31 | 🟡 modificato | [PDF cambiato](https://comune.paolisi.bn.it/wp-content/uploads/2024/05/cal_raccolta_paolisi.pdf) |
+| Campania | ECOCE S.r.l. | 1 | 1 | 2026-12-31 | 🟡 modificato | [PDF cambiato](https://comune.pastorano.ce.it/wp-content/uploads/2024/01/Cal_Racc_Diff-1.pdf) |
 | Campania | Win Ecology | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | Offreda Servizi Ambientali | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
-| Campania | Qualiano Multiservizi S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
-| Campania | S.O.G.E.S.I. S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Qualiano Multiservizi S.r.l. | 1 | 1 | 2026-12-31 | 🟡 modificato | [PDF cambiato](https://qualianomultiservizi.it/file/calendario_conferimento.pdf) |
+| Campania | S.O.G.E.S.I. S.r.l. | 1 | 1 | 2026-12-31 | 🟡 modificato | [PDF cambiato](https://comune.santangeloacupolo.bn.it/wp-content/uploads/2025/03/d)%20calendario%20e%20orari%20raccolta.pdf) |
 | Campania | Langella Mario | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | Ecovigilantes Onlus | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Campania | DM Technology S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
-| Campania | Supereco S.r.l. | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
+| Campania | Supereco S.r.l. | 1 | 1 | 2026-12-31 | 🟡 modificato | [PDF cambiato](https://www.superecosrl.com/public/storage/calendari/calendario%20Vico%20Eq%20utenze%20domestiche.pdf) |
 | Lazio | Massimi Eco Soluzioni | 1 | 2 | 2026-12-31 | ⚪ non ancora |  |
 | Lazio | COSP Tecno Service | 1 | 1 | 2026-12-31 | ⚪ non ancora |  |
 | Lazio | Ambiente Energia Territorio S.p.A. (AET) | 1 | 17 | 2026-12-31 | ⚪ non ancora |  |
