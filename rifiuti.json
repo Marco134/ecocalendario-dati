@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "aggiornato": "2026-11-18",
+ "aggiornato": "2026-12-16",
  "avviso": "Indicazioni generali valide nella maggior parte dei comuni. Le regole possono cambiare da un gestore all'altro: in caso di dubbio fa fede il tuo gestore.",
  "destinazioni": {
   "organico": "Organico",
@@ -306,9 +306,13 @@
   {
    "nome": "frigoriferi e lavatrici",
    "dove": "centro",
-   "nota": "Centro di raccolta o ritiro ingombranti a domicilio.",
+   "nota": "Centro di raccolta, ritiro ingombranti a domicilio o ritiro del negozio all'acquisto del nuovo.",
    "nome_en": "fridges and washing machines",
-   "nota_en": "Recycling centre or bulky waste home collection."
+   "nota_en": "Recycling centre, bulky waste home collection, or taken back by the shop when you buy a new one.",
+   "raee": [
+    "R1",
+    "R2"
+   ]
   },
   {
    "nome": "giocattoli rotti senza pile",
@@ -357,7 +361,10 @@
    "dove": "centro",
    "nota": "Centro di raccolta, o nei negozi che le vendono.",
    "nome_en": "LED and energy-saving bulbs",
-   "nota_en": "Recycling centre, or the shops that sell them."
+   "nota_en": "Recycling centre, or the shops that sell them.",
+   "raee": [
+    "R5"
+   ]
   },
   {
    "nome": "lattine di alluminio",
@@ -483,7 +490,10 @@
    "dove": "centro",
    "nota": "Centro di raccolta, o consegna in negozio (ritiro uno contro zero per i piccoli apparecchi).",
    "nome_en": "small appliances",
-   "nota_en": "Recycling centre, or return to a shop (one-for-zero take-back for small devices)."
+   "nota_en": "Recycling centre, or return to a shop (one-for-zero take-back for small devices).",
+   "raee": [
+    "R4"
+   ]
   },
   {
    "nome": "pile e batterie",
@@ -679,14 +689,20 @@
    "dove": "centro",
    "nota": "Centro di raccolta o consegna in negozio.",
    "nome_en": "phones and chargers",
-   "nota_en": "Recycling centre or return to a shop."
+   "nota_en": "Recycling centre or return to a shop.",
+   "raee": [
+    "R4"
+   ]
   },
   {
    "nome": "televisori e monitor",
    "dove": "centro",
    "nota": "Centro di raccolta, o ritiro del negozio all'acquisto del nuovo.",
    "nome_en": "TVs and monitors",
-   "nota_en": "Recycling centre, or taken back by the shop when you buy a new one."
+   "nota_en": "Recycling centre, or taken back by the shop when you buy a new one.",
+   "raee": [
+    "R3"
+   ]
   },
   {
    "nome": "termometri a mercurio",
@@ -757,6 +773,70 @@
    "nota": "",
    "nome_en": "flyers",
    "nota_en": ""
+  },
+  {
+   "nome": "computer, tablet e stampanti",
+   "dove": "centro",
+   "nota": "Centro di raccolta o consegna in negozio.",
+   "nome_en": "computers, tablets and printers",
+   "nota_en": "Recycling centre or return to a shop.",
+   "raee": [
+    "R4"
+   ]
+  },
+  {
+   "nome": "condizionatori e scaldabagni elettrici",
+   "dove": "centro",
+   "nota": "Centro di raccolta, ritiro ingombranti a domicilio o ritiro del negozio all'acquisto del nuovo.",
+   "nome_en": "air conditioners and electric water heaters",
+   "nota_en": "Recycling centre, bulky waste home collection, or taken back by the shop when you buy a new one.",
+   "raee": [
+    "R1"
+   ]
+  },
+  {
+   "nome": "forni a microonde",
+   "dove": "centro",
+   "nota": "Centro di raccolta o ritiro del negozio all'acquisto del nuovo.",
+   "nome_en": "microwave ovens",
+   "nota_en": "Recycling centre, or taken back by the shop when you buy a new one.",
+   "raee": [
+    "R4"
+   ]
+  },
+  {
+   "nome": "RAEE (apparecchi elettrici ed elettronici)",
+   "dove": "centro",
+   "nota": "Tutto ciò che funziona con la corrente o a batteria. Mai nell'indifferenziato.",
+   "nome_en": "WEEE (electrical and electronic equipment)",
+   "nota_en": "Anything that runs on mains power or batteries. Never in general waste.",
+   "raee": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5"
+   ]
+  },
+  {
+   "nome": "sigarette elettroniche",
+   "dove": "centro",
+   "nota": "Centro di raccolta o consegna in negozio. Mai nell'indifferenziato: hanno una batteria.",
+   "nome_en": "e-cigarettes",
+   "nota_en": "Recycling centre or return to a shop. Never in general waste: they contain a battery.",
+   "raee": [
+    "R4"
+   ]
+  },
+  {
+   "nome": "tubi al neon",
+   "dove": "centro",
+   "nota": "Centro di raccolta, o nei negozi che li vendono. Non romperli.",
+   "nome_en": "fluorescent tubes",
+   "nota_en": "Recycling centre, or the shops that sell them. Do not break them.",
+   "raee": [
+    "R5"
+   ]
   }
  ],
  "foto": {
@@ -1047,6 +1127,7 @@
    "televisori e monitor"
   ],
   "computer": [
+   "computer, tablet e stampanti",
    "piccoli elettrodomestici",
    "telefoni e caricabatterie",
    "televisori e monitor"
@@ -1227,6 +1308,27 @@
   ],
   "piano": [
    "piccoli elettrodomestici"
+  ],
+  "laptop": [
+   "computer, tablet e stampanti"
+  ],
+  "printer": [
+   "computer, tablet e stampanti"
+  ],
+  "tablet computer": [
+   "computer, tablet e stampanti"
+  ],
+  "microwave oven": [
+   "forni a microonde"
+  ],
+  "air conditioning": [
+   "condizionatori e scaldabagni elettrici"
+  ],
+  "electronic cigarette": [
+   "sigarette elettroniche"
+  ],
+  "fluorescent lamp": [
+   "tubi al neon"
   ]
  },
  "destinazioni_en": {
