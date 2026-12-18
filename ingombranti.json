@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-18",
   "gestori": [
     {
       "id": "zuwa-acquaviva-collecroce",
@@ -10053,7 +10053,7 @@
       "telefono": "0984 463970",
       "tipo_numero": "telefono",
       "prenota_url": null,
-      "prenotazione": false,
+      "prenotazione": true,
       "regole": [
         "Massimo tre pezzi a piano strada il primo e terzo mercoledì del mese. Prenotare entro il lunedì precedente.",
         "Chiamare lun–ven 09:30–12:30 e 15:30–18:00. Da rete fissa anche 800 094 988. Esclusi sanitari, rifiuti inerti, pneumatici e batterie auto."
@@ -10063,7 +10063,8 @@
         "Call Mon–Fri 09:30–12:30 or 15:30–18:00. Landlines can also call 800 094 988. No sanitary ware, inert waste, tyres or car batteries."
       ],
       "fonte": "https://comune.buonvicino.cs.it/wp-content/uploads/2026/10/prot_n_0005736_2026_Calendario-F_R-Buonvicino-1.pdf",
-      "verificato": "2026-12-12"
+      "verificato": "2026-12-18",
+      "orari": "Lun–ven 09:30–12:30 e 15:30–18:00"
     },
     {
       "id": "castiglione-cosentino",
@@ -10157,7 +10158,7 @@
       "telefono": "0984 463970",
       "tipo_numero": "telefono",
       "prenota_url": null,
-      "prenotazione": false,
+      "prenotazione": true,
       "regole": [
         "Ritiro ingombranti e RAEE il sabato a piano strada, massimo tre pezzi su prenotazione. Telefonare nei feriali 09–12:30 e 14:30–16, da fisso anche 800 094 988."
       ],
@@ -10165,7 +10166,8 @@
         "Book Saturday street-level collection for up to three bulky items or electrical appliances. Call on working days 09:00–12:30 and 14:30–16:00. Landlines can also call 800 094 988."
       ],
       "fonte": "http://www.comune.fiumefreddobruzio.cs.it/wp-content/uploads/2026/03/Calendario-raccoltadifferenziata-Fiumefreddo-Bruzio.pdf",
-      "verificato": "2026-12-12"
+      "verificato": "2026-12-18",
+      "orari": "Feriali 09:00–12:30 e 14:30–16:00"
     },
     {
       "id": "fuscaldo",
