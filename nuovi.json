@@ -1,18 +1,24 @@
 [
  {
-  "regione": "Trentino-Alto Adige",
-  "gestore": "Dolomiti Ambiente S.r.l.",
-  "comuni": 19,
+  "regione": "Lombardia",
+  "gestore": "Mantova Ambiente",
+  "comuni": 38,
   "trovati": [
    {
-    "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/vallagarina-27/261217_CAL_VALLAGARINA_27_BESENELLO_WEB.pdf",
-    "motivo": "Besenello 2027",
-    "nuovo": true
-   },
+    "url": "https://www.comune.castelgoffredo.mn.it/s3/1610/allegati/novit/avvisi/ecocalendario-2027.pdf",
+    "motivo": "stesso indirizzo con 2027"
+   }
+  ]
+ },
+ {
+  "regione": "Piemonte",
+  "gestore": "ASP – Asti Servizi Pubblici",
+  "comuni": 1,
+  "trovati": [
    {
-    "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/vallagarina-27/261217_CAL_VALLAGARINA_27_DIETROBESENO_WEB.pdf",
-    "motivo": "Dietrobeseno 2027",
-    "nuovo": true
+    "url": "https://asp.asti.it/wp-content/uploads/2026/11/cartello-raccolta-verde-inverno-2026-2027.pdf",
+    "motivo": "Raccolta di potature e ramaglie nel periodo invernale",
+    "nuovo": false
    }
   ]
  }
