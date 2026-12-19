@@ -27145,23 +27145,6 @@
       ]
     },
     {
-      "id": "palmi",
-      "nome": "Palmi",
-      "provincia": "RC",
-      "gestore": "MEA · Manna Ecologia Ambiente",
-      "consorzio": "palmi",
-      "lat": 38.357449,
-      "lon": 15.846565,
-      "zone": [
-        {
-          "id": "unica",
-          "nome": "Grandi produttori",
-          "file": "comuni/palmi/zona-unica.json",
-          "valido_al": "2026-12-31"
-        }
-      ]
-    },
-    {
       "id": "petilia-policastro",
       "nome": "Petilia Policastro",
       "provincia": "KR",
@@ -27175,23 +27158,6 @@
           "nome": "Attività commerciali",
           "file": "comuni/petilia-policastro/zona-unica.json",
           "valido_al": "2027-12-31"
-        }
-      ]
-    },
-    {
-      "id": "san-sostene",
-      "nome": "San Sostene",
-      "provincia": "CZ",
-      "gestore": "MEA · Manna Ecologia Ambiente",
-      "consorzio": "san-sostene",
-      "lat": 38.637882,
-      "lon": 16.487106,
-      "zone": [
-        {
-          "id": "unica",
-          "nome": "Utenze non domestiche",
-          "file": "comuni/san-sostene/zona-unica.json",
-          "valido_al": "2026-12-31"
         }
       ]
     },
@@ -30039,21 +30005,10 @@
       "ecocentri": "ecocentri/motta-santa-lucia.json",
       "regole": "regole/motta-santa-lucia.json"
     },
-    "palmi": {
-      "nome": "MEA · Manna Ecologia Ambiente · Palmi",
-      "gestore": "MEA · Manna Ecologia Ambiente",
-      "ecocentri": "ecocentri/palmi.json"
-    },
     "petilia-policastro": {
       "nome": "SEA S.r.l. · Petilia Policastro",
       "gestore": "SEA S.r.l.",
       "ecocentri": "ecocentri/petilia-policastro.json"
-    },
-    "san-sostene": {
-      "nome": "MEA · Manna Ecologia Ambiente · San Sostene",
-      "gestore": "MEA · Manna Ecologia Ambiente",
-      "ecocentri": "ecocentri/san-sostene.json",
-      "regole": "regole/san-sostene.json"
     },
     "tarsia": {
       "nome": "Servizi Ecologici Marchese · Tarsia",

@@ -38915,23 +38915,6 @@
       ]
     },
     {
-      "id": "palmi",
-      "nome": "Palmi",
-      "provincia": "RC",
-      "gestore": "MEA · Manna Ecologia Ambiente",
-      "consorzio": "palmi",
-      "lat": 38.357449,
-      "lon": 15.846565,
-      "zone": [
-        {
-          "id": "unica",
-          "nome": "unica",
-          "file": "comuni/palmi/zona-unica.json",
-          "valido_al": "2026-12-31"
-        }
-      ]
-    },
-    {
       "id": "nocera-terinese",
       "nome": "Nocera Terinese",
       "provincia": "CZ",
@@ -39110,23 +39093,6 @@
           "id": "unica",
           "nome": "unica",
           "file": "comuni/san-luca/zona-unica.json",
-          "valido_al": "2026-12-31"
-        }
-      ]
-    },
-    {
-      "id": "san-sostene",
-      "nome": "San Sostene",
-      "provincia": "CZ",
-      "gestore": "MEA · Manna Ecologia Ambiente",
-      "consorzio": "san-sostene",
-      "lat": 38.637882,
-      "lon": 16.487106,
-      "zone": [
-        {
-          "id": "unica",
-          "nome": "unica",
-          "file": "comuni/san-sostene/zona-unica.json",
           "valido_al": "2026-12-31"
         }
       ]
@@ -42393,11 +42359,6 @@
       "ecocentri": "ecocentri/motta-santa-lucia.json",
       "regole": "regole/motta-santa-lucia.json"
     },
-    "palmi": {
-      "nome": "MEA · Manna Ecologia Ambiente · Palmi",
-      "gestore": "MEA · Manna Ecologia Ambiente",
-      "ecocentri": "ecocentri/palmi.json"
-    },
     "nocera-terinese": {
       "nome": "Muraca S.r.l. · Nocera Terinese",
       "gestore": "Muraca S.r.l.",
@@ -42455,12 +42416,6 @@
       "gestore": "Muraca S.r.l.",
       "ecocentri": "ecocentri/san-luca.json",
       "regole": "regole/san-luca.json"
-    },
-    "san-sostene": {
-      "nome": "MEA · Manna Ecologia Ambiente · San Sostene",
-      "gestore": "MEA · Manna Ecologia Ambiente",
-      "ecocentri": "ecocentri/san-sostene.json",
-      "regole": "regole/san-sostene.json"
     },
     "santo-stefano-di-rogliano": {
       "nome": "Comune di Santo Stefano di Rogliano · Santo Stefano di Rogliano",
