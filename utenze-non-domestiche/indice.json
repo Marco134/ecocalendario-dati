@@ -27281,23 +27281,6 @@
       ]
     },
     {
-      "id": "montoro",
-      "nome": "Montoro",
-      "provincia": "AV",
-      "gestore": "DM Technology",
-      "consorzio": "montoro",
-      "lat": 40.832876,
-      "lon": 14.791777,
-      "zone": [
-        {
-          "id": "unica",
-          "nome": "Attività commerciali",
-          "file": "comuni/montoro/zona-unica.json",
-          "valido_al": "2026-12-31"
-        }
-      ]
-    },
-    {
       "id": "polla",
       "nome": "Polla",
       "provincia": "SA",
@@ -30033,12 +30016,6 @@
       "gestore": "Ricicla S.r.l.",
       "ecocentri": "ecocentri/melizzano.json",
       "regole": "regole/melizzano.json"
-    },
-    "montoro": {
-      "nome": "DM Technology · Montoro",
-      "gestore": "DM Technology",
-      "ecocentri": "ecocentri/montoro.json",
-      "regole": "regole/montoro.json"
     },
     "polla": {
       "nome": "General Enterprise S.r.l. · Polla",
