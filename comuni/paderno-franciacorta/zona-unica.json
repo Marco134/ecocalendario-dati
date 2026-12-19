@@ -5,10 +5,10 @@
  "gestore": "Aprica",
  "zona": "Zona unica",
  "valido_dal": "2026-11-28",
- "valido_al": "2026-12-31",
- "esposizione": "Esporre i rifiuti entro le 06:00 del giorno di raccolta.",
+ "valido_al": "2027-12-31",
+ "esposizione": "2026: Esporre i rifiuti entro le 06:00 del giorno di raccolta. Dal 2027: esporre dalle 20:00 della sera precedente entro le 06:00 del giorno di raccolta.",
  "esposizione_entro": "06:00",
- "fonte": "Calendario della raccolta 2026 Aprica – https://content.apricaspa.it/sites/default/files/2024-07/paderno-franciacorta-calendario-rd.pdf",
+ "fonte": "Calendario della raccolta 2026 Aprica – https://content.apricaspa.it/sites/default/files/2024-07/paderno-franciacorta-calendario-rd.pdf | Aprica 2027 – https://content.apricaspa.it/sites/default/files/2026-12/paderno-franciacorta-calendario-rd-2027.pdf",
  "raccolte": {
   "2026-11-28": [
    "organico",
@@ -56,10 +56,505 @@
    "organico",
    "carta",
    "vetro"
+  ],
+  "2027-01-02": [
+   "plastica",
+   "organico"
+  ],
+  "2027-01-05": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-01-09": [
+   "plastica",
+   "organico"
+  ],
+  "2027-01-12": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-01-16": [
+   "plastica",
+   "organico"
+  ],
+  "2027-01-19": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-01-23": [
+   "plastica",
+   "organico"
+  ],
+  "2027-01-26": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-01-30": [
+   "plastica",
+   "organico"
+  ],
+  "2027-02-02": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-02-06": [
+   "plastica",
+   "organico"
+  ],
+  "2027-02-09": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-02-13": [
+   "plastica",
+   "organico"
+  ],
+  "2027-02-16": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-02-20": [
+   "plastica",
+   "organico"
+  ],
+  "2027-02-23": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-02-27": [
+   "plastica",
+   "organico"
+  ],
+  "2027-03-02": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-03-06": [
+   "plastica",
+   "organico"
+  ],
+  "2027-03-09": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-03-13": [
+   "plastica",
+   "organico"
+  ],
+  "2027-03-16": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-03-20": [
+   "plastica",
+   "organico"
+  ],
+  "2027-03-23": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-03-27": [
+   "plastica",
+   "organico"
+  ],
+  "2027-03-30": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-04-03": [
+   "plastica",
+   "organico"
+  ],
+  "2027-04-06": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-04-10": [
+   "plastica",
+   "organico"
+  ],
+  "2027-04-13": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-04-17": [
+   "plastica",
+   "organico"
+  ],
+  "2027-04-20": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-04-24": [
+   "plastica",
+   "organico"
+  ],
+  "2027-04-27": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-05-01": [
+   "plastica",
+   "organico"
+  ],
+  "2027-05-04": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-05-08": [
+   "plastica",
+   "organico"
+  ],
+  "2027-05-11": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-05-15": [
+   "plastica",
+   "organico"
+  ],
+  "2027-05-18": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-05-22": [
+   "plastica",
+   "organico"
+  ],
+  "2027-05-25": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-05-29": [
+   "plastica",
+   "organico"
+  ],
+  "2027-06-01": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-06-05": [
+   "plastica",
+   "organico"
+  ],
+  "2027-06-08": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-06-12": [
+   "plastica",
+   "organico"
+  ],
+  "2027-06-15": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-06-19": [
+   "plastica",
+   "organico"
+  ],
+  "2027-06-22": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-06-26": [
+   "plastica",
+   "organico"
+  ],
+  "2027-06-29": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-07-03": [
+   "plastica",
+   "organico"
+  ],
+  "2027-07-06": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-07-10": [
+   "plastica",
+   "organico"
+  ],
+  "2027-07-13": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-07-17": [
+   "plastica",
+   "organico"
+  ],
+  "2027-07-20": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-07-24": [
+   "plastica",
+   "organico"
+  ],
+  "2027-07-27": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-07-31": [
+   "plastica",
+   "organico"
+  ],
+  "2027-08-03": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-08-07": [
+   "plastica",
+   "organico"
+  ],
+  "2027-08-10": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-08-14": [
+   "plastica",
+   "organico"
+  ],
+  "2027-08-17": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-08-21": [
+   "plastica",
+   "organico"
+  ],
+  "2027-08-24": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-08-28": [
+   "plastica",
+   "organico"
+  ],
+  "2027-08-31": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-09-04": [
+   "plastica",
+   "organico"
+  ],
+  "2027-09-07": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-09-11": [
+   "plastica",
+   "organico"
+  ],
+  "2027-09-14": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-09-18": [
+   "plastica",
+   "organico"
+  ],
+  "2027-09-21": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-09-25": [
+   "plastica",
+   "organico"
+  ],
+  "2027-09-28": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-10-02": [
+   "plastica",
+   "organico"
+  ],
+  "2027-10-05": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-10-09": [
+   "plastica",
+   "organico"
+  ],
+  "2027-10-12": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-10-16": [
+   "plastica",
+   "organico"
+  ],
+  "2027-10-19": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-10-23": [
+   "plastica",
+   "organico"
+  ],
+  "2027-10-26": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-10-30": [
+   "plastica",
+   "organico"
+  ],
+  "2027-11-02": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-11-06": [
+   "plastica",
+   "organico"
+  ],
+  "2027-11-09": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-11-13": [
+   "plastica",
+   "organico"
+  ],
+  "2027-11-16": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-11-20": [
+   "plastica",
+   "organico"
+  ],
+  "2027-11-23": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-11-27": [
+   "plastica",
+   "organico"
+  ],
+  "2027-11-30": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-12-04": [
+   "plastica",
+   "organico"
+  ],
+  "2027-12-07": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-12-11": [
+   "plastica",
+   "organico"
+  ],
+  "2027-12-14": [
+   "carta",
+   "vetro",
+   "organico"
+  ],
+  "2027-12-18": [
+   "plastica",
+   "organico"
+  ],
+  "2027-12-21": [
+   "carta",
+   "vetro",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-12-27": [
+   "plastica",
+   "organico"
+  ],
+  "2027-12-28": [
+   "carta",
+   "vetro",
+   "organico"
   ]
  },
  "note": [
   "Pannolini, sfalci, ingombranti, Ecocar e spazzamento strade non sono riportati: vedi il calendario del Comune.",
-  "Ingombranti e informazioni: numero verde Aprica 800 437678 o app PULIamo."
+  "Ingombranti e informazioni: numero verde Aprica 800 437678 o app PULIamo.",
+  "Il ritiro del 25 dicembre 2027 è spostato al 27 dicembre."
  ]
 }
