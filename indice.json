@@ -39539,23 +39539,6 @@
       ]
     },
     {
-      "id": "montecorvino-rovella",
-      "nome": "Montecorvino Rovella",
-      "provincia": "SA",
-      "gestore": "SARIM",
-      "consorzio": "montecorvino-rovella",
-      "lat": 40.695913,
-      "lon": 14.976105,
-      "zone": [
-        {
-          "id": "unica",
-          "nome": "unica",
-          "file": "comuni/montecorvino-rovella/zona-unica.json",
-          "valido_al": "2026-12-31"
-        }
-      ]
-    },
-    {
       "id": "pago-del-vallo-di-lauro",
       "nome": "Pago del Vallo di Lauro",
       "provincia": "AV",
@@ -39637,23 +39620,6 @@
           "nome": "unica",
           "file": "comuni/pompei/zona-unica.json",
           "valido_al": "2027-12-31"
-        }
-      ]
-    },
-    {
-      "id": "pontecagnano-faiano",
-      "nome": "Pontecagnano Faiano",
-      "provincia": "SA",
-      "gestore": "SARIM",
-      "consorzio": "pontecagnano-faiano",
-      "lat": 40.640904,
-      "lon": 14.881882,
-      "zone": [
-        {
-          "id": "unica",
-          "nome": "unica",
-          "file": "comuni/pontecagnano-faiano/zona-unica.json",
-          "valido_al": "2026-12-31"
         }
       ]
     },
@@ -42622,12 +42588,6 @@
       "ecocentri": "ecocentri/montoro.json",
       "regole": "regole/montoro.json"
     },
-    "montecorvino-rovella": {
-      "nome": "SARIM · Montecorvino Rovella",
-      "gestore": "SARIM",
-      "ecocentri": "ecocentri/montecorvino-rovella.json",
-      "regole": "regole/montecorvino-rovella.json"
-    },
     "pago-del-vallo-di-lauro": {
       "nome": "Ecoleonardo SpA · Pago del Vallo di Lauro",
       "gestore": "Ecoleonardo SpA",
@@ -42657,12 +42617,6 @@
       "gestore": "Win Ecology",
       "ecocentri": "ecocentri/pompei.json",
       "regole": "regole/pompei.json"
-    },
-    "pontecagnano-faiano": {
-      "nome": "SARIM · Pontecagnano Faiano",
-      "gestore": "SARIM",
-      "ecocentri": "ecocentri/pontecagnano-faiano.json",
-      "regole": "regole/pontecagnano-faiano.json"
     },
     "presenzano": {
       "nome": "Offreda Servizi Ambientali · Presenzano",

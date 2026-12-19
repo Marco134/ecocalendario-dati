@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-11-29",
+  "aggiornato": "2026-12-18",
   "tipi": {
     "organico": "Organico",
     "carta": "Carta",
@@ -27349,23 +27349,6 @@
       ]
     },
     {
-      "id": "montecorvino-rovella",
-      "nome": "Montecorvino Rovella",
-      "provincia": "SA",
-      "gestore": "SARIM",
-      "consorzio": "montecorvino-rovella",
-      "lat": 40.695913,
-      "lon": 14.976105,
-      "zone": [
-        {
-          "id": "unica",
-          "nome": "Attività commerciali",
-          "file": "comuni/montecorvino-rovella/zona-unica.json",
-          "valido_al": "2026-12-31"
-        }
-      ]
-    },
-    {
       "id": "polla",
       "nome": "Polla",
       "provincia": "SA",
@@ -27396,23 +27379,6 @@
           "nome": "Attività commerciali",
           "file": "comuni/pompei/zona-unica.json",
           "valido_al": "2027-12-31"
-        }
-      ]
-    },
-    {
-      "id": "pontecagnano-faiano",
-      "nome": "Pontecagnano Faiano",
-      "provincia": "SA",
-      "gestore": "SARIM",
-      "consorzio": "pontecagnano-faiano",
-      "lat": 40.640904,
-      "lon": 14.881882,
-      "zone": [
-        {
-          "id": "unica",
-          "nome": "Attività commerciali",
-          "file": "comuni/pontecagnano-faiano/zona-unica.json",
-          "valido_al": "2026-12-31"
         }
       ]
     },
@@ -30142,12 +30108,6 @@
       "ecocentri": "ecocentri/montoro.json",
       "regole": "regole/montoro.json"
     },
-    "montecorvino-rovella": {
-      "nome": "SARIM · Montecorvino Rovella",
-      "gestore": "SARIM",
-      "ecocentri": "ecocentri/montecorvino-rovella.json",
-      "regole": "regole/montecorvino-rovella.json"
-    },
     "polla": {
       "nome": "General Enterprise S.r.l. · Polla",
       "gestore": "General Enterprise S.r.l.",
@@ -30159,12 +30119,6 @@
       "gestore": "Win Ecology",
       "ecocentri": "ecocentri/pompei.json",
       "regole": "regole/pompei.json"
-    },
-    "pontecagnano-faiano": {
-      "nome": "SARIM · Pontecagnano Faiano",
-      "gestore": "SARIM",
-      "ecocentri": "ecocentri/pontecagnano-faiano.json",
-      "regole": "regole/pontecagnano-faiano.json"
     },
     "poggiomarino": {
       "nome": "Consorzio L’Igiene Urbana Evolution · Poggiomarino",
