@@ -5,7 +5,7 @@
   "gestore": "Comune di Arpaise",
   "zona": "unica",
   "valido_dal": "2026-12-12",
-  "valido_al": "2026-12-31",
+  "valido_al": "2027-01-02",
   "fonte": "https://comune.arpaise.bn.it/wp-content/uploads/2025/12/528e910e-f172-47a8-bbef-8223da568e9d.pdf",
   "esposizione": "Esporre i sacchetti dalle 22:00 del giorno precedente alle 06:30.",
   "esposizione_entro": "06:30",
@@ -33,10 +33,11 @@
       "indifferenziato"
     ],
     "2026-12-23": [
-      "plastica"
+      "plastica",
+      "carta"
     ],
     "2026-12-24": [
-      "carta"
+      "organico"
     ],
     "2026-12-28": [
       "organico"
@@ -49,9 +50,13 @@
     ],
     "2026-12-31": [
       "carta"
+    ],
+    "2027-01-02": [
+      "organico"
     ]
   },
   "note": [
-    "Plastica e alluminio il mercoledì. Per il 25 e il 26 dicembre 2026 verificare eventuali ritiri e recuperi sul sito del gestore o del Comune. Il 31 il testo indica carta e cartone, verificare il vetro presente solo come icona. Olio da cucina nel cortile del Municipio negli orari di apertura."
+    "Arpaise: carta anticipata al 23/12/2026 separata dalla plastica, organico al 24/12 e 02/01/2027. Ingombranti del 26/12 rinviati al 09/01/2027. Attendere calendario ordinario 2027. https://comune.arpaise.bn.it/wp-content/uploads/2026/12/9bff5b1e-6c80-4ded-9d20-7a58a1939d46.pdf",
+    "Plastica e alluminio il mercoledì. Il 31 dicembre verificare il vetro indicato solo come icona. Olio da cucina nel cortile del Municipio negli orari di apertura."
   ]
 }
