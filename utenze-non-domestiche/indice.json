@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-18",
+  "aggiornato": "2026-12-19",
   "tipi": {
     "organico": "Organico",
     "carta": "Carta",
@@ -27196,23 +27196,6 @@
       ]
     },
     {
-      "id": "brusciano",
-      "nome": "Brusciano",
-      "provincia": "NA",
-      "gestore": "Consorzio L’Igiene Urbana Evolution",
-      "consorzio": "brusciano",
-      "lat": 40.923212,
-      "lon": 14.423933,
-      "zone": [
-        {
-          "id": "unica",
-          "nome": "Utenze non domestiche",
-          "file": "comuni/brusciano/zona-unica.json",
-          "valido_al": "2026-12-31"
-        }
-      ]
-    },
-    {
       "id": "dugenta",
       "nome": "Dugenta",
       "provincia": "BN",
@@ -30020,12 +30003,6 @@
       "nome": "Tecnew S.r.l. · Zambrone",
       "gestore": "Tecnew S.r.l.",
       "ecocentri": "ecocentri/zambrone.json"
-    },
-    "brusciano": {
-      "nome": "Consorzio L’Igiene Urbana Evolution · Brusciano",
-      "gestore": "Consorzio L’Igiene Urbana Evolution",
-      "ecocentri": "ecocentri/brusciano.json",
-      "regole": "regole/brusciano.json"
     },
     "dugenta": {
       "nome": "I.G.S. (Irpinia Global Service) · Dugenta",
