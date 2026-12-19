@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-11-29",
+  "aggiornato": "2026-12-18",
   "tipi": {
     "organico": "Organico",
     "carta": "Carta",
@@ -39217,23 +39217,6 @@
       ]
     },
     {
-      "id": "acerno",
-      "nome": "Acerno",
-      "provincia": "SA",
-      "gestore": "Eco Service Soc. Coop.",
-      "consorzio": "acerno",
-      "lat": 40.737713,
-      "lon": 15.056949,
-      "zone": [
-        {
-          "id": "unica",
-          "nome": "unica",
-          "file": "comuni/acerno/zona-unica.json",
-          "valido_al": "2026-12-31"
-        }
-      ]
-    },
-    {
       "id": "arpaia",
       "nome": "Arpaia",
       "provincia": "BN",
@@ -39899,23 +39882,6 @@
           "nome": "unica",
           "file": "comuni/torre-del-greco/zona-unica.json",
           "valido_al": "2027-12-31"
-        }
-      ]
-    },
-    {
-      "id": "venticano",
-      "nome": "Venticano",
-      "provincia": "AV",
-      "gestore": "Eco Service Soc. Coop.",
-      "consorzio": "venticano",
-      "lat": 41.049124,
-      "lon": 14.917637,
-      "zone": [
-        {
-          "id": "unica",
-          "nome": "unica",
-          "file": "comuni/venticano/zona-unica.json",
-          "valido_al": "2026-12-31"
         }
       ]
     },
@@ -42557,12 +42523,6 @@
       "ecocentri": "ecocentri/zambrone.json",
       "regole": "regole/zambrone.json"
     },
-    "acerno": {
-      "nome": "Eco Service Soc. Coop. · Acerno",
-      "gestore": "Eco Service Soc. Coop.",
-      "ecocentri": "ecocentri/acerno.json",
-      "regole": "regole/acerno.json"
-    },
     "arpaia": {
       "nome": "Ecojunk S.r.l. · Arpaia",
       "gestore": "Ecojunk S.r.l.",
@@ -42781,12 +42741,6 @@
       "gestore": "Velia Ambiente",
       "ecocentri": "ecocentri/torre-del-greco.json",
       "regole": "regole/torre-del-greco.json"
-    },
-    "venticano": {
-      "nome": "Eco Service Soc. Coop. · Venticano",
-      "gestore": "Eco Service Soc. Coop.",
-      "ecocentri": "ecocentri/venticano.json",
-      "regole": "regole/venticano.json"
     },
     "vico-equense": {
       "nome": "Supereco S.r.l. · Vico Equense",
