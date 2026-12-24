@@ -138,10 +138,12 @@ def scansiona_gestore(nome, g, stato):
                 if e_pdf(link) and PAROLE.search(testo): _agg_set(visti, chiave)
     with cf.ThreadPoolExecutor(6) as ex: list(ex.map(una, sorted(g['url'])))
     st['link'] = sorted(visti)[-3000:]
-    stato_txt = 'uscito' if trovati else ('modificato' if modificati else ('irraggiungibile' if errori == controllati and controllati else 'non ancora'))
+    # fonte senza PDF (portale o pagina online del gestore): le date nuove stanno dentro la pagina, vanno lette lì
+    portale = bool(g['url']) and not any(e_pdf(u) for u in g['url'])
+    stato_txt = 'uscito' if trovati else ('modificato' if modificati else ('irraggiungibile' if errori == controllati and controllati else ('portale' if portale else 'non ancora')))
     return {'gestore': nome, 'comuni': len(g['comuni']), 'zone': g['zone'], 'scadenza': g['scadenza'],
             'stato': stato_txt, 'trovati': trovati[:10], 'modificati': modificati[:5],
-            'controllati': controllati, 'errori': errori, 'quando': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}
+            'fonti': sorted(g['url'])[:3], 'controllati': controllati, 'errori': errori, 'quando': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}
 
 def main():
     cmd = sys.argv[1]
@@ -176,19 +178,21 @@ def main():
         tutti = sorted(((r['regione'], e) for r in regs for e in r['esiti']), key=lambda x: (x[1]['scadenza'], -x[1]['comuni']))
         cont = collections.Counter(e['stato'] for _, e in tutti)
         com = collections.Counter(); [com.update({e['stato']: e['comuni']}) for _, e in tutti]
-        ic = {'uscito': '🟢', 'modificato': '🟡', 'non ancora': '⚪', 'irraggiungibile': '🔴'}
+        ic = {'uscito': '🟢', 'modificato': '🟡', 'portale': '🔵', 'non ancora': '⚪', 'irraggiungibile': '🔴'}
         L = [f'# Rinnovi {ANNO} — stato dello scanner', '',
              f'Ultimo giro: {tutti[0][1]["quando"] if tutti else "-"}. Gestori con zone in scadenza entro 60 giorni: **{len(tutti)}**.', '',
              '| Stato | Gestori | Comuni |', '|---|---|---|']
-        for s in ('uscito', 'modificato', 'non ancora', 'irraggiungibile'):
+        for s in ('uscito', 'modificato', 'portale', 'non ancora', 'irraggiungibile'):
             L.append(f'| {ic[s]} {s} | {cont[s]} | {com[s]} |')
         L += ['', '🟢 uscito: trovato un link o un PDF con l\'anno nuovo, **da verificare a mano** prima di trascrivere. '
               '🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). '
+              '🔵 portale: la fonte è una pagina online senza PDF, le date dell\'anno nuovo **vanno lette lì** e caricate. '
               '🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.', '',
               '| Regione | Gestore | Comuni | Zone | Scadenza | Stato | Cosa ha trovato |', '|---|---|---|---|---|---|---|']
         for reg, e in tutti:
             cosa = '<br>'.join(f'[{html.escape(t["motivo"][:60])}]({t["url"]})' for t in e['trovati'][:4])
             if not cosa and e['modificati']: cosa = '<br>'.join(f'[PDF cambiato]({u})' for u in e['modificati'][:3])
+            if not cosa and e['stato'] == 'portale': cosa = '<br>'.join(f'[pagina online]({u})' for u in e.get('fonti', [])[:3])
             if not cosa and e['stato'] == 'irraggiungibile': cosa = f'{e["errori"]}/{e["controllati"]} fonti senza risposta'
             L.append(f'| {reg} | {e["gestore"]} | {e["comuni"]} | {e["zone"]} | {e["scadenza"]} | {ic[e["stato"]]} {e["stato"]}{" dal " + e["dal"] if e.get("dal") else ""} | {cosa} |')
         open(f_md, 'w').write('\n'.join(L) + '\n')
