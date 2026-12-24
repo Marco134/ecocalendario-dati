@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-19",
+  "aggiornato": "2026-12-24",
   "gestori": [
     {
       "id": "zuwa-acquaviva-collecroce",
@@ -6329,7 +6329,6 @@
       "nome": "Aprica · Bergamasca, Comasco, Cremonese, Mantovano, Brianza",
       "gestori": [],
       "comuni": [
-        "alzano-lombardo",
         "bassano-bresciano",
         "bonate-sopra",
         "bovezzo",
@@ -12102,6 +12101,28 @@
       ],
       "fonte": "https://www.progettoambientespa.it/rifiuti-ingombranti/",
       "verificato": "2026-12-14"
+    },
+    {
+      "id": "aprica-alzano-lombardo",
+      "nome": "Aprica · Alzano Lombardo",
+      "gestori": [],
+      "comuni": [
+        "alzano-lombardo"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/alzano-lombardo/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "a_pagamento": true,
+      "regole": [
+        "Servizio riservato alle famiglie, a pagamento: 43 € IVA compresa più tariffa di smaltimento a peso. Ritiro il secondo e il quarto sabato del mese, su prenotazione almeno 15 giorni prima.",
+        "Posizionare i materiali smontati e in sicurezza davanti al civico indicato, nella fascia concordata."
+      ],
+      "regole_en": [
+        "Households only: €43 including VAT plus weight-based disposal fee. Collection on the second and fourth Saturday of the month, book at least 15 days in advance."
+      ],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/alzano-lombardo-zona-A-calendario-rd-2027.pdf | https://content.apricaspa.it/sites/default/files/2026-12/alzano-lombardo-zona-B-calendario-rd-2027.pdf | https://www.apricaspa.it/it/alzano-lombardo/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24"
     }
   ]
 }

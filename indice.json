@@ -779,16 +779,17 @@
           "id": "zona-a",
           "nome": "Zona A",
           "file": "comuni/alzano-lombardo/zona-zona-a.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-b",
           "nome": "Zona B",
           "file": "comuni/alzano-lombardo/zona-zona-b.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/alzano-lombardo"
+      "zone_url": "https://www.apricaspa.it/it/alzano-lombardo",
+      "ecocentri": "ecocentri/aprica-alzano-lombardo.json"
     },
     {
       "id": "amelia",
