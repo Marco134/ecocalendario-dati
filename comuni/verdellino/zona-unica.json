@@ -5,10 +5,10 @@
  "gestore": "Aprica",
  "zona": "Zona unica",
  "valido_dal": "2026-11-28",
- "valido_al": "2026-12-31",
- "esposizione": "Esporre i rifiuti entro le 06:00 del giorno di raccolta.",
+ "valido_al": "2027-12-31",
+ "esposizione": "Esporre entro le 06:00 del giorno di raccolta.",
  "esposizione_entro": "06:00",
- "fonte": "Calendario della raccolta 2026 Aprica – https://content.apricaspa.it/sites/default/files/2024-12/verdellino-calendario-rd.pdf",
+ "fonte": "Calendario della raccolta 2026 Aprica – https://content.apricaspa.it/sites/default/files/2024-12/verdellino-calendario-rd.pdf | Calendario Aprica 2027 – https://content.apricaspa.it/sites/default/files/2026-12/verdellino-calendario-rd-2027.pdf",
  "raccolte": {
   "2026-11-30": [
    "organico"
@@ -61,10 +61,532 @@
   "2026-12-31": [
    "indifferenziato",
    "organico"
+  ],
+  "2027-01-04": [
+   "vetro",
+   "organico"
+  ],
+  "2027-01-05": [
+   "plastica"
+  ],
+  "2027-01-07": [
+   "indifferenziato"
+  ],
+  "2027-01-11": [
+   "organico"
+  ],
+  "2027-01-12": [
+   "carta"
+  ],
+  "2027-01-14": [
+   "indifferenziato"
+  ],
+  "2027-01-18": [
+   "vetro",
+   "organico"
+  ],
+  "2027-01-19": [
+   "plastica"
+  ],
+  "2027-01-21": [
+   "indifferenziato"
+  ],
+  "2027-01-25": [
+   "organico"
+  ],
+  "2027-01-26": [
+   "carta"
+  ],
+  "2027-01-28": [
+   "indifferenziato"
+  ],
+  "2027-02-01": [
+   "vetro",
+   "organico"
+  ],
+  "2027-02-02": [
+   "plastica"
+  ],
+  "2027-02-04": [
+   "indifferenziato"
+  ],
+  "2027-02-08": [
+   "organico"
+  ],
+  "2027-02-09": [
+   "carta"
+  ],
+  "2027-02-11": [
+   "indifferenziato"
+  ],
+  "2027-02-15": [
+   "vetro",
+   "organico"
+  ],
+  "2027-02-16": [
+   "plastica"
+  ],
+  "2027-02-18": [
+   "indifferenziato"
+  ],
+  "2027-02-22": [
+   "organico"
+  ],
+  "2027-02-23": [
+   "carta"
+  ],
+  "2027-02-25": [
+   "indifferenziato"
+  ],
+  "2027-03-01": [
+   "vetro",
+   "organico"
+  ],
+  "2027-03-02": [
+   "plastica"
+  ],
+  "2027-03-04": [
+   "indifferenziato"
+  ],
+  "2027-03-08": [
+   "organico"
+  ],
+  "2027-03-09": [
+   "carta"
+  ],
+  "2027-03-11": [
+   "indifferenziato"
+  ],
+  "2027-03-15": [
+   "vetro",
+   "organico"
+  ],
+  "2027-03-16": [
+   "plastica"
+  ],
+  "2027-03-18": [
+   "indifferenziato"
+  ],
+  "2027-03-22": [
+   "organico"
+  ],
+  "2027-03-23": [
+   "carta"
+  ],
+  "2027-03-25": [
+   "indifferenziato"
+  ],
+  "2027-03-29": [
+   "vetro",
+   "organico"
+  ],
+  "2027-03-30": [
+   "plastica"
+  ],
+  "2027-04-01": [
+   "indifferenziato"
+  ],
+  "2027-04-05": [
+   "organico"
+  ],
+  "2027-04-06": [
+   "carta"
+  ],
+  "2027-04-08": [
+   "indifferenziato"
+  ],
+  "2027-04-12": [
+   "vetro",
+   "organico"
+  ],
+  "2027-04-13": [
+   "plastica"
+  ],
+  "2027-04-15": [
+   "indifferenziato"
+  ],
+  "2027-04-19": [
+   "organico"
+  ],
+  "2027-04-20": [
+   "carta"
+  ],
+  "2027-04-22": [
+   "indifferenziato"
+  ],
+  "2027-04-26": [
+   "vetro",
+   "organico"
+  ],
+  "2027-04-27": [
+   "plastica"
+  ],
+  "2027-04-29": [
+   "indifferenziato"
+  ],
+  "2027-05-03": [
+   "organico"
+  ],
+  "2027-05-04": [
+   "carta"
+  ],
+  "2027-05-06": [
+   "indifferenziato"
+  ],
+  "2027-05-10": [
+   "vetro",
+   "organico"
+  ],
+  "2027-05-11": [
+   "plastica"
+  ],
+  "2027-05-13": [
+   "indifferenziato"
+  ],
+  "2027-05-17": [
+   "organico"
+  ],
+  "2027-05-18": [
+   "carta"
+  ],
+  "2027-05-20": [
+   "indifferenziato"
+  ],
+  "2027-05-24": [
+   "vetro",
+   "organico"
+  ],
+  "2027-05-25": [
+   "plastica"
+  ],
+  "2027-05-27": [
+   "indifferenziato"
+  ],
+  "2027-05-31": [
+   "organico"
+  ],
+  "2027-06-01": [
+   "carta",
+   "plastica"
+  ],
+  "2027-06-03": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-06-07": [
+   "vetro",
+   "organico"
+  ],
+  "2027-06-08": [
+   "plastica"
+  ],
+  "2027-06-10": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-06-14": [
+   "organico"
+  ],
+  "2027-06-15": [
+   "carta",
+   "plastica"
+  ],
+  "2027-06-17": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-06-21": [
+   "vetro",
+   "organico"
+  ],
+  "2027-06-22": [
+   "plastica"
+  ],
+  "2027-06-24": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-06-28": [
+   "organico"
+  ],
+  "2027-06-29": [
+   "carta",
+   "plastica"
+  ],
+  "2027-07-01": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-07-05": [
+   "vetro",
+   "organico"
+  ],
+  "2027-07-06": [
+   "plastica"
+  ],
+  "2027-07-08": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-07-12": [
+   "organico"
+  ],
+  "2027-07-13": [
+   "carta",
+   "plastica"
+  ],
+  "2027-07-15": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-07-19": [
+   "vetro",
+   "organico"
+  ],
+  "2027-07-20": [
+   "plastica"
+  ],
+  "2027-07-22": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-07-26": [
+   "organico"
+  ],
+  "2027-07-27": [
+   "carta",
+   "plastica"
+  ],
+  "2027-07-29": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-08-02": [
+   "vetro",
+   "organico"
+  ],
+  "2027-08-03": [
+   "plastica"
+  ],
+  "2027-08-05": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-08-09": [
+   "organico"
+  ],
+  "2027-08-10": [
+   "carta",
+   "plastica"
+  ],
+  "2027-08-12": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-08-16": [
+   "vetro",
+   "organico"
+  ],
+  "2027-08-17": [
+   "plastica"
+  ],
+  "2027-08-19": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-08-23": [
+   "organico"
+  ],
+  "2027-08-24": [
+   "carta",
+   "plastica"
+  ],
+  "2027-08-26": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-08-30": [
+   "vetro",
+   "organico"
+  ],
+  "2027-08-31": [
+   "plastica"
+  ],
+  "2027-09-02": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-09-06": [
+   "organico"
+  ],
+  "2027-09-07": [
+   "carta",
+   "plastica"
+  ],
+  "2027-09-09": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-09-13": [
+   "vetro",
+   "organico"
+  ],
+  "2027-09-14": [
+   "plastica"
+  ],
+  "2027-09-16": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-09-20": [
+   "organico"
+  ],
+  "2027-09-21": [
+   "carta",
+   "plastica"
+  ],
+  "2027-09-23": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-09-27": [
+   "vetro",
+   "organico"
+  ],
+  "2027-09-28": [
+   "plastica"
+  ],
+  "2027-09-30": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-10-04": [
+   "organico"
+  ],
+  "2027-10-05": [
+   "carta"
+  ],
+  "2027-10-07": [
+   "indifferenziato"
+  ],
+  "2027-10-11": [
+   "vetro",
+   "organico"
+  ],
+  "2027-10-12": [
+   "plastica"
+  ],
+  "2027-10-14": [
+   "indifferenziato"
+  ],
+  "2027-10-18": [
+   "organico"
+  ],
+  "2027-10-19": [
+   "carta"
+  ],
+  "2027-10-21": [
+   "indifferenziato"
+  ],
+  "2027-10-25": [
+   "vetro",
+   "organico"
+  ],
+  "2027-10-26": [
+   "plastica"
+  ],
+  "2027-10-28": [
+   "indifferenziato"
+  ],
+  "2027-11-01": [
+   "organico"
+  ],
+  "2027-11-02": [
+   "carta"
+  ],
+  "2027-11-04": [
+   "indifferenziato"
+  ],
+  "2027-11-08": [
+   "vetro",
+   "organico"
+  ],
+  "2027-11-09": [
+   "plastica"
+  ],
+  "2027-11-11": [
+   "indifferenziato"
+  ],
+  "2027-11-15": [
+   "organico"
+  ],
+  "2027-11-16": [
+   "carta"
+  ],
+  "2027-11-18": [
+   "indifferenziato"
+  ],
+  "2027-11-22": [
+   "vetro",
+   "organico"
+  ],
+  "2027-11-23": [
+   "plastica"
+  ],
+  "2027-11-25": [
+   "indifferenziato"
+  ],
+  "2027-11-29": [
+   "organico"
+  ],
+  "2027-11-30": [
+   "carta"
+  ],
+  "2027-12-02": [
+   "indifferenziato"
+  ],
+  "2027-12-06": [
+   "vetro",
+   "organico"
+  ],
+  "2027-12-07": [
+   "plastica"
+  ],
+  "2027-12-09": [
+   "indifferenziato"
+  ],
+  "2027-12-13": [
+   "organico"
+  ],
+  "2027-12-14": [
+   "carta"
+  ],
+  "2027-12-16": [
+   "indifferenziato"
+  ],
+  "2027-12-20": [
+   "vetro",
+   "organico"
+  ],
+  "2027-12-21": [
+   "plastica"
+  ],
+  "2027-12-23": [
+   "indifferenziato"
+  ],
+  "2027-12-27": [
+   "organico"
+  ],
+  "2027-12-28": [
+   "carta"
+  ],
+  "2027-12-30": [
+   "indifferenziato"
   ]
  },
  "note": [
-  "Pannolini, sfalci, ingombranti, Ecocar e spazzamento strade non sono riportati: vedi il calendario del Comune.",
-  "Ingombranti e informazioni: numero verde Aprica 800 437678 o app PULIamo."
+  "Festività 2027 dalla griglia ufficiale: 01/01: nessun ritiro ordinario; 06/01: nessun ritiro ordinario; 08/12: nessun ritiro ordinario; 25/12: nessun ritiro ordinario; 26/12: nessun ritiro ordinario.",
+  "Secondo lunedì del mese, ritiro gratuito entro i limiti del servizio, su prenotazione.",
+  "Pannolini: sacco rosso semitrasparente, lunedì e giovedì; consultare la griglia per le date effettive. Non è un tipo di raccolta del database."
  ]
 }

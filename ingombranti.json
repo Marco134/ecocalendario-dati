@@ -5045,29 +5045,6 @@
       ]
     },
     {
-      "id": "aprica-torre-boldone",
-      "nome": "Aprica · Torre Boldone",
-      "gestori": [],
-      "comuni": [
-        "torre-boldone"
-      ],
-      "telefono": "800 437 678",
-      "prenota_url": "https://www.apricaspa.it/it/torre-boldone/servizi/prenotazione-ritiro-ingombranti",
-      "prenotazione": false,
-      "fonte": "https://www.apricaspa.it/it/torre-boldone/servizi/prenotazione-ritiro-ingombranti | https://comune.torreboldone.bg.it/servizi/servizio-dettaglio/3273695",
-      "verificato": "2026-11-23",
-      "regole": [
-        "Ritiro su prenotazione il primo e il terzo lunedì del mese.",
-        "Il ritiro è gratuito. Il costo di smaltimento dipende dal peso e viene addebitato nella tassa rifiuti.",
-        "Smontare i mobili ed esporli nella fascia oraria indicata alla prenotazione."
-      ],
-      "regole_en": [
-        "Book collection for the first or third Monday of the month.",
-        "Collection is free. Disposal is charged by weight through the waste tax.",
-        "Dismantle furniture and set it out during the time window specified when booking."
-      ]
-    },
-    {
       "id": "aprica-montano-lucino",
       "nome": "Aprica · Montano Lucino",
       "gestori": [],
@@ -5084,25 +5061,6 @@
       ],
       "regole_en": [
         "Free collection for up to five items per appointment. Call 800 437 678 to book."
-      ]
-    },
-    {
-      "id": "aprica-nembro",
-      "nome": "Aprica · Nembro",
-      "gestori": [],
-      "comuni": [
-        "nembro"
-      ],
-      "telefono": "800 437 678",
-      "prenota_url": "https://www.apricaspa.it/it/nembro/servizi/prenotazione-ritiro-ingombranti",
-      "prenotazione": false,
-      "fonte": "https://www.apricaspa.it/it/nembro/servizi/prenotazione-ritiro-ingombranti | https://content.apricaspa.it/sites/default/files/2025-12/nembro-calendario-rd.pdf",
-      "verificato": "2026-11-23",
-      "regole": [
-        "Ritiro per le famiglie il secondo e quarto sabato del mese. Prenotare almeno 15 giorni prima. Tariffa fissa 43 euro IVA inclusa addebitata nella prima bolletta TARI successiva."
-      ],
-      "regole_en": [
-        "Collection for households on the second and fourth Saturday of the month. Book at least 15 days in advance. The fixed €43 fee including VAT is charged on the next waste tax bill."
       ]
     },
     {
@@ -6256,7 +6214,6 @@
         "iseo",
         "lograto",
         "mairano",
-        "marone",
         "ome",
         "orzivecchi",
         "ospitaletto",
@@ -6264,13 +6221,9 @@
         "passirano",
         "pisogne",
         "roccafranca",
-        "sale-marasino",
         "san-paolo",
         "sarezzo",
-        "sulzano",
-        "villa-carcina",
-        "villachiara",
-        "zone"
+        "villa-carcina"
       ],
       "telefono": "800 437678",
       "fonte": "https://www.apricaspa.it/",
@@ -6323,28 +6276,21 @@
         "como",
         "concesio",
         "gabbioneta-binanuova",
-        "gorle",
         "gottolengo",
-        "grandate",
         "lazzate",
         "longhena",
         "maclodio",
         "nave",
-        "orio-al-serio",
         "orzinuovi",
         "paladina",
         "palazzolo-sull-oglio",
         "palosco",
         "pescarolo-ed-uniti",
-        "pradalunga",
         "provaglio-d-iseo",
-        "ranica",
         "roncadelle",
         "rovato",
         "san-daniele-po",
         "urgnano",
-        "verdellino",
-        "villa-di-serio",
         "villa-guardia"
       ],
       "telefono": "800 437678",
@@ -12543,6 +12489,294 @@
       "fonte": "https://www.apricaspa.it/it/moscazzano/servizi/prenotazione-ritiro-ingombranti",
       "verificato": "2026-12-24",
       "a_pagamento": false
+    },
+    {
+      "id": "aprica-gorle",
+      "nome": "Aprica · Gorle",
+      "gestori": [],
+      "comuni": [
+        "gorle"
+      ],
+      "telefono": "800 939971",
+      "prenotazione": true,
+      "regole": [
+        "Secondo sabato del mese, prenotare almeno 15 giorni prima al numero 800 939971. Si paga solo lo smaltimento degli eventuali ingombranti non differenziabili."
+      ],
+      "regole_en": [
+        "Second Saturday of the month; book at least 15 days ahead on 800 939971. Disposal fees apply only to non-recyclable bulky items."
+      ],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/gorle-calendario-rd-2027.pdf | https://www.apricaspa.it/it/gorle/servizi/centro-raccolta-rifiuti",
+      "verificato": "2026-12-24",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-grandate",
+      "nome": "Aprica · Grandate",
+      "gestori": [],
+      "comuni": [
+        "grandate"
+      ],
+      "telefono": "800 437678",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro gratuito entro i limiti del servizio, riservato alle famiglie, massimo 2 pezzi per prelievo."
+      ],
+      "regole_en": [
+        "Free within service limits; households only, maximum 2 items per collection."
+      ],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/calendario-rd-grandate-2027.pdf | https://www.apricaspa.it/it/grandate/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/grandate/servizi/prenotazione-ritiro-ingombranti",
+      "a_pagamento": false
+    },
+    {
+      "id": "aprica-marone",
+      "nome": "Aprica · Marone",
+      "gestori": [],
+      "comuni": [
+        "marone"
+      ],
+      "telefono": "800 437678",
+      "prenotazione": true,
+      "regole": [
+        "Terzo giovedì del mese, gratuito entro i limiti del servizio, massimo 5 colli per famiglia, su prenotazione."
+      ],
+      "regole_en": [
+        "Third Thursday of the month, free within service limits, up to 5 items per household, booking required."
+      ],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/marone-calendario-rd-2027.pdf | https://www.apricaspa.it/it/marone/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/marone/servizi/prenotazione-ritiro-ingombranti",
+      "a_pagamento": false
+    },
+    {
+      "id": "aprica-orio-al-serio",
+      "nome": "Aprica · Orio al Serio",
+      "gestori": [],
+      "comuni": [
+        "orio-al-serio"
+      ],
+      "telefono": "800 437678",
+      "prenotazione": false,
+      "regole": [
+        "Il sito Aprica documenta il conferimento degli ingombranti al centro di raccolta; non è stata trovata una fonte specifica per il ritiro domiciliare. Chiedere al gestore."
+      ],
+      "regole_en": [
+        "The operator documents bulky-waste drop-off at the collection centre; contact Aprica to confirm any home collection service."
+      ],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/orio-al-serio-calendario-rd-2027.pdf | https://www.apricaspa.it/it/orio-al-serio/servizi/centro-raccolta-rifiuti",
+      "verificato": "2026-12-24",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00"
+    },
+    {
+      "id": "aprica-pradalunga",
+      "nome": "Aprica · Pradalunga",
+      "gestori": [],
+      "comuni": [
+        "pradalunga"
+      ],
+      "telefono": "800 437678",
+      "prenotazione": true,
+      "regole": [
+        "Primo e terzo sabato del mese, famiglie, prenotazione almeno 15 giorni prima, tariffa 43 € IVA compresa."
+      ],
+      "regole_en": [
+        "First and third Saturday, households only, book 15 days ahead, €43 including VAT."
+      ],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/pradalunga-calendario-rd-2027.pdf | https://www.apricaspa.it/it/pradalunga/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/pradalunga/servizi/prenotazione-ritiro-ingombranti",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-ranica",
+      "nome": "Aprica · Ranica",
+      "gestori": [],
+      "comuni": [
+        "ranica"
+      ],
+      "telefono": "800 437678",
+      "prenotazione": true,
+      "regole": [
+        "Primo e terzo sabato, famiglie, prenotazione almeno 15 giorni prima, 43 € più smaltimento a peso."
+      ],
+      "regole_en": [
+        "First and third Saturday, households only, book at least 15 days ahead, €43 plus weight-based disposal charges."
+      ],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/ranica-calendario-rd-2027.pdf | https://www.apricaspa.it/it/ranica/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/ranica/servizi/prenotazione-ritiro-ingombranti",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-sale-marasino",
+      "nome": "Aprica · Sale Marasino",
+      "gestori": [],
+      "comuni": [
+        "sale-marasino"
+      ],
+      "telefono": "800 437678",
+      "prenotazione": true,
+      "regole": [
+        "Terzo giovedì del mese, gratuito entro i limiti del servizio, massimo 5 colli per famiglia, su prenotazione."
+      ],
+      "regole_en": [
+        "Third Thursday of the month, free within service limits, up to 5 items per household, booking required."
+      ],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/sale-marasino-calendario-rd-2027.pdf | https://www.apricaspa.it/it/sale-marasino/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/sale-marasino/servizi/prenotazione-ritiro-ingombranti",
+      "a_pagamento": false
+    },
+    {
+      "id": "aprica-sulzano",
+      "nome": "Aprica · Sulzano",
+      "gestori": [],
+      "comuni": [
+        "sulzano"
+      ],
+      "telefono": "800 437678",
+      "prenotazione": true,
+      "regole": [
+        "Terzo giovedì del mese, gratuito entro i limiti del servizio, massimo 5 colli per famiglia, su prenotazione."
+      ],
+      "regole_en": [
+        "Third Thursday of the month, free within service limits, up to 5 items per household, booking required."
+      ],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/sulzano-calendario-rd-2027.pdf | https://www.apricaspa.it/it/sulzano/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/sulzano/servizi/prenotazione-ritiro-ingombranti",
+      "a_pagamento": false
+    },
+    {
+      "id": "aprica-verdellino",
+      "nome": "Aprica · Verdellino",
+      "gestori": [],
+      "comuni": [
+        "verdellino"
+      ],
+      "telefono": "800 437678",
+      "prenotazione": true,
+      "regole": [
+        "Secondo lunedì del mese, ritiro gratuito entro i limiti del servizio, su prenotazione."
+      ],
+      "regole_en": [
+        "Second Monday of the month, free within service limits, booking required."
+      ],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/verdellino-calendario-rd-2027.pdf | https://www.apricaspa.it/it/verdellino/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/verdellino/servizi/prenotazione-ritiro-ingombranti",
+      "a_pagamento": false
+    },
+    {
+      "id": "aprica-villa-di-serio",
+      "nome": "Aprica · Villa di Serio",
+      "gestori": [],
+      "comuni": [
+        "villa-di-serio"
+      ],
+      "telefono": "800 437678",
+      "prenotazione": true,
+      "regole": [
+        "Primo e terzo sabato, famiglie, prenotazione almeno 15 giorni prima, 43 € più smaltimento a peso."
+      ],
+      "regole_en": [
+        "First and third Saturday, households only, book at least 15 days ahead, €43 plus weight-based disposal charges."
+      ],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/villa-di-serio-calendario-rd-2027.pdf | https://www.apricaspa.it/it/villa-di-serio/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/villa-di-serio/servizi/prenotazione-ritiro-ingombranti",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-villachiara",
+      "nome": "Aprica · Villachiara",
+      "gestori": [],
+      "comuni": [
+        "villachiara"
+      ],
+      "telefono": "800 437678",
+      "prenotazione": true,
+      "regole": [
+        "Gratuito entro i limiti del servizio, famiglie: massimo 5 pezzi, un ritiro mensile per utenza, su prenotazione."
+      ],
+      "regole_en": [
+        "Free within service limits, households only, up to 5 items, one collection per month, booking required."
+      ],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/villachiara-calendario-rd-2027.pdf | https://www.apricaspa.it/it/villachiara/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/villachiara/servizi/prenotazione-ritiro-ingombranti",
+      "a_pagamento": false
+    },
+    {
+      "id": "aprica-zone",
+      "nome": "Aprica · Zone",
+      "gestori": [],
+      "comuni": [
+        "zone"
+      ],
+      "telefono": "800 437678",
+      "prenotazione": false,
+      "regole": [
+        "Il sito Aprica documenta il conferimento degli ingombranti al centro di raccolta; non è stata trovata una fonte specifica per il ritiro domiciliare. Chiedere al gestore."
+      ],
+      "regole_en": [
+        "The operator documents bulky-waste drop-off at the collection centre; contact Aprica to confirm any home collection service."
+      ],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/zone-calendario-rd-2027.pdf | https://www.apricaspa.it/it/zone/servizi/centro-raccolta-rifiuti",
+      "verificato": "2026-12-24",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00"
+    },
+    {
+      "id": "aprica-torre-boldone",
+      "nome": "Aprica · Torre Boldone",
+      "gestori": [],
+      "comuni": [
+        "torre-boldone"
+      ],
+      "telefono": "800 437678",
+      "prenotazione": true,
+      "regole": [
+        "Primo e terzo lunedì del mese, su prenotazione. Il ritiro è gratuito; smaltimento a peso addebitato nella tassa rifiuti."
+      ],
+      "regole_en": [
+        "First and third Monday, booking required. Collection is free; disposal charged by weight on the waste tax bill."
+      ],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/torre-boldone-calendario-rd-2027.pdf | https://www.apricaspa.it/it/torre-boldone/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/torre-boldone/servizi/prenotazione-ritiro-ingombranti",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-nembro",
+      "nome": "Aprica · Nembro",
+      "gestori": [],
+      "comuni": [
+        "nembro"
+      ],
+      "telefono": "800 437678",
+      "prenotazione": true,
+      "regole": [
+        "Secondo e quarto sabato, famiglie, almeno 15 giorni prima, 43 € IVA inclusa, addebitati nella prima bolletta TARI successiva."
+      ],
+      "regole_en": [
+        "Second and fourth Saturday, households only, book 15 days ahead, €43 including VAT charged on the next waste tax bill."
+      ],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/nembro-calendario-rd-2027.pdf | https://www.apricaspa.it/it/nembro/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/nembro/servizi/prenotazione-ritiro-ingombranti",
+      "a_pagamento": true
     }
   ]
 }
