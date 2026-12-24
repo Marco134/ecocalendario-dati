@@ -6113,7 +6113,6 @@
         "casale-cremasco-vidolasco",
         "casaletto-di-sopra",
         "formigara",
-        "madignano",
         "offanengo",
         "palazzo-pignano",
         "pianengo",
@@ -6269,7 +6268,6 @@
         "caino",
         "canneto-sull-oglio",
         "cappella-de-picenardi",
-        "castelleone",
         "cavriana",
         "cazzago-san-martino",
         "cella-dati",
@@ -6277,7 +6275,6 @@
         "concesio",
         "gabbioneta-binanuova",
         "gottolengo",
-        "lazzate",
         "longhena",
         "maclodio",
         "nave",
@@ -6287,10 +6284,8 @@
         "palosco",
         "pescarolo-ed-uniti",
         "provaglio-d-iseo",
-        "roncadelle",
         "rovato",
         "san-daniele-po",
-        "urgnano",
         "villa-guardia"
       ],
       "telefono": "800 437678",
@@ -12777,6 +12772,112 @@
       "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
       "prenota_url": "https://www.apricaspa.it/it/nembro/servizi/prenotazione-ritiro-ingombranti",
       "a_pagamento": true
+    },
+    {
+      "id": "aprica-lazzate",
+      "nome": "Aprica · Lazzate",
+      "gestori": [],
+      "comuni": [
+        "lazzate"
+      ],
+      "telefono": "800 437678",
+      "prenotazione": true,
+      "regole": [
+        "Secondo venerdì del mese, gratuito entro i limiti del servizio, massimo 3 colli per famiglia, su prenotazione."
+      ],
+      "regole_en": [
+        "Second Friday of the month, free within service limits, up to 3 items per household, booking required."
+      ],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/calendario-rd-lazzate-2027.pdf | https://www.apricaspa.it/it/lazzate/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/lazzate/servizi/prenotazione-ritiro-ingombranti",
+      "a_pagamento": false
+    },
+    {
+      "id": "aprica-urgnano",
+      "nome": "Aprica · Urgnano",
+      "gestori": [],
+      "comuni": [
+        "urgnano"
+      ],
+      "telefono": "800 437678",
+      "prenotazione": true,
+      "regole": [
+        "Primo lunedì del mese, famiglie, su prenotazione: 55 € IVA compresa + 0,30 €/kg, da sito Aprica."
+      ],
+      "regole_en": [
+        "First Monday of the month, households only, book in advance; €55 including VAT plus €0.30/kg."
+      ],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/urgnano-calendario-rd-2027.pdf | https://www.apricaspa.it/it/urgnano/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/urgnano/servizi/prenotazione-ritiro-ingombranti",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-madignano",
+      "nome": "Aprica · Madignano",
+      "gestori": [],
+      "comuni": [
+        "madignano"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/madignano/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione a pagamento; condizioni e tariffa da verificare sulla pagina di prenotazione.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Paid home collection by booking; see official booking page for terms."
+      ],
+      "fonte": "https://www.apricaspa.it/it/madignano/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-castelleone",
+      "nome": "Aprica · Castelleone",
+      "gestori": [],
+      "comuni": [
+        "castelleone"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/castelleone/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro gratuito entro i limiti del servizio, massimo 5 colli per famiglia e una prenotazione ogni 30 giorni."
+      ],
+      "regole_en": [
+        "Free within service limits; up to 5 items per household and one booking per 30 days."
+      ],
+      "fonte": "https://www.apricaspa.it/it/castelleone/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": false
+    },
+    {
+      "id": "aprica-roncadelle",
+      "nome": "Aprica · Roncadelle",
+      "gestori": [],
+      "comuni": [
+        "roncadelle"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/roncadelle/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ingombranti e RAEE: primo e terzo giovedì del mese, gratuiti entro i limiti del servizio, previa prenotazione."
+      ],
+      "regole_en": [
+        "Bulky items and WEEE: first and third Thursday, free within service limits, book in advance."
+      ],
+      "fonte": "https://www.apricaspa.it/it/roncadelle/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": false
     }
   ]
 }

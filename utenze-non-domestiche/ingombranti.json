@@ -6663,7 +6663,6 @@
         "casale-cremasco-vidolasco",
         "casaletto-di-sopra",
         "formigara",
-        "madignano",
         "offanengo",
         "palazzo-pignano",
         "pianengo",
@@ -6742,8 +6741,7 @@
       "nome": "Aprica · Bergamasca, Comasco, Cremonese, Mantovano, Brianza · UND",
       "gestori": [],
       "comuni": [
-        "canneto-sull-oglio",
-        "castelleone"
+        "canneto-sull-oglio"
       ],
       "telefono": "800 437678",
       "fonte": "https://www.apricaspa.it/",
@@ -8462,6 +8460,46 @@
         "Published home bulky waste collection terms are for households. Businesses should check eligibility on the official website."
       ],
       "fonte": "https://www.apricaspa.it/it/moscazzano/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24"
+    },
+    {
+      "id": "aprica-madignano-und",
+      "nome": "Aprica · Madignano",
+      "gestori": [],
+      "comuni": [
+        "madignano"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/madignano/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Le condizioni del ritiro ingombranti a domicilio pubblicate da Aprica sono per le famiglie; per le attività verificare le modalità ammesse sulla pagina del gestore."
+      ],
+      "regole_en": [
+        "Published home bulky waste collection terms are for households. Businesses should check eligibility on the official website."
+      ],
+      "fonte": "https://www.apricaspa.it/it/madignano/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24"
+    },
+    {
+      "id": "aprica-castelleone-und",
+      "nome": "Aprica · Castelleone",
+      "gestori": [],
+      "comuni": [
+        "castelleone"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/castelleone/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Le condizioni pubblicate per il ritiro domiciliare sono per le famiglie; per le attività verificare le modalità ammesse con Aprica."
+      ],
+      "regole_en": [
+        "Published bulky waste home collection conditions apply to households; businesses should confirm eligibility."
+      ],
+      "fonte": "https://www.apricaspa.it/it/castelleone/servizi/prenotazione-ritiro-ingombranti",
       "verificato": "2026-12-24"
     }
   ]

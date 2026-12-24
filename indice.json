@@ -7168,16 +7168,17 @@
           "id": "zona-a",
           "nome": "Zona A",
           "file": "comuni/castelleone/zona-zona-a.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-b",
           "nome": "Zona B",
           "file": "comuni/castelleone/zona-zona-b.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/castelleone"
+      "zone_url": "https://www.apricaspa.it/it/castelleone",
+      "ecocentri": "ecocentri/aprica-castelleone.json"
     },
     {
       "id": "castelletto-stura",
@@ -14778,9 +14779,10 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/lazzate/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "ecocentri": "ecocentri/aprica-lazzate.json"
     },
     {
       "id": "lecco",
@@ -15749,10 +15751,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/madignano/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/madignano/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/madignano"
+      "zone_url": "https://www.apricaspa.it/it/madignano/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-madignano.json"
     },
     {
       "id": "madonna-del-sasso",
@@ -23889,15 +23898,16 @@
           "id": "zona-1",
           "nome": "Zona 1",
           "file": "comuni/roncadelle/zona-1.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-2",
           "nome": "Zona 2",
           "file": "comuni/roncadelle/zona-2.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "ecocentri": "ecocentri/aprica-roncadelle.json"
     },
     {
       "id": "roncello",
@@ -28446,9 +28456,10 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/urgnano/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "ecocentri": "ecocentri/aprica-urgnano.json"
     },
     {
       "id": "usmate-velate",
