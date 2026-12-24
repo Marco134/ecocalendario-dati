@@ -7,7 +7,7 @@
  "valido_dal": "2026-12-07",
  "valido_al": "2027-12-31",
  "esposizione": "Esporre i rifiuti la sera precedente il giorno di raccolta, dalle ore 20:00 alle ore 24:00.",
- "fonte": "Calendario settimanale esposizione Dusty – San Gregorio di Catania – https://www.dusty.it/sangregoriodicatania/wp-content/uploads/sites/25/2024/09/calendario_san_gregorio_di_catania1.2.pdf",
+ "fonte": "Calendario settimanale esposizione Dusty – San Gregorio di Catania – https://www.dusty.it/sangregoriodicatania/wp-content/uploads/sites/25/2024/09/calendario_san_gregorio_di_catania1.2.pdf | https://www.comune.sangregoriodicatania.ct.it/it/news/raccolta-differenziata-festivita-natalizie",
  "raccolte": {
   "2026-12-07": [
    "organico"
@@ -71,9 +71,6 @@
    "carta",
    "organico"
   ],
-  "2026-12-25": [
-   "organico"
-  ],
   "2026-12-26": [
    "indifferenziato",
    "organico"
@@ -92,9 +89,6 @@
   ],
   "2026-12-31": [
    "carta",
-   "organico"
-  ],
-  "2027-01-01": [
    "organico"
   ],
   "2027-01-02": [
@@ -1298,6 +1292,20 @@
   "Il calendario ufficiale indica i giorni di esposizione serale (lunedì–venerdì e domenica); qui sono riportati i giorni di ritiro (il giorno successivo).",
   "Isola ecologica mobile vicino all'ex Centro Comunale di Raccolta.",
   "Non usare sacchetti neri.",
-  "Nessuna esposizione il sabato sera: la domenica non si svolge la raccolta."
+  "Nessuna esposizione il sabato sera: la domenica non si svolge la raccolta.",
+  "Avviso comunale 19/12/2026: non esporre organico e sfalci la sera del 24 e del 31 dicembre; il servizio del 25/12/2026 e 01/01/2027 è sospeso.",
+  "Avviso comunale: raccolta regolare il 26/12/2026 e 06/01/2027; isola ecologica chiusa in entrambe le date."
+ ],
+ "eccezioni": [
+  {
+   "data": "2026-12-25",
+   "tipo": "annullato",
+   "raccolta": "organico"
+  },
+  {
+   "data": "2027-01-01",
+   "tipo": "annullato",
+   "raccolta": "organico"
+  }
  ]
 }

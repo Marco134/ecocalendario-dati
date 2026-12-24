@@ -9,7 +9,8 @@
  "esposizione": "Dalle 19:00 della sera prima, davanti al proprio numero civico.",
  "fonte": "Portale Idealservice, calendario utenze domestiche (serviziambientali.idealservice.it/comuni/barbarano-romano/calendario)",
  "note": [
-  "Dopo lo svuotamento i contenitori vanno ritirati dal suolo pubblico."
+  "Dopo lo svuotamento i contenitori vanno ritirati dal suolo pubblico.",
+  "Natale 2026: secondo il calendario online Idealservice per la settimana 21–27/12, nessun ritiro il 25/12. Calendario urbano: organico il 26, carta il 27. Il portale distingue ora anche le campagne (organico e carta il 26); per le utenze rurali consultare il calendario specifico del gestore."
  ],
  "raccolte": {
   "2026-11-23": [
@@ -96,10 +97,10 @@
   "2026-12-24": [
    "vetro"
   ],
-  "2026-12-25": [
+  "2026-12-26": [
    "organico"
   ],
-  "2026-12-26": [
+  "2026-12-27": [
    "carta"
   ],
   "2026-12-28": [
@@ -114,5 +115,19 @@
   "2026-12-31": [
    "vetro"
   ]
- }
+ },
+ "eccezioni": [
+  {
+   "data": "2026-12-26",
+   "tipo": "spostato",
+   "raccolta": "organico",
+   "da": "2026-12-25"
+  },
+  {
+   "data": "2026-12-27",
+   "tipo": "spostato",
+   "raccolta": "carta",
+   "da": "2026-12-26"
+  }
+ ]
 }

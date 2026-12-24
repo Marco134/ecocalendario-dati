@@ -8,7 +8,7 @@
  "valido_al": "2027-12-31",
  "esposizione": "Esporre i rifiuti dalle 21:00 della sera precedente alle 5:00 del giorno di raccolta.",
  "esposizione_entro": "05:00",
- "fonte": "Calendario utenze domestiche Area Centro, Messinaservizi Bene Comune (in vigore dal 16/01/2023) – https://www.messinaservizibenecomune.it/wp-content/uploads/2019/01/CALENDARIO-UTENZE-DOMESTICHE-CENTRO-DAL-16-01-23.pdf",
+ "fonte": "Calendario utenze domestiche Area Centro, Messinaservizi Bene Comune (in vigore dal 16/01/2023) – https://www.messinaservizibenecomune.it/wp-content/uploads/2019/01/CALENDARIO-UTENZE-DOMESTICHE-CENTRO-DAL-16-01-23.pdf | https://www.messinaservizibenecomune.it/en/festivita-natalizie-aggiornamenti-sul-servizio-di-raccolta-porta-a-porta-e-sulle-isole-ecologiche/",
  "raccolte": {
   "2026-12-07": [
    "organico"
@@ -63,12 +63,12 @@
   "2026-12-24": [
    "organico"
   ],
-  "2026-12-25": [
-   "carta"
-  ],
   "2026-12-26": [
    "organico",
    "vetro"
+  ],
+  "2026-12-27": [
+   "carta"
   ],
   "2026-12-28": [
    "organico"
@@ -1128,9 +1128,18 @@
   ]
  },
  "note": [
-  "Calendario settimanale in vigore dal 16 gennaio 2023. La domenica il servizio non è effettuato.",
+  "Calendario settimanale in vigore dal 16 gennaio 2023. Normalmente la domenica il servizio non è effettuato; fanno eccezione i recuperi straordinari comunicati dal gestore.",
   "L’area di appartenenza (Nord, Centro, Sud) è quella del calendario consegnato: in caso di dubbio verificare sul sito del gestore.",
   "Pannolini e pannoloni: nel giorno dell’indifferenziato e anche ogni venerdì.",
-  "Plastica e metalli insieme, in sacchi trasparenti. Vetro senza sacchetto."
+  "Plastica e metalli insieme, in sacchi trasparenti. Vetro senza sacchetto.",
+  "Avviso 22/12/2026: non esporre carta e cartone la sera del 24/12. Il ritiro del 25/12 è recuperato domenica 27/12 (esporre la sera del 26/12). Il 26/12 il servizio ordinario è confermato. CCR e isole ecologiche chiusi il 25/12, eccetto CCR H24 Gravitelli e Maregrosso."
+ ],
+ "eccezioni": [
+  {
+   "data": "2026-12-27",
+   "tipo": "spostato",
+   "raccolta": "carta",
+   "da": "2026-12-25"
+  }
  ]
 }
