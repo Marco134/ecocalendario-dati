@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "comune": "Camisano",
+ "provincia": "CR",
+ "gestore": "Aprica",
+ "zona": "Vetro · extra bar e ristoranti",
+ "valido_dal": "2027-01-01",
+ "valido_al": "2027-12-31",
+ "esposizione": "Organico e sacchi del secco entro le 06:00; carta entro le 12:00; vetro e metalli entro le 12:00. Per la plastica verificare il simbolo del sacco nel calendario. Nei recuperi festivi tutto entro le 06:00.",
+ "esposizione_entro": "06:00",
+ "fonte": "Calendario Aprica 2027 – https://content.apricaspa.it/sites/default/files/2026-12/camisano-calendario-rd-2027.pdf",
+ "raccolte": {
+  "2027-01-08": [
+   "vetro"
+  ],
+  "2027-12-09": [
+   "vetro"
+  ]
+ },
+ "note": [
+  "Solo date aggiuntive espressamente contrassegnate da posate per bar e ristoranti, da usare in aggiunta al calendario ordinario. Il PDF stabilisce vetro settimanale con giorno invariato; le date non stampate non sono state stimate."
+ ]
+}

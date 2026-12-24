@@ -945,10 +945,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/annicco/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/annicco/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/annicco"
+      "zone_url": "https://www.apricaspa.it/it/annicco/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-annicco.json"
     },
     {
       "id": "annone-di-brianza",
@@ -1833,10 +1840,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/bagnolo-cremasco/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/bagnolo-cremasco/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/bagnolo-cremasco"
+      "zone_url": "https://www.apricaspa.it/it/bagnolo-cremasco/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-bagnolo-cremasco.json"
     },
     {
       "id": "bagnolo-mella",
@@ -4978,10 +4992,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/camisano/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/camisano/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/camisano"
+      "zone_url": "https://www.apricaspa.it/it/camisano/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-camisano.json"
     },
     {
       "id": "campagna-lupia",
@@ -5557,10 +5578,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/capergnanica/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/capergnanica/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/capergnanica"
+      "zone_url": "https://www.apricaspa.it/it/capergnanica/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-capergnanica.json"
     },
     {
       "id": "capizzone",
@@ -5683,10 +5711,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/capralba/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/capralba/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/capralba"
+      "zone_url": "https://www.apricaspa.it/it/capralba/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-capralba.json"
     },
     {
       "id": "caprezzo",
@@ -6295,10 +6330,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/casaletto-ceredano/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/casaletto-ceredano/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/casaletto-ceredano"
+      "zone_url": "https://www.apricaspa.it/it/casaletto-ceredano/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-casaletto-ceredano.json"
     },
     {
       "id": "casaletto-di-sopra",
@@ -6346,10 +6388,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/casaletto-vaprio/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/casaletto-vaprio/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/casaletto-vaprio"
+      "zone_url": "https://www.apricaspa.it/it/casaletto-vaprio/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-casaletto-vaprio.json"
     },
     {
       "id": "casalgrasso",
@@ -6398,10 +6447,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/casalmorano/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/casalmorano/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/casalmorano"
+      "zone_url": "https://www.apricaspa.it/it/casalmorano/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-casalmorano.json"
     },
     {
       "id": "casalzuigno",
@@ -6918,10 +6974,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/castel-gabbiano/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/castel-gabbiano/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/castel-gabbiano"
+      "zone_url": "https://www.apricaspa.it/it/castel-gabbiano/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-castel-gabbiano.json"
     },
     {
       "id": "castel-giorgio",
@@ -8703,10 +8766,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/chieve/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/chieve/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/chieve"
+      "zone_url": "https://www.apricaspa.it/it/chieve/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-chieve.json"
     },
     {
       "id": "chiomonte",
@@ -10643,10 +10713,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/credera-rubbiano/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/credera-rubbiano/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/credera-rubbiano"
+      "zone_url": "https://www.apricaspa.it/it/credera-rubbiano/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-credera-rubbiano.json"
     },
     {
       "id": "cremella",
@@ -10696,10 +10773,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/cremosano/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/cremosano/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/cremosano"
+      "zone_url": "https://www.apricaspa.it/it/cremosano/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-cremosano.json"
     },
     {
       "id": "cressa",
@@ -10832,10 +10916,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/cumignano-sul-naviglio/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/cumignano-sul-naviglio/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/cumignano-sul-naviglio"
+      "zone_url": "https://www.apricaspa.it/it/cumignano-sul-naviglio/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-cumignano-sul-naviglio.json"
     },
     {
       "id": "cuneo",
@@ -11445,10 +11536,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/dovera/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/dovera/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/dovera"
+      "zone_url": "https://www.apricaspa.it/it/dovera/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-dovera.json"
     },
     {
       "id": "dresano",
@@ -12030,10 +12128,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/fiesco/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/fiesco/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/fiesco"
+      "zone_url": "https://www.apricaspa.it/it/fiesco/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-fiesco.json"
     },
     {
       "id": "fiesso-d-artico",
@@ -12962,10 +13067,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/genivolta/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/genivolta/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/genivolta"
+      "zone_url": "https://www.apricaspa.it/it/genivolta/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-genivolta.json"
     },
     {
       "id": "germagnano",
@@ -13296,10 +13408,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/gombito/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/gombito/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/gombito"
+      "zone_url": "https://www.apricaspa.it/it/gombito/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-gombito.json"
     },
     {
       "id": "gorgo-al-monticano",
@@ -14349,10 +14468,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/izano/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/izano/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/izano"
+      "zone_url": "https://www.apricaspa.it/it/izano/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-izano.json"
     },
     {
       "id": "jerago-con-orago",
@@ -17822,10 +17948,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/monte-cremasco/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/monte-cremasco/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/monte-cremasco"
+      "zone_url": "https://www.apricaspa.it/it/monte-cremasco/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-monte-cremasco.json"
     },
     {
       "id": "monte-marenzo",
@@ -18585,10 +18718,17 @@
           "id": "centro",
           "nome": "Centro abitato",
           "file": "comuni/moscazzano/zona-centro.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cascine",
+          "nome": "Cascine e case sparse",
+          "file": "comuni/moscazzano/zona-cascine.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/moscazzano"
+      "zone_url": "https://www.apricaspa.it/it/moscazzano/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-moscazzano.json"
     },
     {
       "id": "motta-di-livenza",

@@ -6151,31 +6151,11 @@
       "nome": "Aprica · Cremasco",
       "gestori": [],
       "comuni": [
-        "annicco",
-        "bagnolo-cremasco",
-        "camisano",
         "campagnola-cremasca",
-        "capergnanica",
-        "capralba",
         "casale-cremasco-vidolasco",
-        "casaletto-ceredano",
         "casaletto-di-sopra",
-        "casaletto-vaprio",
-        "casalmorano",
-        "castel-gabbiano",
-        "chieve",
-        "credera-rubbiano",
-        "cremosano",
-        "cumignano-sul-naviglio",
-        "dovera",
-        "fiesco",
         "formigara",
-        "genivolta",
-        "gombito",
-        "izano",
         "madignano",
-        "monte-cremasco",
-        "moscazzano",
         "offanengo",
         "palazzo-pignano",
         "pianengo",
@@ -12123,6 +12103,446 @@
       ],
       "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/alzano-lombardo-zona-A-calendario-rd-2027.pdf | https://content.apricaspa.it/sites/default/files/2026-12/alzano-lombardo-zona-B-calendario-rd-2027.pdf | https://www.apricaspa.it/it/alzano-lombardo/servizi/prenotazione-ritiro-ingombranti",
       "verificato": "2026-12-24"
+    },
+    {
+      "id": "aprica-annicco",
+      "nome": "Aprica · Annicco",
+      "gestori": [],
+      "comuni": [
+        "annicco"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/annicco/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione gratuito entro i limiti indicati; massimo 5 colli per utenza domestica e una prenotazione ogni 30 giorni.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Free within stated limits home collection by booking; up to 5 items per household, one booking every 30 days."
+      ],
+      "fonte": "https://www.apricaspa.it/it/annicco/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": false
+    },
+    {
+      "id": "aprica-bagnolo-cremasco",
+      "nome": "Aprica · Bagnolo Cremasco",
+      "gestori": [],
+      "comuni": [
+        "bagnolo-cremasco"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/bagnolo-cremasco/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione gratuito entro i limiti indicati; massimo 5 colli per utenza domestica e una prenotazione ogni 30 giorni.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Free within stated limits home collection by booking; up to 5 items per household, one booking every 30 days."
+      ],
+      "fonte": "https://www.apricaspa.it/it/bagnolo-cremasco/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": false
+    },
+    {
+      "id": "aprica-camisano",
+      "nome": "Aprica · Camisano",
+      "gestori": [],
+      "comuni": [
+        "camisano"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/camisano/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione a pagamento; condizioni e tariffa da verificare sulla pagina di prenotazione.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Paid home collection by booking; see official booking page for terms."
+      ],
+      "fonte": "https://www.apricaspa.it/it/camisano/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-capergnanica",
+      "nome": "Aprica · Capergnanica",
+      "gestori": [],
+      "comuni": [
+        "capergnanica"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/capergnanica/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione gratuito entro i limiti indicati; massimo 5 colli per utenza domestica e una prenotazione ogni 30 giorni.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Free within stated limits home collection by booking; up to 5 items per household, one booking every 30 days."
+      ],
+      "fonte": "https://www.apricaspa.it/it/capergnanica/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": false
+    },
+    {
+      "id": "aprica-capralba",
+      "nome": "Aprica · Capralba",
+      "gestori": [],
+      "comuni": [
+        "capralba"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/capralba/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione a pagamento; condizioni e tariffa da verificare sulla pagina di prenotazione.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Paid home collection by booking; see official booking page for terms."
+      ],
+      "fonte": "https://www.apricaspa.it/it/capralba/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-casaletto-ceredano",
+      "nome": "Aprica · Casaletto Ceredano",
+      "gestori": [],
+      "comuni": [
+        "casaletto-ceredano"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/casaletto-ceredano/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione gratuito entro i limiti indicati; massimo 5 colli per utenza domestica e una prenotazione ogni 30 giorni.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Free within stated limits home collection by booking; up to 5 items per household, one booking every 30 days."
+      ],
+      "fonte": "https://www.apricaspa.it/it/casaletto-ceredano/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": false
+    },
+    {
+      "id": "aprica-casaletto-vaprio",
+      "nome": "Aprica · Casaletto Vaprio",
+      "gestori": [],
+      "comuni": [
+        "casaletto-vaprio"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/casaletto-vaprio/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione a pagamento; condizioni e tariffa da verificare sulla pagina di prenotazione.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Paid home collection by booking; see official booking page for terms."
+      ],
+      "fonte": "https://www.apricaspa.it/it/casaletto-vaprio/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-casalmorano",
+      "nome": "Aprica · Casalmorano",
+      "gestori": [],
+      "comuni": [
+        "casalmorano"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/casalmorano/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione a pagamento; condizioni e tariffa da verificare sulla pagina di prenotazione.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Paid home collection by booking; see official booking page for terms."
+      ],
+      "fonte": "https://www.apricaspa.it/it/casalmorano/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-castel-gabbiano",
+      "nome": "Aprica · Castel Gabbiano",
+      "gestori": [],
+      "comuni": [
+        "castel-gabbiano"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/castel-gabbiano/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione a pagamento; condizioni e tariffa da verificare sulla pagina di prenotazione.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Paid home collection by booking; see official booking page for terms."
+      ],
+      "fonte": "https://www.apricaspa.it/it/castel-gabbiano/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-chieve",
+      "nome": "Aprica · Chieve",
+      "gestori": [],
+      "comuni": [
+        "chieve"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/chieve/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione a pagamento; condizioni e tariffa da verificare sulla pagina di prenotazione.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Paid home collection by booking; see official booking page for terms."
+      ],
+      "fonte": "https://www.apricaspa.it/it/chieve/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-credera-rubbiano",
+      "nome": "Aprica · Credera Rubbiano",
+      "gestori": [],
+      "comuni": [
+        "credera-rubbiano"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/credera-rubbiano/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione a pagamento; condizioni e tariffa da verificare sulla pagina di prenotazione.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Paid home collection by booking; see official booking page for terms."
+      ],
+      "fonte": "https://www.apricaspa.it/it/credera-rubbiano/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-cremosano",
+      "nome": "Aprica · Cremosano",
+      "gestori": [],
+      "comuni": [
+        "cremosano"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/cremosano/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione gratuito entro i limiti indicati; massimo 5 colli per utenza domestica e una prenotazione ogni 30 giorni.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Free within stated limits home collection by booking; up to 5 items per household, one booking every 30 days."
+      ],
+      "fonte": "https://www.apricaspa.it/it/cremosano/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": false
+    },
+    {
+      "id": "aprica-cumignano-sul-naviglio",
+      "nome": "Aprica · Cumignano sul Naviglio",
+      "gestori": [],
+      "comuni": [
+        "cumignano-sul-naviglio"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/cumignano-sul-naviglio/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione a pagamento; condizioni e tariffa da verificare sulla pagina di prenotazione.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Paid home collection by booking; see official booking page for terms."
+      ],
+      "fonte": "https://www.apricaspa.it/it/cumignano-sul-naviglio/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-dovera",
+      "nome": "Aprica · Dovera",
+      "gestori": [],
+      "comuni": [
+        "dovera"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/dovera/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione a pagamento; massimo 5 colli per utenza domestica e una prenotazione ogni 30 giorni.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Paid home collection by booking; up to 5 items per household, one booking every 30 days."
+      ],
+      "fonte": "https://www.apricaspa.it/it/dovera/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-fiesco",
+      "nome": "Aprica · Fiesco",
+      "gestori": [],
+      "comuni": [
+        "fiesco"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/fiesco/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione a pagamento; condizioni e tariffa da verificare sulla pagina di prenotazione.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Paid home collection by booking; see official booking page for terms."
+      ],
+      "fonte": "https://www.apricaspa.it/it/fiesco/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-genivolta",
+      "nome": "Aprica · Genivolta",
+      "gestori": [],
+      "comuni": [
+        "genivolta"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/genivolta/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione a pagamento; massimo 5 colli per utenza domestica e una prenotazione ogni 30 giorni.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Paid home collection by booking; up to 5 items per household, one booking every 30 days."
+      ],
+      "fonte": "https://www.apricaspa.it/it/genivolta/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-gombito",
+      "nome": "Aprica · Gombito",
+      "gestori": [],
+      "comuni": [
+        "gombito"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/gombito/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione a pagamento; condizioni e tariffa da verificare sulla pagina di prenotazione.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Paid home collection by booking; see official booking page for terms."
+      ],
+      "fonte": "https://www.apricaspa.it/it/gombito/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-izano",
+      "nome": "Aprica · Izano",
+      "gestori": [],
+      "comuni": [
+        "izano"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/izano/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione a pagamento; massimo 5 colli per utenza domestica e una prenotazione ogni 30 giorni.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Paid home collection by booking; up to 5 items per household, one booking every 30 days."
+      ],
+      "fonte": "https://www.apricaspa.it/it/izano/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": true
+    },
+    {
+      "id": "aprica-monte-cremasco",
+      "nome": "Aprica · Monte Cremasco",
+      "gestori": [],
+      "comuni": [
+        "monte-cremasco"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/monte-cremasco/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione gratuito entro i limiti indicati; massimo 5 colli per utenza domestica e una prenotazione ogni 30 giorni.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Free within stated limits home collection by booking; up to 5 items per household, one booking every 30 days."
+      ],
+      "fonte": "https://www.apricaspa.it/it/monte-cremasco/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": false
+    },
+    {
+      "id": "aprica-moscazzano",
+      "nome": "Aprica · Moscazzano",
+      "gestori": [],
+      "comuni": [
+        "moscazzano"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "prenota_url": "https://www.apricaspa.it/it/moscazzano/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro a domicilio su prenotazione gratuito entro i limiti indicati; massimo 5 colli per utenza domestica e una prenotazione ogni 30 giorni.",
+        "Esporre i materiali smontati e in sicurezza davanti al civico e nella fascia concordata."
+      ],
+      "regole_en": [
+        "Free within stated limits home collection by booking; up to 5 items per household, one booking every 30 days."
+      ],
+      "fonte": "https://www.apricaspa.it/it/moscazzano/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2026-12-24",
+      "a_pagamento": false
     }
   ]
 }
