@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-19",
+  "aggiornato": "2026-12-25",
   "tipi": {
     "organico": "Organico",
     "carta": "Carta",
@@ -8805,21 +8805,22 @@
       "gestore": "Aprica",
       "lat": 45.81,
       "lon": 9.0852,
-      "zone_url": "https://www.apricaspa.it/it/como",
+      "zone_url": "https://www.apricaspa.it/it/como/servizi/raccolta-differenziata",
       "zone": [
         {
           "id": "citta-turistica",
           "nome": "Città turistica (Città Murata e Lungolago Geno/Sant’Agostino)",
           "file": "comuni/como/zona-citta-turistica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "citta-murata-commerciali",
           "nome": "Città Murata – utenze commerciali (plastica e carta)",
           "file": "comuni/como/zona-citta-murata-commerciali.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "ecocentri": "ecocentri/aprica-como.json"
     },
     {
       "id": "concorezzo",

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-24",
+  "aggiornato": "2026-12-25",
   "gestori": [
     {
       "id": "cec-und",
@@ -1349,6 +1349,17 @@
       "modulo_url": "https://www.apricaspa.it/it/castelleone/servizi/segnalazioni",
       "fonte": "https://www.apricaspa.it/it/castelleone/servizi/segnalazioni",
       "verificato": "2026-12-24"
+    },
+    {
+      "id": "aprica-como-und",
+      "comuni": [
+        "como"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00, sab 08:00–15:00",
+      "verificato": "2026-12-25",
+      "modulo_url": "https://www.apricaspa.it/it/como/servizi/segnalazioni",
+      "fonte": "https://www.apricaspa.it/it/como/servizi/segnalazioni"
     }
   ]
 }

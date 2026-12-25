@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-24",
+  "aggiornato": "2026-12-25",
   "gestori": [
     {
       "id": "zuwa-acquaviva-collecroce",
@@ -6271,7 +6271,6 @@
         "cavriana",
         "cazzago-san-martino",
         "cella-dati",
-        "como",
         "concesio",
         "gabbioneta-binanuova",
         "gottolengo",
@@ -12878,6 +12877,23 @@
       "fonte": "https://www.apricaspa.it/it/roncadelle/servizi/prenotazione-ritiro-ingombranti",
       "verificato": "2026-12-24",
       "a_pagamento": false
+    },
+    {
+      "id": "aprica-como",
+      "comuni": [
+        "como"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00, sab 08:00–15:00",
+      "verificato": "2026-12-25",
+      "nome": "Aprica · Como",
+      "gestori": [],
+      "fonte": "https://www.apricaspa.it/it/como/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro gratuito su prenotazione nei limiti del regolamento comunale per chi non può recarsi al centro. Chiamare il numero verde. Categorie protette, invalidi e persone oltre i 70 anni possono rivolgersi all’Ufficio Ambiente comunale."
+      ],
+      "prenota_url": "https://www.apricaspa.it/it/como/servizi/prenotazione-ritiro-ingombranti"
     }
   ]
 }
