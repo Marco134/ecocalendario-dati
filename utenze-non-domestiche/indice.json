@@ -22619,6 +22619,30 @@
       "zone_url": "https://valpeambiente.it/p/gestione-rifiuti/calendari/calendari-uma"
     },
     {
+      "id": "seriate",
+      "nome": "Seriate",
+      "provincia": "BG",
+      "gestore": "Aprica",
+      "zone_url": "https://comune.seriate.bg.it/trasparenza-rifiuti/calendari-raccolta-e-zone/",
+      "ecocentri": "ecocentri/aprica-seriate.json",
+      "lat": 45.684371,
+      "lon": 9.717998,
+      "zone": [
+        {
+          "id": "a",
+          "nome": "Zona A · Ovest del fiume",
+          "file": "comuni/seriate/zona-a.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "b",
+          "nome": "Zona B · Est del fiume",
+          "file": "comuni/seriate/zona-b.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "serralunga-d-alba",
       "nome": "Serralunga d'Alba",
       "provincia": "CN",

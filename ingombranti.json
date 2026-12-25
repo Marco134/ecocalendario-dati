@@ -6263,7 +6263,6 @@
         "bassano-bresciano",
         "bonate-sopra",
         "bovezzo",
-        "brescia",
         "caino",
         "canneto-sull-oglio",
         "cappella-de-picenardi",
@@ -12886,7 +12885,7 @@
       "fonte": "https://www.apricaspa.it/it/como/servizi/prenotazione-ritiro-ingombranti",
       "prenotazione": true,
       "regole": [
-        "Ritiro gratuito su prenotazione nei limiti del regolamento comunale per chi non può recarsi al centro. Chiamare il numero verde. Categorie protette, invalidi e persone oltre i 70 anni possono rivolgersi all’Ufficio Ambiente comunale."
+        "Ritiro gratuito su prenotazione nei limiti del regolamento comunale per chi non può recarsi al centro. Prenotazione tramite numero verde. Categorie protette, invalidi e persone oltre i 70 anni possono rivolgersi all’Ufficio Ambiente comunale."
       ],
       "prenota_url": "https://www.apricaspa.it/it/como/servizi/prenotazione-ritiro-ingombranti"
     },
@@ -12934,7 +12933,7 @@
       "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/provaglio-calendario-rd-2027.pdf",
       "prenotazione": false,
       "regole": [
-        "Conferire gli ingombranti al centro di via Edison. Per il servizio a domicilio chiedere conferma al gestore."
+        "Conferire gli ingombranti al centro di via Edison. Per il servizio a domicilio verificare sul sito del gestore."
       ]
     },
     {
@@ -12984,6 +12983,23 @@
         "Ritiro gratuito su prenotazione. Comune, Ufficio Ambiente 031 485214."
       ],
       "prenota_url": "https://www.apricaspa.it/it/villa-guardia/servizi/prenotazione-ritiro-ingombranti"
+    },
+    {
+      "id": "aprica-brescia",
+      "comuni": [
+        "brescia"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08–20, sab 08–15",
+      "verificato": "2026-12-25",
+      "nome": "Aprica · Brescia",
+      "gestori": [],
+      "fonte": "https://www.apricaspa.it/it/brescia/servizi/prenotazione-ritiro-ingombranti",
+      "prenota_url": "https://www.apricaspa.it/it/brescia/servizi/prenotazione-ritiro-ingombranti",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro gratuito su prenotazione tramite sito Aprica, PULIamo o numero verde."
+      ]
     }
   ]
 }
