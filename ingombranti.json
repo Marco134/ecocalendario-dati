@@ -6220,9 +6220,7 @@
         "passirano",
         "pisogne",
         "roccafranca",
-        "san-paolo",
-        "sarezzo",
-        "villa-carcina"
+        "san-paolo"
       ],
       "telefono": "800 437678",
       "fonte": "https://www.apricaspa.it/",
@@ -6277,15 +6275,11 @@
         "longhena",
         "maclodio",
         "nave",
-        "orzinuovi",
         "paladina",
         "palazzolo-sull-oglio",
-        "palosco",
         "pescarolo-ed-uniti",
-        "provaglio-d-iseo",
         "rovato",
-        "san-daniele-po",
-        "villa-guardia"
+        "san-daniele-po"
       ],
       "telefono": "800 437678",
       "fonte": "https://www.apricaspa.it/",
@@ -12894,6 +12888,101 @@
         "Ritiro gratuito su prenotazione nei limiti del regolamento comunale per chi non può recarsi al centro. Chiamare il numero verde. Categorie protette, invalidi e persone oltre i 70 anni possono rivolgersi all’Ufficio Ambiente comunale."
       ],
       "prenota_url": "https://www.apricaspa.it/it/como/servizi/prenotazione-ritiro-ingombranti"
+    },
+    {
+      "id": "aprica-orzinuovi",
+      "comuni": [
+        "orzinuovi"
+      ],
+      "telefono": "800 437678",
+      "verificato": "2026-12-25",
+      "nome": "Aprica · Orzinuovi",
+      "gestori": [],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/orzinuovi-calendario-rd-2027.pdf",
+      "prenotazione": true,
+      "regole": [
+        "Prenotazione al massimo una volta al mese, fino a 5 pezzi. Il PDF prevede un eventuale contributo comunale."
+      ],
+      "prenota_url": "https://www.apricaspa.it/it/orzinuovi/servizi/prenotazione-ritiro-ingombranti"
+    },
+    {
+      "id": "aprica-palosco",
+      "comuni": [
+        "palosco"
+      ],
+      "telefono": "800 437678",
+      "verificato": "2026-12-25",
+      "nome": "Aprica · Palosco",
+      "gestori": [],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/palosco-calendario-rd-2027.pdf",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro gratuito su prenotazione."
+      ],
+      "prenota_url": "https://www.apricaspa.it/it/palosco/servizi/prenotazione-ritiro-ingombranti"
+    },
+    {
+      "id": "aprica-provaglio-d-iseo",
+      "comuni": [
+        "provaglio-d-iseo"
+      ],
+      "telefono": "800 437678",
+      "verificato": "2026-12-25",
+      "nome": "Aprica · Provaglio d'Iseo",
+      "gestori": [],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/provaglio-calendario-rd-2027.pdf",
+      "prenotazione": false,
+      "regole": [
+        "Conferire gli ingombranti al centro di via Edison. Per il servizio a domicilio chiedere conferma al gestore."
+      ]
+    },
+    {
+      "id": "aprica-sarezzo",
+      "comuni": [
+        "sarezzo"
+      ],
+      "telefono": "800 437678",
+      "verificato": "2026-12-25",
+      "nome": "Aprica · Sarezzo",
+      "gestori": [],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/sarezzo-calendario-rd-2027.pdf",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro gratuito su prenotazione il primo e terzo mercoledì del mese."
+      ],
+      "prenota_url": "https://www.apricaspa.it/it/sarezzo/servizi/prenotazione-ritiro-ingombranti"
+    },
+    {
+      "id": "aprica-villa-carcina",
+      "comuni": [
+        "villa-carcina"
+      ],
+      "telefono": "800 437678",
+      "verificato": "2026-12-25",
+      "nome": "Aprica · Villa Carcina",
+      "gestori": [],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/villa-carcina-calendario-rd-2027.pdf",
+      "prenotazione": true,
+      "regole": [
+        "Su prenotazione il secondo e quarto martedì del mese."
+      ],
+      "prenota_url": "https://www.apricaspa.it/it/villa-carcina/servizi/prenotazione-ritiro-ingombranti"
+    },
+    {
+      "id": "aprica-villa-guardia",
+      "comuni": [
+        "villa-guardia"
+      ],
+      "telefono": "800 437678",
+      "verificato": "2026-12-25",
+      "nome": "Aprica · Villa Guardia",
+      "gestori": [],
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/villa-guardia-calendario-rd-2027.pdf",
+      "prenotazione": true,
+      "regole": [
+        "Ritiro gratuito su prenotazione. Comune, Ufficio Ambiente 031 485214."
+      ],
+      "prenota_url": "https://www.apricaspa.it/it/villa-guardia/servizi/prenotazione-ritiro-ingombranti"
     }
   ]
 }

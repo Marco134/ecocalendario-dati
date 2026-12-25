@@ -19917,9 +19917,11 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/orzinuovi/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "ecocentri": "ecocentri/aprica-orzinuovi.json",
+      "zone_url": "https://www.apricaspa.it/it/orzinuovi/servizi/raccolta-differenziata"
     },
     {
       "id": "orzivecchi",
@@ -20356,9 +20358,11 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/palosco/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "ecocentri": "ecocentri/aprica-palosco.json",
+      "zone_url": "https://www.apricaspa.it/it/palosco/servizi/raccolta-differenziata"
     },
     {
       "id": "pancalieri",
@@ -22651,9 +22655,11 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/provaglio-d-iseo/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "ecocentri": "ecocentri/aprica-provaglio-d-iseo.json",
+      "zone_url": "https://www.apricaspa.it/it/provaglio-diseo/servizi/raccolta-differenziata"
     },
     {
       "id": "puegnago-del-garda",
@@ -25987,9 +25993,11 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/sarezzo/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "ecocentri": "ecocentri/aprica-sarezzo.json",
+      "zone_url": "https://www.apricaspa.it/it/sarezzo/servizi/raccolta-differenziata"
     },
     {
       "id": "sarmede",
@@ -30020,9 +30028,11 @@
           "id": "unica",
           "nome": "Zona unica",
           "file": "comuni/villa-carcina/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "ecocentri": "ecocentri/aprica-villa-carcina.json",
+      "zone_url": "https://www.apricaspa.it/it/villa-carcina/servizi/raccolta-differenziata"
     },
     {
       "id": "villa-del-conte",
@@ -30076,16 +30086,17 @@
           "id": "civello",
           "nome": "Zona Civello (vetro)",
           "file": "comuni/villa-guardia/zona-civello.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "maccio",
           "nome": "Zona Maccio (vetro)",
           "file": "comuni/villa-guardia/zona-maccio.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/villa-guardia"
+      "zone_url": "https://www.apricaspa.it/it/villa-guardia/servizi/raccolta-differenziata",
+      "ecocentri": "ecocentri/aprica-villa-guardia.json"
     },
     {
       "id": "villa-san-giovanni-in-tuscia",
