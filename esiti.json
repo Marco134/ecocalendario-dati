@@ -17,7 +17,7 @@
     ],
     "controllati": 22,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    }
   ]
  },
@@ -39,7 +39,7 @@
     ],
     "controllati": 7,
     "errori": 1,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    }
   ]
  },
@@ -59,7 +59,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    }
   ]
  },
@@ -79,7 +79,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    },
    {
     "gestore": "Irpiniambiente",
@@ -94,7 +94,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    }
   ]
  },
@@ -116,7 +116,7 @@
     ],
     "controllati": 57,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    }
   ]
  },
@@ -136,7 +136,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    },
    {
     "gestore": "Idealservice",
@@ -149,7 +149,7 @@
     "fonti": [],
     "controllati": 0,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    },
    {
     "gestore": "COSP Tecno Service",
@@ -162,7 +162,7 @@
     "fonti": [],
     "controllati": 0,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    },
    {
     "gestore": "Ambiente Energia Territorio S.p.A. (AET)",
@@ -179,7 +179,7 @@
     ],
     "controllati": 22,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    }
   ]
  },
@@ -188,32 +188,20 @@
   "esiti": [
    {
     "gestore": "Aprica",
-    "comuni": 62,
-    "zone": 81,
+    "comuni": 53,
+    "zone": 56,
     "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://comune.seriate.bg.it/wp-content/uploads/2026/12/Calendario-2027-Zona-A.pdf",
-      "motivo": "Calendario Zona A",
-      "nuovo": false
-     },
-     {
-      "url": "https://comune.seriate.bg.it/wp-content/uploads/2026/12/Calendario-2027-Zona-B.pdf",
-      "motivo": "Calendario Zona B",
-      "nuovo": false
-     }
-    ],
+    "stato": "non ancora",
+    "trovati": [],
     "modificati": [],
     "fonti": [
-     "https://comune.seriate.bg.it/trasparenza-rifiuti/calendari-raccolta-e-zone/",
-     "https://comune.seriate.bg.it/wp-content/uploads/2025/12/Calendario-2026-Zona-A.pdf",
-     "https://comune.seriate.bg.it/wp-content/uploads/2025/12/Calendario-2026-Zona-B.pdf"
+     "https://content.apricaspa.it/sites/default/files/2024-06/azzano-mella-calendario-rd.pdf",
+     "https://content.apricaspa.it/sites/default/files/2024-06/bedizzole-calendario-rd.pdf",
+     "https://content.apricaspa.it/sites/default/files/2024-06/caino-calendario-rd.pdf"
     ],
-    "controllati": 117,
+    "controllati": 90,
     "errori": 4,
-    "quando": "2026-12-24 18:43 UTC",
-    "dal": "2026-12-21"
+    "quando": "2026-12-25 12:13 UTC"
    },
    {
     "gestore": "CEM Ambiente",
@@ -230,7 +218,7 @@
     ],
     "controllati": 173,
     "errori": 0,
-    "quando": "2026-12-24 18:43 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    },
    {
     "gestore": "Gelsia Ambiente",
@@ -298,7 +286,7 @@
     ],
     "controllati": 36,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC",
+    "quando": "2026-12-25 12:13 UTC",
     "dal": "2026-12-16"
    },
    {
@@ -316,7 +304,7 @@
     ],
     "controllati": 49,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    },
    {
     "gestore": "Valle Camonica Servizi",
@@ -333,7 +321,7 @@
     ],
     "controllati": 69,
     "errori": 0,
-    "quando": "2026-12-24 18:43 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    },
    {
     "gestore": "Garda Uno",
@@ -350,7 +338,7 @@
     ],
     "controllati": 24,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    },
    {
     "gestore": "Silea S.p.A.",
@@ -367,7 +355,7 @@
     ],
     "controllati": 18,
     "errori": 1,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    },
    {
     "gestore": "Teknoservice S.r.l.",
@@ -382,7 +370,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    },
    {
     "gestore": "Mantova Ambiente",
@@ -403,8 +391,8 @@
      "https://comune.mantova.it/s3/3824/allegati/ambiente/rifiuti/mantovaquartieri_ma-calendario2026_multi_21x21_04-web-1.pdf"
     ],
     "controllati": 49,
-    "errori": 13,
-    "quando": "2026-12-24 18:43 UTC",
+    "errori": 14,
+    "quando": "2026-12-25 12:13 UTC",
     "dal": "2026-12-18"
    },
    {
@@ -421,7 +409,7 @@
     ],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    },
    {
     "gestore": "Val Cavallina Servizi",
@@ -440,13 +428,13 @@
       "nuovo": false
      },
      {
-      "url": "http://www.vcsonline.it/wp-content/uploads/2022/10/cal2027_TRESCOREVERTICALE_versLINGUE.pdf",
-      "motivo": "NOVITÀ – Calendario raccolte e orari 2027",
+      "url": "http://www.vcsonline.it/wp-content/uploads/2022/10/calendario-raccolta-2027_GRONE.pdf",
+      "motivo": "NOVITÀ – Calendario raccolte e orari 2027 – Grone Capoluogo",
       "nuovo": false
      },
      {
-      "url": "http://www.vcsonline.it/wp-content/uploads/2022/10/calendario-raccolta-2027_GRONE.pdf",
-      "motivo": "NOVITÀ – Calendario raccolte e orari 2027 – Grone Capoluogo",
+      "url": "http://www.vcsonline.it/wp-content/uploads/2022/10/cal2027_TRESCOREVERTICALE_versLINGUE.pdf",
+      "motivo": "NOVITÀ – Calendario raccolte e orari 2027",
       "nuovo": false
      }
     ],
@@ -458,7 +446,7 @@
     ],
     "controllati": 38,
     "errori": 0,
-    "quando": "2026-12-24 18:43 UTC",
+    "quando": "2026-12-25 12:13 UTC",
     "dal": "2026-12-24"
    }
   ]
@@ -532,7 +520,7 @@
     ],
     "controllati": 32,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC",
+    "quando": "2026-12-25 12:13 UTC",
     "dal": "2026-12-10"
    },
    {
@@ -549,7 +537,7 @@
     ],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    }
   ]
  },
@@ -569,7 +557,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:14 UTC"
    },
    {
     "gestore": "Acsel S.p.A.",
@@ -635,7 +623,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC",
+    "quando": "2026-12-25 12:14 UTC",
     "dal": "2026-12-11"
    },
    {
@@ -653,7 +641,7 @@
     ],
     "controllati": 17,
     "errori": 0,
-    "quando": "2026-12-24 18:43 UTC"
+    "quando": "2026-12-25 12:14 UTC"
    },
    {
     "gestore": "CCS – Consorzio Chierese per i Servizi",
@@ -668,7 +656,7 @@
     ],
     "controllati": 1,
     "errori": 1,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:14 UTC"
    },
    {
     "gestore": "ConSer VCO",
@@ -683,7 +671,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:14 UTC"
    },
    {
     "gestore": "ASP – Asti Servizi Pubblici",
@@ -706,7 +694,7 @@
     ],
     "controllati": 8,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC",
+    "quando": "2026-12-25 12:14 UTC",
     "dal": "2026-12-18"
    },
    {
@@ -720,7 +708,7 @@
     "fonti": [],
     "controllati": 0,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:14 UTC"
    },
    {
     "gestore": "Aprica",
@@ -735,7 +723,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:14 UTC"
    },
    {
     "gestore": "Cidiu S.p.A.",
@@ -745,13 +733,13 @@
     "stato": "uscito",
     "trovati": [
      {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf",
-      "motivo": "Costi e modalità di adesione, variazione o disdetta",
+      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf",
+      "motivo": "Costi e modalità di adesione, variazione e disdetta",
       "nuovo": true
      },
      {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf",
-      "motivo": "Costi e modalità di adesione, variazione e disdetta",
+      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf",
+      "motivo": "Costi e modalità di adesione, variazione o disdetta",
       "nuovo": true
      },
      {
@@ -765,12 +753,12 @@
       "nuovo": false
      },
      {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_ridotto_sfalci2027.pdf",
+      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_ridotto_sfalci2027.pdf",
       "motivo": "Calendario sfalci abbonamento ridotto – 2027",
       "nuovo": false
      },
      {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Druento_ridotto_sfalci2027.pdf",
+      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_ridotto_sfalci2027.pdf",
       "motivo": "Calendario sfalci abbonamento ridotto – 2027",
       "nuovo": false
      }
@@ -783,7 +771,7 @@
     ],
     "controllati": 4,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC",
+    "quando": "2026-12-25 12:14 UTC",
     "dal": "2026-12-18"
    },
    {
@@ -794,13 +782,13 @@
     "stato": "uscito",
     "trovati": [
      {
-      "url": "https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Strambinello.pdf",
-      "motivo": "Calendario della Raccolta 2027",
+      "url": "https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Ivrea-Zona-A.pdf",
+      "motivo": "ZONA A",
       "nuovo": false
      },
      {
-      "url": "https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Ivrea-Zona-A.pdf",
-      "motivo": "ZONA A",
+      "url": "https://scsivrea.it/wp-content/uploads/2026/12/Calendario-2027_UD_Strambinello.pdf",
+      "motivo": "Calendario della Raccolta 2027",
       "nuovo": false
      },
      {
@@ -851,7 +839,7 @@
     ],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC",
+    "quando": "2026-12-25 12:14 UTC",
     "dal": "2026-12-14"
    }
   ]
@@ -874,7 +862,7 @@
     ],
     "controllati": 18,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    },
    {
     "gestore": "ARO BA/2",
@@ -891,7 +879,7 @@
     ],
     "controllati": 6,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    },
    {
     "gestore": "Navita",
@@ -908,7 +896,7 @@
     ],
     "controllati": 24,
     "errori": 1,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    },
    {
     "gestore": "Impregico",
@@ -925,7 +913,7 @@
     ],
     "controllati": 4,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    },
    {
     "gestore": "AVR per l’Ambiente",
@@ -941,7 +929,7 @@
     ],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    },
    {
     "gestore": "Teknoservice S.r.l.",
@@ -958,7 +946,7 @@
     ],
     "controllati": 26,
     "errori": 0,
-    "quando": "2026-12-24 18:43 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    },
    {
     "gestore": "Raccolgo S.r.l.",
@@ -975,7 +963,7 @@
     ],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    },
    {
     "gestore": "Omnitech · Ciclat",
@@ -992,7 +980,7 @@
     ],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    },
    {
     "gestore": "Si.Eco S.p.A.",
@@ -1009,7 +997,7 @@
     ],
     "controllati": 11,
     "errori": 2,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    },
    {
     "gestore": "Monteco",
@@ -1026,7 +1014,7 @@
     ],
     "controllati": 25,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    },
    {
     "gestore": "Multiservizi",
@@ -1043,7 +1031,7 @@
     ],
     "controllati": 7,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    },
    {
     "gestore": "AMIU Puglia S.p.A.",
@@ -1060,7 +1048,7 @@
     ],
     "controllati": 9,
     "errori": 1,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    },
    {
     "gestore": "Impresa Sangalli",
@@ -1077,7 +1065,7 @@
     ],
     "controllati": 15,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    },
    {
     "gestore": "Gial Ambiente",
@@ -1094,7 +1082,7 @@
     ],
     "controllati": 15,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    },
    {
     "gestore": "AMIU Trani",
@@ -1117,7 +1105,7 @@
     ],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC",
+    "quando": "2026-12-25 12:13 UTC",
     "dal": "2026-12-22"
    },
    {
@@ -1135,7 +1123,7 @@
     ],
     "controllati": 4,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    },
    {
     "gestore": "Velia Ambiente",
@@ -1151,7 +1139,7 @@
     ],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    },
    {
     "gestore": "Cogeir",
@@ -1168,7 +1156,7 @@
     ],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    },
    {
     "gestore": "Ciclat · Teknowaste",
@@ -1184,7 +1172,7 @@
     ],
     "controllati": 2,
     "errori": 2,
-    "quando": "2026-12-24 18:43 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    }
   ]
  },
@@ -1206,7 +1194,7 @@
     ],
     "controllati": 9,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    },
    {
     "gestore": "Gial Ambiente",
@@ -1234,7 +1222,7 @@
     ],
     "controllati": 10,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC",
+    "quando": "2026-12-25 12:13 UTC",
     "dal": "2026-12-11"
    }
   ]
@@ -1273,7 +1261,7 @@
     ],
     "controllati": 86,
     "errori": 1,
-    "quando": "2026-12-24 18:42 UTC",
+    "quando": "2026-12-25 12:13 UTC",
     "dal": "2026-12-23"
    },
    {
@@ -1284,12 +1272,12 @@
     "stato": "uscito",
     "trovati": [
      {
-      "url": "https://www.geofor.it/wp-content/uploads/2026/12/BUTI-CALENDARIO-PAP-2027_compressed.pdf",
+      "url": "https://www.geofor.it/wp-content/uploads/2026/12/CRESPINA-LORENZANA-CALENDARIO-PAP-2027.pdf",
       "motivo": "clicca qui",
       "nuovo": false
      },
      {
-      "url": "https://www.geofor.it/wp-content/uploads/2026/12/CRESPINA-LORENZANA-CALENDARIO-PAP-2027.pdf",
+      "url": "https://www.geofor.it/wp-content/uploads/2026/12/FAUGLIA-CALENDARIO-PAP-2027.pdf",
       "motivo": "clicca qui",
       "nuovo": false
      },
@@ -1299,7 +1287,7 @@
       "nuovo": false
      },
      {
-      "url": "https://www.geofor.it/wp-content/uploads/2026/12/FAUGLIA-CALENDARIO-PAP-2027.pdf",
+      "url": "https://www.geofor.it/wp-content/uploads/2026/12/BUTI-CALENDARIO-PAP-2027_compressed.pdf",
       "motivo": "clicca qui",
       "nuovo": false
      },
@@ -1319,18 +1307,18 @@
       "nuovo": false
      },
      {
-      "url": "https://www.geofor.it/wp-content/uploads/2026/12/CALCINAIA-CALENDARIO-PAP-2027.pdf",
+      "url": "https://www.geofor.it/wp-content/uploads/2026/12/PISA-UTENZE-COMMERCIALI-CENTRO-STORICO-CALENDARIO-PAP-2027.pdf",
+      "motivo": "Scarica il calendario",
+      "nuovo": false
+     },
+     {
+      "url": "https://www.geofor.it/wp-content/uploads/2026/12/CASCIANA-TERME-LARI-CALENDARO-PAP-2027-con-mappa.pdf",
       "motivo": "clicca qui",
       "nuovo": false
      },
      {
       "url": "https://www.geofor.it/wp-content/uploads/2026/12/CAPANNOLI-CALENDARIO-PAP-2027.pdf",
       "motivo": "clicca qui",
-      "nuovo": false
-     },
-     {
-      "url": "https://www.geofor.it/wp-content/uploads/2026/12/PISA-UTENZE-COMMERCIALI-CENTRO-STORICO-CALENDARIO-PAP-2027.pdf",
-      "motivo": "Scarica il calendario",
       "nuovo": false
      }
     ],
@@ -1342,7 +1330,7 @@
     ],
     "controllati": 55,
     "errori": 1,
-    "quando": "2026-12-24 18:42 UTC",
+    "quando": "2026-12-25 12:13 UTC",
     "dal": "2026-12-11"
    }
   ]
@@ -1358,13 +1346,8 @@
     "stato": "uscito",
     "trovati": [
      {
-      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/vallagarina-27/261217_CAL_VALLAGARINA_27_CALLIANO_WEB.pdf",
-      "motivo": "Calliano 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/vallagarina-27/261217_CAL_VALLAGARINA_27_FOLGARIA_WEB.pdf",
-      "motivo": "Folgaria 2027",
+      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/vallagarina-27/261217_CAL_VALLAGARINA_27_AVIO_WEB.pdf",
+      "motivo": "Avio 2027",
       "nuovo": false
      },
      {
@@ -1373,8 +1356,13 @@
       "nuovo": false
      },
      {
-      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/vallagarina-27/261217_CAL_VALLAGARINA_27_AVIO_WEB.pdf",
-      "motivo": "Avio 2027",
+      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/vallagarina-27/261217_CAL_VALLAGARINA_27_CALLIANO_WEB.pdf",
+      "motivo": "Calliano 2027",
+      "nuovo": false
+     },
+     {
+      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/vallagarina-27/261217_CAL_VALLAGARINA_27_CASTIONE_WEB.pdf",
+      "motivo": "Castione 2027",
       "nuovo": false
      },
      {
@@ -1388,13 +1376,13 @@
       "nuovo": false
      },
      {
-      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/vallagarina-27/261217_CAL_VALLAGARINA_27_ISERA_WEB.pdf",
-      "motivo": "Isera 2027",
+      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/vallagarina-27/261217_CAL_VALLAGARINA_27_FOLGARIA_WEB.pdf",
+      "motivo": "Folgaria 2027",
       "nuovo": false
      },
      {
-      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/vallagarina-27/261217_CAL_VALLAGARINA_27_LAVARONE_WEB.pdf",
-      "motivo": "Lavarone 2027",
+      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/vallagarina-27/261217_CAL_VALLAGARINA_27_ISERA_WEB.pdf",
+      "motivo": "Isera 2027",
       "nuovo": false
      },
      {
@@ -1403,8 +1391,8 @@
       "nuovo": false
      },
      {
-      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/vallagarina-27/261217_CAL_VALLAGARINA_27_CASTIONE_WEB.pdf",
-      "motivo": "Castione 2027",
+      "url": "https://dolomitiambiente.it/it/vfm/Documenti/calendari/vallagarina-27/261217_CAL_VALLAGARINA_27_NOMI_WEB.pdf",
+      "motivo": "Nomi 2027",
       "nuovo": false
      }
     ],
@@ -1416,7 +1404,7 @@
     ],
     "controllati": 43,
     "errori": 1,
-    "quando": "2026-12-24 18:42 UTC",
+    "quando": "2026-12-25 12:13 UTC",
     "dal": "2026-12-17"
    }
   ]
@@ -1439,7 +1427,7 @@
     ],
     "controllati": 18,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    },
    {
     "gestore": "TSA Trasimeno Servizi Ambientali",
@@ -1456,7 +1444,7 @@
     ],
     "controllati": 35,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    },
    {
     "gestore": "Valle Umbra Servizi",
@@ -1472,8 +1460,8 @@
      "https://www.comune.norcia.pg.it/c054035/zf/index.php/trasparenza-rifiuti/index/"
     ],
     "controllati": 33,
-    "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "errori": 1,
+    "quando": "2026-12-25 12:13 UTC"
    },
    {
     "gestore": "GESENU",
@@ -1490,7 +1478,7 @@
     ],
     "controllati": 5,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    },
    {
     "gestore": "GESENU per conto di Sogeco",
@@ -1506,7 +1494,7 @@
     ],
     "controllati": 2,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:12 UTC"
    },
    {
     "gestore": "ECE",
@@ -1544,7 +1532,7 @@
     ],
     "controllati": 3,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC",
+    "quando": "2026-12-25 12:12 UTC",
     "dal": "2026-12-22"
    }
   ]
@@ -1565,23 +1553,13 @@
       "nuovo": false
      },
      {
-      "url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cavarzere_calendario_raccolta_differenziata_2027.pdf",
-      "motivo": "Cavarzere calendario 2027 della raccolta differenziata",
-      "nuovo": false
-     },
-     {
-      "url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/annone_veneto_calendario_raccolta_differenziata_2027.pdf",
-      "motivo": "Annone Veneto calendario 2027 della raccolta differenziata",
-      "nuovo": false
-     },
-     {
       "url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cavallino_treporti_calendario_raccolta_differenziata_2027.pdf",
       "motivo": "Cavallino-Treporti calendario 2027 della raccolta differenziata",
       "nuovo": false
      },
      {
-      "url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cinto_caomaggiore_calendario_raccolta_differenziata_2027.pdf",
-      "motivo": "Cinto Caomaggiore calendario 2027 della raccolta differenziata",
+      "url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cavarzere_calendario_raccolta_differenziata_2027.pdf",
+      "motivo": "Cavarzere calendario 2027 della raccolta differenziata",
       "nuovo": false
      },
      {
@@ -1590,8 +1568,13 @@
       "nuovo": false
      },
      {
-      "url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/eraclea_calendario_raccolta_differenziata_2027.pdf",
-      "motivo": "Eraclea calendario 2027 della raccolta differenziata",
+      "url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/annone_veneto_calendario_raccolta_differenziata_2027.pdf",
+      "motivo": "Annone Veneto calendario 2027 della raccolta differenziata",
+      "nuovo": false
+     },
+     {
+      "url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cinto_caomaggiore_calendario_raccolta_differenziata_2027.pdf",
+      "motivo": "Cinto Caomaggiore calendario 2027 della raccolta differenziata",
       "nuovo": false
      },
      {
@@ -1605,8 +1588,13 @@
       "nuovo": false
      },
      {
-      "url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/marcon_calendario_raccolta_differenziata_2027.pdf",
-      "motivo": "Marcon calendario 2027 della raccolta differenziata",
+      "url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/eraclea_calendario_raccolta_differenziata_2027.pdf",
+      "motivo": "Eraclea calendario 2027 della raccolta differenziata",
+      "nuovo": false
+     },
+     {
+      "url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/fossalta_di_portogruaro_calendario_raccolta_differenziata_2027.pdf",
+      "motivo": "Fossalta di Portogruaro calendario 2027 della raccolta differenziata",
       "nuovo": false
      }
     ],
@@ -1618,7 +1606,7 @@
     ],
     "controllati": 60,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC",
+    "quando": "2026-12-25 12:13 UTC",
     "dal": "2026-12-18"
    },
    {
@@ -1636,7 +1624,7 @@
     ],
     "controllati": 72,
     "errori": 0,
-    "quando": "2026-12-24 18:42 UTC"
+    "quando": "2026-12-25 12:13 UTC"
    }
   ]
  }
