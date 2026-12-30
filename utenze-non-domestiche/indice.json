@@ -19740,6 +19740,102 @@
       "zone_url": "https://vallidelverbano.va.it/calendari-raccolta-differenziata-2027/"
     },
     {
+      "id": "portogruaro",
+      "nome": "Portogruaro",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.7758,
+      "lon": 12.8374,
+      "zone": [
+        {
+          "id": "centro-attivita",
+          "nome": "Centro storico · attività",
+          "file": "comuni/portogruaro/zona-centro-attivita.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "centro-cartone",
+          "nome": "Centro storico · cartone da imballaggio",
+          "file": "comuni/portogruaro/zona-centro-cartone.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "frati-zona-a",
+          "nome": "Frati · zona A · attività",
+          "file": "comuni/portogruaro/zona-frati-zona-a.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "frati-zona-b",
+          "nome": "Frati · zona B · attività",
+          "file": "comuni/portogruaro/zona-frati-zona-b.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "frati-zona-c",
+          "nome": "Frati · zona C · attività",
+          "file": "comuni/portogruaro/zona-frati-zona-c.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "frati-zona-d",
+          "nome": "Frati · zona D · attività",
+          "file": "comuni/portogruaro/zona-frati-zona-d.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "santa-rita-zona-a",
+          "nome": "Santa Rita · zona A · attività",
+          "file": "comuni/portogruaro/zona-santa-rita-zona-a.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "santa-rita-zona-b",
+          "nome": "Santa Rita · zona B · attività",
+          "file": "comuni/portogruaro/zona-santa-rita-zona-b.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "santa-rita-zona-c",
+          "nome": "Santa Rita · zona C · attività",
+          "file": "comuni/portogruaro/zona-santa-rita-zona-c.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "santa-rita-zona-d",
+          "nome": "Santa Rita · zona D · attività",
+          "file": "comuni/portogruaro/zona-santa-rita-zona-d.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "summaga-zona-a",
+          "nome": "Summaga · zona A · attività",
+          "file": "comuni/portogruaro/zona-summaga-zona-a.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "summaga-zona-b",
+          "nome": "Summaga · zona B · attività",
+          "file": "comuni/portogruaro/zona-summaga-zona-b.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "summaga-zona-c",
+          "nome": "Summaga · zona C · attività",
+          "file": "comuni/portogruaro/zona-summaga-zona-c.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "summaga-zona-d",
+          "nome": "Summaga · zona D · attività",
+          "file": "comuni/portogruaro/zona-summaga-zona-d.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/portogruaro_centrostorico_calendario_raccolta_differenziata_2027.pdf",
+      "ecocentri": "ecocentri/veritas-portogruaro-und.json"
+    },
+    {
       "id": "portopalo-di-capo-passero",
       "nome": "Portopalo di Capo Passero",
       "provincia": "SR",
