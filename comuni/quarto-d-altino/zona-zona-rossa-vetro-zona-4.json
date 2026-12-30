@@ -6,7 +6,7 @@
  "zona": "Zona rossa · vetro zona 4",
  "valido_dal": "2026-11-29",
  "valido_al": "2027-12-31",
- "esposizione": "Il calendario non indica l’orario di esposizione: verificare sul sito del gestore.",
+ "esposizione": "Per il turno del mattino esporre dopo le 22 della sera precedente ed entro le 5. Per il pomeriggio esporre entro le 12 del giorno stesso.",
  "fonte": "Ecocalendario 2026 Veritas – https://www.gruppoveritas.it/sites/default/files/documenti/calendari/quarto_daltino_calendario_raccolta_differenziata_2026.pdf | Ecocalendario 2027 Veritas – https://www.gruppoveritas.it/sites/default/files/documenti/calendari/quarto_daltino_calendario_raccolta_differenziata_2027.pdf",
  "raccolte": {
   "2026-12-01": ["organico"],
@@ -172,10 +172,12 @@
   "2027-12-31": ["organico"]
  },
  "note": [
-  "Per sapere la propria zona: elenco delle vie nel calendario del Comune sul sito del gestore.",
   "Vetro e lattine: la zona (1–4) è indicata nel calendario del Comune, separata dalle zone rossa e verde.",
   "Le date fino al 31/12/2026 sono quelle del calendario 2026, dal 1/1/2027 quelle dell’Ecocalendario 2027 del Comune (PDF ufficiale Veritas, griglia letta giorno per giorno). Pannolini, ecofurgone e centri di raccolta non sono riportati.",
   "Festività 2027 come stampate nel calendario: organico del 25/12 anticipato al 24/12; plastica del 25/12 anticipato al 21/12; il ritiro dell’1/5 (festivo) è stampato sul calendario e quindi confermato sulla fonte.",
-  "Verde e ramaglie da marzo a novembre, come stampato sul calendario 2027."
- ]
+  "Verde e ramaglie da marzo a novembre, come stampato sul calendario 2027.",
+  "Vie per il turno rosso (pag. 10) — VIA ABATE TOMMASO, VIA ADIGE, VIA AQUILEIA, VIA AUSBURG, VIA CAVOUR, VIA CESARE PAVESE, VICOLO CIECO, VIA CONCORDIA, VIA CRETE NORD (dalla ferrovia, direzione autostrada), VIA DE GASPERI, VIA FOSCOLO, VIA GRAMSCI, VIA GRIGOLETTO E PASQUALATO, VIA HERACLIA, VIA INDIPENDENZA, VIA ISONZO, VIA I MAGGIO, VIA IV NOVEMBRE, VIA LEOPARDI, VIA MANZONI, VIA MARCONI NORD (da Piazza San, Michele al sottopasso ferroviario), VIA MATTEOTTI, VIA MAZZON, VIA MORO, VIA OPITERGIUM, VIA PASCOLI, VIA PASINI, VIA PERTINI, VIA PIAVE, VIA PORTA ALTINATE, VIA ROMA, VIA SAN MICHELE, VIA SILE, VIA SAN PIO X, VIA SERRA, VIA STAZIONE, VIA TAGLIAMENTO, VIA TORCELLO, VIA VERDI, VIA VOLPATO, VIA XXV APRILE, VIA ZANETTIN.",
+  "Vetro e lattine, zona 4 — VIA ANNIA, VIA BATTISTI, VIA CLAUDIA AUGUSTA, VIA COLOMBO, VIA DANTE, VIA GARIBALDI, VIA LO MONACO, VIA MARCONI SUD (dal sottopasso, ferroviario a Portegrandi), VIA MARZI, VIA MAZZINI, VIA MICHELANGELO, VIA PAPA GIOVANNI PAOLO I, P.ZZA PAPA GIOVANNI XXIII, VIA PAPA PAOLO VI, VIA PASQUINI, VIA PETRARCA, VIA RAFFAELLO, VIA SAN ELIODORO, S.P. 43, S.P. 14, VIA DEL SOLE, VIA TREVISO, VIA TREZZE, VIA TRIESTE, VIA VERONA, VIA VERONESE, VIA VICENZA."
+ ],
+ "esposizione_entro": "05:00"
 }
