@@ -21842,6 +21842,36 @@
       ]
     },
     {
+      "id": "san-michele-al-tagliamento",
+      "nome": "San Michele al Tagliamento",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.7639,
+      "lon": 12.9949,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A · attività",
+          "file": "comuni/san-michele-al-tagliamento/zona-zona-a.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B · attività",
+          "file": "comuni/san-michele-al-tagliamento/zona-zona-b.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-c",
+          "nome": "Zona C · attività",
+          "file": "comuni/san-michele-al-tagliamento/zona-zona-c.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/san_michele_al_tagliamento_calendario_raccolta_differenziata_2027.pdf",
+      "ecocentri": "ecocentri/veritas-san-michele-al-tagliamento-und.json"
+    },
+    {
       "id": "san-michele-di-ganzaria",
       "nome": "San Michele di Ganzaria",
       "provincia": "CT",
