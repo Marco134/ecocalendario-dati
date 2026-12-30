@@ -15338,6 +15338,48 @@
       "zone_url": "https://www.sileaspa.it/calendario-raccolta-rifiuti/"
     },
     {
+      "id": "mogliano-veneto",
+      "nome": "Mogliano Veneto",
+      "provincia": "TV",
+      "gestore": "Veritas",
+      "lat": 45.5616,
+      "lon": 12.2365,
+      "zone": [
+        {
+          "id": "zona-centro",
+          "nome": "Zona Centro · attività",
+          "file": "comuni/mogliano-veneto/zona-zona-centro.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "industriale-zona-centro",
+          "nome": "Attività industriali · Zona Centro senza carta e secco",
+          "file": "comuni/mogliano-veneto/zona-industriale-zona-centro.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-periferia",
+          "nome": "Zona Periferia · attività",
+          "file": "comuni/mogliano-veneto/zona-zona-periferia.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "industriale-zona-periferia",
+          "nome": "Attività industriali · Zona Periferia senza carta e secco",
+          "file": "comuni/mogliano-veneto/zona-industriale-zona-periferia.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "dedicato",
+          "nome": "Carta e secco · zone industriali",
+          "file": "comuni/mogliano-veneto/zona-dedicato.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/mogliano_veneto_calendario_raccolta_differenziata_2027.pdf",
+      "ecocentri": "ecocentri/veritas-mogliano-veneto-und.json"
+    },
+    {
       "id": "mola-di-bari",
       "nome": "Mola di Bari",
       "provincia": "BA",
