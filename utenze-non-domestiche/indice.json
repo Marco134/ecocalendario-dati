@@ -7148,6 +7148,23 @@
       ]
     },
     {
+      "id": "castiglione-in-teverina",
+      "nome": "Castiglione in Teverina",
+      "provincia": "VT",
+      "gestore": "COSP Tecno Service",
+      "lat": 42.645,
+      "lon": 12.2041,
+      "consorzio": "cosp-und-castiglione-in-teverina",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Utenze non domestiche",
+          "file": "comuni/castiglione-in-teverina/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "castiglione-olona",
       "nome": "Castiglione Olona",
       "provincia": "VA",
@@ -31277,6 +31294,12 @@
       "gestore": "Progetto Ambiente SpA",
       "ecocentri": "ecocentri/aprilia.json",
       "regole": "regole/aprilia.json"
+    },
+    "cosp-und-castiglione-in-teverina": {
+      "nome": "Castiglione in Teverina · UND",
+      "gestore": "COSP Tecno Service",
+      "ecocentri": "ecocentri/castiglione-in-teverina.json",
+      "regole": "regole/cosp-und.json"
     }
   }
 }

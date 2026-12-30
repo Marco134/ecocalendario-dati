@@ -2582,10 +2582,12 @@
       "nome": "Castiglione in Teverina",
       "provincia": "VT",
       "gestore": "COSP Tecno Service",
-      "stato": "calendario_settimanale_da_verificare",
+      "stato": "calendario_verificato",
       "fonte": "https://www.cosptecnoservice.it/wp-content/uploads/2025/03/CALENDARIO-NUOVO-DI-RACCOLTA-CASTIGLIONE-IN-TEVERINA-UD-E-UND-APPROVATO.pdf",
-      "verificato": "2026-11-25",
-      "nota": "Il PDF COSP contiene due tabelle, UD e UND. La tabella UND è settimanale, priva di anno e recuperi festivi. Verificare vigenza e festività prima dell’importazione. Il vetro è abbinato all’alluminio in questa tabella."
+      "verificato": "2026-12-30",
+      "nota": "Schema settimanale COSP senza scadenza, tabella U.N.D. Festivi 2027 non confermati esclusi.",
+      "valido_al": "2027-12-31",
+      "zone_und": 1
     },
     {
       "id": "castione-andevenno",
