@@ -4835,7 +4835,6 @@
         "borgo-mantovano",
         "bozzolo",
         "casaloldo",
-        "castel-dario",
         "castel-goffredo",
         "castelbelforte",
         "ceresara",
@@ -13474,6 +13473,28 @@
       "prenotazione": false,
       "prenota_url": null,
       "fonte": "https://www.comune.casalromano.mn.it/it-it/download/calendario-2027-500899-4-1693-35bbec5f9115bbe94e85a3ff61e26607",
+      "verificato": "2026-12-30",
+      "regole": [
+        "Prenotare il ritiro gratuito a domicilio al numero verde 800 473 165.",
+        "Esporre al massimo cinque colli davanti all’abitazione la sera prima del ritiro."
+      ],
+      "regole_en": [
+        "Call 800 473 165 to book free home collection.",
+        "Leave up to five items outside your home on the evening before collection."
+      ]
+    },
+    {
+      "id": "mantova-ambiente-castel-dario",
+      "nome": "Mantova Ambiente · Castel d'Ario",
+      "gestori": [],
+      "comuni": [
+        "castel-dario"
+      ],
+      "telefono": "800 473 165",
+      "orari": "Lun–ven 08:00–18:00 e sab 09:00–13:00",
+      "prenotazione": false,
+      "prenota_url": null,
+      "fonte": "https://www.comune.casteldario.mn.it/s3/1591/allegati/ecocasteldario_2027_casteldario.pdf",
       "verificato": "2026-12-30",
       "regole": [
         "Prenotare il ritiro gratuito a domicilio al numero verde 800 473 165.",
