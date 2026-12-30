@@ -8895,6 +8895,36 @@
       "zone_url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cona_calendario_raccolta_differenziata_2027.pdf"
     },
     {
+      "id": "concordia-sagittaria",
+      "nome": "Concordia Sagittaria",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.7558,
+      "lon": 12.846,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A · attività",
+          "file": "comuni/concordia-sagittaria/zona-zona-a.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B · attività",
+          "file": "comuni/concordia-sagittaria/zona-zona-b.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-c",
+          "nome": "Zona C · attività",
+          "file": "comuni/concordia-sagittaria/zona-zona-c.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/concordia_sagittaria_calendario_raccolta_differenziata_2027.pdf",
+      "ecocentri": "ecocentri/veritas-concordia-sagittaria-und.json"
+    },
+    {
       "id": "concorezzo",
       "nome": "Concorezzo",
       "provincia": "MB",
