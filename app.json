@@ -8,5 +8,36 @@
   "questionario": {
     "id": "beta1",
     "attivo": true
+  },
+  "finestra": {
+    "id": "capodanno",
+    "dal": "12-30",
+    "al": "01-01",
+    "immagine": "finestre/capodanno.png",
+    "titolo": "Botti di Capodanno: dove li butti?",
+    "titolo_en": "New Year fireworks: which bin?",
+    "righe": [
+      {
+        "colore": "6B7280",
+        "forte": "Usati, spenti e freddi:",
+        "testo": "indifferenziato",
+        "forte_en": "Used, out and cold:",
+        "testo_en": "general waste"
+      },
+      {
+        "colore": "F59E0B",
+        "forte": "Non usati o scaduti:",
+        "testo": "al rivenditore autorizzato, mai nei bidoni",
+        "forte_en": "Unused or expired:",
+        "testo_en": "to an authorised retailer, never in the bins"
+      },
+      {
+        "colore": "E5484D",
+        "forte": "Inesplosi:",
+        "testo": "non toccarli, chiama il 112",
+        "forte_en": "Not gone off:",
+        "testo_en": "do not touch them, call 112"
+      }
+    ]
   }
 }
