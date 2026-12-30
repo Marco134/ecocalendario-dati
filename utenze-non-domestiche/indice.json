@@ -10284,6 +10284,36 @@
       ]
     },
     {
+      "id": "eraclea",
+      "nome": "Eraclea",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.5755,
+      "lon": 12.6735,
+      "zone": [
+        {
+          "id": "eraclea-ponte-crepaldo-eraclea-mare-matt",
+          "nome": "Eraclea, Ponte Crepaldo, Eraclea Mare (mattino) · attività",
+          "file": "comuni/eraclea/zona-eraclea-ponte-crepaldo-eraclea-mare-matt.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "stretti-brian-ca-turcata-valcasoni-torre",
+          "nome": "Stretti, Brian, Ca’ Turcata, Valcasoni, Torre di Fine (pomeriggio) · attività",
+          "file": "comuni/eraclea/zona-stretti-brian-ca-turcata-valcasoni-torre.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "dedicato",
+          "nome": "Carta supplementare · attività autorizzate",
+          "file": "comuni/eraclea/zona-dedicato.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/eraclea_calendario_raccolta_differenziata_2027.pdf",
+      "ecocentri": "ecocentri/veritas-eraclea-und.json"
+    },
+    {
       "id": "erve",
       "nome": "Erve",
       "provincia": "LC",
