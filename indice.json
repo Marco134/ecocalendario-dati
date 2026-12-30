@@ -1661,16 +1661,22 @@
           "id": "1",
           "nome": "Zona 1",
           "file": "comuni/avigliana/zona-1.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "2",
           "nome": "Zona 2",
           "file": "comuni/avigliana/zona-2.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "2-corsi",
+          "nome": "Zona 2 · Corso Dora e Corso Torino (civici indicati)",
+          "file": "comuni/avigliana/zona-2-corsi.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.acselspa.it/calendari-raccolta-rifiuti/"
+      "zone_url": "https://www.acselspa.it/wp-content/uploads/2026/12/AVIGLIANA-2027.pdf"
     },
     {
       "id": "avigliano-umbro",
