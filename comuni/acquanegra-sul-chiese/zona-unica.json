@@ -5,12 +5,13 @@
   "gestore": "Mantova Ambiente",
   "zona": "Zona unica",
   "valido_dal": "2026-11-23",
-  "valido_al": "2026-12-31",
+  "valido_al": "2027-02-28",
   "esposizione": "Esporre la sera prima del ritiro indicato.",
-  "fonte": "https://mycity.s3.sbg.io.cloud.ovh.net/4873822/Raccolta-differenziata-2026.pdf",
+  "fonte": "https://mycity.s3.sbg.io.cloud.ovh.net/5504196/Calendario-2027.pdf",
   "note": [
     "Vetro e imballaggi metallici nello stesso contenitore.",
-    "Calendario 2026. Il Comune ha pubblicato una nuova procedura di affidamento per il servizio."
+    "Il calendario pubblicato per il 2027 copre gennaio e febbraio.",
+    "Raccolte festive confermate dal calendario 2027 per il 06/01 (organico)."
   ],
   "raccolte": {
     "2026-11-24": [
@@ -69,6 +70,91 @@
       "vetro"
     ],
     "2026-12-30": [
+      "organico"
+    ],
+    "2027-01-02": [
+      "organico"
+    ],
+    "2027-01-05": [
+      "carta"
+    ],
+    "2027-01-06": [
+      "organico"
+    ],
+    "2027-01-08": [
+      "vetro"
+    ],
+    "2027-01-09": [
+      "plastica",
+      "organico"
+    ],
+    "2027-01-13": [
+      "organico"
+    ],
+    "2027-01-16": [
+      "organico"
+    ],
+    "2027-01-19": [
+      "carta"
+    ],
+    "2027-01-20": [
+      "organico"
+    ],
+    "2027-01-22": [
+      "vetro"
+    ],
+    "2027-01-23": [
+      "plastica",
+      "organico"
+    ],
+    "2027-01-25": [
+      "indifferenziato"
+    ],
+    "2027-01-27": [
+      "organico"
+    ],
+    "2027-01-30": [
+      "organico"
+    ],
+    "2027-02-02": [
+      "carta"
+    ],
+    "2027-02-03": [
+      "organico"
+    ],
+    "2027-02-05": [
+      "vetro"
+    ],
+    "2027-02-06": [
+      "plastica",
+      "organico"
+    ],
+    "2027-02-10": [
+      "organico"
+    ],
+    "2027-02-13": [
+      "organico"
+    ],
+    "2027-02-16": [
+      "carta"
+    ],
+    "2027-02-17": [
+      "organico"
+    ],
+    "2027-02-19": [
+      "vetro"
+    ],
+    "2027-02-20": [
+      "plastica",
+      "organico"
+    ],
+    "2027-02-22": [
+      "indifferenziato"
+    ],
+    "2027-02-24": [
+      "organico"
+    ],
+    "2027-02-27": [
       "organico"
     ]
   }
