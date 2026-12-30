@@ -4853,7 +4853,6 @@
         "san-giorgio-bigarello",
         "san-giovanni-del-dosso",
         "san-martino-dallargine",
-        "solferino",
         "volta-mantovana"
       ],
       "telefono": "800 473 165",
@@ -13630,6 +13629,30 @@
       "regole_en": [
         "Call 800 473 165 to book free home collection.",
         "Leave up to five items outside your home on the evening before collection."
+      ]
+    },
+    {
+      "id": "mantova-ambiente-solferino",
+      "nome": "Mantova Ambiente · Solferino",
+      "gestori": [],
+      "comuni": [
+        "solferino"
+      ],
+      "telefono": "800 473 165",
+      "orari": "Lun–ven 08:00–18:00 e sab 09:00–13:00",
+      "prenotazione": false,
+      "prenota_url": null,
+      "fonte": "https://comune.solferino.mn.it/attachments/article/913/Solferino-calendario-2027.pdf",
+      "verificato": "2026-12-30",
+      "regole": [
+        "Prenotare il ritiro gratuito a domicilio al numero verde 800 473 165.",
+        "Esporre al massimo cinque colli davanti all’abitazione la sera prima del ritiro.",
+        "Tenere a portata di mano i dati identificativi dell’utenza."
+      ],
+      "regole_en": [
+        "Call 800 473 165 to book free home collection.",
+        "Leave up to five items outside your home on the evening before collection.",
+        "Have your account details ready when booking."
       ]
     }
   ]
