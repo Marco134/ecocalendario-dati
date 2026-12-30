@@ -10979,6 +10979,36 @@
       ]
     },
     {
+      "id": "fossalta-di-piave",
+      "nome": "Fossalta di Piave",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.6458,
+      "lon": 12.5112,
+      "zone": [
+        {
+          "id": "zona-unica",
+          "nome": "Zona unica · attività",
+          "file": "comuni/fossalta-di-piave/zona-zona-unica.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "industriale",
+          "nome": "Zona industriale",
+          "file": "comuni/fossalta-di-piave/zona-industriale.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "dedicato",
+          "nome": "Carta supplementare · attività autorizzate",
+          "file": "comuni/fossalta-di-piave/zona-dedicato.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "ecocentri": "ecocentri/veritas-fossalta-di-piave-und.json",
+      "zone_url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/fossalta_di_piave_calendario_raccolta_differenziata_2027.pdf"
+    },
+    {
       "id": "fossalta-di-portogruaro",
       "nome": "Fossalta di Portogruaro",
       "provincia": "VE",
