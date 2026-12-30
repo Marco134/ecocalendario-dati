@@ -5216,6 +5216,108 @@
       ]
     },
     {
+      "id": "caorle",
+      "nome": "Caorle",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.598,
+      "lon": 12.8876,
+      "zone": [
+        {
+          "id": "centro-storico",
+          "nome": "Centro storico · attività da 120 litri",
+          "file": "comuni/caorle/zona-centro-storico.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "centro-attivita",
+          "nome": "Centro storico · attività da 240 litri",
+          "file": "comuni/caorle/zona-centro-attivita.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "centro-cartone",
+          "nome": "Centro storico · cartone da imballaggio",
+          "file": "comuni/caorle/zona-centro-cartone.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "frazioni-zona-a",
+          "nome": "Frazioni · zona A · attività da 120 litri",
+          "file": "comuni/caorle/zona-frazioni-zona-a.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "frazioni-zona-b",
+          "nome": "Frazioni · zona B · attività da 120 litri",
+          "file": "comuni/caorle/zona-frazioni-zona-b.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "ponente-e-levante-zona-a",
+          "nome": "Ponente e Levante · zona A · attività da 120 litri",
+          "file": "comuni/caorle/zona-ponente-e-levante-zona-a.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "ponente-e-levante-zona-b",
+          "nome": "Ponente e Levante · zona B · attività da 120 litri",
+          "file": "comuni/caorle/zona-ponente-e-levante-zona-b.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "ponente-attivita",
+          "nome": "Ponente e Sansonessa · attività da 240 litri",
+          "file": "comuni/caorle/zona-ponente-attivita.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "ponente-cartone",
+          "nome": "Ponente e Sansonessa · cartone da imballaggio",
+          "file": "comuni/caorle/zona-ponente-cartone.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "levante-attivita",
+          "nome": "Levante · attività da 240 litri",
+          "file": "comuni/caorle/zona-levante-attivita.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "levante-cartone",
+          "nome": "Levante · cartone da imballaggio",
+          "file": "comuni/caorle/zona-levante-cartone.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "porto-santa-margherita",
+          "nome": "Porto Santa Margherita · attività da 120 litri",
+          "file": "comuni/caorle/zona-porto-santa-margherita.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "duna-verde",
+          "nome": "Duna Verde · attività da 120 litri",
+          "file": "comuni/caorle/zona-duna-verde.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "porto-attivita",
+          "nome": "Porto Santa Margherita e Duna Verde · attività da 240 litri",
+          "file": "comuni/caorle/zona-porto-attivita.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "porto-cartone",
+          "nome": "Porto Santa Margherita e Duna Verde · cartone da imballaggio",
+          "file": "comuni/caorle/zona-porto-cartone.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/caorle_centrostorico_calendario_raccolta_differenziata_2027.pdf",
+      "ecocentri": "ecocentri/veritas-caorle-und.json"
+    },
+    {
       "id": "capannoli",
       "nome": "Capannoli",
       "provincia": "PI",

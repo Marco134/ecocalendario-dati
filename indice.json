@@ -5526,46 +5526,47 @@
           "id": "centro-storico",
           "nome": "Centro storico",
           "file": "comuni/caorle/zona-centro-storico.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "frazioni-zona-a",
           "nome": "Frazioni · zona A",
           "file": "comuni/caorle/zona-frazioni-zona-a.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "frazioni-zona-b",
           "nome": "Frazioni · zona B",
           "file": "comuni/caorle/zona-frazioni-zona-b.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "ponente-e-levante-zona-a",
           "nome": "Ponente e Levante · zona A",
           "file": "comuni/caorle/zona-ponente-e-levante-zona-a.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "ponente-e-levante-zona-b",
           "nome": "Ponente e Levante · zona B",
           "file": "comuni/caorle/zona-ponente-e-levante-zona-b.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "porto-santa-margherita",
           "nome": "Porto Santa Margherita",
           "file": "comuni/caorle/zona-porto-santa-margherita.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "duna-verde",
           "nome": "Duna Verde",
           "file": "comuni/caorle/zona-duna-verde.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.gruppoveritas.it/comune/caorle/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+      "zone_url": "https://www.gruppoveritas.it/comune/caorle/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+      "ecocentri": "ecocentri/veritas-caorle.json"
     },
     {
       "id": "capergnanica",
