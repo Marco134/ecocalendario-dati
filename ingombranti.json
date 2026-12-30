@@ -4844,7 +4844,6 @@
         "marmirolo",
         "poggio-rusco",
         "ponti-sul-mincio",
-        "porto-mantovano",
         "quingentole",
         "quistello",
         "redondesco",
@@ -13558,6 +13557,28 @@
       "prenotazione": false,
       "prenota_url": null,
       "fonte": "https://www.comune.pegognaga.mn.it/novita/avvisi/novita_3221.html",
+      "verificato": "2026-12-30",
+      "regole": [
+        "Prenotare il ritiro gratuito a domicilio al numero verde 800 473 165.",
+        "Esporre al massimo cinque colli davanti all’abitazione la sera prima del ritiro."
+      ],
+      "regole_en": [
+        "Call 800 473 165 to book free home collection.",
+        "Leave up to five items outside your home on the evening before collection."
+      ]
+    },
+    {
+      "id": "mantova-ambiente-porto-mantovano",
+      "nome": "Mantova Ambiente · Porto Mantovano",
+      "gestori": [],
+      "comuni": [
+        "porto-mantovano"
+      ],
+      "telefono": "800 473 165",
+      "orari": "Lun–ven 08:00–18:00 e sab 09:00–13:00",
+      "prenotazione": false,
+      "prenota_url": null,
+      "fonte": "https://www.comune.porto-mantovano.mn.it/s3/5450/allegati/allegati-notizie/uv-porto_mantovano_ma-calendario2027_modificato.pdf",
       "verificato": "2026-12-30",
       "regole": [
         "Prenotare il ritiro gratuito a domicilio al numero verde 800 473 165.",
