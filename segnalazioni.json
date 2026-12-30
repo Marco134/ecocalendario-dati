@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-25",
+  "aggiornato": "2026-12-30",
   "nota": "Canali per segnalare un mancato ritiro. Il telefono è quello del gestore in ingombranti.json (numero verde, obbligatorio per ARERA); qui il modulo online ufficiale e gli orari del servizio clienti, dove li abbiamo trovati sul sito del gestore. Le voci sono legate per id a ingombranti.json.",
   "gestori": [
     {
@@ -3737,6 +3737,16 @@
       "telefono": "800 497052",
       "fonte": "https://www.acselspa.it/wp-content/uploads/2026/12/ALMESE-2027.pdf",
       "verificato": "2026-12-27"
+    },
+    {
+      "id": "veritas-cavallino-treporti",
+      "comuni": [
+        "cavallino-treporti"
+      ],
+      "telefono": "800 811333",
+      "fonte": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cavallino_treporti_calendario_raccolta_differenziata_2027.pdf",
+      "verificato": "2026-12-30",
+      "email": "ambiente@gruppoveritas.it"
     }
   ]
 }

@@ -74,6 +74,7 @@
   "2027-04-24": ["organico", "vetro", "plastica"],
   "2027-04-27": ["organico", "indifferenziato"],
   "2027-04-29": ["carta", "sfalci"],
+  "2027-05-01": ["vetro", "plastica"],
   "2027-05-04": ["organico", "indifferenziato"],
   "2027-05-06": ["carta", "sfalci"],
   "2027-05-08": ["organico", "vetro", "plastica"],
@@ -181,9 +182,35 @@
   "2027-12-31": ["organico", "vetro", "plastica"]
  },
  "note": [
-  "Per sapere la propria zona: elenco delle vie nel calendario del Comune sul sito del gestore.",
   "Sfalci e ramaglie nel bidone carrellato verde con coperchio beige secondo il calendario ordinario. Il PDF prevede anche un servizio distinto su prenotazione, gratuito fino a 1 m³.",
   "Le date fino al 31/12/2026 sono quelle del calendario 2026, dal 1/1/2027 quelle dell’Ecocalendario 2027 del Comune (PDF ufficiale Veritas, griglia letta giorno per giorno). Pannolini, ecomobile e centri di raccolta non sono riportati.",
-  "Festività 2027 come stampate nel calendario: organico, vetro e plastica del 25/12 anticipato al 24/12; raccolta sospesa l’1/5 (organico, vetro e plastica)."
+  "Festività 2027 · Zona Blu. Il 1° maggio il PDF conferma vetro, plastica e lattine e sospende solo l’umido. Entrambe le raccolte del 25 dicembre sono anticipate al 24 dicembre.",
+  "Vie della Zona Blu (pag. 9) — CORSO EUROPA, CORSO ITALIA, P.TTA DELLA LIBERTA’, PIAZZA S.M. ELISABETTA, PIAZZA VENEZIA, VIA ADRIATICO, VIA ALEMAGNA, VIA AMERIGO VESPUCCI, VIA AMMIANA, VIA ANG. DAL CORTIVO, VIA AUSTRIA, VIA BERTON, VIA BRIGATA AREZZO, VIA BRIGATA SASSARI, VIA BTG SAN MARCO, VIA BURANO, VIA C. COLOMBO, VIA CAPO HORN, VIA CAVERNIAGO, VIA CA’ MARTIN, VIA CA’RITONDEO, VIA COSTANZIACA, VIA CRISTOFORO SABBADINO, VIA DANUBIO, VIA DEGLI ALPINI, VIA DEGLI ARDITI, VIA DEL BERSAGLIERE, VIA DEL CARABINIERE, VIA DEL CASSON, VIA DEL FANTE, VIA DEL FARO, VIA DEL FINANZIERE, VIA DEL GENIERE, VIA DEL GHETTO, VIA DEL LAGUNARE, VIA DEL MARINAIO, VIA DEL PIAVE, VIA DEL VALLONE, VIA DELLA DRAVA, VIA DELLA FONTE, VIA DELLA LOIRA, VIA DELLA MARINONA, VIA DELLE BARENE, VIA DELLE BATTERIE, VIA DELLE BOARIE, VIA DELLE SALINE, VIA DELL’ARTIGLIERE, VIA DELL’AVIERE, VIA DI CA’ PASQUALI, VIA DI CA’ VIO, VIA EGEO, VIA EQUILIA, VIA F. BARACCA, VIA FAITEMA, VIA FAUSTA (fino a Ca’Vio), VIA FELICE MENDELLSOHN, VIA FINES, VIA G. B. CAVEDALIS, VIA G. DA VERAZZANO, VIA G. MATTEO ALBERTI, VIA GALLIA, VIA GASPARE GOZZI, VIA GIANN. ANCILLOTTO, VIA GRANATIERE, VIA JAMES COOK, VIA JONIO, VIA LUIGI CARRER, VIA LUIGI CARRER, VIA LUIGI RIZZO, VIA LUSITANIA, VIA LUSSEMBURGO, VIA MADRID, VIA MAGELLANO, VIA MARTIRI DI NASSIRYA, VIA MARZENEGO, VIA MAZZORBO, VIA MEDOLO, VIA MOSA, VIA O. NELSON, VIA OLIVOLO, VIA P. THAON DI REVEL, VIA PASSARELLA, VIA PEPE, VIA POERIO, VIA PORDELIO (fino a Ca’Vio), VIA RADAELLI, VIA RAMO I DELLE SALINE, VIA RAMO II DELLE SALINE, VIA RENO, VIA RIALTO, VIA SAVA, VIA SCANDINAVIA, VIA SETTE CASONI, VIA TAMIGI, VIA TEVERE, VIA TIRRENO, VIA TORCELLO, VIA UTILIA, VIA VASCO DE GAMA."
+ ],
+ "esposizione_entro": "05:00",
+ "eccezioni": [
+  {
+   "data": "2027-05-01",
+   "tipo": "annullato",
+   "raccolta": "organico"
+  },
+  {
+   "data": "2027-12-24",
+   "tipo": "spostato",
+   "raccolta": "organico",
+   "da": "2027-12-25"
+  },
+  {
+   "data": "2027-12-24",
+   "tipo": "spostato",
+   "raccolta": "plastica",
+   "da": "2027-12-25"
+  },
+  {
+   "data": "2027-12-24",
+   "tipo": "spostato",
+   "raccolta": "vetro",
+   "da": "2027-12-25"
+  }
  ]
 }

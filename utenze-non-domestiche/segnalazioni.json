@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-25",
+  "aggiornato": "2026-12-30",
   "gestori": [
     {
       "id": "cec-und",
@@ -1381,6 +1381,16 @@
         "seriate"
       ],
       "telefono": "800 437678"
+    },
+    {
+      "id": "veritas-cavallino-treporti-und",
+      "comuni": [
+        "cavallino-treporti"
+      ],
+      "telefono": "800 811333",
+      "fonte": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cavallino_treporti_calendario_raccolta_differenziata_2027.pdf",
+      "verificato": "2026-12-30",
+      "email": "ambiente@gruppoveritas.it"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-24",
+  "aggiornato": "2026-12-30",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
   "totale": 1921,
   "comuni": [
@@ -15876,10 +15876,10 @@
       "nome": "Cavallino-Treporti",
       "provincia": "VE",
       "gestore": "Veritas",
-      "stato": "fonte_individuata",
-      "fonte": "https://www.gruppoveritas.it/comune/cavallino-treporti/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
-      "verificato": "2026-11-29",
-      "nota": "Calendario domestico 2026 pubblicato; i turni per le attività sono nelle pagine UND del calendario Veritas."
+      "stato": "calendario_verificato",
+      "fonte": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cavallino_treporti_calendario_raccolta_differenziata_2027.pdf",
+      "verificato": "2026-12-30",
+      "nota": "Pagg. 3 e 18, turni ordinari Blu e Verde e raccolta supplementare su adesione."
     },
     {
       "id": "mogliano-veneto",

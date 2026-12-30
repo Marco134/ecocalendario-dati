@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-25",
+  "aggiornato": "2026-12-30",
   "tipi": {
     "organico": "Organico",
     "carta": "Carta",
@@ -7287,6 +7287,36 @@
       "zone_url": "https://www.apricaspa.it/it/cavallerleone/servizi/raccolta-differenziata",
       "ecocentri": "ecocentri/aprica-cavallerleone.json",
       "regole": "regole/aprica-cavallerleone.json"
+    },
+    {
+      "id": "cavallino-treporti",
+      "nome": "Cavallino-Treporti",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.4535,
+      "lon": 12.4537,
+      "zone": [
+        {
+          "id": "zona-blu",
+          "nome": "Zona Blu · attività",
+          "file": "comuni/cavallino-treporti/zona-zona-blu.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-verde",
+          "nome": "Zona Verde · attività",
+          "file": "comuni/cavallino-treporti/zona-zona-verde.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "supplementare",
+          "nome": "Raccolta supplementare · attività autorizzate",
+          "file": "comuni/cavallino-treporti/zona-supplementare.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cavallino_treporti_calendario_raccolta_differenziata_2027.pdf",
+      "ecocentri": "ecocentri/veritas-cavallino-treporti-und.json"
     },
     {
       "id": "cavallirio",
