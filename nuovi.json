@@ -1,25 +1,68 @@
 [
  {
-  "regione": "Emilia-Romagna",
-  "gestore": "Alea Ambiente",
-  "comuni": 13,
+  "regione": "Lombardia",
+  "gestore": "Mantova Ambiente",
+  "comuni": 25,
   "trovati": [
    {
-    "url": "https://www.alea-ambiente.it/raccolta-porta-a-porta/ecocalendari-2027/",
-    "motivo": "Ecocalendari 2027",
+    "url": "https://www.comune.castelgoffredo.mn.it/s3/1610/allegati/novit/avvisi/ecocalendario-2027.pdf",
+    "motivo": "stesso indirizzo con 2027"
+   }
+  ]
+ },
+ {
+  "regione": "Piemonte",
+  "gestore": "ASP – Asti Servizi Pubblici",
+  "comuni": 1,
+  "trovati": [
+   {
+    "url": "https://asp.asti.it/wp-content/uploads/2026/11/cartello-raccolta-verde-inverno-2026-2027.pdf",
+    "motivo": "Raccolta di potature e ramaglie nel periodo invernale",
+    "nuovo": false
+   }
+  ]
+ },
+ {
+  "regione": "Piemonte",
+  "gestore": "Cidiu S.p.A.",
+  "comuni": 2,
+  "trovati": [
+   {
+    "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Druento_CARTA_2027.pdf",
+    "motivo": "Calendario raccolta quindicinale della carta 2027",
+    "nuovo": false
+   },
+   {
+    "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf",
+    "motivo": "Costi e modalità di adesione, variazione o disdetta",
+    "nuovo": true
+   },
+   {
+    "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf",
+    "motivo": "Costi e modalità di adesione, variazione e disdetta",
     "nuovo": true
    }
   ]
  },
  {
-  "regione": "Puglia",
-  "gestore": "Navita",
-  "comuni": 9,
+  "regione": "Toscana",
+  "gestore": "Sei Toscana",
+  "comuni": 31,
   "trovati": [
    {
-    "url": "https://www.navita.it/wp-content/uploads/2026/12/Gioia-del-Colle-Calendario-Case-Sparse-_ITA-ENG_2027.pdf",
-    "motivo": "link con 2027",
-    "nuovo": true
+    "url": "https://static.seitoscana.it/gestionerifiuti/665/CalendariVetroCS_2027_phoEv.pdf",
+    "motivo": "Calendario raccolta vetro 2027",
+    "nuovo": false
+   },
+   {
+    "url": "https://static.seitoscana.it/gestionerifiuti/703/CalendariVetroZR_2027_PUv8I.pdf",
+    "motivo": "Calendario raccolta vetro 2027",
+    "nuovo": false
+   },
+   {
+    "url": "https://static.seitoscana.it/gestionerifiuti/704/CalendariVetroZA_2027_qEBZY.pdf",
+    "motivo": "Calendario raccolta vetro 2027",
+    "nuovo": false
    }
   ]
  }
