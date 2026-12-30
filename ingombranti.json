@@ -4836,7 +4836,6 @@
         "castel-goffredo",
         "gazzuolo",
         "gonzaga",
-        "magnacavallo",
         "mantova",
         "marcaria",
         "marmirolo",
@@ -13687,6 +13686,28 @@
       "prenotazione": false,
       "prenota_url": null,
       "fonte": "https://mycity.s3.sbg.io.cloud.ovh.net/5504596/Borgo-Mantovano-calendario-2027.pdf",
+      "verificato": "2026-12-30",
+      "regole": [
+        "Prenotare il ritiro gratuito a domicilio al numero verde 800 473 165.",
+        "Esporre al massimo cinque colli davanti all’abitazione la sera prima del ritiro."
+      ],
+      "regole_en": [
+        "Call 800 473 165 to book free home collection.",
+        "Leave up to five items outside your home on the evening before collection."
+      ]
+    },
+    {
+      "id": "mantova-ambiente-magnacavallo",
+      "nome": "Mantova Ambiente · Magnacavallo",
+      "gestori": [],
+      "comuni": [
+        "magnacavallo"
+      ],
+      "telefono": "800 473 165",
+      "orari": "Lun–ven 08:00–18:00 e sab 09:00–13:00",
+      "prenotazione": false,
+      "prenota_url": null,
+      "fonte": "https://mycity.s3.sbg.io.cloud.ovh.net/5437025/Magnacavallo_ECO-calendario-2027.pdf",
       "verificato": "2026-12-30",
       "regole": [
         "Prenotare il ritiro gratuito a domicilio al numero verde 800 473 165.",
