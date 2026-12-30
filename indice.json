@@ -18110,16 +18110,17 @@
           "id": "area-intensa",
           "nome": "Area intensa (centro abitato)",
           "file": "comuni/montecastrilli/zona-area-intensa.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "area-vasta",
           "nome": "Area vasta (frazioni e case sparse)",
           "file": "comuni/montecastrilli/zona-area-vasta.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.cosptecnoservice.it/raccolta-differenziata-montecastrilli/"
+      "zone_url": "https://www.cosptecnoservice.it/raccolta-differenziata-montecastrilli/",
+      "ecocentri": "ecocentri/cosp-montecastrilli.json"
     },
     {
       "id": "montecchio",
