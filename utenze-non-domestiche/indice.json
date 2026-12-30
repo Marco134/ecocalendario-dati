@@ -22042,6 +22042,36 @@
       ]
     },
     {
+      "id": "san-stino-di-livenza",
+      "nome": "San Stino di Livenza",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.7305,
+      "lon": 12.6796,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A · attività",
+          "file": "comuni/san-stino-di-livenza/zona-zona-a.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B · attività",
+          "file": "comuni/san-stino-di-livenza/zona-zona-b.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-c",
+          "nome": "Zona C · attività",
+          "file": "comuni/san-stino-di-livenza/zona-zona-c.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/san_stino_di_livenza_calendario_raccolta_differenziata_2027.pdf",
+      "ecocentri": "ecocentri/veritas-san-stino-di-livenza-und.json"
+    },
+    {
       "id": "san-tomaso-agordino",
       "nome": "San Tomaso Agordino",
       "provincia": "BL",
