@@ -28571,11 +28571,12 @@
       "zone": [
         {
           "id": "unica",
-          "nome": "Zona unica (porta a porta solo indifferenziato)",
+          "nome": "Porta a porta · Via Torino e Via dei Salici",
           "file": "comuni/vaie/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "zone_url": "https://www.acselspa.it/wp-content/uploads/2026/12/VAIE-2027.pdf"
     },
     {
       "id": "val-brembilla",
