@@ -10949,6 +10949,30 @@
       ]
     },
     {
+      "id": "fossalta-di-portogruaro",
+      "nome": "Fossalta di Portogruaro",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.7929,
+      "lon": 12.9075,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A · attività",
+          "file": "comuni/fossalta-di-portogruaro/zona-zona-a.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B · attività",
+          "file": "comuni/fossalta-di-portogruaro/zona-zona-b.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/fossalta_di_portogruaro_calendario_raccolta_differenziata_2027.pdf",
+      "ecocentri": "ecocentri/veritas-fossalta-di-portogruaro-und.json"
+    },
+    {
       "id": "frassinetto",
       "nome": "Frassinetto",
       "provincia": "TO",
