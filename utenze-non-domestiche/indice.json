@@ -17085,6 +17085,36 @@
       ]
     },
     {
+      "id": "noventa-di-piave",
+      "nome": "Noventa di Piave",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.6629,
+      "lon": 12.5297,
+      "zone": [
+        {
+          "id": "zona-a",
+          "nome": "Zona A · attività",
+          "file": "comuni/noventa-di-piave/zona-zona-a.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B · attività",
+          "file": "comuni/noventa-di-piave/zona-zona-b.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "dedicato",
+          "nome": "Carta supplementare · attività autorizzate",
+          "file": "comuni/noventa-di-piave/zona-dedicato.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/noventa_di_piave_calendario_raccolta_differenziata_2027.pdf",
+      "ecocentri": "ecocentri/veritas-noventa-di-piave-und.json"
+    },
+    {
       "id": "offanengo",
       "nome": "Offanengo",
       "provincia": "CR",
