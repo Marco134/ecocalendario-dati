@@ -12775,6 +12775,30 @@
       ]
     },
     {
+      "id": "jesolo",
+      "nome": "Jesolo",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.5335,
+      "lon": 12.6365,
+      "zone": [
+        {
+          "id": "porta-a-porta",
+          "nome": "Porta a porta · attività",
+          "file": "comuni/jesolo/zona-porta-a-porta.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "dedicato",
+          "nome": "Raccolta supplementare · attività autorizzate",
+          "file": "comuni/jesolo/zona-dedicato.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "ecocentri": "ecocentri/veritas-jesolo-und.json",
+      "zone_url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/jesolo_calendario_raccolta_differenziata_2027.pdf"
+    },
+    {
       "id": "laquila",
       "nome": "L'Aquila",
       "provincia": "AQ",
