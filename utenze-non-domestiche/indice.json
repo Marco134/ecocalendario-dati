@@ -8877,6 +8877,24 @@
       "ecocentri": "ecocentri/aprica-como.json"
     },
     {
+      "id": "cona",
+      "nome": "Cona",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.193,
+      "lon": 12.0391,
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Attività · contenitori carrellati",
+          "file": "comuni/cona/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "ecocentri": "ecocentri/veritas-cona-und.json",
+      "zone_url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cona_calendario_raccolta_differenziata_2027.pdf"
+    },
+    {
       "id": "concorezzo",
       "nome": "Concorezzo",
       "provincia": "MB",

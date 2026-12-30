@@ -6,7 +6,7 @@
  "zona": "Zona unica",
  "valido_dal": "2026-11-29",
  "valido_al": "2027-12-31",
- "esposizione": "Esporre i contenitori su area pubblica dopo le ore 22 della sera prima della raccolta e non oltre le ore 5 del mattino.",
+ "esposizione": "Raccolta al mattino, esporre dopo le 22 della sera precedente ed entro le 5. Raccolta pomeridiana, esporre entro le 12 del giorno stesso.",
  "fonte": "Ecocalendario 2026 Veritas – https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cona_calendario_raccolta_differenziata_2026.pdf | https://www.gruppoveritas.it/comune/cona/domestica-non-domestica/rifiuti/raccolta-verde-e-ramaglie | https://veneziaambiente.it/sites/default/files/20260724Assemblea/4_tariffe_tcp/4_approvazione%20TCP%202026.pdf#page=9 | Ecocalendario 2027 Veritas – https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cona_calendario_raccolta_differenziata_2027.pdf",
  "raccolte": {
   "2026-11-30": ["plastica"],
@@ -267,5 +267,8 @@
   "Festività 2027 come stampate nel calendario: organico dell’1/1 posticipato al 2/1; i ritiri del 6/1, 2/6, 4/10, 1/11, 8/12 (festivi) sono stampati sul calendario e quindi confermati sulla fonte.",
   "Dal 2027 vetro, plastica e lattine si raccolgono insieme ogni mercoledì."
  ],
- "a_pagamento": ["sfalci"]
+ "a_pagamento": [
+  "sfalci"
+ ],
+ "esposizione_entro": "05:00"
 }
