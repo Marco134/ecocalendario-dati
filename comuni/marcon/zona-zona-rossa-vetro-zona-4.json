@@ -6,7 +6,7 @@
  "zona": "Zona rossa · vetro zona 4",
  "valido_dal": "2026-11-29",
  "valido_al": "2027-12-31",
- "esposizione": "Il calendario non indica l’orario di esposizione: verificare sul sito del gestore.",
+ "esposizione": "Per il turno del mattino esporre dopo le 22 della sera precedente ed entro le 5. Per il pomeriggio esporre entro le 12 del giorno stesso.",
  "fonte": "Ecocalendario 2026 Veritas – https://www.gruppoveritas.it/sites/default/files/documenti/calendari/marcon_calendario_raccolta_differenziata_2026.pdf | Ecocalendario 2027 Veritas – https://www.gruppoveritas.it/sites/default/files/documenti/calendari/marcon_calendario_raccolta_differenziata_2027.pdf",
  "raccolte": {
   "2026-11-30": ["organico"],
@@ -206,10 +206,12 @@
   "2027-12-31": ["organico"]
  },
  "note": [
-  "Per sapere la propria zona: elenco delle vie nel calendario del Comune sul sito del gestore.",
   "Vetro e lattine: la zona (1–4) è indicata nel calendario del Comune, separata dalle zone rossa e verde.",
   "Le date fino al 31/12/2026 sono quelle del calendario 2026, dal 1/1/2027 quelle dell’Ecocalendario 2027 del Comune (PDF ufficiale Veritas, griglia letta giorno per giorno). Pannolini, ecofurgone e centri di raccolta non sono riportati.",
   "Festività 2027 come stampate nel calendario: raccolta sospesa l’1/1 (organico); i ritiri del 6/1, 29/3, 2/6, 4/10, 1/11, 8/12 (festivi) sono stampati sul calendario e quindi confermati sulla fonte.",
-  "Verde e ramaglie da marzo a novembre, come stampato sul calendario 2027."
- ]
+  "Verde e ramaglie da marzo a novembre, come stampato sul calendario 2027.",
+  "Vie per il turno rosso (pag. 10) — Via ALTA fino rotonda Pialoi, Via ANCONA, Via dell’ARTIGIANATO, Via F.lli BANDIERA, Via BARACCA F., Via BARI, Via BELLINI V., Via BOLOGNA, Via BORGO VECCHIO, Via CABOTO S., Via CALLAS M., Via CARDUCCI G., Via CEOLIN C., Via F.lli CERVI, via Costituzione, Via DANTE ALIGHIERI, Via D’AZEGLIO M., Via DE GASPERI A., Via DON STURZO L., Via FERMI E., Via FERROVIA, Via FIRENZE, Via FOSCOLO U., Via GAGLIARDI V., Via GENOVA, Via GIOVANNI XXIII, Via delle INDUSTRIE, Via KENNEDY J.F., Via LEOPARDI G., Via LOMBARDI R., Via MARCONI G., Via MATTEI E., Via MATTEOTTI G., Via MILANO, Via MONTE GRAPPA fino angolo Zermanese, Villaggio MONTEVERDI, Via MORANTE ELSA, Via NAPOLI, Via NENNI P., Via NIEVO L., Via NUOVA, PROVINCIALE, Via PAPA LUCIANI, Via PASCUTTO R., Via PELLICO S., Via PERUGIA, Via PIALOI, Via PIO X, Via POIANON, Via PORTA EST, Vicolo PORTA EST, Via PRAELLO, Piazza I MAGGIO, Via ROMA, Via ROSSINI G., Via SALVO, D’ACQUISTO, Via SANUDO M., Via della STAZIONE, Via TOMMASEO N., Via TORINO, Via TOTI E., Via TREVISO, Via TRIESTE, Via VENEZIA, Via VENIER S., Via VERDI G., Via VIVALDI A., Via di VITTORIO G., Via VOLPERA, Via XXIV MAGGIO, Via ZUCCARELLO.",
+  "Vetro e lattine, zona 4 — Via ANCILOTTO, Via ANNA FRANK, Via ASTORI, Via BATTISTI, Via BOLOGNA, Via BOSCHETTE, Via Campo di volo, Via CARLO ALBERTO, Via CARLO ALBERTO, DALLA CHIESA, Via CAVOUR, Villaggio della, COOPERAZIONE, Via delle TOFANE, Via DIAZ, Via DON BALLAN, Via DON BOSCO, Via F.lli CAIROLI, Via FILZI, Via FIRENZE, Via FORNACE, Via GARIBALDI, Via GENOVA, Via GRAMSCI, Via GUARDI, Via MARCO POLO, Via MARMOLADA, Via MAZZINI, Villaggio MOLIN, Via MOLINO, Via MONTE ANTELAO, Via MONTE BERICO, Via MONTE BIANCO, Vicolo MONTE BIANCO, Via MONTE CERVINO, Via MONTE CIVETTA, Via MONTE CRISTALLO, Via MONTE GRAPPA, Via MONTE PELMO, Via MONTE ROSA, Vicolo MONTE ROSA, Via NAPOLI, Via OBERDAN, Via ORTOLAN, Via PEPE, Piazza IV NOVEMBRE, Via ROMA, Via SAN FRANCESCO, Via SAN GIORGIO, Via SAN GIUSEPPE, Viale SAN MARCO dal 36 in poi, Via SAN VALENTINO, Via SANT’ ANTONIO, Via SANTA CHIARA, Via TORINO, Via VENEZIA, Via VITTORIO VENETO, Via ZERMANESE."
+ ],
+ "esposizione_entro": "05:00"
 }
