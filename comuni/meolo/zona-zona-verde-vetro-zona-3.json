@@ -6,7 +6,7 @@
  "zona": "Zona verde · vetro zona 3",
  "valido_dal": "2026-11-29",
  "valido_al": "2027-12-31",
- "esposizione": "Il calendario non indica l’orario di esposizione: verificare sul sito del gestore.",
+ "esposizione": "Per il turno del mattino esporre dopo le 22 della sera precedente ed entro le 5. Per il pomeriggio esporre entro le 12 del giorno stesso.",
  "fonte": "Ecocalendario 2026 Veritas – https://www.gruppoveritas.it/sites/default/files/documenti/calendari/meolo_calendario_raccolta_differenziata_2026.pdf | Ecocalendario 2027 Veritas – https://www.gruppoveritas.it/sites/default/files/documenti/calendari/meolo_calendario_raccolta_differenziata_2027.pdf",
  "raccolte": {
   "2026-11-30": ["indifferenziato"],
@@ -208,10 +208,12 @@
   "2027-12-31": ["organico"]
  },
  "note": [
-  "Per sapere la propria zona: elenco delle vie nel calendario del Comune sul sito del gestore.",
   "Vetro e lattine: la zona (1–4) è indicata nel calendario del Comune, separata dalle zone rossa e verde.",
   "Le date fino al 31/12/2026 sono quelle del calendario 2026, dal 1/1/2027 quelle dell’Ecocalendario 2027 del Comune (PDF ufficiale Veritas, griglia letta giorno per giorno). Pannolini, ecofurgone e centri di raccolta non sono riportati.",
   "Festività 2027 come stampate nel calendario: organico dell’1/1 posticipato al 2/1; plastica del 25/12 anticipato al 21/12; i ritiri del 1/5, 2/6 (festivi) sono stampati sul calendario e quindi confermati sulla fonte.",
-  "Indifferenziato: nel calendario 2027 passa da ogni due settimane a una volta al mese."
- ]
+  "Indifferenziato: nel calendario 2027 passa da ogni due settimane a una volta al mese.",
+  "Vie per il turno verde (pag. 10) — P.ZZALE EMILIA MARINELLI, RIVIERA XVIII GIUGNO, VIA ARTURO TOSCANINI, VIA BARATTO, VIA CA’ CORNER-NORD, VIA CA’ CORNER-SUD, VIA CA TRON, VIA DEI BIANCHI, VIA DELLA CHIESA, VIA DELLE INDUSTRIE, VIA DELLE INDUSTRIE SECONDA, VIA DELLO SCOUTISMO, VIA DON CESARE PELLIZZARI, VIA GIOVANNI MINZONI, VIA DON VITO MONTIN, VIA ENRICO FERMI, VIA GIANNINO ANCILLOTTO, VIA GIOTTO, VIA GIOVANNI FALCONE, VIA GIUSEPPE VERDI, VIA GUGLIELMO MARCONI, VIA IV NOVEMBRE, VIA MARTEGGIA, VIA MONASTIER, VIA NORBERTO BOBBIO, VIA PALAZZATO, VIA PRIMO MAGGIO, VIA ROMA (dopo la ferrovia), VIA SAN FILIPPO, VIA SOSTEGNO ALTO, VIA SOSTEGNO BASSO, VIA TERRA NUOVA, VIA VALLE D’INTELVI, VIA VALLIO, VIA XXV APRILE.",
+  "Vetro e lattine, zona 3 — P.ZZA M.DELLA LIBERTA, P.ZZA PIO X, P.ZZETTA CESARE BATTISTI, STRADA GASPARINI, VIA ANTONIO VIVALDI, VIA CA’ CORNER NORD, VIA CA’ CORNER SUD, VIA CASTELLETTO NORD, VIA CASTELLETTO SUD, VIA DELLE INDUSTRIE, VIA DELLE INDUSTRIE SECONDA, VIA FORTUNATO MAZZON, VIA GIACOMO BURANELLO, VIA GIAMBATTISTA TIEPOLO, VIA MONASTIER, VIA MONTE GRAPPA, VIA PALAZZATO, VIA PIAVE, VIA PIO X, VIA TIZIANO VECELLIO, VIA TREVISO MARE."
+ ],
+ "esposizione_entro": "05:00"
 }

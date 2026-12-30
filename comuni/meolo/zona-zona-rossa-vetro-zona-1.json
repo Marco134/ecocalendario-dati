@@ -6,7 +6,7 @@
  "zona": "Zona rossa · vetro zona 1",
  "valido_dal": "2026-11-29",
  "valido_al": "2027-12-31",
- "esposizione": "Il calendario non indica l’orario di esposizione: verificare sul sito del gestore.",
+ "esposizione": "Per il turno del mattino esporre dopo le 22 della sera precedente ed entro le 5. Per il pomeriggio esporre entro le 12 del giorno stesso.",
  "fonte": "Ecocalendario 2026 Veritas – https://www.gruppoveritas.it/sites/default/files/documenti/calendari/meolo_calendario_raccolta_differenziata_2026.pdf | Ecocalendario 2027 Veritas – https://www.gruppoveritas.it/sites/default/files/documenti/calendari/meolo_calendario_raccolta_differenziata_2027.pdf",
  "raccolte": {
   "2026-12-01": ["organico"],
@@ -210,10 +210,12 @@
   "2027-12-31": ["organico"]
  },
  "note": [
-  "Per sapere la propria zona: elenco delle vie nel calendario del Comune sul sito del gestore.",
   "Vetro e lattine: la zona (1–4) è indicata nel calendario del Comune, separata dalle zone rossa e verde.",
   "Le date fino al 31/12/2026 sono quelle del calendario 2026, dal 1/1/2027 quelle dell’Ecocalendario 2027 del Comune (PDF ufficiale Veritas, griglia letta giorno per giorno). Pannolini, ecofurgone e centri di raccolta non sono riportati.",
   "Festività 2027 come stampate nel calendario: organico dell’1/1 posticipato al 2/1; i ritiri del 4/10, 1/11 (festivi) sono stampati sul calendario e quindi confermati sulla fonte.",
-  "Indifferenziato: nel calendario 2027 passa da ogni due settimane a una volta al mese."
- ]
+  "Indifferenziato: nel calendario 2027 passa da ogni due settimane a una volta al mese.",
+  "Vie per il turno rosso (pag. 10) — P.ZZETTA BRIGATA SASSARI, P.ZZA MARTIRI DELLA LIBERTÀ, P.ZZA PIO X, P.ZZALE DONATORI DEL SANGUE, P.ZZETTA CESARE BATTISTI, STRADA GASPARINI, STRADA VECCHIA COMUNALE, VIA ALCIDE DE GASPERI, VIA ALDO MORO, VIA ALESSANDRO MANZONI, VIA ANTONIO CANOVA, VIA ANTONIO GRAMSCI, VIA ARMANDO DIAZ, VIA BORGO NUOVO, VIA CAPO D’ARGINE, VIA CASTELLETTO NORD, VIA CASTELLETTO SUD, VIA DELLE BALDANE, VIA FANTINELLO PERESSINA, VIA FORTUNATO MAZZON, VIA ANTONIO VIVALDI, VIA FOSSETTA, VIA GIACOMO BURANELLO, VIA GIACOMO LEOPARDI, VIA GIAMBATTISTA TIEPOLO, VIA GIOVANNI XXIII, VIA GIUSEPPE PAVANELLO, VIA GIUSEPPE UNGARETTI, VIA LOSSON-CENTRO, VIA MANLIO FRANCIONI, VIA MONTE GRAPPA, VIA PAOLO BORSELLINO, VIA PIO X, VIA PRALUNGO, VIA ROMA (dal centro fino alla ferrovia), VIA SANDRO PERTINI, VIA SANTI ARIANI, VIA TIZIANO VECELLIO, VIA TREVISO MARE, VIA UGO FOSCOLO, VIA UMBERTO SABA, VIA PIAVE.",
+  "Vetro e lattine, zona 1 — VIA ANTONIO CANOVA, VIA BARATTO, VIA BORGO NUOVO, VIA CA TRON, VIA DEI BIANCHI, VIA DELLA CHIESA, VIA DELLO SCOUTISMO, VIA DON GIOVANNI MINZONI, VIA DON VITO MONTIN, VIA FOSSETTA, VIA GIANNINO ANCILLOTTO, VIA GIOTTO, VIA GIOVANNI XXIII°, VIA MARTEGGIA, VIA PRIMO MAGGIO, VIA ROMA, VIA SAN FILIPPO, VIA SANTI ARIANI, VIA TERRA NUOVA, VIA VALLE D’INTELVI."
+ ],
+ "esposizione_entro": "05:00"
 }

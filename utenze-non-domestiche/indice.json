@@ -14905,6 +14905,72 @@
       ]
     },
     {
+      "id": "meolo",
+      "nome": "Meolo",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.619,
+      "lon": 12.4527,
+      "zone": [
+        {
+          "id": "zona-rossa-vetro-zona-1",
+          "nome": "Zona rossa · vetro zona 1 · attività",
+          "file": "comuni/meolo/zona-zona-rossa-vetro-zona-1.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-rossa-vetro-zona-2",
+          "nome": "Zona rossa · vetro zona 2 · attività",
+          "file": "comuni/meolo/zona-zona-rossa-vetro-zona-2.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-rossa-vetro-zona-3",
+          "nome": "Zona rossa · vetro zona 3 · attività",
+          "file": "comuni/meolo/zona-zona-rossa-vetro-zona-3.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-rossa-vetro-zona-4",
+          "nome": "Zona rossa · vetro zona 4 · attività",
+          "file": "comuni/meolo/zona-zona-rossa-vetro-zona-4.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-verde-vetro-zona-1",
+          "nome": "Zona verde · vetro zona 1 · attività",
+          "file": "comuni/meolo/zona-zona-verde-vetro-zona-1.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-verde-vetro-zona-2",
+          "nome": "Zona verde · vetro zona 2 · attività",
+          "file": "comuni/meolo/zona-zona-verde-vetro-zona-2.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-verde-vetro-zona-3",
+          "nome": "Zona verde · vetro zona 3 · attività",
+          "file": "comuni/meolo/zona-zona-verde-vetro-zona-3.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-verde-vetro-zona-4",
+          "nome": "Zona verde · vetro zona 4 · attività",
+          "file": "comuni/meolo/zona-zona-verde-vetro-zona-4.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "carta-zi",
+          "nome": "Carta supplementare · zona industriale",
+          "file": "comuni/meolo/zona-carta-zi.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/meolo_calendario_raccolta_differenziata_2027.pdf",
+      "ecocentri": "ecocentri/veritas-meolo-und.json"
+    },
+    {
       "id": "merate",
       "nome": "Merate",
       "provincia": "LC",
