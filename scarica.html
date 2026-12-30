@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scarica Eco Calendario</title>
+<meta name="description" content="Il bidone giusto, la sera prima, sul tuo telefono. App Android gratuita da scaricare e skill Alexa.">
+<meta name="theme-color" content="#F59E0B">
+<meta property="og:title" content="Eco Calendario: il bidone giusto, la sera prima">
+<meta property="og:description" content="App Android e skill Alexa per la raccolta differenziata. Oltre 1.800 comuni.">
+<meta property="og:image" content="https://marco134.github.io/ecocalendario-dati/sito/anteprima.jpg">
+<link rel="icon" href="sito/icona.png">
+<style>
+@font-face{font-family:Titoli;src:url(sito/titoli.woff2) format("woff2");font-weight:700;font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{background:#F59E0B;color:#14324A;font:17px/1.45 system-ui,-apple-system,Roboto,sans-serif;min-height:100vh}
+main{max-width:460px;margin:0 auto;padding:28px 22px 32px}
+.logo{display:flex;align-items:center;gap:12px;font:700 20px Titoli,sans-serif}
+.logo img{width:44px;height:44px;border-radius:12px}
+h1{font:700 clamp(38px,11.5vw,50px)/1.03 Titoli,sans-serif;letter-spacing:-.02em;margin:30px 0 14px}
+.sotto{font-size:18px;font-weight:600}
+.scarica{display:block;background:#14324A;color:#fff;text-align:center;text-decoration:none;border-radius:99px;font:700 21px Titoli,sans-serif;padding:20px 16px;margin:26px 0 10px}
+.scarica:active{background:#0D2234}
+a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.aiuto{font-size:15px;text-align:center}
+.riquadro{background:#fff;color:#1B1F23;border-radius:22px;padding:20px;margin-top:22px}
+.riquadro h2{font:700 19px Titoli,sans-serif;color:#14324A;margin-bottom:8px}
+.riquadro ul{padding-left:20px}.riquadro li{margin:5px 0}
+footer{margin-top:26px;font-size:14px;text-align:center}
+footer a{color:inherit}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+  <div class="logo"><img src="sito/icona.png" alt="">Eco Calendario</div>
+  <h1>Il bidone giusto, la sera prima.</h1>
+  <p class="sotto">Calendario della differenziata e promemoria sul telefono. Oltre 1.800 comuni.</p>
+
+  <div id="android">
+    <a class="scarica" href="https://play.google.com/store/apps/details?id=app.ecocalendario.android">Scarica su Google Play</a>
+    <p class="aiuto">Non si apre? Cerca «Eco Calendario ritiro rifiuti» nel Play Store.</p>
+  </div>
+  <div id="iphone" class="riquadro" hidden>
+    <h2>Hai un iPhone?</h2>
+    <p>Per ora l’app è solo per Android. Se hai Alexa puoi già usare la skill qui sotto.</p>
+  </div>
+
+  <section class="riquadro">
+    <h2>Cosa fa</h2>
+    <ul>
+      <li>Ogni sera ti dice quale bidone esporre</li>
+      <li>Ti avvisa la sera prima del ritiro</li>
+      <li>«Dove lo butto?»: cerchi un rifiuto e trovi il bidone</li>
+    </ul>
+  </section>
+  <section class="riquadro">
+    <h2>Anche su Alexa</h2>
+    <p>Attiva la skill gratuita «Eco Calendario» e di’: <b>«Alexa, apri ritiro rifiuti»</b>.</p>
+  </section>
+
+  <footer>App indipendente, non ufficiale dei Comuni o dei gestori.<br><a href="privacy.html">Privacy</a> · <a href="termini.html">Condizioni</a> · <a href="mailto:info.ecocalendario@gmail.com">Contatti</a></footer>
+</main>
+<script>
+if (/iPhone|iPad|iPod/.test(navigator.userAgent)) {
+  document.getElementById('android').hidden = true;
+  document.getElementById('iphone').hidden = false;
+}
+</script>
+</body>
+</html>
