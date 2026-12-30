@@ -4836,7 +4836,6 @@
         "bozzolo",
         "casaloldo",
         "castel-goffredo",
-        "ceresara",
         "gazzuolo",
         "gonzaga",
         "magnacavallo",
@@ -13516,6 +13515,28 @@
       "prenotazione": false,
       "prenota_url": null,
       "fonte": "https://www.comune.castelbelforte.mn.it/s3/1632/allegati/castelbelforte-calendario-2027.pdf",
+      "verificato": "2026-12-30",
+      "regole": [
+        "Prenotare il ritiro gratuito a domicilio al numero verde 800 473 165.",
+        "Esporre al massimo cinque colli davanti all’abitazione la sera prima del ritiro."
+      ],
+      "regole_en": [
+        "Call 800 473 165 to book free home collection.",
+        "Leave up to five items outside your home on the evening before collection."
+      ]
+    },
+    {
+      "id": "mantova-ambiente-ceresara",
+      "nome": "Mantova Ambiente · Ceresara",
+      "gestori": [],
+      "comuni": [
+        "ceresara"
+      ],
+      "telefono": "800 473 165",
+      "orari": "Lun–ven 08:00–18:00 e sab 09:00–13:00",
+      "prenotazione": false,
+      "prenota_url": null,
+      "fonte": "https://comune.ceresara.mn.it/wp-content/uploads/2026/12/Ceresara-calendario-2027.pdf",
       "verificato": "2026-12-30",
       "regole": [
         "Prenotare il ritiro gratuito a domicilio al numero verde 800 473 165.",
