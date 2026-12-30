@@ -6,7 +6,7 @@
  "zona": "Zona Centro",
  "valido_dal": "2026-11-29",
  "valido_al": "2027-12-31",
- "esposizione": "Esporre i contenitori la sera precedente entro le 22. Nei giorni festivi la raccolta è al mattino.",
+ "esposizione": "Esporre sulla pubblica via entro le 11 del giorno di raccolta. Nei festivi esporre la sera precedente entro le 22.",
  "fonte": "Ecocalendario 2026 Veritas – https://www.gruppoveritas.it/sites/default/files/documenti/calendari/musile_di_piave_calendario_raccolta_differenziata_2026.pdf | https://www.gruppoveritas.it/comune/musile-di-piave/domestica-non-domestica/rifiuti/raccolta-verde-e-ramaglie | Ecocalendario 2027 Veritas – https://www.gruppoveritas.it/sites/default/files/documenti/calendari/musile_di_piave_calendario_raccolta_differenziata_2027.pdf",
  "raccolte": {
   "2026-12-01": ["organico"],
@@ -232,9 +232,10 @@
   "2027-12-31": ["vetro", "plastica"]
  },
  "note": [
-  "Per sapere la propria zona: elenco delle vie nel calendario del Comune sul sito del gestore.",
   "Veritas indica un giro ordinario del verde e la consegna gratuita fino a due contenitori da 240 litri secondo il regolamento comunale.",
   "Le date fino al 31/12/2026 sono quelle del calendario 2026, dal 1/1/2027 quelle dell’Ecocalendario 2027 del Comune (PDF ufficiale Veritas, griglia letta giorno per giorno). Pannolini, ecomobile e centri di raccolta non sono riportati.",
-  "Festività 2027 come stampate nel calendario: raccolta sospesa l’1/1 (vetro e plastica), l’1/5 (organico), il 25/12 (organico)."
- ]
+  "Festività 2027 come stampate nel calendario: raccolta sospesa l’1/1 (vetro e plastica), l’1/5 (organico), il 25/12 (organico).",
+  "Vie e località (pag. 9) — ARGINE SAN MARCO INFERIORE, BELLINI V., BIZZARO N., BORSELLINO, CARDUCCI G., CASE BIANCHE (tutta la via), CENTO, CHIESA D., CIVETTA M.T., DANTE, DE GASPERI, P.ZZA XVIII GIUGNO, DON BOSCO, DON FERDINANDO P., DON ORIONE, EMILIA (fino a incrocio con via, dell’Artigianato), FALCONE, FILZI F., FIRENZE, GARIBALDI, GENOVA, GIOVANNI XXIII, GIOTTO, INTESTADURA, LEOPARDI, P.ZZA LIBERTA’, MARCONI G., MARTIRI, MATTEOTTI, MILANO, MINCIO, MONTAGNER, MONTELLO, G. NOVENTA, OBERDAN, PACE, PASCOLI, PASCUTTO ROMANO, PASUBIO M., PIAVE, PIAVE VECCHIA, PIO X, PISA, PODGORA M., PUCCINI G., REDIPUGLIA, ROMA, ROSSINI, SAN GIOVANNI, TORINO, TOTI, VENEZIA, VERDI G., S. VALENTINO, P.ZZA DELLA VITTORIA, XXIX APRILE, XXIV MAGGIO."
+ ],
+ "esposizione_entro": "11:00"
 }

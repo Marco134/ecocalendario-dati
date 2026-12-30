@@ -16608,6 +16608,48 @@
       ]
     },
     {
+      "id": "musile-di-piave",
+      "nome": "Musile di Piave",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.6223,
+      "lon": 12.5633,
+      "zone": [
+        {
+          "id": "zona-centro",
+          "nome": "Zona Centro · attività",
+          "file": "comuni/musile-di-piave/zona-zona-centro.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "industriale-zona-centro",
+          "nome": "Attività industriali · Zona Centro senza carta e secco",
+          "file": "comuni/musile-di-piave/zona-industriale-zona-centro.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-frazioni",
+          "nome": "Zona Frazioni · attività",
+          "file": "comuni/musile-di-piave/zona-zona-frazioni.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "industriale-zona-frazioni",
+          "nome": "Attività industriali · Zona Frazioni senza carta e secco",
+          "file": "comuni/musile-di-piave/zona-industriale-zona-frazioni.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "dedicato",
+          "nome": "Carta supplementare · zone industriali",
+          "file": "comuni/musile-di-piave/zona-dedicato.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/musile_di_piave_calendario_raccolta_differenziata_2027.pdf",
+      "ecocentri": "ecocentri/veritas-musile-di-piave-und.json"
+    },
+    {
       "id": "narzole",
       "nome": "Narzole",
       "provincia": "CN",
