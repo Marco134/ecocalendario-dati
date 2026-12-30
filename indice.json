@@ -34638,12 +34638,19 @@
       "lon": 10.951354,
       "zone": [
         {
-          "id": "unica",
-          "nome": "Zona unica",
-          "file": "comuni/roncoferraro/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "id": "zona-a",
+          "nome": "Zona A",
+          "file": "comuni/roncoferraro/zona-zona-a.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "zona-b",
+          "nome": "Zona B",
+          "file": "comuni/roncoferraro/zona-zona-b.json",
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "zone_url": "https://www.mantovaambiente.it/tea/calendario-rifiuti"
     },
     {
       "id": "sabbioneta",
