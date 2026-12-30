@@ -7355,6 +7355,30 @@
       "regole": "regole/coinger-und-cavaria-con-premezzo.json"
     },
     {
+      "id": "cavarzere",
+      "nome": "Cavarzere",
+      "provincia": "VE",
+      "gestore": "Veritas",
+      "lat": 45.1368,
+      "lon": 12.0837,
+      "zone": [
+        {
+          "id": "nord",
+          "nome": "Nord · attività",
+          "file": "comuni/cavarzere/zona-nord.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "sud-centro",
+          "nome": "Sud e Centro · attività",
+          "file": "comuni/cavarzere/zona-sud-centro.json",
+          "valido_al": "2027-12-31"
+        }
+      ],
+      "zone_url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cavarzere_calendario_raccolta_differenziata_2027.pdf",
+      "ecocentri": "ecocentri/veritas-cavarzere-und.json"
+    },
+    {
       "id": "cavaso-del-tomba",
       "nome": "Cavaso del Tomba",
       "provincia": "TV",

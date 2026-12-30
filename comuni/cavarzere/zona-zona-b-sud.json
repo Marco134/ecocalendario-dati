@@ -6,7 +6,7 @@
  "zona": "Zona B Sud",
  "valido_dal": "2026-11-29",
  "valido_al": "2027-12-31",
- "esposizione": "Il calendario non indica l’orario di esposizione: verificare sul sito del gestore.",
+ "esposizione": "Raccolta al mattino, esporre dopo le 22 della sera precedente ed entro le 5. Raccolta pomeridiana, esporre entro le 12 del giorno stesso.",
  "fonte": "Ecocalendario 2026 Veritas – https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cavarzere_calendario_raccolta_differenziata_2026.pdf | https://www.gruppoveritas.it/comune/cavarzere/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti | https://veneziaambiente.it/sites/default/files/20260724Assemblea/4_tariffe_tcp/4_approvazione%20TCP%202026.pdf#page=9 | Ecocalendario 2027 Veritas – https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cavarzere_calendario_raccolta_differenziata_2027.pdf",
  "raccolte": {
   "2026-12-01": ["vetro", "plastica", "organico"],
@@ -204,9 +204,11 @@
   "2027-12-31": ["organico"]
  },
  "note": [
-  "Per sapere la propria zona: elenco delle vie nel calendario del Comune sul sito del gestore.",
   "Il verde è porta a porta con il bidone Veritas anche nel centro città. Per il 2026 la delibera del Consiglio di Bacino mantiene il servizio a carico della collettività.",
   "Le date fino al 31/12/2026 sono quelle del calendario 2026, dal 1/1/2027 quelle dell’Ecocalendario 2027 del Comune (PDF ufficiale Veritas, griglia letta giorno per giorno). Pannolini, ecofurgone e centri di raccolta non sono riportati.",
-  "Festività 2027 come stampate nel calendario: indifferenziato e organico del 25/12 anticipato al 24/12; organico del 28/12 anticipato al 27/12; i ritiri del 29/3, 1/5 (festivi) sono stampati sul calendario e quindi confermati sulla fonte."
- ]
+  "Festività 2027 come stampate nel calendario: indifferenziato e organico del 25/12 anticipato al 24/12; organico del 28/12 anticipato al 27/12; i ritiri del 29/3, 1/5 (festivi) sono stampati sul calendario e quindi confermati sulla fonte.",
+  "Per umido (UO) e verde (VR) verificare i simboli accanto alla propria via e al civico a pag. 10. Nel centro città usare la zona Centro per il solo verde.",
+  "Vie e località (pag. 10) — 21 MAGGIO UO VR, 24 MAGGIO UO VR, 2 GIUGNO UO VR, 4 NOVEMBRE UO VR, ACQUAMARZA ALTA, ACQUAMARZA BASSA, BAGGIOLINA, BELLINA UO VR, BEGELLE UO VR, BOTTA, BOTTI BARBARIGHE solo civ. 7, 20, 21 e 22 UO VR, CA’ ALBRIZZI, CA’ BRIANI, CA’ DOLFIN UO VR, CA’ LABIA UO VR, CA’ MATTE, CA’ MOCENIGO VR, CA’ MOLIN, CA’ NEGRA, CA’ PIASENTI solo civ. 1, 2 e 3 UO VR, CA’ TRON, CAMILLO CAVOUR UO VR, CAMPAGNOLA, CANALDOSE, CANALE UO VR, CANARO, CASONA, CHIARA ROVELLI UO VR, CHIESAZZA, CROCE, CUORA, CURIOLO esclusi civ. 1 e 2, DOMENICO PANEGHETTI UO VR, FABBRICHE, FENILON, FORCARIGOLI, FOSSAVIERA, GALLIANTA, GARBO DIRE’ UO VR, GRIGNELLA, IPPOLITO NIEVO UO VR, LEZZE UO, LIBERAZIONE UO VR, MADONNE tutta esclusi civ. dal 27 al 32 UO dal civ. 1 al 37 VR, MARESANA, MARICE, MILLE UO VR, MONTALBANO UO VR, MONTE GRAPPA UO VR, N. SAURO dal civ. 22 UO VR, PAREOLE, PASSETTO UO VR, PIANTAZZA solo civ. 76 a 88 UO VR, PIAVE UO VR, PUNTA PALI, RAMOPERARO, REVOLTANTE, REGINA MARGHERITA civ. da 83 a 107, 54 e 56 UO VR, RIBASSO, RONCOSTORTO, ROVIGATA, SAN FRANCESCO UO VR, SAN GIUSEPPE UO VR, SANTA MARIA STR.LLA UO VR, SANT’ANTONIO, TARTARO, TRAVERSAGNO, VETTA, VITTORIO VENETO UO VR."
+ ],
+ "esposizione_entro": "05:00"
 }

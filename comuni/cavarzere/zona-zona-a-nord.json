@@ -6,7 +6,7 @@
  "zona": "Zona A Nord",
  "valido_dal": "2026-11-29",
  "valido_al": "2027-12-31",
- "esposizione": "Il calendario non indica l’orario di esposizione: verificare sul sito del gestore.",
+ "esposizione": "Raccolta al mattino, esporre dopo le 22 della sera precedente ed entro le 5. Raccolta pomeridiana, esporre entro le 12 del giorno stesso.",
  "fonte": "Ecocalendario 2026 Veritas – https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cavarzere_calendario_raccolta_differenziata_2026.pdf | https://www.gruppoveritas.it/comune/cavarzere/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti | https://veneziaambiente.it/sites/default/files/20260724Assemblea/4_tariffe_tcp/4_approvazione%20TCP%202026.pdf#page=9 | Ecocalendario 2027 Veritas – https://www.gruppoveritas.it/sites/default/files/documenti/calendari/cavarzere_calendario_raccolta_differenziata_2027.pdf",
  "raccolte": {
   "2026-11-30": ["organico", "sfalci"],
@@ -211,9 +211,11 @@
   "2027-12-31": ["organico", "indifferenziato"]
  },
  "note": [
-  "Per sapere la propria zona: elenco delle vie nel calendario del Comune sul sito del gestore.",
   "Il verde è porta a porta con il bidone Veritas anche nel centro città. Per il 2026 la delibera del Consiglio di Bacino mantiene il servizio a carico della collettività.",
   "Le date fino al 31/12/2026 sono quelle del calendario 2026, dal 1/1/2027 quelle dell’Ecocalendario 2027 del Comune (PDF ufficiale Veritas, griglia letta giorno per giorno). Pannolini, ecofurgone e centri di raccolta non sono riportati.",
-  "Festività 2027 come stampate nel calendario: indifferenziato e organico dell’1/1 posticipato al 2/1; i ritiri del 6/1, 29/3, 2/6, 4/10, 1/11, 8/12 (festivi) sono stampati sul calendario e quindi confermati sulla fonte."
- ]
+  "Festività 2027 come stampate nel calendario: indifferenziato e organico dell’1/1 posticipato al 2/1; i ritiri del 6/1, 29/3, 2/6, 4/10, 1/11, 8/12 (festivi) sono stampati sul calendario e quindi confermati sulla fonte.",
+  "Per umido (UO) e verde (VR) verificare i simboli accanto alla propria via e al civico a pag. 10. Nel centro città usare la zona Centro per il solo verde.",
+  "Vie e località (pag. 10) — 1° STRADA UO VR, 2° STRADA UO VR, 3° STRADA UO VR, 4° STRADA UO VR, 5 MARTIRI UO VR, 5° STRADA UO VR, 6° STRADA UO VR, 7° STRADA UO VR, 8° STRADA UO VR, ARTIGIANATO UO, BEBBE, BRAGHETTA, BUORO, CA’ VENIER UO, COETTE ALTE, COETTE BASSE dal civ. 8 al 25 e dal civ. 52 al 72 UO VR, CROCEFISSO, DOLOMITI UO dal civ. 1 al 13 VR, ENRICO MATTEI UO VR, ENZO FERRARI, FLAVIO BUSONERA UO VR, FOSSACOCCOLA, GIACOMO BRODOLINI UO VR, GIARE INFERIORI dal civ. 48 al 133 UO VR, GIARE SUPERIORI dal civ. 1 al 10, e dal civ. 53 al 57 UO VR, GIUSEPPE CONTIERO, GIUSEPPE DI VITTORIO UO VR, GORZONE dal civ. 1 al 5 UO VR, INDUSTRIA UO, LUIGI EINAUDI UO VR, MAESTRI DEL LAVORO UO VR, MARCANTA, MARCHESA, MARTINELLE fino al civ. 56 e dal 71 al 88 UO VR, MOLINA, MONDONOVO STRADA fino al civ. 16 UO VR, MONDONOVO VIA fino al civ. 52 UO VR, PAPAFAVA, PIZZON, PUNTA PETTORINA, ROSSETTA, SABBIONI, SAN GAETANO, SAN PIETRO UO VR, SANTA MARIA LOC., TRIESTE, UMBERTO MADDALENA UO VR, VALCERERE DOLFINA, VIOLA."
+ ],
+ "esposizione_entro": "05:00"
 }

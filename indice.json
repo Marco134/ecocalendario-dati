@@ -7690,9 +7690,16 @@
           "nome": "Zona B Sud",
           "file": "comuni/cavarzere/zona-zona-b-sud.json",
           "valido_al": "2027-12-31"
+        },
+        {
+          "id": "centro",
+          "nome": "Centro · solo verde",
+          "file": "comuni/cavarzere/zona-centro.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.gruppoveritas.it/comune/cavarzere/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti"
+      "zone_url": "https://www.gruppoveritas.it/comune/cavarzere/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
+      "ecocentri": "ecocentri/veritas-cavarzere.json"
     },
     {
       "id": "cavaso-del-tomba",
