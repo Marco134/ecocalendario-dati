@@ -4680,10 +4680,12 @@
       "nome": "Guardea",
       "provincia": "TR",
       "gestore": "COSP Tecno Service",
-      "stato": "scheda_informativa",
-      "fonte": "https://www.differenziataterni.it/download/calendario-raccolta-area-vasta-domestica-guardea/",
-      "verificato": "2026-11-28",
-      "nota": "Gli allegati 2026 pubblicati sono esplicitamente domestici; il calendario UND citato da ASM non è disponibile. Verificare sul sito del gestore."
+      "stato": "calendario_verificato",
+      "fonte": "https://www.cosptecnoservice.it/wp-content/uploads/2026/12/guardea_UND_2027.pdf",
+      "verificato": "2026-12-30",
+      "nota": "PDF COSP 2027 per le utenze non domestiche. Verificati 365 giorni e festivi. Le condizioni di accesso per le attività al centro di raccolta non sono specificate.",
+      "valido_al": "2027-12-31",
+      "zone_und": 1
     },
     {
       "id": "guarene",

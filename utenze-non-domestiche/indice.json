@@ -12362,6 +12362,23 @@
       ]
     },
     {
+      "id": "guardea",
+      "nome": "Guardea",
+      "provincia": "TR",
+      "gestore": "COSP Tecno Service",
+      "lat": 42.6235,
+      "lon": 12.2972,
+      "consorzio": "cosp-und-guardea",
+      "zone": [
+        {
+          "id": "unica",
+          "nome": "Area intensa e area vasta",
+          "file": "comuni/guardea/zona-unica.json",
+          "valido_al": "2027-12-31"
+        }
+      ]
+    },
+    {
       "id": "guarene",
       "nome": "Guarene",
       "provincia": "CN",
@@ -31299,6 +31316,12 @@
       "nome": "Castiglione in Teverina · UND",
       "gestore": "COSP Tecno Service",
       "ecocentri": "ecocentri/castiglione-in-teverina.json",
+      "regole": "regole/cosp-und.json"
+    },
+    "cosp-und-guardea": {
+      "nome": "Guardea · UND",
+      "gestore": "COSP Tecno Service",
+      "ecocentri": "ecocentri/guardea.json",
       "regole": "regole/cosp-und.json"
     }
   }
