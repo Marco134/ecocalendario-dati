@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-30",
  "avviso": "Indicazioni generali valide nella maggior parte dei comuni. Le regole possono cambiare da un gestore all'altro: in caso di dubbio fa fede il tuo gestore.",
  "destinazioni": {
   "organico": "Organico",
@@ -13,7 +13,8 @@
   "farmacia": "Farmacia",
   "pile": "Contenitori per pile",
   "indumenti": "Contenitori per indumenti",
-  "varia": "Dipende dal comune"
+  "varia": "Dipende dal comune",
+  "rivenditore": "Rivenditore autorizzato"
  },
  "voci": [
   {
@@ -313,6 +314,20 @@
     "R1",
     "R2"
    ]
+  },
+  {
+   "nome": "fuochi d'artificio non usati o scaduti",
+   "dove": "rivenditore",
+   "nota": "Mai nei bidoni. Riportali a un rivenditore autorizzato: chiama prima per sapere se li ritira.",
+   "nome_en": "unused or expired fireworks",
+   "nota_en": "Never in the bins. Take them back to an authorised retailer: call first to check they accept them."
+  },
+  {
+   "nome": "fuochi d'artificio, petardi e botti usati",
+   "dove": "indifferenziato",
+   "nota": "Solo se completamente spenti e freddi. Se uno non è esploso non toccarlo e non raccoglierlo: chiama il 112.",
+   "nome_en": "used fireworks and firecrackers",
+   "nota_en": "Only when completely out and cold. If one has not gone off, do not touch it or pick it up: call 112."
   },
   {
    "nome": "giocattoli rotti senza pile",
@@ -1342,7 +1357,8 @@
   "farmacia": "Pharmacy",
   "pile": "Battery containers",
   "indumenti": "Clothing containers",
-  "varia": "Depends on the town"
+  "varia": "Depends on the town",
+  "rivenditore": "Authorised retailer"
  },
  "avviso_en": "General guidance valid in most towns. Rules can change from one collection operator to another: if in doubt, your operator's rules apply."
 }
