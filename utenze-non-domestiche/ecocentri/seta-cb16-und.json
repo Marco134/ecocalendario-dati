@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "aggiornato": "2026-11-26",
+ "aggiornato": "2026-12-31",
  "gestore": "SETA S.p.A.",
  "numero_verde": "800 401 692",
  "orari_numero_verde": "Lun–ven 09:00–12:30 e 14:00–17:00",
  "accesso": "Sede operativa nel bacino CB16 e utenza TARI. Accreditarsi online per il PASS, anche se già registrati, e presentare la scheda ALL.5 a ogni conferimento. Consultare ALL.3 per i limiti.",
- "avviso": "Via Verga 40 a Settimo Torinese è dedicata alle attività. Strada Ratera è per utenze domestiche. Il centro di Leinì risulta chiuso per lavori. Consultare la pagina del gestore per indirizzi e orari.",
- "fonte": "https://www.setaspa.com/centri-di-raccolta-centro-del-riuso | https://www.setaspa.com/per-le-aziende | https://www.setaspa.com/images/ultime-revisioni/documenti-pdf/CDR_ALL.3_ELENCO-DEI-RIFIUTI-URBANI-CONFERIBILI-CDR-UND.pdf | https://www.comune.settimo-torinese.to.it/it/vivere/centro-di-raccolta-settimo-t-se",
+ "avviso": "Il centro di Via Verga 40 a Settimo Torinese, riservato alle attività, chiude definitivamente dal 1° gennaio 2027: le attività possono usare gli altri centri consortili. Il centro di Leinì risulta chiuso per lavori. In caso di dubbi, chiama il numero verde.",
+ "fonte": "https://www.setaspa.com/centri-di-raccolta-centro-del-riuso | https://www.setaspa.com/per-le-aziende | https://www.setaspa.com/images/ultime-revisioni/documenti-pdf/CDR_ALL.3_ELENCO-DEI-RIFIUTI-URBANI-CONFERIBILI-CDR-UND.pdf | https://www.comune.settimo-torinese.to.it/it/vivere/centro-di-raccolta-settimo-t-se | https://www.setaspa.com/avvisi",
  "centri": [
   {
    "id": "seta-cb16-settimo-verga-und",
@@ -78,8 +78,800 @@
     ]
    },
    "per": "non_domestiche",
+   "chiuso": true,
+   "avviso": "Chiuso definitivamente dal 1° gennaio 2027"
+  },
+  {
+   "id": "seta-cb16-borgaro-und",
+   "tipo": "raccolta",
+   "comune": "Borgaro Torinese",
+   "indirizzo": "Via Piemonte 25",
+   "per": "tutte",
+   "orari": {
+    "1": [
+     [
+      "09:30",
+      "12:30"
+     ],
+     [
+      "15:00",
+      "18:00"
+     ]
+    ],
+    "2": [
+     [
+      "09:30",
+      "12:30"
+     ],
+     [
+      "15:00",
+      "18:00"
+     ]
+    ],
+    "3": [
+     [
+      "09:30",
+      "12:30"
+     ],
+     [
+      "15:00",
+      "18:00"
+     ]
+    ],
+    "4": [
+     [
+      "09:30",
+      "12:30"
+     ],
+     [
+      "15:00",
+      "18:00"
+     ]
+    ],
+    "5": [
+     [
+      "09:30",
+      "12:30"
+     ],
+     [
+      "15:00",
+      "18:00"
+     ]
+    ],
+    "6": [
+     [
+      "09:30",
+      "12:30"
+     ],
+     [
+      "15:00",
+      "18:00"
+     ]
+    ]
+   },
    "chiuso": false,
-   "avviso": "Sede dedicata alle utenze non domestiche con PASS e scheda ALL.5."
+   "avviso": "",
+   "lat": 45.152,
+   "lon": 7.6579
+  },
+  {
+   "id": "seta-cb16-caselle-und",
+   "tipo": "raccolta",
+   "comune": "Caselle Torinese",
+   "indirizzo": "Via delle Cartiere snc",
+   "per": "tutte",
+   "orari": {
+    "1": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "2": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "3": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "4": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "5": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "6": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "avviso": "",
+   "lat": 45.1772,
+   "lon": 7.6482
+  },
+  {
+   "id": "seta-cb16-cavagnolo-und",
+   "tipo": "raccolta",
+   "comune": "Cavagnolo",
+   "indirizzo": "Via Tre Po",
+   "per": "tutte",
+   "orari": {
+    "1": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "2": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "3": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "4": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "5": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "6": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "avviso": "",
+   "lat": 45.1521,
+   "lon": 8.0513
+  },
+  {
+   "id": "seta-cb16-chivasso-und",
+   "tipo": "raccolta",
+   "comune": "Chivasso",
+   "indirizzo": "Via Nazzaro 20 (zona Chind)",
+   "per": "tutte",
+   "orari": {
+    "1": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "2": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "3": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "4": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "5": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "6": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "avviso": "",
+   "lat": 45.1886,
+   "lon": 7.8871
+  },
+  {
+   "id": "seta-cb16-gassino-und",
+   "tipo": "raccolta",
+   "comune": "Gassino Torinese",
+   "indirizzo": "Via delle Guine snc",
+   "per": "tutte",
+   "orari": {
+    "2": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "4": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "6": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "3": [
+     [
+      "14:00",
+      "16:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "avviso": "",
+   "lat": 45.1275,
+   "lon": 7.8249
+  },
+  {
+   "id": "seta-cb16-leini-und",
+   "tipo": "raccolta",
+   "comune": "Leinì",
+   "indirizzo": "Via Volpiano angolo Via Osella",
+   "per": "tutte",
+   "orari": {},
+   "chiuso": true,
+   "avviso": "Chiuso per lavori dal 6 luglio 2026",
+   "lat": 45.1839,
+   "lon": 7.7151
+  },
+  {
+   "id": "seta-cb16-mappano-und",
+   "tipo": "raccolta",
+   "comune": "Mappano",
+   "indirizzo": "Via Cottolengo 56",
+   "per": "tutte",
+   "orari": {
+    "1": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "2": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "3": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "4": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "5": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "6": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "avviso": "",
+   "lat": 45.1475,
+   "lon": 7.707
+  },
+  {
+   "id": "seta-cb16-montanaro-und",
+   "tipo": "raccolta",
+   "comune": "Montanaro",
+   "indirizzo": "Strada Vecchia per Vallo, zona Ronchi",
+   "per": "tutte",
+   "orari": {
+    "1": [
+     [
+      "08:00",
+      "12:30"
+     ]
+    ],
+    "2": [
+     [
+      "08:00",
+      "12:30"
+     ]
+    ],
+    "3": [
+     [
+      "08:00",
+      "12:30"
+     ]
+    ],
+    "4": [
+     [
+      "08:00",
+      "12:30"
+     ]
+    ],
+    "5": [
+     [
+      "08:00",
+      "12:30"
+     ]
+    ],
+    "6": [
+     [
+      "08:00",
+      "12:30"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "avviso": "",
+   "lat": 45.2329,
+   "lon": 7.8528
+  },
+  {
+   "id": "seta-cb16-san-benigno-und",
+   "tipo": "raccolta",
+   "comune": "San Benigno Canavese",
+   "indirizzo": "Via E. Ferrari 8",
+   "per": "tutte",
+   "orari": {
+    "1": [
+     [
+      "09:00",
+      "12:00"
+     ]
+    ],
+    "2": [
+     [
+      "09:00",
+      "12:00"
+     ]
+    ],
+    "3": [
+     [
+      "09:00",
+      "12:00"
+     ]
+    ],
+    "4": [
+     [
+      "09:00",
+      "12:00"
+     ]
+    ],
+    "5": [
+     [
+      "09:00",
+      "12:00"
+     ]
+    ],
+    "6": [
+     [
+      "09:00",
+      "12:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "avviso": "",
+   "lat": 45.224,
+   "lon": 7.7827
+  },
+  {
+   "id": "seta-cb16-san-mauro-und",
+   "tipo": "raccolta",
+   "comune": "San Mauro Torinese",
+   "indirizzo": "Via Domodossola 24",
+   "per": "tutte",
+   "orari": {
+    "1": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "2": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "3": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "4": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "5": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "6": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "avviso": "",
+   "lat": 45.1031,
+   "lon": 7.7663
+  },
+  {
+   "id": "seta-cb16-settimo-und",
+   "tipo": "raccolta",
+   "comune": "Settimo Torinese",
+   "indirizzo": "Strada Ratera snc",
+   "per": "tutte",
+   "orari": {
+    "1": [
+     [
+      "08:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "2": [
+     [
+      "08:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "3": [
+     [
+      "08:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "4": [
+     [
+      "08:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "5": [
+     [
+      "08:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "6": [
+     [
+      "08:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "avviso": "Dall’11 gennaio 2027 nuovo orario: dal lunedì al sabato 6:00–18:00",
+   "lat": 45.137,
+   "lon": 7.7712
+  },
+  {
+   "id": "seta-cb16-torrazza-und",
+   "tipo": "raccolta",
+   "comune": "Torrazza Piemonte",
+   "indirizzo": "Loc. Cascina Goretta, SP 90 per Rondissone km 5,137",
+   "per": "tutte",
+   "orari": {
+    "1": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ],
+    "2": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ],
+    "3": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ],
+    "4": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ],
+    "5": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ],
+    "6": [
+     [
+      "10:00",
+      "15:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "avviso": "",
+   "lat": 45.2152,
+   "lon": 7.9749
+  },
+  {
+   "id": "seta-cb16-volpiano-und",
+   "tipo": "raccolta",
+   "comune": "Volpiano",
+   "indirizzo": "Via Brandizzo snc",
+   "per": "tutte",
+   "orari": {
+    "1": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "2": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "3": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "4": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "5": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "6": [
+     [
+      "09:00",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "16:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "avviso": "",
+   "lat": 45.2019,
+   "lon": 7.7756
   }
  ]
 }

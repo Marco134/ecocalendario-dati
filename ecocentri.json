@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "aggiornato": "2026-11-17",
+ "aggiornato": "2026-12-31",
  "gestore": "SETA S.p.A.",
- "fonte": "https://www.setaspa.com/centri-di-raccolta-centro-del-riuso",
+ "fonte": "https://www.setaspa.com/centri-di-raccolta-centro-del-riuso | https://www.setaspa.com/avvisi",
  "numero_verde": "800 401 692",
  "orari_numero_verde": "lun-ven 9-17",
  "accesso": "Possono accedere i residenti e gli iscritti alla TARI dei comuni del Consorzio CB16 serviti da SETA. Le aziende devono accreditarsi online e presentare il PASS e la scheda ALL.5.",
@@ -661,7 +661,7 @@
     ]
    },
    "chiuso": false,
-   "avviso": ""
+   "avviso": "Dall’11 gennaio 2027 nuovo orario: dal lunedì al sabato 6:00–18:00"
   },
   {
    "id": "settimo-aziende",
@@ -731,8 +731,8 @@
      ]
     ]
    },
-   "chiuso": false,
-   "avviso": "Riservato alle utenze non domestiche (aziende, attività)"
+   "chiuso": true,
+   "avviso": "Chiuso definitivamente dal 1° gennaio 2027"
   },
   {
    "id": "torrazza",
