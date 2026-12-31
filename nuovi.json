@@ -1,68 +1,62 @@
 [
  {
-  "regione": "Lombardia",
-  "gestore": "Mantova Ambiente",
-  "comuni": 25,
-  "trovati": [
-   {
-    "url": "https://www.comune.castelgoffredo.mn.it/s3/1610/allegati/novit/avvisi/ecocalendario-2027.pdf",
-    "motivo": "stesso indirizzo con 2027"
-   }
-  ]
- },
- {
-  "regione": "Piemonte",
-  "gestore": "ASP – Asti Servizi Pubblici",
+  "regione": "Lazio",
+  "gestore": "Progetto Ambiente SpA",
   "comuni": 1,
   "trovati": [
    {
-    "url": "https://asp.asti.it/wp-content/uploads/2026/11/cartello-raccolta-verde-inverno-2026-2027.pdf",
-    "motivo": "Raccolta di potature e ramaglie nel periodo invernale",
-    "nuovo": false
+    "url": "https://www.progettoambientespa.it/wp-content/uploads/2026/09/CALENDARI-RACCOLTA-DOMICILIARE-DAL-01-09-AL-29-02-2027-ZONA-1.pdf",
+    "motivo": "Visualizza il calendario della raccolta Porta a Porta della ZONA 1",
+    "nuovo": true
+   },
+   {
+    "url": "https://www.progettoambientespa.it/wp-content/uploads/2026/09/CALENDARI-RACCOLTA-DOMICILIARE-DAL-01-09-AL-29-02-2027-ZONA-2.pdf",
+    "motivo": "Visualizza il calendario della raccolta Porta a Porta della ZONA 2",
+    "nuovo": true
+   },
+   {
+    "url": "https://www.progettoambientespa.it/wp-content/uploads/2026/09/CALENDARI-RACCOLTA-DOMICILIARE-DAL-01-09-AL-29-02-2027-ZONA-3.pdf",
+    "motivo": "Visualizza il calendario della raccolta Porta a Porta della ZONA 3",
+    "nuovo": true
    }
   ]
  },
  {
-  "regione": "Piemonte",
-  "gestore": "Cidiu S.p.A.",
+  "regione": "Lombardia",
+  "gestore": "Val Cavallina Servizi",
   "comuni": 2,
   "trovati": [
    {
-    "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Druento_CARTA_2027.pdf",
-    "motivo": "Calendario raccolta quindicinale della carta 2027",
+    "url": "http://www.vcsonline.it/wp-content/uploads/2022/10/calendario-raccolta-2027_GRONE.pdf",
+    "motivo": "NOVITÀ – Calendario raccolte e orari 2027 – Grone Capoluogo",
     "nuovo": false
    },
    {
-    "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf",
-    "motivo": "Costi e modalità di adesione, variazione o disdetta",
-    "nuovo": true
-   },
-   {
-    "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf",
-    "motivo": "Costi e modalità di adesione, variazione e disdetta",
-    "nuovo": true
+    "url": "https://www.vcsonline.it/wp-content/uploads/2026/12/Calendario_2027_Grone_Frazioni_PROVVISORIO_Gennaio.pdf",
+    "motivo": "NOVITÀ – Calendario raccolte e orari 2027 – Grone Frazioni (PROVVISORIO, solo pe",
+    "nuovo": false
    }
   ]
  },
  {
-  "regione": "Toscana",
-  "gestore": "Sei Toscana",
-  "comuni": 31,
+  "regione": "Umbria",
+  "gestore": "TSA Trasimeno Servizi Ambientali",
+  "comuni": 9,
   "trovati": [
    {
-    "url": "https://static.seitoscana.it/gestionerifiuti/665/CalendariVetroCS_2027_phoEv.pdf",
-    "motivo": "Calendario raccolta vetro 2027",
-    "nuovo": false
+    "url": "https://www.tsaweb.it/MC-API/Risorse/StreamRisorsa.ashx?guid=0d50a808-6477-45e7-937e-c25e7d728114",
+    "motivo": "Calendario Panicale 2027",
+    "nuovo": true
    },
    {
-    "url": "https://static.seitoscana.it/gestionerifiuti/703/CalendariVetroZR_2027_PUv8I.pdf",
-    "motivo": "Calendario raccolta vetro 2027",
-    "nuovo": false
+    "url": "https://www.tsaweb.it/MC-API/Risorse/StreamRisorsa.ashx?guid=de44e191-e534-4544-851f-09e87d720ba9",
+    "motivo": "Calendario Corciano 2027",
+    "nuovo": true
    },
    {
-    "url": "https://static.seitoscana.it/gestionerifiuti/704/CalendariVetroZA_2027_qEBZY.pdf",
-    "motivo": "Calendario raccolta vetro 2027",
-    "nuovo": false
+    "url": "https://www.tsaweb.it/MC-API/Risorse/StreamRisorsa.ashx?guid=9750805d-33b0-4d46-9a13-8717a8bfd2fa",
+    "motivo": "Calendario Corciano Condomini MASTELLI 2027",
+    "nuovo": true
    }
   ]
  }
