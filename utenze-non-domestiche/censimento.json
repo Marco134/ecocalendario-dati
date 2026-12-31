@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-30",
+  "aggiornato": "2026-12-31",
   "nota": "Elenco di lavoro derivato dall'indice domestico. Non è un indice per l'app. da_verificare non significa assenza di un calendario UND. Aggiornare con fonte ufficiale e stato dopo ogni verifica.",
   "totale": 1921,
   "comuni": [
@@ -5209,10 +5209,10 @@
       "provincia": "VT",
       "gestore": "Idealservice",
       "stato": "calendario_verificato",
-      "fonte": "https://serviziambientali.idealservice.it/it/comuni/lubriano/calendario?tipologiaUtenza=non-domestica | https://serviziambientali.idealservice.it/it/comuni/lubriano/documenti/ | https://serviziambientali.idealservice.it/api/v0/public/files?entity=documenti:file&id=22",
-      "verificato": "2026-11-26",
-      "nota": "Contattare Idealservice al +390432693511. Il portale mostra turni anche a gennaio 2027. L’atto comunale reperito riguarda il secondo semestre 2026. Verificare gestore e vigenza per gennaio.",
-      "valido_al": "2026-12-31",
+      "fonte": "https://serviziambientali.idealservice.it/it/comuni/lubriano/calendario?tipologiaUtenza=non-domestica | https://serviziambientali.idealservice.it/it/comuni/lubriano/documenti/ | https://serviziambientali.idealservice.it/api/v0/public/files?entity=documenti:file&id=22 | https://serviziambientali.idealservice.it/comuni/lubriano | https://serviziambientali.idealservice.it/comuni/lubriano/calendario?tipologiaUtenza=non-domestica | https://www.comune.lubriano.vt.it/halley//ht/eg106/Variazioni_della_raccolta_rifiuti.pdf",
+      "verificato": "2026-12-31",
+      "nota": "Date dal calendario online del gestore. Verificati 365 giorni per il profilo UND.",
+      "valido_al": "2027-12-31",
       "zone_und": 1
     },
     {
