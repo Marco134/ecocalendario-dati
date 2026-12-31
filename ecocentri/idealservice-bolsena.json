@@ -1,59 +1,25 @@
 {
+  "schema": 1,
+  "aggiornato": "2026-12-31",
+  "gestore": "Idealservice",
+  "fonte": "https://serviziambientali.idealservice.it/comuni/bolsena",
   "numero_verde": "800 688583",
-  "tipo_numero": "verde",
-  "accesso": "Contattare il numero verde per i requisiti di accesso.",
-  "avviso": "",
+  "orari_numero_verde": "Lunedì–sabato 8–18",
+  "consorzio": "idealservice-vt",
+  "accesso": "Centro di raccolta per le famiglie di Bolsena.",
   "centri": [
     {
       "id": "idealservice-bolsena",
       "tipo": "raccolta",
       "comune": "Bolsena",
       "indirizzo": "Località Morone",
-      "per": "domestiche",
-      "orari": {
-        "1": [
-          [
-            "15:00",
-            "17:30"
-          ]
-        ],
-        "2": [
-          [
-            "15:00",
-            "17:30"
-          ]
-        ],
-        "3": [
-          [
-            "15:00",
-            "17:30"
-          ]
-        ],
-        "4": [
-          [
-            "15:00",
-            "17:30"
-          ]
-        ],
-        "5": [
-          [
-            "15:00",
-            "17:30"
-          ]
-        ],
-        "6": [
-          [
-            "15:00",
-            "17:30"
-          ]
-        ]
-      },
-      "chiuso": false,
-      "avviso": "Dal 16 maggio al 14 settembre lun–sab 16:30–19:00. Orario invernale dal 15 settembre al 15 maggio.",
       "lat": 42.65376689659294,
       "lon": 11.97299661707492,
-      "fonte": "https://serviziambientali.idealservice.it/comuni/bolsena/calendario"
+      "orari": {},
+      "fonte": "https://serviziambientali.idealservice.it/comuni/bolsena",
+      "per": "domestiche",
+      "avviso": "Gli orari stagionali sul portale e sul volantino differiscono. Verificare prima di accedere."
     }
   ],
-  "fonte": "https://serviziambientali.idealservice.it/comuni/bolsena"
+  "avviso": "Gli orari stagionali sul portale e sul volantino differiscono. Verificare prima di accedere."
 }

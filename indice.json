@@ -3328,12 +3328,13 @@
       "zone": [
         {
           "id": "unica",
-          "nome": "Zona unica",
+          "nome": "Raccolta stradale · Isole ecologiche",
           "file": "comuni/bolsena/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "ecocentri": "ecocentri/idealservice-bolsena.json"
+      "ecocentri": "ecocentri/idealservice-bolsena.json",
+      "zone_url": "https://serviziambientali.idealservice.it/comuni/bolsena/documenti"
     },
     {
       "id": "boltiere",
