@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "aggiornato": "2026-12-30",
+ "aggiornato": "2026-12-31",
  "avviso": "Indicazioni generali valide nella maggior parte dei comuni. Le regole possono cambiare da un gestore all'altro: in caso di dubbio fa fede il tuo gestore.",
  "destinazioni": {
   "organico": "Organico",
@@ -501,6 +501,13 @@
    "nota_en": "Empty and without food leftovers."
   },
   {
+   "nome": "piatti e posate in bioplastica compostabile",
+   "dove": "organico",
+   "nota": "Solo se certificati compostabili (EN 13432) e se il tuo gestore li accetta. Nella compostiera di casa no.",
+   "nome_en": "compostable bioplastic plates and cutlery",
+   "nota_en": "Only if certified compostable (EN 13432) and accepted by your operator. Not in a home compost bin."
+  },
+  {
    "nome": "piccoli elettrodomestici",
    "dove": "centro",
    "nota": "Centro di raccolta, o consegna in negozio (ritiro uno contro zero per i piccoli apparecchi).",
@@ -621,6 +628,13 @@
    "nota": "",
    "nome_en": "plastic bags",
    "nota_en": ""
+  },
+  {
+   "nome": "sacchetti in bioplastica compostabile",
+   "dove": "organico",
+   "nota": "Solo se certificati compostabili (EN 13432): vanno bene per raccogliere l'umido. Nella compostiera di casa no.",
+   "nome_en": "compostable bioplastic bags",
+   "nota_en": "Only if certified compostable (EN 13432): fine for collecting food waste. Not in a home compost bin."
   },
   {
    "nome": "scarti di verdura",
