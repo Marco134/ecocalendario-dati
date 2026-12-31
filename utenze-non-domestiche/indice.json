@@ -22501,9 +22501,27 @@
           "nome": "Zona C · attività",
           "file": "comuni/san-michele-al-tagliamento/zona-zona-c.json",
           "valido_al": "2027-12-31"
+        },
+        {
+          "id": "bibione-lido-dei-pini",
+          "nome": "Bibione Centro · Lido dei Pini (Pasotto)",
+          "file": "comuni/san-michele-al-tagliamento/zona-bibione-lido-dei-pini.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "bibione-centrale",
+          "nome": "Bibione Centro · Zona centrale",
+          "file": "comuni/san-michele-al-tagliamento/zona-bibione-centrale.json",
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "bibione-cartone",
+          "nome": "Bibione Centro · Cartone da imballaggio",
+          "file": "comuni/san-michele-al-tagliamento/zona-bibione-cartone.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.gruppoveritas.it/sites/default/files/documenti/calendari/san_michele_al_tagliamento_calendario_raccolta_differenziata_2027.pdf",
+      "zone_url": "https://www.gruppoveritas.it/comune/san-michele-al-tagliamento/domestica-non-domestica/rifiuti/la-raccolta-dei-rifiuti",
       "ecocentri": "ecocentri/veritas-san-michele-al-tagliamento-und.json"
     },
     {
