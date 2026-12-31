@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-30",
+  "aggiornato": "2026-12-31",
   "gestori": [
     {
       "id": "zuwa-acquaviva-collecroce",
@@ -1952,6 +1952,34 @@
       ],
       "fonte": "https://serviziambientali.idealservice.it/comuni/vignanello",
       "verificato": "2026-12-08"
+    },
+    {
+      "id": "idealservice-barbarano-romano",
+      "nome": "Idealservice",
+      "gestori": [],
+      "comuni": [
+        "barbarano-romano"
+      ],
+      "prenota_url": null,
+      "prenotazione": false,
+      "account": null,
+      "account_en": null,
+      "telefono": "800 719744",
+      "tipo_numero": "verde",
+      "orari": "Dal lunedì al sabato dalle 8 alle 18",
+      "orari_en": "Monday to Saturday from 8 am to 6 pm",
+      "data": "comunicata",
+      "stampa": "promemoria",
+      "cartello": null,
+      "esponi_entro": null,
+      "regole": [
+        "Verificare sul sito di Idealservice le modalità di ritiro degli ingombranti. Centro di raccolta in località San Quirico."
+      ],
+      "regole_en": [
+        "Check the Idealservice website for bulky waste arrangements. The collection centre is in San Quirico."
+      ],
+      "fonte": "https://serviziambientali.idealservice.it/comuni/barbarano-romano",
+      "verificato": "2026-12-31"
     },
     {
       "id": "idealservice-vt",

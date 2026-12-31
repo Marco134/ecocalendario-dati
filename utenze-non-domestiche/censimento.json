@@ -720,10 +720,10 @@
       "provincia": "VT",
       "gestore": "Idealservice",
       "stato": "calendario_verificato",
-      "fonte": "https://serviziambientali.idealservice.it/it/comuni/barbarano-romano/calendario?tipologiaUtenza=non-domestica | https://serviziambientali.idealservice.it/it/comuni/barbarano-romano/documenti/ | https://serviziambientali.idealservice.it/api/v0/public/files?entity=documenti:file&id=13",
-      "verificato": "2026-11-26",
-      "nota": "Contattare Idealservice al 800 719 744. servizioclienti.barbaranoromano@idealservice.it",
-      "valido_al": "2026-12-31",
+      "fonte": "https://serviziambientali.idealservice.it/it/comuni/barbarano-romano/calendario?tipologiaUtenza=non-domestica | https://serviziambientali.idealservice.it/it/comuni/barbarano-romano/documenti/ | https://serviziambientali.idealservice.it/api/v0/public/files?entity=documenti:file&id=13 | https://serviziambientali.idealservice.it/comuni/barbarano-romano | https://serviziambientali.idealservice.it/comuni/barbarano-romano/calendario?tipologiaUtenza=non-domestica",
+      "verificato": "2026-12-31",
+      "nota": "Date dal calendario online del gestore. Verificati 365 giorni per il profilo UND. Solo centro urbano.",
+      "valido_al": "2027-12-31",
       "zone_und": 1
     },
     {

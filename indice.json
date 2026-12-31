@@ -2180,12 +2180,19 @@
       "zone": [
         {
           "id": "unica",
-          "nome": "Zona unica",
+          "nome": "Centro urbano",
           "file": "comuni/barbarano-romano/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "campagne",
+          "nome": "Campagne",
+          "file": "comuni/barbarano-romano/zona-campagne.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "ecocentri": "ecocentri/idealservice-barbarano-romano.json"
+      "ecocentri": "ecocentri/idealservice-barbarano-romano.json",
+      "zone_url": "https://serviziambientali.idealservice.it/comuni/barbarano-romano/calendario?tipologiaUtenza=domestica"
     },
     {
       "id": "barbaresco",

@@ -1,15 +1,20 @@
 {
+  "schema": 1,
+  "aggiornato": "2026-12-31",
+  "gestore": "Idealservice",
+  "fonte": "https://serviziambientali.idealservice.it/comuni/barbarano-romano",
   "numero_verde": "800 719744",
-  "tipo_numero": "verde",
-  "accesso": "Contattare il numero verde per i requisiti di accesso.",
-  "avviso": "",
+  "orari_numero_verde": "Lunedì–sabato 8–18",
+  "consorzio": "idealservice-vt",
+  "accesso": "Centro di raccolta per le famiglie di Barbarano Romano.",
   "centri": [
     {
       "id": "idealservice-barbarano-romano",
       "tipo": "raccolta",
       "comune": "Barbarano Romano",
       "indirizzo": "Località San Quirico",
-      "per": "domestiche",
+      "lat": 42.238993,
+      "lon": 12.092128,
       "orari": {
         "1": [
           [
@@ -30,12 +35,10 @@
           ]
         ]
       },
-      "chiuso": false,
-      "avviso": "",
-      "lat": 42.238993,
-      "lon": 12.092128,
-      "fonte": "https://serviziambientali.idealservice.it/comuni/barbarano-romano/calendario"
+      "fonte": "https://serviziambientali.idealservice.it/comuni/barbarano-romano",
+      "per": "domestiche",
+      "avviso": "Chiuso il 6 gennaio 2027."
     }
   ],
-  "fonte": "https://serviziambientali.idealservice.it/comuni/barbarano-romano"
+  "avviso": "Chiuso il 6 gennaio 2027."
 }
