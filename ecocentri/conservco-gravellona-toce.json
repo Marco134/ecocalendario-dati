@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "aggiornato": "2026-12-31",
+  "gestore": "ConSer VCO",
+  "fonte": "https://www.comune.gravellonatoce.vb.it/it-it/download/calendario-raccolta-rifiuti-2027-499677-4-206-2e95b61fbdbab1877e4826b7bb092827",
+  "numero_verde": "800 33 50 60",
+  "orari_numero_verde": "lun-ven 9-13 e 14:30-17",
+  "accesso": "Accesso per Gravellona Toce presso la piattaforma di Casale Corte Cerro. Porta la Carta Rifiuti o un documento di identità.",
+  "avviso": "Chiusi nei festivi, il 25 dicembre, il 1° gennaio, il 1° maggio, con allerta meteo arancione o rossa e nel giorno della festa patronale del comune.",
+  "consorzio": "vco",
+  "centri": [
+    {
+      "id": "vco-gravellona-toce-casale",
+      "tipo": "raccolta",
+      "comune": "Casale Corte Cerro",
+      "indirizzo": "Via Nazioni Unite 7",
+      "per": "domestiche",
+      "orari": {
+        "1": [
+          [
+            "14:00",
+            "18:00"
+          ]
+        ],
+        "2": [
+          [
+            "14:00",
+            "18:00"
+          ]
+        ],
+        "3": [
+          [
+            "14:00",
+            "18:00"
+          ]
+        ],
+        "5": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ],
+        "6": [
+          [
+            "14:00",
+            "18:00"
+          ]
+        ]
+      },
+      "chiuso": false,
+      "avviso": "Orari riservati agli utenti di Gravellona Toce.",
+      "lat": 45.9168,
+      "lon": 8.4151
+    }
+  ]
+}
