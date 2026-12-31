@@ -15323,12 +15323,19 @@
       "zone": [
         {
           "id": "unica",
-          "nome": "Raccolta ordinaria · attività",
+          "nome": "Miazzina esclusa Alpe Pala",
           "file": "comuni/miazzina/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "alpe-pala",
+          "nome": "Alpe Pala",
+          "file": "comuni/miazzina/zona-alpe-pala.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "ecocentri": "ecocentri/conser-vco-und-miazzina.json"
+      "ecocentri": "ecocentri/conser-vco-und-miazzina.json",
+      "zone_url": "https://www.conservco.it/it/comuni-serviti/miazzina/"
     },
     {
       "id": "militello-in-val-di-catania",
