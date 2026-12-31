@@ -3,10 +3,10 @@
  "comune": "Cannero Riviera",
  "provincia": "VB",
  "gestore": "ConSer VCO",
- "zona": "Raccolta ordinaria · attività",
+ "zona": "Porta a porta · escluse Donego e Oggiogno",
  "valido_dal": "2026-11-26",
- "valido_al": "2026-12-31",
- "fonte": "https://www.conservco.it/media/348978/cannero-riviera-2026-rev-1.pdf | https://www.conservco.it/it/comuni-serviti/cannero-riviera/ | https://www.conservco.it/media/23035/cannero-riviera-2023-scheda-operativa-definitiva-22set23.pdf | https://www.conservco.it/media/23234/carta-della-qualit%C3%A0-del-servizio-di-raccolta-trasporto-e-spazzamento-conser-vco-ed2-rev0.pdf",
+ "valido_al": "2027-12-31",
+ "fonte": "https://www.conservco.it/media/348978/cannero-riviera-2026-rev-1.pdf | https://www.conservco.it/it/comuni-serviti/cannero-riviera/ | https://www.conservco.it/media/23035/cannero-riviera-2023-scheda-operativa-definitiva-22set23.pdf | https://www.conservco.it/media/23234/carta-della-qualit%C3%A0-del-servizio-di-raccolta-trasporto-e-spazzamento-conser-vco-ed2-rev0.pdf | https://comune.canneroriviera.vb.it/wp-content/uploads/2026/12/Calendario-raccolta-differenziata-2027.pdf",
  "raccolte": {
   "2026-11-26": [
    "organico"
@@ -25,10 +25,534 @@
   ],
   "2026-12-31": [
    "organico"
+  ],
+  "2027-01-04": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-01-07": [
+   "organico"
+  ],
+  "2027-01-11": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-01-14": [
+   "organico"
+  ],
+  "2027-01-18": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-01-21": [
+   "organico"
+  ],
+  "2027-01-25": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-01-28": [
+   "organico"
+  ],
+  "2027-02-01": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-02-04": [
+   "organico"
+  ],
+  "2027-02-08": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-02-11": [
+   "organico"
+  ],
+  "2027-02-15": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-02-18": [
+   "organico"
+  ],
+  "2027-02-22": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-02-25": [
+   "organico"
+  ],
+  "2027-03-01": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-03-04": [
+   "organico"
+  ],
+  "2027-03-08": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-03-11": [
+   "organico"
+  ],
+  "2027-03-15": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-03-18": [
+   "organico"
+  ],
+  "2027-03-22": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-03-25": [
+   "organico"
+  ],
+  "2027-03-29": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-04-01": [
+   "organico"
+  ],
+  "2027-04-05": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-04-08": [
+   "organico"
+  ],
+  "2027-04-12": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-04-15": [
+   "organico"
+  ],
+  "2027-04-19": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-04-22": [
+   "organico"
+  ],
+  "2027-04-26": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-04-29": [
+   "organico"
+  ],
+  "2027-05-03": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-05-06": [
+   "organico"
+  ],
+  "2027-05-10": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-05-13": [
+   "organico"
+  ],
+  "2027-05-17": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-05-20": [
+   "organico"
+  ],
+  "2027-05-24": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-05-27": [
+   "organico"
+  ],
+  "2027-05-31": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-06-03": [
+   "organico"
+  ],
+  "2027-06-07": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-06-10": [
+   "organico"
+  ],
+  "2027-06-14": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-06-17": [
+   "organico"
+  ],
+  "2027-06-21": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-06-24": [
+   "organico"
+  ],
+  "2027-06-28": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-07-01": [
+   "organico"
+  ],
+  "2027-07-05": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-07-08": [
+   "organico"
+  ],
+  "2027-07-12": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-07-15": [
+   "organico"
+  ],
+  "2027-07-19": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-07-22": [
+   "organico"
+  ],
+  "2027-07-26": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-07-29": [
+   "organico"
+  ],
+  "2027-08-02": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-08-05": [
+   "organico"
+  ],
+  "2027-08-09": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-08-12": [
+   "organico"
+  ],
+  "2027-08-16": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-08-19": [
+   "organico"
+  ],
+  "2027-08-23": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-08-26": [
+   "organico"
+  ],
+  "2027-08-30": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-09-02": [
+   "organico"
+  ],
+  "2027-09-06": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-09-09": [
+   "organico"
+  ],
+  "2027-09-13": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-09-16": [
+   "organico"
+  ],
+  "2027-09-20": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-09-23": [
+   "organico"
+  ],
+  "2027-09-27": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-09-30": [
+   "organico"
+  ],
+  "2027-10-04": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-10-07": [
+   "organico"
+  ],
+  "2027-10-11": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-10-14": [
+   "organico"
+  ],
+  "2027-10-18": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-10-21": [
+   "organico"
+  ],
+  "2027-10-25": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-10-28": [
+   "organico"
+  ],
+  "2027-11-01": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-11-04": [
+   "organico"
+  ],
+  "2027-11-08": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-11-11": [
+   "organico"
+  ],
+  "2027-11-15": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-11-18": [
+   "organico"
+  ],
+  "2027-11-22": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-11-25": [
+   "organico"
+  ],
+  "2027-11-29": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-12-02": [
+   "organico"
+  ],
+  "2027-12-06": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-12-09": [
+   "organico"
+  ],
+  "2027-12-13": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-12-16": [
+   "organico"
+  ],
+  "2027-12-20": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-12-23": [
+   "organico"
+  ],
+  "2027-12-27": [
+   "sfalci",
+   "organico",
+   "carta",
+   "plastica",
+   "indifferenziato"
+  ],
+  "2027-12-30": [
+   "organico"
   ]
  },
  "note": [
-  "Ambito UND indicato nel calendario comunale."
+  "Ambito delle utenze indicato nella scheda operativa ConSer VCO di Cannero Riviera, paragrafo 1.2.1.",
+  "Vetro nelle campane stradali. Per il verde massimo 5 sacchi o fascine. A Donego e Oggiogno selezionare la zona con cassonetti.",
+  "Per gli extra di ristoranti e alimentari il Comune comunica un calendario a parte agli interessati. Qui sono riportati solo i turni ordinari.",
+  "Ritiri festivi indicati nel calendario 2027 di Cannero Riviera il 29/03 (sfalci, organico, carta, plastica, indifferenziato), 04/10 (sfalci, organico, carta, plastica, indifferenziato), 01/11 (sfalci, organico, carta, plastica, indifferenziato)."
  ],
- "esposizione": "Esponi i rifiuti entro le 6 del giorno di raccolta. Gli scarti vegetali hanno giorni per frazione: vedi il calendario del gestore. Info: numero verde 800 33 50 60."
+ "esposizione": "Esporre dalle 22 della sera precedente e prima del passaggio degli addetti, inizio servizio alle 6.",
+ "esposizione_entro": "06:00"
 }

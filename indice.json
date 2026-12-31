@@ -5455,11 +5455,18 @@
       "zone": [
         {
           "id": "unica",
-          "nome": "Zona unica",
+          "nome": "Porta a porta · escluse Donego e Oggiogno",
           "file": "comuni/cannero-riviera/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "donego-oggiogno",
+          "nome": "Donego e Oggiogno · cassonetti stradali",
+          "file": "comuni/cannero-riviera/zona-donego-oggiogno.json",
+          "valido_al": "2027-12-31"
         }
-      ]
+      ],
+      "zone_url": "https://comune.canneroriviera.vb.it/wp-content/uploads/2026/12/Calendario-raccolta-differenziata-2027.pdf"
     },
     {
       "id": "canneto-sull-oglio",
