@@ -9349,12 +9349,19 @@
       "zone": [
         {
           "id": "unica",
-          "nome": "Raccolta ordinaria · attività",
+          "nome": "Capoluogo",
           "file": "comuni/cossogno/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "cicogna-ungiasca",
+          "nome": "Cicogna e Ungiasca",
+          "file": "comuni/cossogno/zona-cicogna-ungiasca.json",
+          "valido_al": "2027-12-31"
         }
       ],
-      "ecocentri": "ecocentri/conser-vco-und-cossogno.json"
+      "ecocentri": "ecocentri/conser-vco-und-cossogno.json",
+      "zone_url": "https://www.comune.cossogno.vb.it/portals/2226/SiscomArchivio/6/calendario%20raccolta%20rifiuti%20cossogno%202027.pdf"
     },
     {
       "id": "costa-masnaga",
