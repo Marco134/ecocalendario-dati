@@ -1,61 +1,41 @@
 [
  {
-  "regione": "Lazio",
-  "gestore": "Progetto Ambiente SpA",
-  "comuni": 1,
-  "trovati": [
-   {
-    "url": "https://www.progettoambientespa.it/wp-content/uploads/2026/09/CALENDARI-RACCOLTA-DOMICILIARE-DAL-01-09-AL-29-02-2027-ZONA-1.pdf",
-    "motivo": "Visualizza il calendario della raccolta Porta a Porta della ZONA 1",
-    "nuovo": true
-   },
-   {
-    "url": "https://www.progettoambientespa.it/wp-content/uploads/2026/09/CALENDARI-RACCOLTA-DOMICILIARE-DAL-01-09-AL-29-02-2027-ZONA-2.pdf",
-    "motivo": "Visualizza il calendario della raccolta Porta a Porta della ZONA 2",
-    "nuovo": true
-   },
-   {
-    "url": "https://www.progettoambientespa.it/wp-content/uploads/2026/09/CALENDARI-RACCOLTA-DOMICILIARE-DAL-01-09-AL-29-02-2027-ZONA-3.pdf",
-    "motivo": "Visualizza il calendario della raccolta Porta a Porta della ZONA 3",
-    "nuovo": true
-   }
-  ]
- },
- {
-  "regione": "Lombardia",
-  "gestore": "Val Cavallina Servizi",
-  "comuni": 2,
-  "trovati": [
-   {
-    "url": "http://www.vcsonline.it/wp-content/uploads/2022/10/calendario-raccolta-2027_GRONE.pdf",
-    "motivo": "NOVITÀ – Calendario raccolte e orari 2027 – Grone Capoluogo",
-    "nuovo": false
-   },
-   {
-    "url": "https://www.vcsonline.it/wp-content/uploads/2026/12/Calendario_2027_Grone_Frazioni_PROVVISORIO_Gennaio.pdf",
-    "motivo": "NOVITÀ – Calendario raccolte e orari 2027 – Grone Frazioni (PROVVISORIO, solo pe",
-    "nuovo": false
-   }
-  ]
- },
- {
-  "regione": "Umbria",
-  "gestore": "TSA Trasimeno Servizi Ambientali",
+  "regione": "Puglia",
+  "gestore": "Navita",
   "comuni": 9,
   "trovati": [
    {
-    "url": "https://www.tsaweb.it/MC-API/Risorse/StreamRisorsa.ashx?guid=0d50a808-6477-45e7-937e-c25e7d728114",
-    "motivo": "Calendario Panicale 2027",
+    "url": "https://www.navita.it/wp-content/uploads/2026/12/Gioia-del-Colle-Calendario-Case-Sparse-_ITA-ENG_2027.pdf",
+    "motivo": "link con 2027",
+    "nuovo": false
+   }
+  ]
+ },
+ {
+  "regione": "Puglia",
+  "gestore": "Teknoservice S.r.l.",
+  "comuni": 11,
+  "trovati": [
+   {
+    "url": "https://teknoserviceitalia.b-cdn.net/wp-content/uploads/2026/12/Comune-di-Altamura-Programma-mensile-sfalcio-erba-Gennaio-2027.pdf",
+    "motivo": "SCARICA",
     "nuovo": true
    },
    {
-    "url": "https://www.tsaweb.it/MC-API/Risorse/StreamRisorsa.ashx?guid=de44e191-e534-4544-851f-09e87d720ba9",
-    "motivo": "Calendario Corciano 2027",
+    "url": "https://teknoserviceitalia.b-cdn.net/wp-content/uploads/2026/12/Comune-di-Altamura-Programma-Mensile-Lavaggio-Strade-Gennaio-2027.pdf",
+    "motivo": "SCARICA",
     "nuovo": true
-   },
+   }
+  ]
+ },
+ {
+  "regione": "Puglia",
+  "gestore": "AMIU Trani",
+  "comuni": 1,
+  "trovati": [
    {
-    "url": "https://www.tsaweb.it/MC-API/Risorse/StreamRisorsa.ashx?guid=9750805d-33b0-4d46-9a13-8717a8bfd2fa",
-    "motivo": "Calendario Corciano Condomini MASTELLI 2027",
+    "url": "https://amiutrani.it/comunicati-stampa/avviso-amiu-venerdi-25-dicembre-2026-e-venerdi-1-gennaio-2027-il-centro-comunale-di-raccolta-in-via-finanzieri-sara-aperto-solo-di-mattina/",
+    "motivo": "link con 2027",
     "nuovo": true
    }
   ]
