@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informativa sulla privacy - Eco Calendario</title>
+<style>
+body{margin:0;background:#F1F4F6;color:#1B1F23;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+main{max-width:720px;margin:0 auto;padding:32px 20px 56px}
+h1{font-size:28px;line-height:1.2;margin:0 0 8px}
+h2{font-size:18px;margin:28px 0 6px}
+p{margin:0 0 12px}
+a{color:#14324A}
+@media (prefers-color-scheme: dark){body{background:#0E1822;color:#F2F5F7}a{color:#F59E0B}}
+</style>
+</head>
+<body>
+<main>
+<h1>Informativa sulla privacy - Eco Calendario</h1>
+<p>Ultimo aggiornamento: 31 dicembre 2026</p>
+<p>Eco Calendario è un&#x27;app (con la relativa skill Alexa e una versione web) che mostra il calendario della raccolta dei rifiuti del comune scelto dall&#x27;utente.</p>
+<h2>Titolare del trattamento</h2>
+<p>Marco Polimanti<br>Contatto: <a href="mailto:info.ecocalendario@gmail.com">info.ecocalendario@gmail.com</a></p>
+<h2>Dati raccolti</h2>
+<p>L&#x27;app non richiede registrazione e non raccoglie dati personali. Non contiene strumenti di analisi. Per gli annunci della versione gratuita vedi la sezione &quot;Pubblicità&quot;.</p>
+<h2>Dati conservati sul dispositivo</h2>
+<p>Le scelte dell&#x27;utente (comune, zona, nomi degli indirizzi, orari dei promemoria, tema) restano salvate solo sul dispositivo e non vengono trasmesse. Si cancellano disinstallando l&#x27;app.</p>
+<h2>Connessioni a Internet</h2>
+<p>L&#x27;app scarica i calendari e l&#x27;elenco dei rifiuti da un sito ospitato su GitHub Pages. Come per ogni sito web, il fornitore dell&#x27;hosting (GitHub, Inc.) può registrare dati tecnici della connessione, come l&#x27;indirizzo IP, secondo la propria informativa.</p>
+<h2>Pubblicità</h2>
+<p><strong>App Android.</strong> La versione gratuita mostra annunci di Google AdMob. Per mostrarli e misurarli Google può trattare l&#x27;ID pubblicità del dispositivo, l&#x27;indirizzo IP e dati sull&#x27;interazione con gli annunci. Al primo avvio della pubblicità l&#x27;app chiede il consenso; la scelta si può cambiare dalle preferenze sulla pubblicità dell&#x27;app. Con Premium gli annunci non vengono mostrati.</p>
+<p><strong>Versione web.</strong> Oggi non mostra annunci. Quando saranno attivi, saranno forniti da Google AdSense, che può usare cookie o tecnologie simili: prima verrà chiesto il consenso con un messaggio dedicato.</p>
+<p>Come Google usa questi dati: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+<h2>Versione web</h2>
+<p>La versione web (ecocalendario-app.web.app) non richiede registrazione. Il comune e la zona scelti restano salvati solo nel browser e si cancellano eliminando i dati del sito. Le pagine sono ospitate da Google Firebase Hosting e i calendari da GitHub Pages: questi fornitori possono registrare dati tecnici della connessione, come l&#x27;indirizzo IP, secondo le proprie informative.</p>
+<h2>Richiesta di un nuovo comune</h2>
+<p>Se l&#x27;utente usa la funzione &quot;Richiedi il tuo comune&quot;, l&#x27;app apre il programma di posta del dispositivo con un messaggio precompilato. L&#x27;invio è volontario. L&#x27;indirizzo email del mittente e il contenuto del messaggio vengono usati solo per gestire la richiesta e rispondere.</p>
+<h2>Notifiche</h2>
+<p>I promemoria, compresi quelli del ritiro ingombranti, sono generati dal dispositivo stesso: non passano da server esterni.</p>
+<h2>Fotocamera: codice a barre e foto</h2>
+<p>Nella sezione &quot;Dove lo butto?&quot; l&#x27;app usa la fotocamera solo quando l&#x27;utente lo chiede.</p>
+<p><strong>Foto di un rifiuto.</strong> La foto, ridotta e compressa, viene inviata al servizio dell&#x27;app (Cloudflare Workers) e da questo a Google Gemini (servizio a pagamento di Google), che indica di che oggetto si tratta e in quale raccolta va. La foto non viene salvata né dal servizio dell&#x27;app né usata da Google per addestrare i propri modelli; serve solo a produrre la risposta. Insieme alla foto viene inviato un codice casuale generato dall&#x27;app al primo uso (non legato a nome, account o telefono), usato solo per contare le foto e applicare il limite giornaliero e mensile. Per ogni codice il servizio conserva solo il numero di foto fatte per giorno, per il tempo necessario ad applicare il limite.</p>
+<p><strong>Codice a barre.</strong> L&#x27;app invia il numero del codice ai database pubblici Open Food Facts, Open Beauty Facts e Open Products Facts per conoscere i materiali della confezione, e al servizio dell&#x27;app per sapere se lo stesso prodotto è già stato riconosciuto con una foto. Se un prodotto non trovato viene poi riconosciuto con la foto, il servizio conserva solo l&#x27;abbinamento tra numero del codice e risposta (per esempio &quot;lattina → metalli&quot;), senza foto e senza dati dell&#x27;utente, per rispondere più velocemente agli utenti successivi.</p>
+<p><strong>Conservazione.</strong> Le foto dei rifiuti non vengono conservate. I contatori delle foto, gli invii dei calendari e ogni altro dato legato al codice casuale del dispositivo vengono cancellati automaticamente entro 90 giorni; le pagine dei calendari entro 30 giorni.</p>
+<h2>Calendari inviati con foto o PDF</h2>
+<p>Con la funzione &quot;Carica il calendario&quot; l&#x27;utente può inviare le foto o il PDF dell&#x27;ecocalendario del proprio comune, insieme al nome del comune e alla zona. Le pagine vengono lette da Google Gemini (servizio a pagamento di Google, senza uso dei dati per l&#x27;addestramento) per ricavarne date e tipi di raccolta. Le pagine sono conservate sul servizio dell&#x27;app per un massimo di 30 giorni, perché lo sviluppatore possa verificare il calendario prima di renderlo disponibile a tutti gli utenti del comune; durante la verifica sono consultabili tramite un collegamento non pubblicato. Insieme alle pagine viene registrato il codice casuale del dispositivo, usato solo per mostrare all&#x27;utente lo stato del suo invio e per limitare il numero di invii. Si raccomanda di fotografare solo il calendario, senza persone o altri dati personali.</p>
+<h2>Ritiro ingombranti</h2>
+<p>La sezione &quot;Ritiro ingombranti&quot; mostra regole e contatti del gestore del comune e permette di aprire, dentro l&#x27;app, la pagina ufficiale di prenotazione del gestore. Eco Calendario non è affiliato ai gestori: la prenotazione avviene direttamente sul loro sito e secondo la loro informativa.</p>
+<p><strong>Compilazione dei moduli.</strong> I dati inseriti nel modulo del gestore (nome, codice fiscale, telefono, email, indirizzo) passano solo tra il dispositivo e il sito del gestore. Se l&#x27;utente usa la compilazione automatica di Android (per esempio i dati e le password salvati con Google), il servizio è fornito da Google: Eco Calendario non vede né salva questi valori.</p>
+<p><strong>Salvataggio della prenotazione.</strong> Solo quando l&#x27;utente tocca &quot;Salva la prenotazione&quot;, l&#x27;app legge il testo della pagina aperta in quel momento e ne ricava numero di prenotazione, data, fascia oraria, modalità di ritiro ed elenco degli oggetti. La lettura avviene sul dispositivo; nome, codice fiscale, telefono, email e indirizzo non vengono letti né salvati. La prenotazione e la lista degli oggetti restano solo sul dispositivo e servono per i promemoria e per stampare il cartello o la conferma con il servizio di stampa di Android.</p>
+<p><strong>Conferma incollata o condivisa.</strong> L&#x27;utente può incollare o condividere con l&#x27;app il testo della conferma ricevuta dal gestore. Se il formato è riconosciuto, la lettura avviene sul dispositivo. Altrimenti, su richiesta dell&#x27;utente, prima dell&#x27;invio il dispositivo elimina le righe con nome, codice fiscale, telefono, email e indirizzo; il testo rimanente viene inviato al servizio dell&#x27;app e a Google Gemini solo per ricavare numero, data e oggetti, e non viene conservato.</p>
+<h2>Diario esposizioni (tariffa puntuale)</h2>
+<p>Con l&#x27;opzione &quot;Tariffa puntuale dei rifiuti&quot; (attiva da sola nei comuni con tariffa puntuale noti all&#x27;app, oppure scelta dall&#x27;utente) l&#x27;app permette di tenere un diario personale delle esposizioni del mastello dell&#x27;indifferenziato. Il codice del mastello (per esempio quello stampato sulla targa) può essere letto con la fotocamera: il riconoscimento del testo avviene sul dispositivo e la foto non viene inviata né salvata. Codice del mastello e diario (data e ora di ogni esposizione) restano solo sul dispositivo; le esposizioni di ogni anno vengono cancellate automaticamente il 31 dicembre dell&#x27;anno successivo. Il diario è un promemoria personale: fa fede il conteggio del gestore.</p>
+<p>Per cambiare il codice del mastello l&#x27;app invia al servizio dell&#x27;app una richiesta di reset con il solo codice casuale del dispositivo, senza il codice del mastello; il servizio conserva solo il numero di richieste per giorno, cancellato entro 90 giorni.</p>
+<h2>Segnala mancato ritiro</h2>
+<p>Il pulsante «Segnala mancato ritiro» mostra il numero verde e, se esiste, il modulo online ufficiale del gestore della raccolta; il modulo si apre dentro l&#x27;app ed è un sito del gestore, con la sua informativa. Dopo aver scelto il ritiro saltato, quando chiami o apri il modulo l&#x27;app invia al servizio un conteggio statistico con soli comune, zona, tipo di raccolta, giorno e fascia oraria (mattina, pomeriggio, sera o notte). Non vengono inviati nome, indirizzo, numero di telefono né il codice casuale del dispositivo, e l&#x27;indirizzo IP non viene salvato. Il conteggio non sostituisce il reclamo al gestore. Se manca la rete il conteggio resta sul telefono fino a 48 ore. I dati vengono mostrati al Comune interessato come conteggi per giorno, zona e raccolta, senza alcun dato che identifichi chi ha segnalato, e vengono cancellati dopo 24 mesi.</p>
+<h2>Segnala un errore al Comune</h2>
+<p>Nei Comuni che gestiscono il calendario con Eco Calendario puoi segnalare una data sbagliata. Viene inviata solo la nota che scrivi (al massimo 300 caratteri), con comune e zona; si raccomanda di non inserire dati personali. Le note sono visibili al Comune per 90 giorni e vengono cancellate dopo 24 mesi.</p>
+<h2>Questionario facoltativo</h2>
+<p>L&#x27;app può proporre, dopo alcuni giorni di utilizzo, un breve questionario facoltativo. Le risposte vengono inviate al servizio dell&#x27;app insieme al comune selezionato, alla versione dell&#x27;app, ai giorni di utilizzo e al codice casuale del dispositivo (usato solo per evitare risposte doppie). Non vengono richiesti nome, email o altri dati personali: si raccomanda di non inserirli nei campi di testo libero. Le risposte servono solo a migliorare l&#x27;app e vengono cancellate entro 12 mesi.</p>
+<h2>Skill Alexa</h2>
+<p>La skill Alexa &quot;Eco Calendario&quot; (nome di invocazione &quot;ritiro rifiuti&quot;) salva il comune e la zona scelti dall&#x27;utente, la preferenza sui promemoria e gli identificativi dei promemoria creati. Questi dati sono associati all&#x27;identificativo anonimo che Amazon assegna a ogni utente della skill: la skill non riceve nome, indirizzo email, numero di telefono né posizione del dispositivo. I dati sono conservati sui server Amazon Web Services usati da Alexa (regione UE) e servono solo a rispondere alle domande e a creare i promemoria.</p>
+<p>I promemoria vengono creati tramite il servizio Promemoria di Alexa solo se l&#x27;utente lo chiede e concede il permesso nell&#x27;app Alexa; si possono cancellare in qualsiasi momento dall&#x27;app Alexa o dicendo &quot;disattiva i promemoria&quot;. Le richieste vocali sono gestite da Amazon secondo la propria informativa. Per cancellare i dati salvati dalla skill si può scrivere all&#x27;indirizzo di contatto.</p>
+<h2>Acquisti</h2>
+<p>Eventuali acquisti sono gestiti dallo store (Google Play) secondo le sue condizioni. L&#x27;app non riceve né conserva dati di pagamento. Prezzo, prova gratuita, disdetta e rimborsi dell&#x27;abbonamento Premium sono descritti nelle <a href="termini.html">Condizioni d&#x27;uso e abbonamento</a>.</p>
+<h2>Diritti dell&#x27;utente</h2>
+<p>Per qualsiasi domanda sui dati o per esercitare i diritti previsti dal Regolamento (UE) 2016/679 si può scrivere all&#x27;indirizzo di contatto.</p>
+<h2>Modifiche</h2>
+<p>Eventuali modifiche a questa informativa saranno pubblicate su questa pagina.</p>
+</main>
+</body>
+</html>

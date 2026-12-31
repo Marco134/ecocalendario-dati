@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eco Calendario Web</title>
+<meta name="description" content="Scegli il tuo comune e scopri quale bidone esporre stasera, dal telefono e senza installare niente.">
+<meta name="google-adsense-account" content="ca-pub-5925652353647548">
+<meta name="theme-color" content="#F1F4F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1822" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Eco Calendario">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="../sito/icona.png">
+<link rel="icon" href="../sito/icona.png">
+<style>
+@font-face{font-family:Titoli;src:url(../sito/titoli.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:light dark;--sfondo:light-dark(#F1F4F6,#0E1822);--scheda:light-dark(#fff,#182635);--testo:light-dark(#1B1F23,#F2F5F7);--debole:light-dark(#4A5560,#A9B8C6);--linea:light-dark(#E3E7EA,#2A3B4D);--pannello:light-dark(#14324A,#1D4263);--accento:light-dark(#14324A,#F59E0B)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;margin:0}
+[hidden]{display:none!important}
+body{background:var(--sfondo);color:var(--testo);font:17px/1.45 system-ui,-apple-system,Roboto,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+main,header{max-width:640px;margin:0 auto}
+main{padding:4px 16px max(40px,env(safe-area-inset-bottom))}
+h1,h2{font-family:Titoli,system-ui,sans-serif;line-height:1.1}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;min-height:44px;text-align:left}
+:focus-visible{outline:3px solid #F59E0B;outline-offset:2px}
+header{display:flex;align-items:center;gap:10px;padding:max(12px,env(safe-area-inset-top)) 16px 10px}
+header img{width:36px;height:36px;border-radius:10px}
+header h1{font-size:19px;flex:1;white-space:nowrap}
+header button,.link{color:var(--accento);font-weight:600;font-size:15px}
+.scheda{background:var(--scheda);border-radius:22px;padding:16px;margin-top:12px}
+.piccolo{font-size:14px;color:var(--debole)}
+.sezione{font:600 15px/1.3 system-ui,sans-serif;color:var(--debole);margin:24px 4px 8px}
+.primario{display:block;width:100%;background:#F59E0B;color:#1B1F23;border-radius:99px;padding:13px 18px;text-align:center;font-weight:700}
+.campo{width:100%;min-height:50px;font-size:17px;border:1.5px solid var(--linea);border-radius:14px;background:var(--scheda);padding:10px 14px}
+.riga{display:flex;align-items:center;gap:12px;width:100%;padding:12px 0;border-top:1px solid var(--linea)}
+.riga:first-child,label.riga{border-top:0}label.riga{padding:16px}.link{padding:0}
+.riga b{display:block;font-weight:600}
+.riga>span:last-child{flex:1}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><img src="../sito/icona.png" alt=""><h1>Eco Calendario</h1><button id="cambia" hidden>Cambia comune</button></header>
+<main>
+<style>
+#scelta h2{font-size:32px;margin:14px 0 8px}
+#scelta label{display:block;font-weight:600;margin:18px 0 6px}
+#risultati{padding-block:4px}
+</style>
+<section id="scelta" hidden>
+  <h2>Di quale comune sei?</h2>
+  <p class="piccolo">Lo ricordiamo su questo telefono, senza registrazione.</p>
+  <div class="scheda"><b>Per ora su iPhone c’è la versione web</b><p class="piccolo">È tutta gratuita, senza funzioni Premium. A breve arriverà anche l’app per iPhone.</p></div>
+  <label for="cerca-comune">Comune</label>
+  <input class="campo" id="cerca-comune" type="search" autocomplete="off" placeholder="Per esempio Castiglione Torinese">
+  <div class="scheda" id="risultati" hidden></div>
+  <div class="scheda" id="nota-comune">
+    <b id="quanti">Comuni disponibili</b>
+    <p class="piccolo">Se il tuo manca, mandaci il calendario del gestore a info.ecocalendario@gmail.com.</p>
+  </div>
+</section>
+<style>
+#stasera{background:var(--pannello);color:#fff;border-radius:26px;padding:20px;margin-top:10px}
+#stasera p{color:#C9D6E2}
+#stasera h2{font-size:clamp(30px,9vw,42px);margin:4px 0 8px}
+.bidoni{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0 4px}
+.bidoni figure{background:#fff;color:#1B1F23;border-radius:18px;padding:12px 10px 10px;flex:1 1 92px;max-width:150px;text-align:center;font-weight:600;font-size:14px;line-height:1.2}
+.bidoni svg{display:block;width:62px;height:62px;margin:0 auto 6px}
+#luogo{margin:6px 4px 0;font-weight:600;color:var(--debole);font-size:15px}
+#settimana{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+#settimana div{background:var(--scheda);border-radius:14px;padding:8px 2px;text-align:center;font-size:13px;min-height:108px}
+#settimana .oggi{outline:2.5px solid #F59E0B}
+#settimana b{display:block;font-size:17px}
+#settimana svg{width:24px;height:24px;display:block;margin:2px auto}
+#prossimi{padding-block:4px}
+#prossimi .riga>svg{width:32px;height:32px}
+.mini{display:flex;flex-wrap:wrap;gap:2px;width:34px;flex:none}.mini svg{width:32px;height:32px}
+.apri{display:flex;align-items:center;gap:14px;width:100%}
+.apri i{flex:none;width:44px;height:44px;border-radius:14px;background:#F59E0B;color:#1B1F23;display:grid;place-items:center;font:700 25px Titoli,sans-serif}
+.apri span{flex:1}.apri b{display:block}
+</style>
+<section id="casa" hidden>
+  <p id="luogo"></p>
+  <div id="avviso" class="scheda" hidden></div>
+  <div id="stasera"></div>
+  <div id="con-calendario">
+    <h3 class="sezione">I prossimi 7 giorni</h3>
+    <div id="settimana"></div>
+  </div>
+  <button class="scheda apri" id="apri-dove"><i>?</i><span><b>Dove lo butto?</b><small class="piccolo">Cerca un rifiuto e scopri in quale bidone va</small></span></button>
+  <div id="lista"><h3 class="sezione">Prossimi ritiri</h3><div class="scheda" id="prossimi"></div></div>
+  <label class="scheda riga" id="abbonamento" hidden><input type="checkbox" id="sfalci" style="width:24px;height:24px;flex:none"><span><b>Ho il servizio a pagamento</b><span class="piccolo" id="testo-abb"></span></span></label>
+  <div class="scheda" id="nota-iphone">
+    <b>Per ora su iPhone c’è la versione web</b>
+    <p class="piccolo">È tutta gratuita, senza funzioni Premium. A breve arriverà anche l’app per iPhone.</p>
+    <button class="link" id="come">Mettila nella schermata Home</button>
+    <ol id="passi" class="piccolo" hidden style="padding-left:20px">
+      <li>Apri questa pagina con Safari.</li>
+      <li>Tocca Condividi, il quadrato con la freccia verso l’alto.</li>
+      <li>Scegli «Aggiungi alla schermata Home» e conferma.</li>
+    </ol>
+  </div>
+  <p class="piccolo" id="fondo" style="text-align:center;margin-top:22px"></p>
+</section>
+<style>
+#dove h2{font-size:32px;margin:4px 0 12px}
+#voci{padding-block:4px}
+#voci svg{width:36px;height:36px;flex:none}
+</style>
+<section id="dove" hidden>
+  <button class="link" id="indietro">‹ Torna al calendario</button>
+  <h2>Dove lo butto?</h2>
+  <input class="campo" id="cerca-rifiuto" type="search" autocomplete="off" aria-label="Cosa devi buttare?" placeholder="Pile, tetrapak, scontrini…">
+  <div class="scheda" id="voci"></div>
+  <p class="piccolo" id="avviso-rifiuti" style="margin:14px 4px"></p>
+</section>
+<p id="errore" class="scheda" hidden></p>
+<p class="piccolo" style="text-align:center;margin-top:18px"><a href="../privacy.html" style="color:inherit">Privacy</a> · <a href="../termini.html" style="color:inherit">Condizioni</a> · <a href="../fonti.html" style="color:inherit">Fonti</a></p>
+</main>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+// Stessi file letti dall'app: quando si aggiorna un calendario, si aggiorna anche qui.
+const DATI='https://marco134.github.io/ecocalendario-dati/';
+const NOMI={organico:'organico',carta:'carta',vetro:'vetro',plastica:'plastica',indifferenziato:'indifferenziato',sfalci:'sfalci',lattine:'lattine'};
+const COLORI={organico:'#8B5E3C',carta:'#E0A800',vetro:'#1F6FB2',plastica:'#2AA7DF',indifferenziato:'#6B7280',sfalci:'#3A9B4B',lattine:'#8A939E'};
+const GIORNI=['domenica','lunedì','martedì','mercoledì','giovedì','venerdì','sabato'];
+const MESI=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mai=s=>s?s[0].toUpperCase()+s.slice(1):s;
+const piano=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’`]/g,"'");
+const chiave=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const data=k=>{const[a,m,g]=k.split('-').map(Number);return new Date(a,m-1,g)};
+const piu=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+const lunga=d=>`${GIORNI[d.getDay()]} ${d.getDate()} ${MESI[d.getMonth()]}`;
+const memoria={leggi(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}},salva(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const file={};
+const prendi=p=>file[p]??=fetch(DATI+p).then(r=>{if(!r.ok)throw Error(p);return r.json()}).catch(e=>{delete file[p];throw e});
+let indice,comune,zona,cal,rifiuti;
+
+const gestore=t=>indice.regole[comune?.r]?.tipi?.[t]??{};
+const nome=t=>{const n=gestore(t).nome;return n?n[0].toLowerCase()+n.slice(1):NOMI[t]??t};
+const colore=t=>{const c=gestore(t).colore;return /^#[0-9a-f]{6}$/i.test(c??'')?c:COLORI[t]??'#4A5560'};
+let nb=0;
+const bidone=(t,c=colore(t))=>{const id='b'+nb++,corpo='M9 14H31L29 33Q29 36 26 36H14Q11 36 11 33Z';
+  let r='';if(t==='lattine'){for(let x=-30;x<40;x+=6)r+=`M${x} 40L${x+30} 10`;r=`<clipPath id="${id}"><path d="${corpo}"/></clipPath><path clip-path="url(#${id})" d="${r}" stroke="#fff" stroke-width="2.2"/>`}
+  return `<svg viewBox="0 0 40 40" aria-hidden="true"><g fill="${c}"><rect x="15" y="4" width="10" height="4" rx="2"/><rect x="6" y="7.5" width="28" height="5" rx="2"/><path d="${corpo}"/></g>${r}</svg>`};
+const elenco=l=>{const n=l.map(nome);return n.length<2?n.join(''):n.slice(0,-1).join(', ')+' e '+n.at(-1)};
+const pagati=()=>cal.a_pagamento??[];
+const ritiro=k=>(cal.raccolte[k]??[]).filter(t=>!pagati().includes(t)||memoria.leggi('eco-pagamento'));
+const note=k=>(cal.eccezioni??[]).filter(e=>e.data===k&&(!pagati().includes(e.raccolta)||memoria.leggi('eco-pagamento'))).map(e=>e.tipo==='spostato'?`${mai(nome(e.raccolta))}: spostato da ${lunga(data(e.da))}`:`${mai(nome(e.raccolta))}: non passa (festività)`);
+const mostra=v=>{for(const s of['scelta','casa','dove'])$(s).hidden=s!==v;$('cambia').hidden=v!=='casa';$('errore').hidden=true;scrollTo(0,0)};
+const sbaglio=t=>{$('errore').textContent=t;$('errore').hidden=false};
+
+function disegna(){
+  nb=0;
+  const ora=new Date,oggi=piu(ora,0),[h,m]=(cal.esposizione_entro??'06:00').split(':').map(Number);
+  const mattina=ora.getHours()*60+ora.getMinutes()<h*60+m;
+  const g=mattina?oggi:piu(oggi,1),k=chiave(g),tipi=ritiro(k),fine=data(cal.valido_al);
+  const vuoto=!!(cal.info||cal.web),scaduto=chiave(oggi)>cal.valido_al&&!vuoto;
+  const copre=x=>x<=cal.valido_al&&(!cal.valido_dal||x>=cal.valido_dal);
+  const futuri=Object.keys(cal.raccolte).filter(x=>x>k&&ritiro(x).length).sort().slice(0,10);
+  const unica=/unica|intero/i.test(zona[1])||zona[0]==='unica';
+  $('luogo').textContent=comune.n+(unica?'':' · '+zona[1]);
+  const giorni=Math.round((fine-oggi)/864e5);
+  $('avviso').hidden=vuoto||scaduto||giorni>31;
+  $('avviso').innerHTML=`<b>Il calendario scade ${lunga(fine)}</b><p class="piccolo">Lo aggiorniamo appena ${esc(comune.g)} pubblica quello nuovo.</p>`;
+  let html;
+  if(vuoto)html=`<h2>Nessun calendario porta a porta</h2><p>${esc(cal.info?.replace(/\s*Qui sotto[^.]*\./,'')??'Il calendario è consultabile solo sul sito del gestore.')}</p>`;
+  else if(scaduto)html='<h2>Calendario al momento non presente</h2><p>Lo aggiungiamo appena esce quello nuovo.</p>';
+  else if(tipi.length){
+    const sotto=mattina?(cal.esposizione_entro?`Esponi entro le ${cal.esposizione_entro.replace(/^0/,'')} di oggi, ${lunga(g)}.`:`Ritiro oggi, ${lunga(g)}.`):`Ritiro domani, ${lunga(g)}.`;
+    html=`<p>${mattina?'Oggi ritirano':'Stasera esponi'}</p><h2>${esc(mai(elenco(tipi)))}</h2><div class="bidoni">${tipi.map(t=>`<figure>${bidone(t)}<figcaption>${esc(mai(nome(t)))}</figcaption></figure>`).join('')}</div><p>${[sotto,...note(k)].map(esc).join('<br>')}</p>`;
+  }else{
+    const p=futuri[0];
+    const sotto=!copre(k)?`Calendario del gestore non ancora disponibile per ${lunga(g)}.`:p?`Prossimo ritiro: ${lunga(data(p))}, ${elenco(ritiro(p))}.`:`Nessun altro ritiro. Il calendario finisce ${lunga(fine)}.`;
+    html=`<p>${mattina?'Oggi':'Stasera'}</p><h2>Niente da esporre</h2><p>${[...note(k),sotto].map(esc).join('<br>')}</p>`;
+  }
+  $('stasera').innerHTML=html;
+  $('con-calendario').hidden=$('lista').hidden=vuoto||scaduto;
+  $('settimana').innerHTML=Array.from({length:7},(_,i)=>{const d=piu(oggi,i),t=ritiro(chiave(d));return `<div class="${i?'':'oggi'}" aria-label="${lunga(d)}: ${esc(t.length?elenco(t):'nessun ritiro')}">${GIORNI[d.getDay()].slice(0,3)}<b>${d.getDate()}</b>${t.map(x=>bidone(x)).join('')}</div>`}).join('');
+  $('prossimi').innerHTML=futuri.map(x=>{const t=ritiro(x);return `<div class="riga"><span class="mini">${t.map(y=>bidone(y)).join('')}</span><span><b>${mai(lunga(data(x)))}</b><span class="piccolo">${esc([mai(elenco(t)),...note(x)].join(' · '))}</span></span></div>`}).join('')||'<p class="piccolo">Nessun altro ritiro nel calendario.</p>';
+  $('abbonamento').hidden=vuoto||scaduto||!pagati().length;
+  $('testo-abb').textContent=`Mostra anche: ${pagati().map(nome).join(', ')}`;
+  $('sfalci').checked=!!memoria.leggi('eco-pagamento');
+  $('fondo').textContent=[cal.esposizione,'Servizio indipendente, non ufficiale. I dati sono trascritti dal calendario del gestore ('+comune.g+').'].filter(Boolean).join(' ');
+}
+// nomi e colori delle raccolte usati dal gestore, e rifiuti con una regola locale
+async function regoleDi(p){
+  if(indice.regole[p])return;
+  try{const r=await prendi(p);indice.regole[p]={tipi:r.tipi??{},diverse:[...(r.extra??[]).map(e=>e.nome),...Object.keys(r.voci??{})]}}catch{}
+}
+async function apri(c,z){
+  comune=c;zona=z;
+  try{cal=await prendi(z[3]);if(c.r)await regoleDi(c.r);memoria.salva('eco-luogo',{c:c.id,z:z[0]});mostra('casa');disegna()}
+  catch{mostra('scelta');sbaglio('Non riesco a scaricare il calendario. Controlla la connessione e riprova.')}
+}
+function zone(c){
+  if(c.z.length===1)return apri(c,c.z[0]);
+  $('risultati').hidden=false;
+  $('risultati').innerHTML=`<b>${esc(c.n)}: scegli la zona</b>`+c.z.map((z,i)=>`<button class="riga" data-c="${esc(c.id)}" data-z="${i}"><span><b>${esc(z[1])}</b></span></button>`).join('');
+}
+function cercaComuni(){
+  const q=piano($('cerca-comune').value.trim());
+  const l=q.length<2?[]:indice.comuni.filter(c=>piano(c.n).includes(q)).sort((a,b)=>piano(b.n).startsWith(q)-piano(a.n).startsWith(q)).slice(0,12);
+  $('risultati').hidden=q.length<2;
+  $('risultati').innerHTML=l.map(c=>`<button class="riga" data-c="${esc(c.id)}"><span><b>${esc(c.n)} (${esc(c.p)})</b><span class="piccolo">${esc(c.g)}</span></span></button>`).join('')||'<b>Il tuo comune non è ancora presente</b><p class="piccolo">Mandaci il calendario del gestore a info.ecocalendario@gmail.com: lo controlliamo e lo aggiungiamo.</p>';
+}
+function cercaRifiuti(){
+  const q=piano($('cerca-rifiuto').value.trim()),diverse=new Set(indice.regole[comune?.r]?.diverse??[]);
+  const l=rifiuti.voci.filter(v=>piano(v.nome).includes(q)).sort((a,b)=>a.nome.localeCompare(b.nome,'it'));
+  $('voci').innerHTML=l.map(v=>{
+    const loc=diverse.has(v.nome)||v.dove==='varia',t=v.dove in NOMI;
+    const dove=loc?'Dipende dal comune':t?mai(nome(v.dove)):rifiuti.destinazioni[v.dove];
+    const nota=diverse.has(v.nome)?`A ${comune.n} vale una regola specifica: chiedi conferma al gestore, ${comune.g}`:v.nota;
+    return `<div class="riga">${bidone(t&&!loc?v.dove:'',t&&!loc?colore(v.dove):'#4A8C8C')}<span><b>${esc(mai(v.nome))}</b>${esc(dove)}${nota?`<br><span class="piccolo">${esc(nota)}</span>`:''}</span></div>`}).join('')||'<p class="piccolo" style="padding:14px 0">Nessun risultato. Prova con un’altra parola.</p>';
+}
+$('cerca-comune').addEventListener('input',cercaComuni);
+$('cerca-rifiuto').addEventListener('input',cercaRifiuti);
+$('risultati').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const c=indice.comuni.find(x=>x.id===b.dataset.c);b.dataset.z?apri(c,c.z[b.dataset.z]):zone(c)});
+$('cambia').addEventListener('click',()=>{$('cerca-comune').value='';$('risultati').hidden=true;mostra('scelta')});
+$('apri-dove').addEventListener('click',async()=>{try{rifiuti=await prendi('rifiuti.json');$('avviso-rifiuti').textContent=rifiuti.avviso;$('cerca-rifiuto').value='';mostra('dove');cercaRifiuti()}catch{sbaglio('Non riesco a scaricare l’elenco dei rifiuti. Controlla la connessione.')}});
+$('indietro').addEventListener('click',()=>{mostra('casa');disegna()});
+$('sfalci').addEventListener('change',e=>{memoria.salva('eco-pagamento',e.target.checked);disegna()});
+$('come').addEventListener('click',()=>{$('passi').hidden=!$('passi').hidden});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!$('casa').hidden&&cal)disegna()});
+(async()=>{
+  try{const i=await prendi('indice.json');indice={regole:{},comuni:i.comuni.map(c=>({id:c.id,n:c.nome,p:c.provincia,g:c.gestore,z:c.zone.map(z=>[z.id,z.nome,z.valido_al,z.file]),r:c.regole??i.consorzi?.[c.consorzio]?.regole}))}}catch{return sbaglio('Non riesco a scaricare l’elenco dei comuni. Controlla la connessione e ricarica la pagina.')}
+  $('quanti').textContent=`${indice.comuni.length.toLocaleString('it-IT',{useGrouping:'always'})} comuni disponibili`;
+  const l=memoria.leggi('eco-luogo'),c=l&&indice.comuni.find(x=>x.id===l.c),z=c?.z.find(x=>x[0]===l.z);
+  z?apri(c,z):mostra('scelta');
+})();
+}
+</script>
+</body>
+</html>
