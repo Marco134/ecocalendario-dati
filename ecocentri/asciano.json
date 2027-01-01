@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "aggiornato": "2027-01-01",
+ "gestore": "Sei Toscana",
+ "numero_verde": "800127484",
+ "fonte": "https://seitoscana.it/comuni/asciano/centro-di-raccolta",
+ "centri": [
+  {
+   "id": "sei-toscana-asciano",
+   "tipo": "raccolta",
+   "comune": "Asciano",
+   "indirizzo": "Via Martiri della Libertà",
+   "per": "domestiche",
+   "orari": {
+    "1": [
+     [
+      "07:30",
+      "10:00"
+     ]
+    ],
+    "3": [
+     [
+      "07:30",
+      "10:00"
+     ],
+     [
+      "15:30",
+      "18:30"
+     ]
+    ],
+    "6": [
+     [
+      "08:30",
+      "12:30"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "lat": 43.24184117457,
+   "lon": 11.584364106866,
+   "fonte": "https://seitoscana.it/comuni/asciano/centro-di-raccolta"
+  }
+ ]
+}

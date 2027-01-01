@@ -1468,22 +1468,23 @@
           "id": "capoluogo",
           "nome": "Capoluogo",
           "file": "comuni/asciano/zona-capoluogo.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "arbia-e-poderi-limitrofi",
           "nome": "Arbia e poderi limitrofi",
           "file": "comuni/asciano/zona-arbia-e-poderi-limitrofi.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "chiusure-monte-oliveto-e-case-sparse",
           "nome": "Chiusure, Monte Oliveto e case sparse",
           "file": "comuni/asciano/zona-chiusure-monte-oliveto-e-case-sparse.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://seitoscana.it/comuni/asciano/raccolta-rifiuti"
+      "zone_url": "https://seitoscana.it/comuni/asciano/raccolta-rifiuti",
+      "ecocentri": "ecocentri/asciano.json"
     },
     {
       "id": "asolo",
