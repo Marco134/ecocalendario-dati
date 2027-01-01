@@ -7919,7 +7919,6 @@
         "mairano",
         "ome",
         "orzivecchi",
-        "ospitaletto",
         "paderno-franciacorta",
         "passirano",
         "pisogne",
@@ -16161,6 +16160,26 @@
       ],
       "telefono": "800 437678",
       "fonte": "https://www.comune.bagnolomella.bs.it/halley//ht/eg701/Bagnolo_Mella_zonaA_2027.pdf",
+      "prenotazione": true,
+      "prenota_url": "https://www.apricaspa.it/",
+      "verificato": "2027-01-01",
+      "regole": [
+        "Ritiro su prenotazione al numero verde Aprica 800 437678, con l’app PULIamo o dal sito apricaspa.it, nei giorni indicati dal calendario del Comune."
+      ],
+      "regole_en": [
+        "Book with Aprica on 800 437678 or the PULIamo app."
+      ],
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00"
+    },
+    {
+      "id": "aprica-ospitaletto",
+      "nome": "Aprica · Ospitaletto",
+      "gestori": [],
+      "comuni": [
+        "ospitaletto"
+      ],
+      "telefono": "800 437678",
+      "fonte": "https://www.comune.ospitaletto.bs.it/sites/default/files/2026-12/calendario_2027.pdf",
       "prenotazione": true,
       "prenota_url": "https://www.apricaspa.it/",
       "verificato": "2027-01-01",
