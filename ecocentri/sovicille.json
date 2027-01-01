@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "aggiornato": "2027-01-01",
+ "gestore": "Sei Toscana",
+ "numero_verde": "800127484",
+ "fonte": "https://seitoscana.it/comuni/sovicille/centro-di-raccolta",
+ "centri": [
+  {
+   "id": "sei-toscana-sovicille",
+   "tipo": "raccolta",
+   "comune": "Sovicille",
+   "indirizzo": "Loc. San Giusto SNC",
+   "per": "domestiche",
+   "orari": {
+    "3": [
+     [
+      "08:00",
+      "12:30"
+     ]
+    ],
+    "6": [
+     [
+      "08:00",
+      "12:30"
+     ]
+    ],
+    "1": [
+     [
+      "14:00",
+      "17:00"
+     ]
+    ],
+    "5": [
+     [
+      "14:00",
+      "17:30"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "lat": 43.29177436,
+   "lon": 11.22466919,
+   "fonte": "https://seitoscana.it/comuni/sovicille/centro-di-raccolta",
+   "avviso": "Orario invernale attuale; per il periodo estivo consultare gli orari stagionali pubblicati sul sito ufficiale."
+  }
+ ]
+}

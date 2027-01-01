@@ -27041,16 +27041,17 @@
           "id": "zona-1",
           "nome": "Zona 1",
           "file": "comuni/sovicille/zona-zona-1.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-2",
           "nome": "Zona 2",
           "file": "comuni/sovicille/zona-zona-2.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://seitoscana.it/comuni/sovicille/raccolta-rifiuti"
+      "zone_url": "https://seitoscana.it/comuni/sovicille/raccolta-rifiuti",
+      "ecocentri": "ecocentri/sovicille.json"
     },
     {
       "id": "sovico",
