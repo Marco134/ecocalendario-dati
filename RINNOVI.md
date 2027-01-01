@@ -1,14 +1,14 @@
 # Rinnovi 2027 — stato dello scanner
 
-Ultimo giro: 2027-01-01 13:28 UTC. Gestori con zone in scadenza entro 60 giorni: **58**.
+Ultimo giro: 2027-01-01 13:39 UTC. Gestori con zone in scadenza entro 60 giorni: **58**.
 
 | Stato | Gestori | Comuni |
 |---|---|---|
-| 🟢 uscito | 16 | 91 |
+| 🟢 uscito | 16 | 65 |
 | 🟡 modificato | 0 | 0 |
 | 🔵 portale | 11 | 185 |
-| ⚪ non ancora | 29 | 288 |
-| 🔴 irraggiungibile | 2 | 3 |
+| ⚪ non ancora | 30 | 299 |
+| 🔴 irraggiungibile | 1 | 1 |
 
 🟢 uscito: trovato un link o un PDF con l'anno nuovo, **da verificare a mano** prima di trascrivere. 🟡 modificato: il PDF già usato è cambiato sul server (possibile avviso o correzione). 🔵 portale: la fonte è una pagina online senza PDF, le date dell'anno nuovo **vanno lette lì** e caricate. 🔴 irraggiungibile: nessuna fonte risponde, serve un controllo a mano.
 
@@ -17,10 +17,10 @@ Ultimo giro: 2027-01-01 13:28 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Piemonte | ConSer VCO | 54 | 57 | 2026-12-31 | 🔵 portale | [pagina online](https://www.conservco.it/it/calendari-raccolta-2026/) |
 | Piemonte | Teknoservice (Consorzio Canavesano Ambiente) | 47 | 62 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | SECAM S.p.A. | 34 | 36 | 2026-12-31 | ⚪ non ancora |  |
-| Toscana | Sei Toscana | 27 | 62 | 2026-12-31 | 🟢 uscito dal 2026-12-30 | [Calendario raccolta vetro 2027](https://static.seitoscana.it/gestionerifiuti/665/CalendariVetroCS_2027_phoEv.pdf)<br>[Calendario raccolta vetro 2027](https://static.seitoscana.it/gestionerifiuti/703/CalendariVetroZR_2027_PUv8I.pdf)<br>[Calendario raccolta vetro 2027](https://static.seitoscana.it/gestionerifiuti/704/CalendariVetroZA_2027_qEBZY.pdf) |
 | Lombardia | Aprica | 23 | 25 | 2026-12-31 | ⚪ non ancora |  |
-| Piemonte | Cidiu S.p.A. | 15 | 73 | 2026-12-31 | 🟢 uscito dal 2026-12-30 | [Calendario raccolta quindicinale carta zona bianca 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/12/Giaveno_Bianca_carta_2027.pdf)<br>[Calendario raccolta quindicinale carta – zona Nord 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/12/Alpignano_Nord_carta_2027.pdf)<br>[Calendario raccolta quindicinale vetro/lattine a Terracorta ](https://cidiu.it/cidiu/wp-content/uploads/2026/12/Collegno-Terracorta_vetro-lattine_2027_.pdf)<br>[Calendario raccolta quindicinale della carta 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/12/Druento_CARTA_2027.pdf) |
-| Puglia | Teknoservice S.r.l. | 11 | 17 | 2026-12-31 | 🟢 uscito dal 2026-12-31 | [SCARICA](https://teknoserviceitalia.b-cdn.net/wp-content/uploads/2026/12/Comune-di-Altamura-Programma-mensile-sfalcio-erba-Gennaio-2027.pdf)<br>[SCARICA](https://teknoserviceitalia.b-cdn.net/wp-content/uploads/2026/12/Comune-di-Altamura-Programma-Mensile-Lavaggio-Strade-Gennaio-2027.pdf) |
+| Piemonte | Cidiu S.p.A. | 15 | 73 | 2026-12-31 | 🟢 uscito dal 2026-12-30 | [Calendario raccolta quindicinale carta 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/12/Buttigliera_carta_2027.pdf)<br>[Calendario raccolta quindicinale carta zona bianca 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/12/Giaveno_Bianca_carta_2027.pdf)<br>[Calendario raccolta quindicinale vetro/lattine a Terracorta ](https://cidiu.it/cidiu/wp-content/uploads/2026/12/Collegno-Terracorta_vetro-lattine_2027_.pdf)<br>[Calendario raccolta quindicinale carta – zona Nord 2027](https://cidiu.it/cidiu/wp-content/uploads/2026/12/Alpignano_Nord_carta_2027.pdf) |
+| Puglia | Teknoservice S.r.l. | 11 | 17 | 2026-12-31 | ⚪ non ancora |  |
+| Toscana | Sei Toscana | 10 | 28 | 2026-12-31 | 🟢 uscito dal 2026-12-30 | [Calendario raccolta vetro 2027](https://static.seitoscana.it/gestionerifiuti/665/CalendariVetroCS_2027_phoEv.pdf)<br>[Calendario raccolta vetro 2027](https://static.seitoscana.it/gestionerifiuti/703/CalendariVetroZR_2027_PUv8I.pdf)<br>[Calendario raccolta vetro 2027](https://static.seitoscana.it/gestionerifiuti/704/CalendariVetroZA_2027_qEBZY.pdf) |
 | Marche | ASET | 9 | 32 | 2026-12-31 | 🟢 uscito dal 2026-12-10 | [2027 ECOCALENDARIO CARTOCETO DI PERGOLA](https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-ECOCALENDARIO-CARTOCETO-DI-PERGOLA-REV.DICEMBRE2026.pdf)<br>[CALENDARIO CARTOCETO CARTA 2027](https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioCARTOCETOcartapap2027rev0.pdf)<br>[CALENDARIO FANO CARTA UTENZE NON DOMESTICHE 2027](https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioFANOcartaUND2027rev0.pdf)<br>[CALENDARIO ISOLA DEL PIANO CARTA 2027](https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioISOLADELPIANOcartapap2027rev0.pdf) |
 | Puglia | Navita | 9 | 31 | 2026-12-31 | 🟢 uscito dal 2026-12-31 | [link con 2027](https://www.navita.it/wp-content/uploads/2026/12/Gioia-del-Colle-Calendario-Case-Sparse-_ITA-ENG_2027.pdf) |
 | Puglia | Monteco | 9 | 24 | 2026-12-31 | ⚪ non ancora |  |
@@ -31,7 +31,7 @@ Ultimo giro: 2027-01-01 13:28 UTC. Gestori con zone in scadenza entro 60 giorni:
 | Puglia | Si.Eco S.p.A. | 4 | 5 | 2026-12-31 | 🟢 uscito dal 2027-01-01 | [link con 2027](https://www.siecospa.it/web/wp-content/uploads/2020/02/ISOLA-ECO-calendario-2027-VALENZANO-scaled.jpg) |
 | Puglia | ARO BA/2 | 3 | 3 | 2026-12-31 | ⚪ non ancora |  |
 | Lombardia | Mantova Ambiente | 2 | 3 | 2026-12-31 | 🟢 uscito dal 2026-12-30 | [stesso indirizzo con 2027](https://www.comune.castelgoffredo.mn.it/s3/1610/allegati/novit/avvisi/ecocalendario-2027.pdf) |
-| Lombardia | Val Cavallina Servizi | 2 | 2 | 2026-12-31 | 🔴 irraggiungibile | 3/3 fonti senza risposta |
+| Lombardia | Val Cavallina Servizi | 2 | 2 | 2026-12-31 | 🟢 uscito dal 2027-01-01 | [NOVITÀ – Calendario raccolte e orari 2027 – Grone Capoluogo](http://www.vcsonline.it/wp-content/uploads/2022/10/calendario-raccolta-2027_GRONE.pdf)<br>[NOVITÀ – Calendario raccolte e orari 2027 – Grone Frazioni (](https://www.vcsonline.it/wp-content/uploads/2026/12/Calendario_2027_Grone_Frazioni_PROVVISORIO_Gennaio.pdf) |
 | Puglia | Impregico | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Gial Ambiente | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
 | Puglia | Cogeir | 2 | 5 | 2026-12-31 | ⚪ non ancora |  |
