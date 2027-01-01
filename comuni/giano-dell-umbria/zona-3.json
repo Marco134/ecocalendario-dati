@@ -1,57 +1,513 @@
 {
-  "schema": 1,
-  "comune": "Giano dell’Umbria",
-  "provincia": "PG",
-  "gestore": "Valle Umbra Servizi",
-  "zona": "Zona 3",
-  "valido_dal": "2026-11-29",
-  "valido_al": "2026-12-31",
-  "fonte": "https://www.valleumbraservizi.it/public/vus/News/Allegati/Calendari%20di%20raccolta%202026/gia.z3.pdf",
-  "raccolte": {
-    "2026-12-01": [
-      "organico"
-    ],
-    "2026-12-05": [
-      "organico"
-    ],
-    "2026-12-08": [
-      "organico"
-    ],
-    "2026-12-12": [
-      "organico"
-    ],
-    "2026-12-14": [
-      "carta"
-    ],
-    "2026-12-15": [
-      "organico"
-    ],
-    "2026-12-16": [
-      "plastica"
-    ],
-    "2026-12-17": [
-      "vetro"
-    ],
-    "2026-12-18": [
-      "indifferenziato"
-    ],
-    "2026-12-19": [
-      "organico"
-    ],
-    "2026-12-22": [
-      "organico"
-    ],
-    "2026-12-26": [
-      "organico"
-    ],
-    "2026-12-29": [
-      "organico"
-    ]
-  },
-  "esposizione": "Dalle 20:00 della vigilia alle 06:00.",
-  "esposizione_entro": "06:00",
-  "note": [
-    "Verificare la zona del proprio civico sul sito del gestore. Lo stradario disponibile è del 2023.",
-    "Vetro a domicilio nei giorni indicati. Imballaggi in acciaio e alluminio insieme al secco residuo."
+ "schema": 1,
+ "comune": "Giano dell’Umbria",
+ "provincia": "PG",
+ "gestore": "Valle Umbra Servizi",
+ "zona": "Zona 3",
+ "valido_dal": "2026-11-29",
+ "valido_al": "2027-12-31",
+ "fonte": "https://www.valleumbraservizi.it/public/vus/News/Allegati/Calendari%20di%20raccolta%202027/Calendari/gia.z3.pdf",
+ "raccolte": {
+  "2026-12-01": [
+   "organico"
+  ],
+  "2026-12-05": [
+   "organico"
+  ],
+  "2026-12-08": [
+   "organico"
+  ],
+  "2026-12-12": [
+   "organico"
+  ],
+  "2026-12-14": [
+   "carta"
+  ],
+  "2026-12-15": [
+   "organico"
+  ],
+  "2026-12-16": [
+   "plastica"
+  ],
+  "2026-12-17": [
+   "vetro"
+  ],
+  "2026-12-18": [
+   "indifferenziato"
+  ],
+  "2026-12-19": [
+   "organico"
+  ],
+  "2026-12-22": [
+   "organico"
+  ],
+  "2026-12-26": [
+   "organico"
+  ],
+  "2026-12-29": [
+   "organico"
+  ],
+  "2027-01-02": [
+   "organico"
+  ],
+  "2027-01-05": [
+   "organico"
+  ],
+  "2027-01-09": [
+   "organico"
+  ],
+  "2027-01-11": [
+   "carta"
+  ],
+  "2027-01-12": [
+   "organico"
+  ],
+  "2027-01-13": [
+   "plastica"
+  ],
+  "2027-01-15": [
+   "indifferenziato"
+  ],
+  "2027-01-16": [
+   "organico"
+  ],
+  "2027-01-19": [
+   "organico"
+  ],
+  "2027-01-23": [
+   "organico"
+  ],
+  "2027-01-26": [
+   "organico"
+  ],
+  "2027-01-30": [
+   "organico"
+  ],
+  "2027-02-02": [
+   "organico"
+  ],
+  "2027-02-06": [
+   "organico"
+  ],
+  "2027-02-08": [
+   "carta"
+  ],
+  "2027-02-09": [
+   "organico"
+  ],
+  "2027-02-10": [
+   "plastica"
+  ],
+  "2027-02-11": [
+   "vetro"
+  ],
+  "2027-02-12": [
+   "indifferenziato"
+  ],
+  "2027-02-13": [
+   "organico"
+  ],
+  "2027-02-16": [
+   "organico"
+  ],
+  "2027-02-20": [
+   "organico"
+  ],
+  "2027-02-23": [
+   "organico"
+  ],
+  "2027-02-27": [
+   "organico"
+  ],
+  "2027-03-02": [
+   "organico"
+  ],
+  "2027-03-06": [
+   "organico"
+  ],
+  "2027-03-08": [
+   "carta"
+  ],
+  "2027-03-09": [
+   "organico"
+  ],
+  "2027-03-10": [
+   "plastica"
+  ],
+  "2027-03-12": [
+   "indifferenziato"
+  ],
+  "2027-03-13": [
+   "organico"
+  ],
+  "2027-03-16": [
+   "organico"
+  ],
+  "2027-03-20": [
+   "organico"
+  ],
+  "2027-03-23": [
+   "organico"
+  ],
+  "2027-03-27": [
+   "organico"
+  ],
+  "2027-03-30": [
+   "organico"
+  ],
+  "2027-04-03": [
+   "organico"
+  ],
+  "2027-04-05": [
+   "carta"
+  ],
+  "2027-04-06": [
+   "organico"
+  ],
+  "2027-04-07": [
+   "plastica"
+  ],
+  "2027-04-08": [
+   "vetro"
+  ],
+  "2027-04-09": [
+   "indifferenziato"
+  ],
+  "2027-04-10": [
+   "organico"
+  ],
+  "2027-04-13": [
+   "organico"
+  ],
+  "2027-04-17": [
+   "organico"
+  ],
+  "2027-04-20": [
+   "organico"
+  ],
+  "2027-04-24": [
+   "organico"
+  ],
+  "2027-04-27": [
+   "organico"
+  ],
+  "2027-05-01": [
+   "organico"
+  ],
+  "2027-05-03": [
+   "carta"
+  ],
+  "2027-05-04": [
+   "organico"
+  ],
+  "2027-05-05": [
+   "plastica"
+  ],
+  "2027-05-07": [
+   "indifferenziato"
+  ],
+  "2027-05-08": [
+   "organico"
+  ],
+  "2027-05-11": [
+   "organico"
+  ],
+  "2027-05-15": [
+   "organico"
+  ],
+  "2027-05-18": [
+   "organico"
+  ],
+  "2027-05-22": [
+   "organico"
+  ],
+  "2027-05-25": [
+   "organico"
+  ],
+  "2027-05-29": [
+   "organico"
+  ],
+  "2027-05-31": [
+   "carta"
+  ],
+  "2027-06-01": [
+   "organico"
+  ],
+  "2027-06-02": [
+   "plastica"
+  ],
+  "2027-06-03": [
+   "vetro"
+  ],
+  "2027-06-04": [
+   "indifferenziato"
+  ],
+  "2027-06-05": [
+   "organico"
+  ],
+  "2027-06-08": [
+   "organico"
+  ],
+  "2027-06-12": [
+   "organico"
+  ],
+  "2027-06-15": [
+   "organico"
+  ],
+  "2027-06-19": [
+   "organico"
+  ],
+  "2027-06-22": [
+   "organico"
+  ],
+  "2027-06-26": [
+   "organico"
+  ],
+  "2027-06-28": [
+   "carta"
+  ],
+  "2027-06-29": [
+   "organico"
+  ],
+  "2027-06-30": [
+   "plastica"
+  ],
+  "2027-07-02": [
+   "indifferenziato"
+  ],
+  "2027-07-03": [
+   "organico"
+  ],
+  "2027-07-06": [
+   "organico"
+  ],
+  "2027-07-10": [
+   "organico"
+  ],
+  "2027-07-13": [
+   "organico"
+  ],
+  "2027-07-17": [
+   "organico"
+  ],
+  "2027-07-20": [
+   "organico"
+  ],
+  "2027-07-24": [
+   "organico"
+  ],
+  "2027-07-26": [
+   "carta"
+  ],
+  "2027-07-27": [
+   "organico"
+  ],
+  "2027-07-28": [
+   "plastica"
+  ],
+  "2027-07-29": [
+   "vetro"
+  ],
+  "2027-07-30": [
+   "indifferenziato"
+  ],
+  "2027-07-31": [
+   "organico"
+  ],
+  "2027-08-03": [
+   "organico"
+  ],
+  "2027-08-07": [
+   "organico"
+  ],
+  "2027-08-10": [
+   "organico"
+  ],
+  "2027-08-14": [
+   "organico"
+  ],
+  "2027-08-17": [
+   "organico"
+  ],
+  "2027-08-21": [
+   "organico"
+  ],
+  "2027-08-23": [
+   "carta"
+  ],
+  "2027-08-24": [
+   "organico"
+  ],
+  "2027-08-25": [
+   "plastica"
+  ],
+  "2027-08-27": [
+   "indifferenziato"
+  ],
+  "2027-08-28": [
+   "organico"
+  ],
+  "2027-08-31": [
+   "organico"
+  ],
+  "2027-09-04": [
+   "organico"
+  ],
+  "2027-09-07": [
+   "organico"
+  ],
+  "2027-09-11": [
+   "organico"
+  ],
+  "2027-09-14": [
+   "organico"
+  ],
+  "2027-09-18": [
+   "organico"
+  ],
+  "2027-09-20": [
+   "carta"
+  ],
+  "2027-09-21": [
+   "organico"
+  ],
+  "2027-09-22": [
+   "plastica"
+  ],
+  "2027-09-23": [
+   "vetro"
+  ],
+  "2027-09-24": [
+   "indifferenziato"
+  ],
+  "2027-09-25": [
+   "organico"
+  ],
+  "2027-09-28": [
+   "organico"
+  ],
+  "2027-10-02": [
+   "organico"
+  ],
+  "2027-10-05": [
+   "organico"
+  ],
+  "2027-10-09": [
+   "organico"
+  ],
+  "2027-10-12": [
+   "organico"
+  ],
+  "2027-10-16": [
+   "organico"
+  ],
+  "2027-10-18": [
+   "carta"
+  ],
+  "2027-10-19": [
+   "organico"
+  ],
+  "2027-10-20": [
+   "plastica"
+  ],
+  "2027-10-22": [
+   "indifferenziato"
+  ],
+  "2027-10-23": [
+   "organico"
+  ],
+  "2027-10-26": [
+   "organico"
+  ],
+  "2027-10-30": [
+   "organico"
+  ],
+  "2027-11-02": [
+   "organico"
+  ],
+  "2027-11-06": [
+   "organico"
+  ],
+  "2027-11-09": [
+   "organico"
+  ],
+  "2027-11-13": [
+   "organico"
+  ],
+  "2027-11-15": [
+   "carta"
+  ],
+  "2027-11-16": [
+   "organico"
+  ],
+  "2027-11-17": [
+   "plastica"
+  ],
+  "2027-11-18": [
+   "vetro"
+  ],
+  "2027-11-19": [
+   "indifferenziato"
+  ],
+  "2027-11-20": [
+   "organico"
+  ],
+  "2027-11-23": [
+   "organico"
+  ],
+  "2027-11-27": [
+   "organico"
+  ],
+  "2027-11-30": [
+   "organico"
+  ],
+  "2027-12-04": [
+   "organico"
+  ],
+  "2027-12-07": [
+   "organico"
+  ],
+  "2027-12-11": [
+   "organico"
+  ],
+  "2027-12-13": [
+   "carta"
+  ],
+  "2027-12-14": [
+   "organico"
+  ],
+  "2027-12-15": [
+   "plastica"
+  ],
+  "2027-12-17": [
+   "indifferenziato"
+  ],
+  "2027-12-18": [
+   "organico"
+  ],
+  "2027-12-21": [
+   "organico"
+  ],
+  "2027-12-27": [
+   "organico"
+  ],
+  "2027-12-28": [
+   "organico"
   ]
+ },
+ "esposizione": "Dalle 20:00 della vigilia alle 06:00.",
+ "esposizione_entro": "06:00",
+ "note": [
+  "Verificare la zona del proprio civico sul sito del gestore. Lo stradario disponibile è del 2023.",
+  "Vetro a domicilio nei giorni indicati. Imballaggi in metallo insieme al secco residuo.",
+  "Le raccolte spostate per Capodanno e Natale sono già alla data indicata dal gestore."
+ ],
+ "eccezioni": [
+  {
+   "data": "2027-12-27",
+   "tipo": "spostato",
+   "raccolta": "organico",
+   "da": "2027-12-25"
+  }
+ ]
 }
