@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "aggiornato": "2027-01-01",
+ "gestore": "Sei Toscana",
+ "numero_verde": "800127484",
+ "fonte": "https://seitoscana.it/comuni/gavorrano/centro-di-raccolta",
+ "centri": [
+  {
+   "id": "sei-toscana-gavorrano",
+   "tipo": "raccolta",
+   "comune": "Gavorrano",
+   "indirizzo": "Zona industriale bivio Caldana",
+   "per": "domestiche",
+   "orari": {
+    "3": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "6": [
+     [
+      "09:30",
+      "13:00"
+     ],
+     [
+      "14:00",
+      "15:50"
+     ]
+    ],
+    "1": [
+     [
+      "14:00",
+      "17:30"
+     ]
+    ],
+    "5": [
+     [
+      "14:00",
+      "17:30"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "lat": 42.903598012649,
+   "lon": 10.953968473751,
+   "fonte": "https://seitoscana.it/comuni/gavorrano/centro-di-raccolta"
+  }
+ ]
+}

@@ -13082,16 +13082,17 @@
           "id": "zona-a",
           "nome": "Zona A",
           "file": "comuni/gavorrano/zona-zona-a.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-b",
           "nome": "Zona B",
           "file": "comuni/gavorrano/zona-zona-b.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://seitoscana.it/comuni/gavorrano/raccolta-rifiuti"
+      "zone_url": "https://seitoscana.it/comuni/gavorrano/raccolta-rifiuti",
+      "ecocentri": "ecocentri/gavorrano.json"
     },
     {
       "id": "gazzo",
