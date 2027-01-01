@@ -17,29 +17,7 @@
     ],
     "controllati": 22,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
-   }
-  ]
- },
- {
-  "regione": "Basilicata",
-  "esiti": [
-   {
-    "gestore": "Ecotrash Company S.r.l.",
-    "comuni": 7,
-    "zone": 7,
-    "scadenza": "2026-12-31",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://www.ecotrash.it/comuni-serviti/",
-     "https://www.ecotrash.it/wp-content/uploads/2025/11/CALENDARIO-PIGNOLA-1024x724.jpg",
-     "https://www.ecotrash.it/wp-content/uploads/2025/11/CALENDARIO-UNIFICATO-ANZI.pdf"
-    ],
-    "controllati": 7,
-    "errori": 1,
-    "quando": "2027-01-01 13:39 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    }
   ]
  },
@@ -59,7 +37,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    }
   ]
  },
@@ -79,7 +57,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    },
    {
     "gestore": "Irpiniambiente",
@@ -94,7 +72,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    }
   ]
  },
@@ -114,24 +92,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
-   },
-   {
-    "gestore": "Ambiente Energia Territorio S.p.A. (AET)",
-    "comuni": 1,
-    "zone": 17,
-    "scadenza": "2026-12-31",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://comune.anzio.roma.it/node/11883",
-     "https://comune.anzio.roma.it/novita/rifiuti-aggiornamento-sul-servizio",
-     "https://comune.anzio.roma.it/novita/rifiuti-indirizzo-della-giunta-estendere-progressivamente-il-porta-porta-il-verde"
-    ],
-    "controllati": 22,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    },
    {
     "gestore": "Progetto Ambiente SpA",
@@ -179,7 +140,7 @@
     ],
     "controllati": 7,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC",
+    "quando": "2027-01-01 19:47 UTC",
     "dal": "2026-12-31"
    }
   ]
@@ -202,7 +163,7 @@
     ],
     "controllati": 173,
     "errori": 0,
-    "quando": "2027-01-01 13:40 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    },
    {
     "gestore": "Valle Camonica Servizi",
@@ -219,12 +180,12 @@
     ],
     "controllati": 69,
     "errori": 0,
-    "quando": "2027-01-01 13:40 UTC"
+    "quando": "2027-01-01 19:48 UTC"
    },
    {
     "gestore": "Aprica",
-    "comuni": 23,
-    "zone": 25,
+    "comuni": 11,
+    "zone": 11,
     "scadenza": "2026-12-31",
     "stato": "non ancora",
     "trovati": [],
@@ -232,48 +193,14 @@
     "fonti": [
      "https://content.apricaspa.it/sites/default/files/2024-06/azzano-mella-calendario-rd.pdf",
      "https://content.apricaspa.it/sites/default/files/2024-06/bedizzole-calendario-rd.pdf",
-     "https://content.apricaspa.it/sites/default/files/2024-06/caino-calendario-rd.pdf"
+     "https://content.apricaspa.it/sites/default/files/2024-06/canneto-oglio-calendario-rd.pdf"
     ],
-    "controllati": 34,
+    "controllati": 15,
     "errori": 0,
-    "quando": "2027-01-01 13:40 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    },
    {
     "gestore": "SECAM S.p.A.",
-    "comuni": 34,
-    "zone": 36,
-    "scadenza": "2026-12-31",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://www.secam.net/wp-content/uploads/2023/04/Caiolo_2026_A_2_ristampa_D_FR.pdf",
-     "https://www.secam.net/wp-content/uploads/2025/12/Buglio.pdf",
-     "https://www.secam.net/wp-content/uploads/2025/12/Chiavenna.pdf"
-    ],
-    "controllati": 33,
-    "errori": 0,
-    "quando": "2027-01-01 13:40 UTC"
-   },
-   {
-    "gestore": "Silea S.p.A.",
-    "comuni": 8,
-    "zone": 17,
-    "scadenza": "2026-12-31",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://www.sileaspa.it/calendario-raccolta-rifiuti/",
-     "https://www.sileaspa.it/wp-content/uploads/2023/01/CartinaLecco_20210910.pdf",
-     "https://www.sileaspa.it/wp-content/uploads/2025/12/Dervio-dom-ecocalendario26_web.pdf"
-    ],
-    "controllati": 18,
-    "errori": 1,
-    "quando": "2027-01-01 13:40 UTC"
-   },
-   {
-    "gestore": "Gelsia Ambiente",
     "comuni": 1,
     "zone": 1,
     "scadenza": "2026-12-31",
@@ -281,49 +208,11 @@
     "trovati": [],
     "modificati": [],
     "fonti": [
-     "https://www.gelsiambiente.it/wp-content/uploads/2025/12/Calendario-Misinto-2026.pdf"
+     "https://www.secam.net/wp-content/uploads/2025/12/Ponte.pdf"
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2027-01-01 13:40 UTC"
-   },
-   {
-    "gestore": "Teknoservice S.r.l.",
-    "comuni": 1,
-    "zone": 1,
-    "scadenza": "2026-12-31",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://www.comune.montanaso.lo.it/s3/4242/allegati/calendario.pdf"
-    ],
-    "controllati": 1,
-    "errori": 0,
-    "quando": "2027-01-01 13:40 UTC"
-   },
-   {
-    "gestore": "Mantova Ambiente",
-    "comuni": 2,
-    "zone": 3,
-    "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://www.comune.castelgoffredo.mn.it/s3/1610/allegati/novit/avvisi/ecocalendario-2027.pdf",
-      "motivo": "stesso indirizzo con 2027"
-     }
-    ],
-    "modificati": [],
-    "fonti": [
-     "https://mantovaambiente.it/comuni/castel-goffredo",
-     "https://www.comune.castelgoffredo.mn.it/s3/1610/allegati/novit/avvisi/ecocalendario-2026.pdf",
-     "https://www.comune.mantova.it/it/news/due-serate-pubbliche-per-presentare-il-nuovo-servizio-di-raccolta-con-cassonetti-stradali-per-lunetta-e-ponte-rosso"
-    ],
-    "controllati": 4,
-    "errori": 1,
-    "quando": "2027-01-01 13:40 UTC",
-    "dal": "2026-12-30"
+    "quando": "2027-01-01 19:47 UTC"
    },
    {
     "gestore": "Mantova Ambiente S.r.l. e AMSA S.p.A.",
@@ -339,7 +228,23 @@
     ],
     "controllati": 2,
     "errori": 0,
-    "quando": "2027-01-01 13:40 UTC"
+    "quando": "2027-01-01 19:47 UTC"
+   },
+   {
+    "gestore": "Mantova Ambiente",
+    "comuni": 1,
+    "zone": 1,
+    "scadenza": "2026-12-31",
+    "stato": "portale",
+    "trovati": [],
+    "modificati": [],
+    "fonti": [
+     "https://www.comune.mantova.it/it/news/due-serate-pubbliche-per-presentare-il-nuovo-servizio-di-raccolta-con-cassonetti-stradali-per-lunetta-e-ponte-rosso",
+     "https://www.mantovaambiente.it/tea/calendario-rifiuti"
+    ],
+    "controllati": 2,
+    "errori": 0,
+    "quando": "2027-01-01 19:47 UTC"
    },
    {
     "gestore": "Val Cavallina Servizi",
@@ -367,7 +272,7 @@
     ],
     "controllati": 3,
     "errori": 0,
-    "quando": "2027-01-01 13:40 UTC",
+    "quando": "2027-01-01 19:47 UTC",
     "dal": "2027-01-01"
    }
   ]
@@ -375,75 +280,6 @@
  {
   "regione": "Marche",
   "esiti": [
-   {
-    "gestore": "ASET",
-    "comuni": 9,
-    "zone": 32,
-    "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-ECOCALENDARIO-CARTOCETO-DI-PERGOLA-REV.DICEMBRE2026.pdf",
-      "motivo": "2027 ECOCALENDARIO CARTOCETO DI PERGOLA",
-      "nuovo": false
-     },
-     {
-      "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioCARTOCETOcartapap2027rev0.pdf",
-      "motivo": "CALENDARIO CARTOCETO CARTA 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioFANOcartaUND2027rev0.pdf",
-      "motivo": "CALENDARIO FANO CARTA UTENZE NON DOMESTICHE 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioISOLADELPIANOcartapap2027rev0.pdf",
-      "motivo": "CALENDARIO ISOLA DEL PIANO CARTA 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioMONTEFELCINOcartaUND2027rev0.pdf",
-      "motivo": "CALENDARIO MONTEFELCINO CARTA UTENZE NON DOMESTICHE 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioSANTIPPOLITOcartaUND2027rev0.pdf",
-      "motivo": "CALENDARIO SANT'IPPOLITO CARTA UTENZE NON DOMESTICHE 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-ecocalendarioCOLLIALMETAURO2027webversion.pdf",
-      "motivo": "ECOCALENDARIO COLLI AL METAURO 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-ecocalendarioFOSSOMBRONE2027webversion.pdf",
-      "motivo": "ECOCALENDARIO FOSSOMBRONE 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-ecocalendarioPERGOLA2027webversion.pdf",
-      "motivo": "ECOCALENDARIO PERGOLA 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioMONDAVIOcartaUND2027rev0.pdf",
-      "motivo": "CALENDARIO MONDAVIO CARTA UTENZE NON DOMESTICHE 2027",
-      "nuovo": false
-     }
-    ],
-    "modificati": [],
-    "fonti": [
-     "https://www.asetservizi.it/servizi-ambientali/per-il-cittadino/modalita-di-raccolta/",
-     "https://www.asetservizi.it/wp-content/uploads/2026/05/aset_ecocal_rosciano-cuccurano-carrara_rev_maggio2025_compressed.pdf",
-     "https://www.asetservizi.it/wp-content/uploads/2026/05/aset_ecocalendario_pergola_2026_2.pdf"
-    ],
-    "controllati": 30,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC",
-    "dal": "2026-12-10"
-   },
    {
     "gestore": "AnconAmbiente",
     "comuni": 1,
@@ -458,7 +294,7 @@
     ],
     "controllati": 2,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    }
   ]
  },
@@ -478,7 +314,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    },
    {
     "gestore": "Teknoservice (Consorzio Canavesano Ambiente)",
@@ -495,7 +331,7 @@
     ],
     "controllati": 17,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    },
    {
     "gestore": "Cidiu S.p.A.",
@@ -505,13 +341,13 @@
     "stato": "uscito",
     "trovati": [
      {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Buttigliera_carta_2027.pdf",
-      "motivo": "Calendario raccolta quindicinale carta 2027",
+      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Alpignano_Nord_carta_2027.pdf",
+      "motivo": "Calendario raccolta quindicinale carta – zona Nord 2027",
       "nuovo": false
      },
      {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Giaveno_Bianca_carta_2027.pdf",
-      "motivo": "Calendario raccolta quindicinale carta zona bianca 2027",
+      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Buttigliera_carta_2027.pdf",
+      "motivo": "Calendario raccolta quindicinale carta 2027",
       "nuovo": false
      },
      {
@@ -520,8 +356,8 @@
       "nuovo": false
      },
      {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Alpignano_Nord_carta_2027.pdf",
-      "motivo": "Calendario raccolta quindicinale carta – zona Nord 2027",
+      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Giaveno_Bianca_carta_2027.pdf",
+      "motivo": "Calendario raccolta quindicinale carta zona bianca 2027",
       "nuovo": false
      },
      {
@@ -535,13 +371,13 @@
       "nuovo": true
      },
      {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Buttigliera_vetro-lattine_2027.pdf",
-      "motivo": "Calendario raccolta quindicinale vetro/lattine 2027",
+      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Alpignano_Sud_carta_2027.pdf",
+      "motivo": "Calendario raccolta quindicinale carta – zona Sud 2027",
       "nuovo": false
      },
      {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Alpignano_Sud_carta_2027.pdf",
-      "motivo": "Calendario raccolta quindicinale carta – zona Sud 2027",
+      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf",
+      "motivo": "Calendario sfalci abbonamento intero – 2027",
       "nuovo": false
      },
      {
@@ -550,9 +386,9 @@
       "nuovo": false
      },
      {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Druento_Abbonamento_sfalci_2027.pdf",
-      "motivo": "Costi e modalità di adesione, variazione e disdetta",
-      "nuovo": true
+      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Buttigliera_vetro-lattine_2027.pdf",
+      "motivo": "Calendario raccolta quindicinale vetro/lattine 2027",
+      "nuovo": false
      }
     ],
     "modificati": [],
@@ -563,7 +399,7 @@
     ],
     "controllati": 12,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC",
+    "quando": "2027-01-01 19:47 UTC",
     "dal": "2026-12-30"
    },
    {
@@ -581,54 +417,36 @@
     ],
     "controllati": 20,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    },
    {
     "gestore": "ConSer VCO",
     "comuni": 54,
     "zone": 57,
     "scadenza": "2026-12-31",
-    "stato": "portale",
+    "stato": "irraggiungibile",
     "trovati": [],
     "modificati": [],
     "fonti": [
      "https://www.conservco.it/it/calendari-raccolta-2026/"
     ],
     "controllati": 1,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
-   },
-   {
-    "gestore": "ASP – Asti Servizi Pubblici",
-    "comuni": 1,
-    "zone": 14,
-    "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://asp.asti.it/wp-content/uploads/2026/11/cartello-raccolta-verde-inverno-2026-2027.pdf",
-      "motivo": "Raccolta di potature e ramaglie nel periodo invernale",
-      "nuovo": false
-     }
-    ],
-    "modificati": [],
-    "fonti": [
-     "https://asp.asti.it/igiene-urbana/raccolta-differenziata/il-servizio-in-citta-2/",
-     "https://asp.asti.it/wp-content/uploads/2025/12/ZONA-1-2026.pdf",
-     "https://asp.asti.it/wp-content/uploads/2025/12/ZONA-2-2026.pdf"
-    ],
-    "controllati": 8,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC",
-    "dal": "2026-12-30"
+    "errori": 1,
+    "quando": "2027-01-01 19:47 UTC"
    },
    {
     "gestore": "Co.Va.R. 14",
     "comuni": 16,
     "zone": 89,
     "scadenza": "2027-02-28",
-    "stato": "portale",
-    "trovati": [],
+    "stato": "uscito",
+    "trovati": [
+     {
+      "url": "https://teknoserviceitalia.b-cdn.net/wp-content/uploads/2026/12/INGOMBRANTI-E-RAEE-VENTIMIGLIA-2027-1.pdf",
+      "motivo": "CALENDARIO 2027 INGOMBRANTI E RAEE VENTIMIGLIA",
+      "nuovo": true
+     }
+    ],
     "modificati": [],
     "fonti": [
      "https://www.teknoserviceitalia.com/piemonte/torino/beinasco/",
@@ -637,7 +455,8 @@
     ],
     "controllati": 13,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
+    "quando": "2027-01-01 19:47 UTC",
+    "dal": "2027-01-01"
    },
    {
     "gestore": "Medio Novarese Ambiente",
@@ -654,7 +473,7 @@
     ],
     "controllati": 11,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    },
    {
     "gestore": "SETA S.p.A.",
@@ -667,7 +486,7 @@
     "fonti": [],
     "controllati": 0,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    },
    {
     "gestore": "Acsel S.p.A.",
@@ -680,7 +499,7 @@
     "fonti": [],
     "controllati": 0,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    },
    {
     "gestore": "SCS – Società Canavesana Servizi",
@@ -746,7 +565,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC",
+    "quando": "2027-01-01 19:47 UTC",
     "dal": "2026-12-14"
    }
   ]
@@ -754,81 +573,6 @@
  {
   "regione": "Puglia",
   "esiti": [
-   {
-    "gestore": "SANB S.p.A.",
-    "comuni": 4,
-    "zone": 14,
-    "scadenza": "2026-12-31",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://sanbspa.it/centri-raccolta/bitonto/",
-     "https://sanbspa.it/centri-raccolta/corato/",
-     "https://sanbspa.it/centri-raccolta/ruvo-di-puglia/"
-    ],
-    "controllati": 18,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
-   },
-   {
-    "gestore": "ARO BA/2",
-    "comuni": 3,
-    "zone": 3,
-    "scadenza": "2026-12-31",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://www.aroba2.it/binetto/",
-     "https://www.aroba2.it/bitritto/",
-     "https://www.aroba2.it/sannicandro/"
-    ],
-    "controllati": 6,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
-   },
-   {
-    "gestore": "Navita",
-    "comuni": 9,
-    "zone": 31,
-    "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://www.navita.it/wp-content/uploads/2026/12/Gioia-del-Colle-Calendario-Case-Sparse-_ITA-ENG_2027.pdf",
-      "motivo": "link con 2027",
-      "nuovo": false
-     }
-    ],
-    "modificati": [],
-    "fonti": [
-     "https://www.aroba2.it/bitetto/",
-     "https://www.aroba2.it/modugno/",
-     "https://www.aroba2.it/wp-content/uploads/2016/05/Calendario_UD_Bitetto-01-10-2017.pdf"
-    ],
-    "controllati": 24,
-    "errori": 1,
-    "quando": "2027-01-01 13:39 UTC",
-    "dal": "2026-12-31"
-   },
-   {
-    "gestore": "Impregico",
-    "comuni": 2,
-    "zone": 5,
-    "scadenza": "2026-12-31",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://www.impregico.it/giovinazzo/",
-     "https://www.impregico.it/san-pietro-vernotico/",
-     "https://www.impregico.it/wp-content/uploads/2024/11/27-11-giovinazzo-ud.jpg"
-    ],
-    "controllati": 4,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
-   },
    {
     "gestore": "AVR per l’Ambiente",
     "comuni": 1,
@@ -849,105 +593,13 @@
     ],
     "controllati": 2,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC",
+    "quando": "2027-01-01 19:47 UTC",
     "dal": "2026-12-28"
-   },
-   {
-    "gestore": "Teknoservice S.r.l.",
-    "comuni": 11,
-    "zone": 17,
-    "scadenza": "2026-12-31",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://teknoserviceitalia.b-cdn.net/wp-content/uploads/2026/01/2026-Calendario-Cassano-delle-murge-AROBA-2026.pdf",
-     "https://teknoserviceitalia.b-cdn.net/wp-content/uploads/2026/01/2026-Calendario-Grumo-Appula-AROBA-2026-29.7-%C3%97-21-cm.pdf",
-     "https://teknoserviceitalia.b-cdn.net/wp-content/uploads/2026/01/2026-Calendario-Toritto-AROBA-2026-29.7-%C3%97-21-cm.pdf"
-    ],
-    "controllati": 26,
-    "errori": 1,
-    "quando": "2027-01-01 13:40 UTC"
-   },
-   {
-    "gestore": "Raccolgo S.r.l.",
-    "comuni": 1,
-    "zone": 1,
-    "scadenza": "2026-12-31",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://ager.puglia.it/wp-content/uploads/2026/04/Carta_Servizi_-_Comune_di_Noicattaro_-_21_04_2026-15_50_00.pdf",
-     "https://comune.noicattaro.bari.it/it/topics/gestione-rifiuti",
-     "https://www.comune.noicattaro.bari.it/it/news/modalita-operative-per-il-conferimento-di-rifiuti-per-le-utenze-domestiche"
-    ],
-    "controllati": 3,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
-   },
-   {
-    "gestore": "Omnitech · Ciclat",
-    "comuni": 1,
-    "zone": 1,
-    "scadenza": "2026-12-31",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://omnitech.srl/gestione-ambientale/comune-di-triggiano/",
-     "https://omnitech.srl/wp-content/uploads/2026/03/Calendario-Triggiano-UD.pdf",
-     "https://www.comune.triggiano.ba.it/novita/nuovo-calendario-raccolta-differenziata-per-utenze-domestiche/"
-    ],
-    "controllati": 3,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
-   },
-   {
-    "gestore": "Si.Eco S.p.A.",
-    "comuni": 4,
-    "zone": 5,
-    "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://www.siecospa.it/web/wp-content/uploads/2020/02/ISOLA-ECO-calendario-2027-VALENZANO-scaled.jpg",
-      "motivo": "link con 2027",
-      "nuovo": true
-     }
-    ],
-    "modificati": [],
-    "fonti": [
-     "https://www.aroba5.it/wp-content/uploads/acquaviva/Calendario_UD_Acquaviva_2017.pdf",
-     "https://www.aroba8.it/conversano/",
-     "https://www.comune.valenzano.ba.it/novita/notizie/novita_92.html"
-    ],
-    "controllati": 11,
-    "errori": 2,
-    "quando": "2027-01-01 13:39 UTC",
-    "dal": "2027-01-01"
-   },
-   {
-    "gestore": "Monteco",
-    "comuni": 9,
-    "zone": 24,
-    "scadenza": "2026-12-31",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://alberobello.montecospa.it/",
-     "https://locorotondo.montecospa.it/",
-     "https://www.montecospa.it/it/erchie"
-    ],
-    "controllati": 25,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
    },
    {
     "gestore": "Multiservizi",
     "comuni": 1,
-    "zone": 5,
+    "zone": 3,
     "scadenza": "2026-12-31",
     "stato": "non ancora",
     "trovati": [],
@@ -955,106 +607,14 @@
     "fonti": [
      "https://www.multiservizispa.com/2025/03/27/raccolta-vetro-chiaro-e-scuro-da-aprile-si-alterna/",
      "https://www.multiservizispa.com/utenze-domestiche/",
-     "https://www.multiservizispa.com/wp-content/uploads/2023/09/PIEGHEVOLE-UD_CENTRO-STORICO.pdf"
+     "https://www.multiservizispa.com/wp-content/uploads/2025/08/rev2025_PIEGHEVOLE-UD-AGRO-E1-E2-E3.pdf"
     ],
-    "controllati": 7,
+    "controllati": 5,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    },
    {
-    "gestore": "AMIU Puglia S.p.A.",
-    "comuni": 1,
-    "zone": 7,
-    "scadenza": "2026-12-31",
-    "stato": "portale",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://opendata.comune.bari.it/dataset/17848d39-93df-415f-8486-a22a6118a63f",
-     "https://opendata.comune.bari.it/dataset/24c28014-5a79-4735-b1e0-229530d99245",
-     "https://opendata.comune.bari.it/dataset/ba61648d-c50b-4ae0-8e84-092d5349c0c4"
-    ],
-    "controllati": 9,
-    "errori": 1,
-    "quando": "2027-01-01 13:39 UTC"
-   },
-   {
-    "gestore": "Impresa Sangalli",
-    "comuni": 1,
-    "zone": 7,
-    "scadenza": "2026-12-31",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://www.canosadipugliapulita.it/calendario.php",
-     "https://www.canosadipugliapulita.it/images/calendars_pdf/Canosa_2026_Zona_1.pdf",
-     "https://www.canosadipugliapulita.it/images/calendars_pdf/Canosa_2026_Zona_2.pdf"
-    ],
-    "controllati": 15,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
-   },
-   {
-    "gestore": "Gial Ambiente",
-    "comuni": 2,
-    "zone": 5,
-    "scadenza": "2026-12-31",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://gialambiente.it/comune-di-andria/",
-     "https://gialambiente.it/comune-di-mesagne/",
-     "https://gialambiente.it/wp-content/uploads/2024/07/ANDRIA-Calendario-UD-Zona-1.pdf"
-    ],
-    "controllati": 15,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
-   },
-   {
-    "gestore": "AMIU Trani",
-    "comuni": 1,
-    "zone": 1,
-    "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://amiutrani.it/comunicati-stampa/avviso-amiu-venerdi-25-dicembre-2026-e-venerdi-1-gennaio-2027-il-centro-comunale-di-raccolta-in-via-finanzieri-sara-aperto-solo-di-mattina/",
-      "motivo": "link con 2027",
-      "nuovo": true
-     }
-    ],
-    "modificati": [],
-    "fonti": [
-     "https://amiutrani.it/calendari-porta-a-porta/",
-     "https://amiutrani.it/comunicati-stampa/conferimento-imballaggi-in-vetro-presso-campane-vetro/",
-     "https://amiutrani.it/wp-content/uploads/2021/05/A3-1-2.pdf"
-    ],
-    "controllati": 3,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC",
-    "dal": "2026-12-31"
-   },
-   {
-    "gestore": "Bar.S.A.",
-    "comuni": 1,
-    "zone": 3,
-    "scadenza": "2026-12-31",
-    "stato": "portale",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://www.barsa.it/raccolta-differenziata/quando-lo-butto/",
-     "https://www.barsa.it/wp-content/uploads/2024/08/adesivo-borgovilla-patalini.png",
-     "https://www.barsa.it/wp-content/uploads/2024/08/adesivo-centro-settefrati.png"
-    ],
-    "controllati": 4,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
-   },
-   {
-    "gestore": "Velia Ambiente",
+    "gestore": "Navita",
     "comuni": 1,
     "zone": 1,
     "scadenza": "2026-12-31",
@@ -1062,29 +622,59 @@
     "trovati": [],
     "modificati": [],
     "fonti": [
-     "https://www.veliaambiente.it/comune-di-spinazzola/",
-     "https://www.veliaambiente.it/wp-content/uploads/2021/11/piano-raccolta-domestica-spinazzola.pdf"
+     "https://www.aroba6.it/noci/",
+     "https://www.aroba6.it/wp-content/uploads/2016/02/CALENDARIO-AGRO.pdf"
     ],
     "controllati": 2,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    },
    {
-    "gestore": "Cogeir",
-    "comuni": 2,
-    "zone": 5,
+    "gestore": "Si.Eco S.p.A.",
+    "comuni": 1,
+    "zone": 1,
     "scadenza": "2026-12-31",
     "stato": "non ancora",
     "trovati": [],
     "modificati": [],
     "fonti": [
-     "https://comune.villacastelli.br.it/servizio/calendario-raccolta-differenziata-2/",
-     "https://comune.villacastelli.br.it/wp-content/uploads/2025/05/Calendario-raccolta-rifiuti.pdf",
+     "https://www.aroba5.it/wp-content/uploads/acquaviva/Calendario_UD_Acquaviva_2017.pdf",
+     "https://www.trasparenzatari.it/trasparenzatari/?COMUNE=A048"
+    ],
+    "controllati": 2,
+    "errori": 1,
+    "quando": "2027-01-01 19:47 UTC"
+   },
+   {
+    "gestore": "Teknoservice S.r.l.",
+    "comuni": 1,
+    "zone": 1,
+    "scadenza": "2026-12-31",
+    "stato": "non ancora",
+    "trovati": [],
+    "modificati": [],
+    "fonti": [
+     "https://www.teknoserviceitalia.com/puglia/bari/turi/",
+     "https://www.teknoserviceitalia.com/wp-content/uploads/2025/03/Turi-1.pdf"
+    ],
+    "controllati": 2,
+    "errori": 0,
+    "quando": "2027-01-01 19:47 UTC"
+   },
+   {
+    "gestore": "Cogeir",
+    "comuni": 1,
+    "zone": 1,
+    "scadenza": "2026-12-31",
+    "stato": "portale",
+    "trovati": [],
+    "modificati": [],
+    "fonti": [
      "https://www.cogeircostruzioniegestioni.it/comune-di-cellino-san-marco"
     ],
-    "controllati": 3,
+    "controllati": 1,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    },
    {
     "gestore": "Ciclat · Teknowaste",
@@ -1100,188 +690,7 @@
     ],
     "controllati": 2,
     "errori": 2,
-    "quando": "2027-01-01 13:40 UTC"
-   }
-  ]
- },
- {
-  "regione": "Toscana",
-  "esiti": [
-   {
-    "gestore": "Sei Toscana",
-    "comuni": 10,
-    "zone": 28,
-    "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://static.seitoscana.it/gestionerifiuti/665/CalendariVetroCS_2027_phoEv.pdf",
-      "motivo": "Calendario raccolta vetro 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://static.seitoscana.it/gestionerifiuti/703/CalendariVetroZR_2027_PUv8I.pdf",
-      "motivo": "Calendario raccolta vetro 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://static.seitoscana.it/gestionerifiuti/704/CalendariVetroZA_2027_qEBZY.pdf",
-      "motivo": "Calendario raccolta vetro 2027",
-      "nuovo": false
-     }
-    ],
-    "modificati": [],
-    "fonti": [
-     "https://seitoscana.it/comuni/arezzo/raccolta-rifiuti",
-     "https://seitoscana.it/comuni/casole-delsa/raccolta-rifiuti",
-     "https://seitoscana.it/comuni/cetona/raccolta-rifiuti"
-    ],
-    "controllati": 35,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC",
-    "dal": "2026-12-30"
-   },
-   {
-    "gestore": "Geofor S.p.A.",
-    "comuni": 1,
-    "zone": 9,
-    "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://www.geofor.it/wp-content/uploads/2026/12/PISA-GENERALE-CALENDARIO-PAP-2027-PROVVISORIO.pdf",
-      "motivo": "Scarica il calendario",
-      "nuovo": false
-     },
-     {
-      "url": "https://www.geofor.it/wp-content/uploads/2026/12/PISA-STEP-5-CALENDARIO-PAP-2027_compressed-2.pdf",
-      "motivo": "Scarica il calendario",
-      "nuovo": false
-     },
-     {
-      "url": "https://www.geofor.it/wp-content/uploads/2026/12/PISA-UTENZE-COMMERCIALI-CENTRO-STORICO-CALENDARIO-PAP-2027.pdf",
-      "motivo": "Scarica il calendario",
-      "nuovo": false
-     }
-    ],
-    "modificati": [],
-    "fonti": [
-     "https://www.comune.pisa.it/Novita/Comunicati/Ambiente-da-lunedi-27-gennaio-entra-in-funzione-al-CEP-la-raccolta-dei-rifiuti-con-cassonetti-elettronici",
-     "https://www.comune.pisa.it/Novita/Comunicati/Rifiuti-al-via-fase-sperimentale-di-misurazione-dell-indifferenziato-nel-quartiere-di-Porta-a-Lucca-Ovest",
-     "https://www.comune.pisa.it/Novita/Comunicati/Rifiuti-da-lunedi-28-settembre-la-zona-di-via-Bonanno-passa-ai-cassonetti-stradali"
-    ],
-    "controllati": 13,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC",
-    "dal": "2026-12-11"
-   }
-  ]
- },
- {
-  "regione": "Umbria",
-  "esiti": [
-   {
-    "gestore": "TSA Trasimeno Servizi Ambientali",
-    "comuni": 5,
-    "zone": 20,
-    "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://www.tsaweb.it/MC-API/Risorse/StreamRisorsa.ashx?guid=4a49391e-2112-4b18-a936-da8248d19eb3",
-      "motivo": "Calendario Paciano 2027",
-      "nuovo": true
-     }
-    ],
-    "modificati": [],
-    "fonti": [
-     "https://www.tsaweb.it/MC-API/Risorse/StreamAttributoMediaOriginale.ashx?guid=051BDBF5-0B3A-41A1-B75B-1B8AE67212AB",
-     "https://www.tsaweb.it/MC-API/Risorse/StreamAttributoMediaOriginale.ashx?guid=1FD48AF0-F967-4424-9486-F58667C3E616",
-     "https://www.tsaweb.it/MC-API/Risorse/StreamAttributoMediaOriginale.ashx?guid=2BC7F172-DB4B-441B-B2A3-210056691975"
-    ],
-    "controllati": 25,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC",
-    "dal": "2026-12-31"
-   },
-   {
-    "gestore": "GESENU",
-    "comuni": 2,
-    "zone": 8,
-    "scadenza": "2026-12-31",
-    "stato": "portale",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://www.gesenu.it/MC-API/Risorse/StreamRisorsa.ashx?guid=7cbc5093-6a0e-4d3f-b302-12104037e2a9",
-     "https://www.gesenu.it/MC-API/Risorse/StreamRisorsa.ashx?guid=c83b00a9-6804-47a2-9bdb-6b7c7a7cd678",
-     "https://www.gesenu.it/MC-Admin/SezioneRisorse/Stream/Risorsa.aspx?id=3164&dummy=814138053"
-    ],
-    "controllati": 5,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
-   },
-   {
-    "gestore": "GESENU per conto di Sogeco",
-    "comuni": 1,
-    "zone": 1,
-    "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://comune.liscianoniccone.pg.it/documenti/3708780/calendario-raccolta-porta-2027",
-      "motivo": "Raccolta differenziata Calendario della raccolta dei rifiuti da scaricare e stam",
-      "nuovo": true
-     }
-    ],
-    "modificati": [],
-    "fonti": [
-     "https://www.lisciano.org/",
-     "https://www.lisciano.org/images/calendario-rifiuti-2026.pdf"
-    ],
-    "controllati": 2,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC",
-    "dal": "2026-12-29"
-   },
-   {
-    "gestore": "ECE",
-    "comuni": 2,
-    "zone": 2,
-    "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://www.ece-ambiente.com/_files/ugd/6a5529_57aabf5deeaf49f5b00ac7c64a093fcd.pdf",
-      "motivo": "Santa Maria degli Angeli — 1 (2027)",
-      "nuovo": true
-     },
-     {
-      "url": "https://www.ece-ambiente.com/_files/ugd/6a5529_7bd7c1767dd441c1b912a5e88b28cc6b.pdf",
-      "motivo": "Santa Maria degli Angeli — 2 (2027)",
-      "nuovo": true
-     },
-     {
-      "url": "https://www.ece-ambiente.com/_files/ugd/6a5529_c7b6d23015994d3193a2b011e5323c98.pdf",
-      "motivo": "Rivotorto, Castelnuovo, Circonv. Assizi, Zona Nuova Assisi, Viole, Tordandrea (2",
-      "nuovo": true
-     },
-     {
-      "url": "https://www.ece-ambiente.com/_files/ugd/6a5529_4c864e4622524478bed2f4a9937ca611.pdf",
-      "motivo": "Palazzo, Petrignano, Torchiagina e frazioni (2027)",
-      "nuovo": true
-     }
-    ],
-    "modificati": [],
-    "fonti": [
-     "https://www.ece-ambiente.com/_files/ugd/26db00_cf1f2fa6ce13415db06f2165eecfce75.pdf",
-     "https://www.ece-ambiente.com/assisi",
-     "https://www.ece-ambiente.com/valfabbrica"
-    ],
-    "controllati": 3,
-    "errori": 0,
-    "quando": "2027-01-01 13:39 UTC",
-    "dal": "2026-12-22"
+    "quando": "2027-01-01 19:47 UTC"
    }
   ]
  },
@@ -1290,8 +699,8 @@
   "esiti": [
    {
     "gestore": "Etra",
-    "comuni": 60,
-    "zone": 127,
+    "comuni": 28,
+    "zone": 67,
     "scadenza": "2027-01-31",
     "stato": "non ancora",
     "trovati": [],
@@ -1301,9 +710,9 @@
      "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
      "https://www.etraspa.it/sites/etraspa.it/files/A-CittadellaA4_3Z_2026.pdf"
     ],
-    "controllati": 72,
+    "controllati": 40,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    },
    {
     "gestore": "Veritas",
@@ -1319,7 +728,7 @@
     ],
     "controllati": 2,
     "errori": 0,
-    "quando": "2027-01-01 13:39 UTC"
+    "quando": "2027-01-01 19:47 UTC"
    }
   ]
  }
