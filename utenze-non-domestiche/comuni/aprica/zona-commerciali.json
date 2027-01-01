@@ -5,10 +5,10 @@
  "gestore": "SECAM S.p.A.",
  "zona": "Cartone commerciale e vetro",
  "valido_dal": "2026-11-26",
- "valido_al": "2026-12-31",
+ "valido_al": "2027-06-30",
  "esposizione": "Esporre i sacchi entro le ore 4:00 del giorno di raccolta.",
  "esposizione_entro": "04:00",
- "fonte": "https://www.secam.net/wp-content/uploads/2025/12/Aprica.pdf | https://www.secam.net/comuni/aprica/ | https://www.secam.net/wp-content/uploads/2024/01/APRICA-CARTA-DELLA-QUALITA.pdf | https://comune.aprica.so.it/servizio/servizio-di-prenotazione-accesso-al-centro-di-raccolta/",
+ "fonte": "https://www.secam.net/wp-content/uploads/2026/12/APRICA.pdf | https://www.secam.net/comuni/aprica/ | https://www.secam.net/wp-content/uploads/2024/01/APRICA-CARTA-DELLA-QUALITA.pdf | https://comune.aprica.so.it/servizio/servizio-di-prenotazione-accesso-al-centro-di-raccolta/",
  "raccolte": {
   "2026-11-27": [
    "vetro"
@@ -30,9 +30,173 @@
   ],
   "2026-12-22": [
    "carta"
+  ],
+  "2027-01-02": [
+   "vetro"
+  ],
+  "2027-01-05": [
+   "carta"
+  ],
+  "2027-01-08": [
+   "vetro"
+  ],
+  "2027-01-12": [
+   "carta"
+  ],
+  "2027-01-15": [
+   "vetro"
+  ],
+  "2027-01-19": [
+   "carta"
+  ],
+  "2027-01-22": [
+   "vetro"
+  ],
+  "2027-01-26": [
+   "carta"
+  ],
+  "2027-01-29": [
+   "vetro"
+  ],
+  "2027-02-02": [
+   "carta"
+  ],
+  "2027-02-05": [
+   "vetro"
+  ],
+  "2027-02-09": [
+   "carta"
+  ],
+  "2027-02-12": [
+   "vetro"
+  ],
+  "2027-02-16": [
+   "carta"
+  ],
+  "2027-02-19": [
+   "vetro"
+  ],
+  "2027-02-23": [
+   "carta"
+  ],
+  "2027-02-26": [
+   "vetro"
+  ],
+  "2027-03-02": [
+   "carta"
+  ],
+  "2027-03-05": [
+   "vetro"
+  ],
+  "2027-03-09": [
+   "carta"
+  ],
+  "2027-03-12": [
+   "vetro"
+  ],
+  "2027-03-16": [
+   "carta"
+  ],
+  "2027-03-19": [
+   "vetro"
+  ],
+  "2027-03-23": [
+   "carta"
+  ],
+  "2027-03-26": [
+   "vetro"
+  ],
+  "2027-03-30": [
+   "carta"
+  ],
+  "2027-04-02": [
+   "vetro"
+  ],
+  "2027-04-06": [
+   "carta"
+  ],
+  "2027-04-09": [
+   "vetro"
+  ],
+  "2027-04-13": [
+   "carta"
+  ],
+  "2027-04-16": [
+   "vetro"
+  ],
+  "2027-04-20": [
+   "carta"
+  ],
+  "2027-04-23": [
+   "vetro"
+  ],
+  "2027-04-27": [
+   "carta"
+  ],
+  "2027-04-30": [
+   "vetro"
+  ],
+  "2027-05-04": [
+   "carta"
+  ],
+  "2027-05-07": [
+   "vetro"
+  ],
+  "2027-05-11": [
+   "carta"
+  ],
+  "2027-05-14": [
+   "vetro"
+  ],
+  "2027-05-18": [
+   "carta"
+  ],
+  "2027-05-21": [
+   "vetro"
+  ],
+  "2027-05-25": [
+   "carta"
+  ],
+  "2027-05-28": [
+   "vetro"
+  ],
+  "2027-06-01": [
+   "carta"
+  ],
+  "2027-06-04": [
+   "vetro"
+  ],
+  "2027-06-08": [
+   "carta"
+  ],
+  "2027-06-11": [
+   "vetro"
+  ],
+  "2027-06-15": [
+   "carta"
+  ],
+  "2027-06-18": [
+   "vetro"
+  ],
+  "2027-06-22": [
+   "carta"
+  ],
+  "2027-06-25": [
+   "vetro"
+  ],
+  "2027-06-29": [
+   "carta"
   ]
  },
  "note": [
-  "Il cartone degli esercizi commerciali segue i martedì con carta nel PDF. Il vetro degli esercizi commerciali è previsto il venerdì. Il recupero del vetro del 25 dicembre resta da confermare. Confermare le altre frazioni per l’attività, il centro e le eventuali variazioni specifiche. Validità dei turni oltre dicembre 2026 da verificare."
+  "Il PDF SECAM del primo semestre 2027 indica per le utenze commerciali il cartone il martedì e il vetro il venerdì, con recupero il giorno successivo se festivo. Il vetro del 1° gennaio si ritira il 2 gennaio."
+ ],
+ "eccezioni": [
+  {
+   "data": "2027-01-02",
+   "tipo": "spostato",
+   "raccolta": "vetro",
+   "da": "2027-01-01"
+  }
  ]
 }
