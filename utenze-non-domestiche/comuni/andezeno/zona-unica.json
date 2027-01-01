@@ -5,8 +5,8 @@
  "gestore": "CCS – Consorzio Chierese per i Servizi",
  "zona": "Zona unica · UND ordinaria",
  "valido_dal": "2026-11-27",
- "valido_al": "2026-12-31",
- "fonte": "https://www.comune.andezeno.to.it/it-it/download/calendario-raccolta-rifiuti-483635-31-904-ca0d109ce74cb65a486748224dfc7052 | https://deviziachierese.it/wp-content/uploads/2026/01/2025_12_03_Carta-dei-servizi-2026-2029.pdf | https://www.ccs.to.it/aree-tematiche/modulistica/andezeno",
+ "valido_al": "2027-12-31",
+ "fonte": "Calendari raccolta 2026 e 2027 – https://www.ccs.to.it/calendari-raccolta | https://www.comune.andezeno.to.it/it-it/download/calendario-raccolta-rifiuti-483635-31-904-ca0d109ce74cb65a486748224dfc7052 | https://www.ccs.to.it/aree-tematiche/modulistica/andezeno",
  "raccolte": {
   "2026-12-01": [
    "organico",
@@ -37,11 +37,433 @@
   ],
   "2026-12-30": [
    "indifferenziato"
+  ],
+  "2027-01-04": [
+   "carta"
+  ],
+  "2027-01-05": [
+   "organico"
+  ],
+  "2027-01-06": [
+   "vetro"
+  ],
+  "2027-01-12": [
+   "organico",
+   "plastica"
+  ],
+  "2027-01-13": [
+   "indifferenziato"
+  ],
+  "2027-01-19": [
+   "organico"
+  ],
+  "2027-01-25": [
+   "carta"
+  ],
+  "2027-01-26": [
+   "organico"
+  ],
+  "2027-01-27": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-02-02": [
+   "organico",
+   "plastica"
+  ],
+  "2027-02-09": [
+   "organico"
+  ],
+  "2027-02-10": [
+   "indifferenziato"
+  ],
+  "2027-02-15": [
+   "carta"
+  ],
+  "2027-02-16": [
+   "organico"
+  ],
+  "2027-02-17": [
+   "vetro"
+  ],
+  "2027-02-23": [
+   "organico",
+   "plastica"
+  ],
+  "2027-02-24": [
+   "indifferenziato"
+  ],
+  "2027-03-02": [
+   "organico"
+  ],
+  "2027-03-08": [
+   "carta"
+  ],
+  "2027-03-09": [
+   "organico"
+  ],
+  "2027-03-10": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-03-16": [
+   "organico",
+   "plastica"
+  ],
+  "2027-03-23": [
+   "organico"
+  ],
+  "2027-03-24": [
+   "indifferenziato"
+  ],
+  "2027-03-29": [
+   "carta"
+  ],
+  "2027-03-30": [
+   "organico"
+  ],
+  "2027-03-31": [
+   "vetro"
+  ],
+  "2027-04-06": [
+   "organico",
+   "plastica"
+  ],
+  "2027-04-07": [
+   "indifferenziato"
+  ],
+  "2027-04-13": [
+   "organico"
+  ],
+  "2027-04-19": [
+   "carta"
+  ],
+  "2027-04-20": [
+   "organico"
+  ],
+  "2027-04-21": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-04-27": [
+   "organico",
+   "plastica"
+  ],
+  "2027-05-02": [
+   "organico"
+  ],
+  "2027-05-04": [
+   "organico"
+  ],
+  "2027-05-05": [
+   "indifferenziato"
+  ],
+  "2027-05-08": [
+   "organico"
+  ],
+  "2027-05-10": [
+   "carta"
+  ],
+  "2027-05-11": [
+   "organico"
+  ],
+  "2027-05-12": [
+   "vetro"
+  ],
+  "2027-05-15": [
+   "organico"
+  ],
+  "2027-05-18": [
+   "organico",
+   "plastica"
+  ],
+  "2027-05-19": [
+   "indifferenziato"
+  ],
+  "2027-05-22": [
+   "organico"
+  ],
+  "2027-05-25": [
+   "organico"
+  ],
+  "2027-05-29": [
+   "organico"
+  ],
+  "2027-05-31": [
+   "carta"
+  ],
+  "2027-06-01": [
+   "organico"
+  ],
+  "2027-06-02": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-06-05": [
+   "organico"
+  ],
+  "2027-06-08": [
+   "organico",
+   "plastica"
+  ],
+  "2027-06-12": [
+   "organico"
+  ],
+  "2027-06-15": [
+   "organico"
+  ],
+  "2027-06-16": [
+   "indifferenziato"
+  ],
+  "2027-06-19": [
+   "organico"
+  ],
+  "2027-06-21": [
+   "carta"
+  ],
+  "2027-06-22": [
+   "organico"
+  ],
+  "2027-06-23": [
+   "vetro"
+  ],
+  "2027-06-26": [
+   "organico"
+  ],
+  "2027-06-29": [
+   "organico",
+   "plastica"
+  ],
+  "2027-06-30": [
+   "indifferenziato"
+  ],
+  "2027-07-03": [
+   "organico"
+  ],
+  "2027-07-06": [
+   "organico"
+  ],
+  "2027-07-10": [
+   "organico"
+  ],
+  "2027-07-12": [
+   "carta"
+  ],
+  "2027-07-13": [
+   "organico"
+  ],
+  "2027-07-14": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-07-17": [
+   "organico"
+  ],
+  "2027-07-20": [
+   "organico",
+   "plastica"
+  ],
+  "2027-07-24": [
+   "organico"
+  ],
+  "2027-07-27": [
+   "organico"
+  ],
+  "2027-07-28": [
+   "indifferenziato"
+  ],
+  "2027-07-31": [
+   "organico"
+  ],
+  "2027-08-02": [
+   "carta"
+  ],
+  "2027-08-03": [
+   "organico"
+  ],
+  "2027-08-04": [
+   "vetro"
+  ],
+  "2027-08-07": [
+   "organico"
+  ],
+  "2027-08-10": [
+   "organico",
+   "plastica"
+  ],
+  "2027-08-11": [
+   "indifferenziato"
+  ],
+  "2027-08-14": [
+   "organico"
+  ],
+  "2027-08-17": [
+   "organico"
+  ],
+  "2027-08-21": [
+   "organico"
+  ],
+  "2027-08-23": [
+   "carta"
+  ],
+  "2027-08-24": [
+   "organico"
+  ],
+  "2027-08-25": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-08-28": [
+   "organico"
+  ],
+  "2027-08-31": [
+   "organico",
+   "plastica"
+  ],
+  "2027-09-04": [
+   "organico"
+  ],
+  "2027-09-07": [
+   "organico"
+  ],
+  "2027-09-08": [
+   "indifferenziato"
+  ],
+  "2027-09-11": [
+   "organico"
+  ],
+  "2027-09-13": [
+   "carta"
+  ],
+  "2027-09-14": [
+   "organico"
+  ],
+  "2027-09-15": [
+   "vetro"
+  ],
+  "2027-09-18": [
+   "organico"
+  ],
+  "2027-09-21": [
+   "organico",
+   "plastica"
+  ],
+  "2027-09-22": [
+   "indifferenziato"
+  ],
+  "2027-09-25": [
+   "organico"
+  ],
+  "2027-09-28": [
+   "organico"
+  ],
+  "2027-10-02": [
+   "organico"
+  ],
+  "2027-10-04": [
+   "carta"
+  ],
+  "2027-10-05": [
+   "organico"
+  ],
+  "2027-10-06": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-10-09": [
+   "organico"
+  ],
+  "2027-10-12": [
+   "organico",
+   "plastica"
+  ],
+  "2027-10-16": [
+   "organico"
+  ],
+  "2027-10-19": [
+   "organico"
+  ],
+  "2027-10-20": [
+   "indifferenziato"
+  ],
+  "2027-10-23": [
+   "organico"
+  ],
+  "2027-10-25": [
+   "carta"
+  ],
+  "2027-10-26": [
+   "organico"
+  ],
+  "2027-10-27": [
+   "vetro"
+  ],
+  "2027-10-30": [
+   "organico"
+  ],
+  "2027-11-02": [
+   "organico",
+   "plastica"
+  ],
+  "2027-11-03": [
+   "indifferenziato"
+  ],
+  "2027-11-09": [
+   "organico"
+  ],
+  "2027-11-15": [
+   "carta"
+  ],
+  "2027-11-16": [
+   "organico"
+  ],
+  "2027-11-17": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-11-23": [
+   "organico",
+   "plastica"
+  ],
+  "2027-11-30": [
+   "organico"
+  ],
+  "2027-12-01": [
+   "indifferenziato"
+  ],
+  "2027-12-06": [
+   "carta"
+  ],
+  "2027-12-07": [
+   "organico"
+  ],
+  "2027-12-08": [
+   "vetro"
+  ],
+  "2027-12-14": [
+   "organico",
+   "plastica"
+  ],
+  "2027-12-15": [
+   "indifferenziato"
+  ],
+  "2027-12-21": [
+   "organico"
+  ],
+  "2027-12-27": [
+   "carta"
+  ],
+  "2027-12-28": [
+   "organico"
+  ],
+  "2027-12-29": [
+   "indifferenziato",
+   "vetro"
   ]
  },
  "esposizione": "Usare la dotazione assegnata. Chiedere a CCS orario e luogo esatti di esposizione per il civico.",
  "note": [
   "Cartone gratuito su richiesta. Confermare giornate con l’Ecosportello.",
-  "Per il 2027 verificare la nuova edizione e gli avvisi."
+  "2027: i ritiri nei giorni festivi (6/1, Pasquetta, 2/6, 1/11, 8/12) sono quelli stampati sul calendario ufficiale. Nessun ritiro l’1/1 e il 25/12."
  ]
 }

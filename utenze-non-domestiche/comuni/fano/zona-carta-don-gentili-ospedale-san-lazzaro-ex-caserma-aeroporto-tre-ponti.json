@@ -5,19 +5,108 @@
  "gestore": "ASET",
  "zona": "Carta · Don Gentili, Ospedale, San Lazzaro, Ex Caserma, Aeroporto e Tre Ponti",
  "valido_dal": "2026-11-25",
- "valido_al": "2026-12-31",
- "fonte": "https://www.asetservizi.it/wp-content/uploads/2026/05/Calendario-Carta-UND-FANO-2026-rev.00.pdf",
+ "valido_al": "2027-12-31",
+ "fonte": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioFANOcartaUND2027rev0.pdf",
  "raccolte": {
   "2026-12-04": [
    "carta"
   ],
   "2026-12-18": [
    "carta"
+  ],
+  "2027-01-02": [
+   "carta"
+  ],
+  "2027-01-15": [
+   "carta"
+  ],
+  "2027-01-29": [
+   "carta"
+  ],
+  "2027-02-12": [
+   "carta"
+  ],
+  "2027-02-26": [
+   "carta"
+  ],
+  "2027-03-12": [
+   "carta"
+  ],
+  "2027-03-26": [
+   "carta"
+  ],
+  "2027-04-09": [
+   "carta"
+  ],
+  "2027-04-23": [
+   "carta"
+  ],
+  "2027-05-07": [
+   "carta"
+  ],
+  "2027-05-21": [
+   "carta"
+  ],
+  "2027-06-04": [
+   "carta"
+  ],
+  "2027-06-18": [
+   "carta"
+  ],
+  "2027-07-02": [
+   "carta"
+  ],
+  "2027-07-16": [
+   "carta"
+  ],
+  "2027-07-30": [
+   "carta"
+  ],
+  "2027-08-13": [
+   "carta"
+  ],
+  "2027-08-27": [
+   "carta"
+  ],
+  "2027-09-10": [
+   "carta"
+  ],
+  "2027-09-24": [
+   "carta"
+  ],
+  "2027-10-08": [
+   "carta"
+  ],
+  "2027-10-22": [
+   "carta"
+  ],
+  "2027-11-05": [
+   "carta"
+  ],
+  "2027-11-19": [
+   "carta"
+  ],
+  "2027-12-03": [
+   "carta"
+  ],
+  "2027-12-17": [
+   "carta"
   ]
  },
  "note": [
-  "Calendario della carta per le attività che hanno richiesto il servizio e hanno il contenitore assegnato. Per gli altri rifiuti verificare il servizio previsto per l’indirizzo al numero 800 997 474."
+  "Calendario della carta per le attività che hanno richiesto il servizio e hanno il contenitore assegnato. Per gli altri rifiuti verificare il servizio previsto per l’indirizzo al numero 800 997 474.",
+  "Date del calendario ASET 2027 della carta per le attività. Nei festivi la raccolta non si fa, i recuperi sono quelli stampati.",
+  "La raccolta del 1/1 è recuperata il 2/1.",
+  "Date del calendario ASET 2027 della carta per le attività. Nei festivi la raccolta non si fa, i recuperi sono quelli stampati."
  ],
  "esposizione": "Esporre entro le 06:00 presso il proprio numero civico.",
- "esposizione_entro": "06:00"
+ "esposizione_entro": "06:00",
+ "eccezioni": [
+  {
+   "data": "2027-01-02",
+   "tipo": "spostato",
+   "raccolta": "carta",
+   "da": "2027-01-01"
+  }
+ ]
 }

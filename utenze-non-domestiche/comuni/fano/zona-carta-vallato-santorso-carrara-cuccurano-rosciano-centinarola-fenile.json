@@ -5,19 +5,109 @@
  "gestore": "ASET",
  "zona": "Carta · Vallato, S. Orso, Carrara, Cuccurano, Rosciano, Centinarola e Fenile",
  "valido_dal": "2026-11-25",
- "valido_al": "2026-12-31",
- "fonte": "https://www.asetservizi.it/wp-content/uploads/2026/05/Calendario-Carta-UND-FANO-2026-rev.00.pdf",
+ "valido_al": "2027-12-31",
+ "fonte": "https://www.asetservizi.it/wp-content/uploads/2026/12/ASET-calendarioFANOcartaUND2027rev0.pdf",
  "raccolte": {
   "2026-12-07": [
    "carta"
   ],
   "2026-12-21": [
    "carta"
+  ],
+  "2027-01-04": [
+   "carta"
+  ],
+  "2027-01-18": [
+   "carta"
+  ],
+  "2027-02-01": [
+   "carta"
+  ],
+  "2027-02-15": [
+   "carta"
+  ],
+  "2027-03-01": [
+   "carta"
+  ],
+  "2027-03-15": [
+   "carta"
+  ],
+  "2027-03-31": [
+   "carta"
+  ],
+  "2027-04-12": [
+   "carta"
+  ],
+  "2027-04-26": [
+   "carta"
+  ],
+  "2027-05-10": [
+   "carta"
+  ],
+  "2027-05-24": [
+   "carta"
+  ],
+  "2027-06-07": [
+   "carta"
+  ],
+  "2027-06-21": [
+   "carta"
+  ],
+  "2027-07-05": [
+   "carta"
+  ],
+  "2027-07-19": [
+   "carta"
+  ],
+  "2027-08-02": [
+   "carta"
+  ],
+  "2027-08-16": [
+   "carta"
+  ],
+  "2027-08-30": [
+   "carta"
+  ],
+  "2027-09-13": [
+   "carta"
+  ],
+  "2027-09-27": [
+   "carta"
+  ],
+  "2027-10-11": [
+   "carta"
+  ],
+  "2027-10-25": [
+   "carta"
+  ],
+  "2027-11-08": [
+   "carta"
+  ],
+  "2027-11-22": [
+   "carta"
+  ],
+  "2027-12-06": [
+   "carta"
+  ],
+  "2027-12-20": [
+   "carta"
   ]
  },
  "note": [
-  "Calendario della carta per le attività che hanno richiesto il servizio e hanno il contenitore assegnato. Per gli altri rifiuti verificare il servizio previsto per l’indirizzo al numero 800 997 474."
+  "Calendario della carta per le attività che hanno richiesto il servizio e hanno il contenitore assegnato. Per gli altri rifiuti verificare il servizio previsto per l’indirizzo al numero 800 997 474.",
+  "La raccolta del 29/3 è recuperata il 31/3.",
+  "Date del calendario ASET 2027 della carta per le attività. Nei festivi la raccolta non si fa, i recuperi sono quelli stampati.",
+  "La raccolta del 29/3 è recuperata il 31/3.",
+  "Date del calendario ASET 2027 della carta per le attività. Nei festivi la raccolta non si fa, i recuperi sono quelli stampati."
  ],
  "esposizione": "Esporre entro le 06:00 presso il proprio numero civico.",
- "esposizione_entro": "06:00"
+ "esposizione_entro": "06:00",
+ "eccezioni": [
+  {
+   "data": "2027-03-31",
+   "tipo": "spostato",
+   "raccolta": "carta",
+   "da": "2027-03-29"
+  }
+ ]
 }
