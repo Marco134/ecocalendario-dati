@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "aggiornato": "2027-01-01",
+ "gestore": "Sei Toscana",
+ "numero_verde": "800127484",
+ "fonte": "https://seitoscana.it/comuni/cetona/centro-di-raccolta",
+ "centri": [
+  {
+   "id": "sei-toscana-cetona",
+   "tipo": "raccolta",
+   "comune": "Cetona",
+   "indirizzo": "Loc. Corvaia",
+   "per": "domestiche",
+   "orari": {
+    "2": [
+     [
+      "09:00",
+      "12:00"
+     ]
+    ],
+    "4": [
+     [
+      "09:00",
+      "12:00"
+     ]
+    ],
+    "6": [
+     [
+      "14:00",
+      "18:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "lat": 42.96430233,
+   "lon": 11.9063099,
+   "fonte": "https://seitoscana.it/comuni/cetona/centro-di-raccolta"
+  }
+ ]
+}

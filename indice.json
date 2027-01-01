@@ -8465,16 +8465,17 @@
           "id": "centro-storico",
           "nome": "Centro storico",
           "file": "comuni/cetona/zona-centro-storico.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "territorio-aperto",
           "nome": "Territorio aperto",
           "file": "comuni/cetona/zona-territorio-aperto.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://seitoscana.it/comuni/cetona/raccolta-rifiuti"
+      "zone_url": "https://seitoscana.it/comuni/cetona/raccolta-rifiuti",
+      "ecocentri": "ecocentri/cetona.json"
     },
     {
       "id": "cevo",
