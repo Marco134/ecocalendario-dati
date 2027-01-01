@@ -5,9 +5,9 @@
  "gestore": "SECAM S.p.A.",
  "zona": "unica",
  "valido_dal": "2026-11-21",
- "valido_al": "2026-12-31",
- "esposizione": "Segui l’orario di esposizione indicato nel calendario SECAM del tuo comune. Sacco nero: secco residuo; sacco giallo: plastica e lattine. Il vetro, dove non indicato, va nelle campane stradali. Info: numero verde SECAM 800 919 106.",
- "fonte": "Calendario raccolte 2026 SECAM – https://www.secam.net/wp-content/uploads/2025/12/Grosotto.pdf",
+ "valido_al": "2027-06-30",
+ "esposizione": "Esponi i sacchi e i contenitori entro le 6:00 del giorno di raccolta. Sacco nero: secco residuo; sacco giallo: plastica e lattine. Il vetro, dove non indicato, va nelle campane stradali. Info: numero verde SECAM 800 919 106.",
+ "fonte": "SECAM, raccolte gennaio–giugno 2027 – https://www.secam.net/wp-content/uploads/2026/12/GROSOTTO.pdf",
  "raccolte": {
   "2026-11-23": [
    "indifferenziato"
@@ -47,6 +47,176 @@
   ],
   "2026-12-31": [
    "plastica"
+  ],
+  "2027-01-04": [
+   "indifferenziato"
+  ],
+  "2027-01-07": [
+   "carta"
+  ],
+  "2027-01-11": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-01-14": [
+   "plastica"
+  ],
+  "2027-01-18": [
+   "indifferenziato"
+  ],
+  "2027-01-21": [
+   "carta"
+  ],
+  "2027-01-25": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-01-28": [
+   "plastica"
+  ],
+  "2027-02-01": [
+   "indifferenziato"
+  ],
+  "2027-02-04": [
+   "carta"
+  ],
+  "2027-02-08": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-02-11": [
+   "plastica"
+  ],
+  "2027-02-15": [
+   "indifferenziato"
+  ],
+  "2027-02-18": [
+   "carta"
+  ],
+  "2027-02-22": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-02-25": [
+   "plastica"
+  ],
+  "2027-03-01": [
+   "indifferenziato"
+  ],
+  "2027-03-04": [
+   "carta"
+  ],
+  "2027-03-08": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-03-11": [
+   "plastica"
+  ],
+  "2027-03-15": [
+   "indifferenziato"
+  ],
+  "2027-03-18": [
+   "carta"
+  ],
+  "2027-03-22": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-03-25": [
+   "plastica"
+  ],
+  "2027-03-29": [
+   "indifferenziato"
+  ],
+  "2027-04-01": [
+   "carta"
+  ],
+  "2027-04-05": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-04-08": [
+   "plastica"
+  ],
+  "2027-04-12": [
+   "indifferenziato"
+  ],
+  "2027-04-15": [
+   "carta"
+  ],
+  "2027-04-19": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-04-22": [
+   "plastica"
+  ],
+  "2027-04-26": [
+   "indifferenziato"
+  ],
+  "2027-04-29": [
+   "carta"
+  ],
+  "2027-05-03": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-05-06": [
+   "plastica"
+  ],
+  "2027-05-10": [
+   "indifferenziato"
+  ],
+  "2027-05-13": [
+   "carta"
+  ],
+  "2027-05-17": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-05-20": [
+   "plastica"
+  ],
+  "2027-05-24": [
+   "indifferenziato"
+  ],
+  "2027-05-27": [
+   "carta"
+  ],
+  "2027-05-31": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-06-03": [
+   "plastica"
+  ],
+  "2027-06-07": [
+   "indifferenziato"
+  ],
+  "2027-06-10": [
+   "carta"
+  ],
+  "2027-06-14": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-06-17": [
+   "plastica"
+  ],
+  "2027-06-21": [
+   "indifferenziato"
+  ],
+  "2027-06-24": [
+   "carta"
+  ],
+  "2027-06-28": [
+   "indifferenziato",
+   "vetro"
   ]
- }
+ },
+ "note": [
+  "SECAM definirà il calendario del secondo semestre in base alla distribuzione dei nuovi cassonetti smart."
+ ],
+ "esposizione_entro": "06:00"
 }

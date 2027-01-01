@@ -5,10 +5,10 @@
  "gestore": "SECAM S.p.A.",
  "zona": "unica",
  "valido_dal": "2026-11-21",
- "valido_al": "2026-12-31",
+ "valido_al": "2027-06-30",
  "esposizione": "Esponi i sacchi e i contenitori entro le 6:00 del giorno di raccolta. Sacco nero: secco residuo; sacco giallo: plastica e lattine. Il vetro, dove non indicato, va nelle campane stradali. Info: numero verde SECAM 800 919 106.",
  "esposizione_entro": "06:00",
- "fonte": "Calendario raccolte 2026 SECAM – https://www.secam.net/wp-content/uploads/2023/04/Caiolo_2026_A_2_ristampa_D_FR.pdf",
+ "fonte": "SECAM, raccolte gennaio–giugno 2027 – https://www.secam.net/wp-content/uploads/2026/12/CAIOLO.pdf",
  "raccolte": {
   "2026-11-21": [
    "carta",
@@ -51,8 +51,306 @@
   "2026-12-28": [
    "plastica",
    "indifferenziato"
+  ],
+  "2027-01-02": [
+   "carta",
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-01-05": [
+   "vetro"
+  ],
+  "2027-01-08": [
+   "organico"
+  ],
+  "2027-01-09": [
+   "indifferenziato",
+   "plastica"
+  ],
+  "2027-01-15": [
+   "organico"
+  ],
+  "2027-01-16": [
+   "carta",
+   "indifferenziato"
+  ],
+  "2027-01-22": [
+   "organico"
+  ],
+  "2027-01-23": [
+   "indifferenziato",
+   "plastica"
+  ],
+  "2027-01-29": [
+   "organico"
+  ],
+  "2027-01-30": [
+   "carta",
+   "indifferenziato"
+  ],
+  "2027-02-02": [
+   "vetro"
+  ],
+  "2027-02-05": [
+   "organico"
+  ],
+  "2027-02-06": [
+   "indifferenziato",
+   "plastica"
+  ],
+  "2027-02-12": [
+   "organico"
+  ],
+  "2027-02-13": [
+   "carta",
+   "indifferenziato"
+  ],
+  "2027-02-19": [
+   "organico"
+  ],
+  "2027-02-20": [
+   "indifferenziato",
+   "plastica"
+  ],
+  "2027-02-26": [
+   "organico"
+  ],
+  "2027-02-27": [
+   "carta",
+   "indifferenziato"
+  ],
+  "2027-03-02": [
+   "organico",
+   "vetro"
+  ],
+  "2027-03-03": [
+   "sfalci"
+  ],
+  "2027-03-05": [
+   "organico"
+  ],
+  "2027-03-06": [
+   "indifferenziato",
+   "plastica"
+  ],
+  "2027-03-09": [
+   "organico"
+  ],
+  "2027-03-10": [
+   "sfalci"
+  ],
+  "2027-03-12": [
+   "organico"
+  ],
+  "2027-03-13": [
+   "carta",
+   "indifferenziato"
+  ],
+  "2027-03-16": [
+   "organico"
+  ],
+  "2027-03-17": [
+   "sfalci"
+  ],
+  "2027-03-19": [
+   "organico"
+  ],
+  "2027-03-20": [
+   "indifferenziato",
+   "plastica"
+  ],
+  "2027-03-23": [
+   "organico"
+  ],
+  "2027-03-24": [
+   "sfalci"
+  ],
+  "2027-03-26": [
+   "organico"
+  ],
+  "2027-03-27": [
+   "carta",
+   "indifferenziato"
+  ],
+  "2027-03-30": [
+   "organico"
+  ],
+  "2027-03-31": [
+   "sfalci"
+  ],
+  "2027-04-02": [
+   "organico"
+  ],
+  "2027-04-03": [
+   "indifferenziato",
+   "plastica"
+  ],
+  "2027-04-06": [
+   "organico",
+   "vetro"
+  ],
+  "2027-04-07": [
+   "sfalci"
+  ],
+  "2027-04-09": [
+   "organico"
+  ],
+  "2027-04-10": [
+   "carta",
+   "indifferenziato"
+  ],
+  "2027-04-13": [
+   "organico"
+  ],
+  "2027-04-14": [
+   "sfalci"
+  ],
+  "2027-04-16": [
+   "organico"
+  ],
+  "2027-04-17": [
+   "indifferenziato",
+   "plastica"
+  ],
+  "2027-04-20": [
+   "organico"
+  ],
+  "2027-04-21": [
+   "sfalci"
+  ],
+  "2027-04-23": [
+   "organico"
+  ],
+  "2027-04-24": [
+   "carta",
+   "indifferenziato"
+  ],
+  "2027-04-27": [
+   "organico"
+  ],
+  "2027-04-28": [
+   "sfalci"
+  ],
+  "2027-04-30": [
+   "organico"
+  ],
+  "2027-05-01": [
+   "indifferenziato",
+   "plastica"
+  ],
+  "2027-05-04": [
+   "organico",
+   "vetro"
+  ],
+  "2027-05-05": [
+   "sfalci"
+  ],
+  "2027-05-07": [
+   "organico"
+  ],
+  "2027-05-08": [
+   "carta",
+   "indifferenziato"
+  ],
+  "2027-05-11": [
+   "organico"
+  ],
+  "2027-05-12": [
+   "sfalci"
+  ],
+  "2027-05-14": [
+   "organico"
+  ],
+  "2027-05-15": [
+   "indifferenziato",
+   "plastica"
+  ],
+  "2027-05-18": [
+   "organico"
+  ],
+  "2027-05-19": [
+   "sfalci"
+  ],
+  "2027-05-21": [
+   "organico"
+  ],
+  "2027-05-22": [
+   "carta",
+   "indifferenziato"
+  ],
+  "2027-05-25": [
+   "organico"
+  ],
+  "2027-05-26": [
+   "sfalci"
+  ],
+  "2027-05-28": [
+   "organico"
+  ],
+  "2027-05-29": [
+   "indifferenziato",
+   "plastica"
+  ],
+  "2027-06-01": [
+   "organico",
+   "vetro"
+  ],
+  "2027-06-04": [
+   "organico"
+  ],
+  "2027-06-05": [
+   "carta",
+   "indifferenziato"
+  ],
+  "2027-06-08": [
+   "organico"
+  ],
+  "2027-06-09": [
+   "sfalci"
+  ],
+  "2027-06-11": [
+   "organico"
+  ],
+  "2027-06-12": [
+   "indifferenziato",
+   "plastica"
+  ],
+  "2027-06-15": [
+   "organico"
+  ],
+  "2027-06-16": [
+   "sfalci"
+  ],
+  "2027-06-18": [
+   "organico"
+  ],
+  "2027-06-19": [
+   "carta",
+   "indifferenziato"
+  ],
+  "2027-06-22": [
+   "organico"
+  ],
+  "2027-06-23": [
+   "sfalci"
+  ],
+  "2027-06-25": [
+   "organico"
+  ],
+  "2027-06-26": [
+   "indifferenziato",
+   "plastica"
+  ],
+  "2027-06-29": [
+   "organico"
+  ],
+  "2027-06-30": [
+   "sfalci"
   ]
  },
+ "note": [
+  "SECAM definirà il calendario del secondo semestre in base alla distribuzione dei nuovi cassonetti smart."
+ ],
  "eccezioni": [
   {
    "data": "2026-12-26",
@@ -65,6 +363,23 @@
    "tipo": "spostato",
    "raccolta": "indifferenziato",
    "da": "2026-12-26"
+  },
+  {
+   "data": "2026-12-28",
+   "tipo": "spostato",
+   "raccolta": "plastica",
+   "da": "2026-12-26"
+  },
+  {
+   "data": "2027-01-02",
+   "tipo": "spostato",
+   "raccolta": "organico",
+   "da": "2027-01-01"
+  },
+  {
+   "data": "2027-06-02",
+   "tipo": "annullato",
+   "raccolta": "sfalci"
   }
  ]
 }
