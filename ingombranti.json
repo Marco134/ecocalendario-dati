@@ -7859,7 +7859,6 @@
         "corno-giovine",
         "cornovecchio",
         "corte-palasio",
-        "fombio",
         "guardamiglio",
         "maccastorna",
         "mairago",
@@ -16187,6 +16186,26 @@
       "verificato": "2027-01-01",
       "regole": [
         "Ritiro su prenotazione al numero verde Aprica 800 437678, con l’app PULIamo o dal sito apricaspa.it, nei giorni indicati dal calendario del Comune."
+      ],
+      "regole_en": [
+        "Book with Aprica on 800 437678 or the PULIamo app."
+      ],
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00"
+    },
+    {
+      "id": "aprica-fombio",
+      "nome": "Aprica · Fombio",
+      "gestori": [],
+      "comuni": [
+        "fombio"
+      ],
+      "telefono": "800 437678",
+      "fonte": "https://www.comune.fombio.lo.it/s3/2833/allegati/calendario-2027.pdf",
+      "prenotazione": true,
+      "prenota_url": "https://www.apricaspa.it/",
+      "verificato": "2027-01-01",
+      "regole": [
+        "Ritiro a domicilio su prenotazione al numero verde Aprica 800 437678, con l’app PULIamo o dal sito apricaspa.it."
       ],
       "regole_en": [
         "Book with Aprica on 800 437678 or the PULIamo app."
