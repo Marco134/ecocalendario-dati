@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "aggiornato": "2027-01-01",
+ "gestore": "Sei Toscana",
+ "numero_verde": "800127484",
+ "fonte": "https://seitoscana.it/comuni/radicofani/centro-di-raccolta",
+ "centri": [
+  {
+   "id": "sei-toscana-radicofani",
+   "tipo": "raccolta",
+   "comune": "Radicofani",
+   "indirizzo": "Zona artigianale",
+   "per": "domestiche",
+   "orari": {
+    "2": [
+     [
+      "14:00",
+      "16:00"
+     ]
+    ],
+    "6": [
+     [
+      "10:00",
+      "12:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "avviso": "Posizione indicativa del comune. Verifica le aperture festive prima di partire. Dal 15 giugno al 15 settembre apre anche il giovedì dalle 14:00 alle 16:00.",
+   "lat": 42.897,
+   "lon": 11.7664,
+   "fonte": "https://seitoscana.it/comuni/radicofani/centro-di-raccolta"
+  }
+ ]
+}
