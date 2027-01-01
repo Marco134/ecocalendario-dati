@@ -1880,7 +1880,7 @@
           "id": "zona-a",
           "nome": "Zona A",
           "file": "comuni/bagnolo-mella/zona-zona-a.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-b",
@@ -1889,7 +1889,8 @@
           "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://www.apricaspa.it/it/bagnolo-mella"
+      "zone_url": "https://www.apricaspa.it/it/bagnolo-mella",
+      "ecocentri": "ecocentri/aprica-bagnolo-mella.json"
     },
     {
       "id": "bagnolo-piemonte",

@@ -7904,7 +7904,6 @@
       "gestori": [],
       "comuni": [
         "azzano-mella",
-        "bagnolo-mella",
         "bedizzole",
         "berlingo",
         "borgo-san-giacomo",
@@ -16152,6 +16151,26 @@
       ],
       "fonte": "https://seitoscana.it/comuni/civitella-paganico/ritiro-ingombranti",
       "verificato": "2027-01-01"
+    },
+    {
+      "id": "aprica-bagnolo-mella",
+      "nome": "Aprica · Bagnolo Mella",
+      "gestori": [],
+      "comuni": [
+        "bagnolo-mella"
+      ],
+      "telefono": "800 437678",
+      "fonte": "https://www.comune.bagnolomella.bs.it/halley//ht/eg701/Bagnolo_Mella_zonaA_2027.pdf",
+      "prenotazione": true,
+      "prenota_url": "https://www.apricaspa.it/",
+      "verificato": "2027-01-01",
+      "regole": [
+        "Ritiro su prenotazione al numero verde Aprica 800 437678, con l’app PULIamo o dal sito apricaspa.it, nei giorni indicati dal calendario del Comune."
+      ],
+      "regole_en": [
+        "Book with Aprica on 800 437678 or the PULIamo app."
+      ],
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00"
     }
   ]
 }
