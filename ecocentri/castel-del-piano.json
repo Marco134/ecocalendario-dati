@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "aggiornato": "2027-01-01",
+ "gestore": "Sei Toscana",
+ "numero_verde": "800127484",
+ "fonte": "https://seitoscana.it/comuni/castel-del-piano/centro-di-raccolta | https://seitoscana.it/comuni/arcidosso/centro-di-raccolta",
+ "centri": [
+  {
+   "id": "sei-toscana-arcidosso",
+   "tipo": "raccolta",
+   "comune": "Arcidosso",
+   "indirizzo": "loc. Ponte sulla Zancona - S.P.64",
+   "per": "domestiche",
+   "orari": {
+    "1": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "2": [
+     [
+      "08:00",
+      "13:00"
+     ],
+     [
+      "15:00",
+      "18:00"
+     ]
+    ],
+    "3": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "4": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "5": [
+     [
+      "08:00",
+      "13:00"
+     ],
+     [
+      "15:00",
+      "18:00"
+     ]
+    ],
+    "6": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "lat": 42.91396052,
+   "lon": 11.49470305,
+   "fonte": "https://seitoscana.it/comuni/arcidosso/centro-di-raccolta"
+  }
+ ],
+ "accesso": "I residenti sono autorizzati al centro di Arcidosso"
+}
