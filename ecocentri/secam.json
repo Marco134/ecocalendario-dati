@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "aggiornato": "2026-11-22",
+ "aggiornato": "2027-01-01",
  "gestore": "SECAM S.p.A.",
  "fonte": "https://www.secam.net/ambiente/",
  "numero_verde": "800 919 106",
@@ -9,6 +9,32 @@
  "accesso": "L’elenco è ordinato per distanza. Accedi solo al centro previsto per il tuo Comune e verifica autorizzazione, tessera e prenotazione chiamando il gestore prima di partire.",
  "avviso": "Le schede riportano gli orari ordinari verificati. Leggi le note per aperture a settimane alterne, stagioni e festività. Dove indicato, la distanza è calcolata dal centro del comune sede dell’ecocentro.",
  "centri": [
+  {
+   "id": "secam-014004",
+   "tipo": "raccolta",
+   "comune": "Aprica",
+   "indirizzo": "Via Vecchio Mulino",
+   "per": "domestiche",
+   "orari": {
+    "1": [
+     [
+      "08:30",
+      "11:30"
+     ]
+    ],
+    "3": [
+     [
+      "08:30",
+      "11:30"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "avviso": "Prenotazione online. Anche un sabato al mese secondo il calendario comunale. Posizione indicativa del comune.",
+   "lat": 46.1533,
+   "lon": 10.1521,
+   "fonte": "https://comune.aprica.so.it/servizio/servizio-di-prenotazione-accesso-al-centro-di-raccolta/"
+  },
   {
    "id": "secam-014005",
    "tipo": "raccolta",
