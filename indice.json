@@ -1115,16 +1115,17 @@
           "id": "zona-1-centro-storico-e-montelaterone",
           "nome": "Zona 1 – Centro storico e Montelaterone",
           "file": "comuni/arcidosso/zona-zona-1-centro-storico-e-montelaterone.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-2-fornaci-pino-e-grappolini",
           "nome": "Zona 2 – Fornaci, Pino e Grappolini",
           "file": "comuni/arcidosso/zona-zona-2-fornaci-pino-e-grappolini.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://seitoscana.it/comuni/arcidosso/raccolta-rifiuti"
+      "zone_url": "https://seitoscana.it/comuni/arcidosso/raccolta-rifiuti",
+      "ecocentri": "ecocentri/arcidosso.json"
     },
     {
       "id": "arcore",
