@@ -9564,16 +9564,17 @@
           "id": "capoluogo",
           "nome": "Capoluogo",
           "file": "comuni/colle-di-val-d-elsa/zona-capoluogo.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "gracciano",
           "nome": "Gracciano",
           "file": "comuni/colle-di-val-d-elsa/zona-gracciano.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://seitoscana.it/comuni/colle-di-val-delsa/raccolta-rifiuti"
+      "zone_url": "https://seitoscana.it/comuni/colle-di-val-delsa/raccolta-rifiuti",
+      "ecocentri": "ecocentri/colle-di-val-d-elsa.json"
     },
     {
       "id": "colle-santa-lucia",
