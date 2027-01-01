@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "aggiornato": "2027-01-01",
+ "gestore": "Sei Toscana",
+ "numero_verde": "800127484",
+ "fonte": "https://seitoscana.it/comuni/siena/centro-di-raccolta",
+ "centri": [
+  {
+   "id": "sei-toscana-siena",
+   "tipo": "raccolta",
+   "comune": "Siena",
+   "indirizzo": "Loc. Renaccio",
+   "per": "domestiche",
+   "orari": {
+    "1": [
+     [
+      "08:30",
+      "12:30"
+     ],
+     [
+      "14:30",
+      "17:30"
+     ]
+    ],
+    "2": [
+     [
+      "08:30",
+      "12:30"
+     ],
+     [
+      "14:30",
+      "17:30"
+     ]
+    ],
+    "3": [
+     [
+      "08:30",
+      "12:30"
+     ],
+     [
+      "14:30",
+      "17:30"
+     ]
+    ],
+    "4": [
+     [
+      "08:30",
+      "12:30"
+     ],
+     [
+      "14:30",
+      "17:30"
+     ]
+    ],
+    "5": [
+     [
+      "08:30",
+      "12:30"
+     ],
+     [
+      "14:30",
+      "17:30"
+     ]
+    ],
+    "6": [
+     [
+      "07:30",
+      "12:30"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "lat": 43.28644353,
+   "lon": 11.37602633,
+   "fonte": "https://seitoscana.it/comuni/siena/centro-di-raccolta"
+  }
+ ]
+}

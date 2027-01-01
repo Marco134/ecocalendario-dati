@@ -26721,28 +26721,29 @@
           "id": "via-delle-luglie",
           "nome": "Via delle Luglie",
           "file": "comuni/siena/zona-via-delle-luglie.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "fuori-porta-pispini",
           "nome": "Fuori Porta Pispini",
           "file": "comuni/siena/zona-fuori-porta-pispini.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "via-esterna-fontebranda",
           "nome": "Via esterna Fontebranda",
           "file": "comuni/siena/zona-via-esterna-fontebranda.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "confine-volte-basse",
           "nome": "Confine Volte Basse",
           "file": "comuni/siena/zona-confine-volte-basse.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://seitoscana.it/comuni/siena/raccolta-rifiuti"
+      "zone_url": "https://seitoscana.it/comuni/siena/raccolta-rifiuti",
+      "ecocentri": "ecocentri/siena.json"
     },
     {
       "id": "silea",
