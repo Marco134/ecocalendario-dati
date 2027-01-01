@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "aggiornato": "2027-01-01",
+ "gestore": "Sei Toscana",
+ "numero_verde": "800127484",
+ "fonte": "https://seitoscana.it/comuni/monticiano/centro-di-raccolta",
+ "centri": [
+  {
+   "id": "sei-toscana-monticiano",
+   "tipo": "raccolta",
+   "comune": "Monticiano",
+   "indirizzo": "Le Fornaci",
+   "per": "domestiche",
+   "orari": {
+    "1": [
+     [
+      "08:30",
+      "12:30"
+     ]
+    ],
+    "3": [
+     [
+      "14:00",
+      "18:00"
+     ]
+    ],
+    "6": [
+     [
+      "14:00",
+      "18:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "avviso": "Posizione indicativa del comune. Verifica le aperture festive prima di partire.",
+   "lat": 43.1394,
+   "lon": 11.1797,
+   "fonte": "https://seitoscana.it/comuni/monticiano/centro-di-raccolta"
+  }
+ ]
+}

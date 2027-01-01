@@ -5,9 +5,9 @@
  "gestore": "Sei Toscana",
  "zona": "Zona unica",
  "valido_dal": "2026-11-29",
- "valido_al": "2026-12-31",
+ "valido_al": "2027-12-31",
  "esposizione": "Esporre i rifiuti entro le ore 7:00.",
- "fonte": "Pieghevole raccolta differenziata Sei Toscana – https://static.seitoscana.it/gestionerifiuti/618/PIEGHEVOLE%20RD%20-%20Monticiano%20-%20Porta%20a%20porta_e8qF7.pdf",
+ "fonte": "https://seitoscana.it/comuni/monticiano/raccolta-rifiuti | https://static.seitoscana.it/gestionerifiuti/618/PIEGHEVOLE%20RD%20-%20Monticiano%20-%20Porta%20a%20porta_e8qF7.pdf | https://seitoscana.it/comunicati/21122026-festivit-natalizie-fine-anno-le-variazioni-dei-servizi-comuni-della-provincia-siena",
  "raccolte": {
   "2026-12-01": [
    "organico",
@@ -43,13 +43,625 @@
    "organico",
    "carta"
   ],
+  "2026-12-25": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2026-12-26": [
+   "plastica"
+  ],
   "2026-12-29": [
    "organico",
    "carta"
+  ],
+  "2027-01-01": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-01-02": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-01-05": [
+   "organico",
+   "carta"
+  ],
+  "2027-01-08": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-01-09": [
+   "plastica"
+  ],
+  "2027-01-12": [
+   "organico",
+   "carta"
+  ],
+  "2027-01-15": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-01-16": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-01-19": [
+   "organico",
+   "carta"
+  ],
+  "2027-01-22": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-01-23": [
+   "plastica"
+  ],
+  "2027-01-26": [
+   "organico",
+   "carta"
+  ],
+  "2027-01-29": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-01-30": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-02-02": [
+   "organico",
+   "carta"
+  ],
+  "2027-02-05": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-02-06": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-02-09": [
+   "organico",
+   "carta"
+  ],
+  "2027-02-12": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-02-13": [
+   "plastica"
+  ],
+  "2027-02-16": [
+   "organico",
+   "carta"
+  ],
+  "2027-02-19": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-02-20": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-02-23": [
+   "organico",
+   "carta"
+  ],
+  "2027-02-26": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-02-27": [
+   "plastica"
+  ],
+  "2027-03-02": [
+   "organico",
+   "carta"
+  ],
+  "2027-03-05": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-03-06": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-03-09": [
+   "organico",
+   "carta"
+  ],
+  "2027-03-12": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-03-13": [
+   "plastica"
+  ],
+  "2027-03-16": [
+   "organico",
+   "carta"
+  ],
+  "2027-03-19": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-03-20": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-03-23": [
+   "organico",
+   "carta"
+  ],
+  "2027-03-26": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-03-27": [
+   "plastica"
+  ],
+  "2027-03-30": [
+   "organico",
+   "carta"
+  ],
+  "2027-04-02": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-04-03": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-04-06": [
+   "organico",
+   "carta"
+  ],
+  "2027-04-09": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-04-10": [
+   "plastica"
+  ],
+  "2027-04-13": [
+   "organico",
+   "carta"
+  ],
+  "2027-04-16": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-04-17": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-04-20": [
+   "organico",
+   "carta"
+  ],
+  "2027-04-23": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-04-24": [
+   "plastica"
+  ],
+  "2027-04-27": [
+   "organico",
+   "carta"
+  ],
+  "2027-04-30": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-05-01": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-05-04": [
+   "organico",
+   "carta"
+  ],
+  "2027-05-07": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-05-08": [
+   "plastica"
+  ],
+  "2027-05-11": [
+   "organico",
+   "carta"
+  ],
+  "2027-05-14": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-05-15": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-05-18": [
+   "organico",
+   "carta"
+  ],
+  "2027-05-21": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-05-22": [
+   "plastica"
+  ],
+  "2027-05-25": [
+   "organico",
+   "carta"
+  ],
+  "2027-05-28": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-05-29": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-06-01": [
+   "organico",
+   "carta"
+  ],
+  "2027-06-04": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-06-05": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-06-08": [
+   "organico",
+   "carta"
+  ],
+  "2027-06-11": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-06-12": [
+   "plastica"
+  ],
+  "2027-06-15": [
+   "organico",
+   "carta"
+  ],
+  "2027-06-18": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-06-19": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-06-22": [
+   "organico",
+   "carta"
+  ],
+  "2027-06-25": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-06-26": [
+   "plastica"
+  ],
+  "2027-06-29": [
+   "organico",
+   "carta"
+  ],
+  "2027-07-02": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-07-03": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-07-06": [
+   "organico",
+   "carta"
+  ],
+  "2027-07-09": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-07-10": [
+   "plastica"
+  ],
+  "2027-07-13": [
+   "organico",
+   "carta"
+  ],
+  "2027-07-16": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-07-17": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-07-20": [
+   "organico",
+   "carta"
+  ],
+  "2027-07-23": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-07-24": [
+   "plastica"
+  ],
+  "2027-07-27": [
+   "organico",
+   "carta"
+  ],
+  "2027-07-30": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-07-31": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-08-03": [
+   "organico",
+   "carta"
+  ],
+  "2027-08-06": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-08-07": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-08-10": [
+   "organico",
+   "carta"
+  ],
+  "2027-08-13": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-08-14": [
+   "plastica"
+  ],
+  "2027-08-17": [
+   "organico",
+   "carta"
+  ],
+  "2027-08-20": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-08-21": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-08-24": [
+   "organico",
+   "carta"
+  ],
+  "2027-08-27": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-08-28": [
+   "plastica"
+  ],
+  "2027-08-31": [
+   "organico",
+   "carta"
+  ],
+  "2027-09-03": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-09-04": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-09-07": [
+   "organico",
+   "carta"
+  ],
+  "2027-09-10": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-09-11": [
+   "plastica"
+  ],
+  "2027-09-14": [
+   "organico",
+   "carta"
+  ],
+  "2027-09-17": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-09-18": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-09-21": [
+   "organico",
+   "carta"
+  ],
+  "2027-09-24": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-09-25": [
+   "plastica"
+  ],
+  "2027-09-28": [
+   "organico",
+   "carta"
+  ],
+  "2027-10-01": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-10-02": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-10-05": [
+   "organico",
+   "carta"
+  ],
+  "2027-10-08": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-10-09": [
+   "plastica"
+  ],
+  "2027-10-12": [
+   "organico",
+   "carta"
+  ],
+  "2027-10-15": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-10-16": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-10-19": [
+   "organico",
+   "carta"
+  ],
+  "2027-10-22": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-10-23": [
+   "plastica"
+  ],
+  "2027-10-26": [
+   "organico",
+   "carta"
+  ],
+  "2027-10-29": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-10-30": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-11-02": [
+   "organico",
+   "carta"
+  ],
+  "2027-11-05": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-11-06": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-11-09": [
+   "organico",
+   "carta"
+  ],
+  "2027-11-12": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-11-13": [
+   "plastica"
+  ],
+  "2027-11-16": [
+   "organico",
+   "carta"
+  ],
+  "2027-11-19": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-11-20": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-11-23": [
+   "organico",
+   "carta"
+  ],
+  "2027-11-26": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-11-27": [
+   "plastica"
+  ],
+  "2027-11-30": [
+   "organico",
+   "carta"
+  ],
+  "2027-12-03": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-12-04": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-12-07": [
+   "organico",
+   "carta"
+  ],
+  "2027-12-10": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-12-11": [
+   "plastica"
+  ],
+  "2027-12-14": [
+   "organico",
+   "carta"
+  ],
+  "2027-12-17": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-12-18": [
+   "plastica",
+   "vetro"
+  ],
+  "2027-12-21": [
+   "organico",
+   "carta"
+  ],
+  "2027-12-24": [
+   "organico",
+   "indifferenziato"
+  ],
+  "2027-12-25": [
+   "plastica"
+  ],
+  "2027-12-28": [
+   "organico",
+   "carta"
+  ],
+  "2027-12-31": [
+   "organico",
+   "indifferenziato"
   ]
  },
  "note": [
-  "Schema settimanale del pieghevole Sei Toscana, ripetuto ogni settimana (modello confermato da Marco il 29/11/2026).",
-  "Festivi dell’8, 25 e 26 dicembre esclusi: verificare sul sito del gestore."
+  "Schema settimanale di Sei Toscana. Per le festività senza avviso specifico sono riportati i turni ordinari, da verificare sul sito del gestore.",
+  "Sei Toscana conferma il servizio regolare il 25 e 26 dicembre 2026 e il 1° e 6 gennaio 2027.",
+  "Vetro il primo, terzo e quinto sabato del mese."
  ]
 }
