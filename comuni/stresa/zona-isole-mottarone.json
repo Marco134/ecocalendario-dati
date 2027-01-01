@@ -3,12 +3,12 @@
  "comune": "Stresa",
  "provincia": "VB",
  "gestore": "ConSer VCO",
- "zona": "Isola Bella, Isola Pescatori e Vetta Mottarone",
+ "zona": "Vetta Mottarone",
  "valido_dal": "2026-11-01",
- "valido_al": "2026-12-31",
+ "valido_al": "2027-12-31",
  "esposizione": "Esponi i rifiuti entro le 6 del giorno di raccolta. Gli scarti vegetali hanno giorni per frazione: vedi il calendario del gestore. Info: numero verde 800 33 50 60.",
  "esposizione_entro": "06:00",
- "fonte": "Calendario raccolta rifiuti 2026 – https://www.conservco.it/it/calendari-raccolta-2026/",
+ "fonte": "Calendario raccolta rifiuti 2026 – https://www.conservco.it/it/calendari-raccolta-2026/ | https://www.conservco.it/media/349187/stresa-isole-e-vetta-mottarone.pdf",
  "raccolte": {
   "2026-11-03": [
    "indifferenziato"
@@ -78,6 +78,547 @@
   ],
   "2026-12-30": [
    "plastica"
+  ],
+  "2027-01-02": [
+   "vetro"
+  ],
+  "2027-01-05": [
+   "indifferenziato"
+  ],
+  "2027-01-06": [
+   "plastica"
+  ],
+  "2027-01-07": [
+   "carta"
+  ],
+  "2027-01-12": [
+   "indifferenziato"
+  ],
+  "2027-01-16": [
+   "vetro"
+  ],
+  "2027-01-19": [
+   "indifferenziato"
+  ],
+  "2027-01-20": [
+   "plastica"
+  ],
+  "2027-01-21": [
+   "carta"
+  ],
+  "2027-01-26": [
+   "indifferenziato"
+  ],
+  "2027-02-02": [
+   "indifferenziato"
+  ],
+  "2027-02-03": [
+   "plastica"
+  ],
+  "2027-02-04": [
+   "carta"
+  ],
+  "2027-02-09": [
+   "indifferenziato"
+  ],
+  "2027-02-16": [
+   "indifferenziato"
+  ],
+  "2027-02-17": [
+   "plastica"
+  ],
+  "2027-02-18": [
+   "carta"
+  ],
+  "2027-02-20": [
+   "vetro"
+  ],
+  "2027-02-23": [
+   "indifferenziato"
+  ],
+  "2027-03-02": [
+   "indifferenziato"
+  ],
+  "2027-03-03": [
+   "plastica"
+  ],
+  "2027-03-04": [
+   "carta"
+  ],
+  "2027-03-09": [
+   "indifferenziato"
+  ],
+  "2027-03-16": [
+   "indifferenziato"
+  ],
+  "2027-03-17": [
+   "plastica"
+  ],
+  "2027-03-18": [
+   "carta"
+  ],
+  "2027-03-20": [
+   "vetro"
+  ],
+  "2027-03-23": [
+   "indifferenziato"
+  ],
+  "2027-03-30": [
+   "indifferenziato"
+  ],
+  "2027-03-31": [
+   "plastica"
+  ],
+  "2027-04-01": [
+   "carta"
+  ],
+  "2027-04-03": [
+   "vetro"
+  ],
+  "2027-04-06": [
+   "indifferenziato"
+  ],
+  "2027-04-07": [
+   "plastica"
+  ],
+  "2027-04-08": [
+   "carta"
+  ],
+  "2027-04-13": [
+   "indifferenziato"
+  ],
+  "2027-04-14": [
+   "plastica"
+  ],
+  "2027-04-15": [
+   "carta"
+  ],
+  "2027-04-17": [
+   "vetro"
+  ],
+  "2027-04-20": [
+   "indifferenziato"
+  ],
+  "2027-04-21": [
+   "plastica"
+  ],
+  "2027-04-22": [
+   "carta"
+  ],
+  "2027-04-27": [
+   "indifferenziato"
+  ],
+  "2027-04-28": [
+   "plastica"
+  ],
+  "2027-04-29": [
+   "carta"
+  ],
+  "2027-04-30": [
+   "vetro"
+  ],
+  "2027-05-04": [
+   "indifferenziato"
+  ],
+  "2027-05-05": [
+   "plastica"
+  ],
+  "2027-05-06": [
+   "carta"
+  ],
+  "2027-05-11": [
+   "indifferenziato"
+  ],
+  "2027-05-12": [
+   "plastica"
+  ],
+  "2027-05-13": [
+   "carta"
+  ],
+  "2027-05-15": [
+   "vetro"
+  ],
+  "2027-05-18": [
+   "indifferenziato"
+  ],
+  "2027-05-19": [
+   "plastica"
+  ],
+  "2027-05-20": [
+   "carta"
+  ],
+  "2027-05-25": [
+   "indifferenziato"
+  ],
+  "2027-05-26": [
+   "plastica"
+  ],
+  "2027-05-27": [
+   "carta"
+  ],
+  "2027-05-29": [
+   "vetro"
+  ],
+  "2027-06-01": [
+   "indifferenziato"
+  ],
+  "2027-06-02": [
+   "plastica"
+  ],
+  "2027-06-03": [
+   "carta"
+  ],
+  "2027-06-08": [
+   "indifferenziato"
+  ],
+  "2027-06-09": [
+   "plastica"
+  ],
+  "2027-06-10": [
+   "carta"
+  ],
+  "2027-06-12": [
+   "vetro"
+  ],
+  "2027-06-15": [
+   "indifferenziato"
+  ],
+  "2027-06-16": [
+   "plastica"
+  ],
+  "2027-06-17": [
+   "carta"
+  ],
+  "2027-06-22": [
+   "indifferenziato"
+  ],
+  "2027-06-23": [
+   "plastica"
+  ],
+  "2027-06-24": [
+   "carta"
+  ],
+  "2027-06-26": [
+   "vetro"
+  ],
+  "2027-06-29": [
+   "indifferenziato"
+  ],
+  "2027-06-30": [
+   "plastica"
+  ],
+  "2027-07-01": [
+   "carta"
+  ],
+  "2027-07-02": [
+   "indifferenziato"
+  ],
+  "2027-07-03": [
+   "vetro"
+  ],
+  "2027-07-06": [
+   "indifferenziato"
+  ],
+  "2027-07-07": [
+   "plastica"
+  ],
+  "2027-07-08": [
+   "carta"
+  ],
+  "2027-07-09": [
+   "indifferenziato"
+  ],
+  "2027-07-10": [
+   "vetro"
+  ],
+  "2027-07-13": [
+   "indifferenziato"
+  ],
+  "2027-07-14": [
+   "plastica"
+  ],
+  "2027-07-15": [
+   "carta"
+  ],
+  "2027-07-16": [
+   "indifferenziato"
+  ],
+  "2027-07-17": [
+   "vetro"
+  ],
+  "2027-07-20": [
+   "indifferenziato"
+  ],
+  "2027-07-21": [
+   "plastica"
+  ],
+  "2027-07-22": [
+   "carta"
+  ],
+  "2027-07-23": [
+   "indifferenziato"
+  ],
+  "2027-07-24": [
+   "vetro"
+  ],
+  "2027-07-27": [
+   "indifferenziato"
+  ],
+  "2027-07-28": [
+   "plastica"
+  ],
+  "2027-07-29": [
+   "carta"
+  ],
+  "2027-07-30": [
+   "indifferenziato"
+  ],
+  "2027-07-31": [
+   "vetro"
+  ],
+  "2027-08-03": [
+   "indifferenziato"
+  ],
+  "2027-08-04": [
+   "plastica"
+  ],
+  "2027-08-05": [
+   "carta"
+  ],
+  "2027-08-06": [
+   "indifferenziato"
+  ],
+  "2027-08-07": [
+   "vetro"
+  ],
+  "2027-08-10": [
+   "indifferenziato"
+  ],
+  "2027-08-11": [
+   "plastica"
+  ],
+  "2027-08-12": [
+   "carta"
+  ],
+  "2027-08-13": [
+   "indifferenziato"
+  ],
+  "2027-08-14": [
+   "vetro"
+  ],
+  "2027-08-17": [
+   "indifferenziato"
+  ],
+  "2027-08-18": [
+   "plastica"
+  ],
+  "2027-08-19": [
+   "carta"
+  ],
+  "2027-08-20": [
+   "indifferenziato"
+  ],
+  "2027-08-21": [
+   "vetro"
+  ],
+  "2027-08-24": [
+   "indifferenziato"
+  ],
+  "2027-08-25": [
+   "plastica"
+  ],
+  "2027-08-26": [
+   "carta"
+  ],
+  "2027-08-27": [
+   "indifferenziato"
+  ],
+  "2027-08-28": [
+   "vetro"
+  ],
+  "2027-08-31": [
+   "indifferenziato"
+  ],
+  "2027-09-01": [
+   "plastica"
+  ],
+  "2027-09-02": [
+   "carta"
+  ],
+  "2027-09-04": [
+   "vetro"
+  ],
+  "2027-09-07": [
+   "indifferenziato"
+  ],
+  "2027-09-08": [
+   "plastica"
+  ],
+  "2027-09-09": [
+   "carta"
+  ],
+  "2027-09-14": [
+   "indifferenziato"
+  ],
+  "2027-09-15": [
+   "plastica"
+  ],
+  "2027-09-16": [
+   "carta"
+  ],
+  "2027-09-18": [
+   "vetro"
+  ],
+  "2027-09-21": [
+   "indifferenziato"
+  ],
+  "2027-09-22": [
+   "plastica"
+  ],
+  "2027-09-23": [
+   "carta"
+  ],
+  "2027-09-28": [
+   "indifferenziato"
+  ],
+  "2027-09-29": [
+   "plastica"
+  ],
+  "2027-09-30": [
+   "carta"
+  ],
+  "2027-10-02": [
+   "vetro"
+  ],
+  "2027-10-05": [
+   "indifferenziato"
+  ],
+  "2027-10-06": [
+   "plastica"
+  ],
+  "2027-10-07": [
+   "carta"
+  ],
+  "2027-10-12": [
+   "indifferenziato"
+  ],
+  "2027-10-13": [
+   "plastica"
+  ],
+  "2027-10-14": [
+   "carta"
+  ],
+  "2027-10-16": [
+   "vetro"
+  ],
+  "2027-10-19": [
+   "indifferenziato"
+  ],
+  "2027-10-20": [
+   "plastica"
+  ],
+  "2027-10-21": [
+   "carta"
+  ],
+  "2027-10-26": [
+   "indifferenziato"
+  ],
+  "2027-10-27": [
+   "plastica"
+  ],
+  "2027-10-28": [
+   "carta"
+  ],
+  "2027-10-30": [
+   "vetro"
+  ],
+  "2027-11-02": [
+   "indifferenziato"
+  ],
+  "2027-11-09": [
+   "indifferenziato"
+  ],
+  "2027-11-10": [
+   "plastica"
+  ],
+  "2027-11-11": [
+   "carta"
+  ],
+  "2027-11-16": [
+   "indifferenziato"
+  ],
+  "2027-11-20": [
+   "vetro"
+  ],
+  "2027-11-23": [
+   "indifferenziato"
+  ],
+  "2027-11-24": [
+   "plastica"
+  ],
+  "2027-11-25": [
+   "carta"
+  ],
+  "2027-11-30": [
+   "indifferenziato"
+  ],
+  "2027-12-07": [
+   "indifferenziato"
+  ],
+  "2027-12-08": [
+   "plastica"
+  ],
+  "2027-12-09": [
+   "carta"
+  ],
+  "2027-12-11": [
+   "vetro"
+  ],
+  "2027-12-14": [
+   "indifferenziato"
+  ],
+  "2027-12-17": [
+   "indifferenziato"
+  ],
+  "2027-12-21": [
+   "indifferenziato"
+  ],
+  "2027-12-22": [
+   "plastica"
+  ],
+  "2027-12-23": [
+   "carta"
+  ],
+  "2027-12-24": [
+   "indifferenziato",
+   "vetro"
+  ],
+  "2027-12-28": [
+   "indifferenziato"
+  ],
+  "2027-12-30": [
+   "vetro"
+  ],
+  "2027-12-31": [
+   "indifferenziato"
   ]
- }
+ },
+ "note": [
+  "Dal 2027 questo calendario vale solo per la Vetta Mottarone. Per le isole scegli «Isola Bella e Isola Pescatori» o «Isola Madre».",
+  "Ritiri nei festivi stampati nel calendario 2027: 6/1 (plastica); 2/6 (plastica); 8/12 (plastica). Nessun ritiro il 1/1, 1/5 e 25/12."
+ ],
+ "eccezioni": [
+  {
+   "data": "2027-04-30",
+   "tipo": "spostato",
+   "raccolta": "vetro",
+   "da": "2027-05-01"
+  },
+  {
+   "data": "2027-12-24",
+   "tipo": "spostato",
+   "raccolta": "vetro",
+   "da": "2027-12-25"
+  }
+ ]
 }
