@@ -16354,6 +16354,27 @@
       "regole_en": [
         "Call Etra to request bulky waste pickup; confirm fees and conditions. Alternatively, use an eligible recycling centre: up to 6 m³ per year, max 2 m³ per day."
       ]
+    },
+    {
+      "id": "etra-campodarsego",
+      "nome": "Etra · Campodarsego",
+      "gestori": [],
+      "comuni": [
+        "campodarsego"
+      ],
+      "telefono": "800 247842",
+      "orari": "Lun–ven 08:00–20:00, giorni lavorativi",
+      "fonte": "https://www.etraspa.it/sites/etraspa.it/files/Campodarsego.pdf | https://www.etraspa.it/etra-servizi-ai-clienti",
+      "prenotazione": true,
+      "prenota_url": null,
+      "verificato": "2027-01-01",
+      "regole": [
+        "Etra indica il servizio a domicilio su richiesta al numero verde. Verificare costi e condizioni all’atto della prenotazione.",
+        "In alternativa conferimento al centro di raccolta: fino a 6 m³/anno gratuiti, massimo 2 m³ per giorno di conferimento, come da PDF."
+      ],
+      "regole_en": [
+        "Call Etra to request bulky waste pickup; confirm fees and conditions. Alternatively, use an eligible recycling centre: up to 6 m³ per year, max 2 m³ per day."
+      ]
     }
   ]
 }
