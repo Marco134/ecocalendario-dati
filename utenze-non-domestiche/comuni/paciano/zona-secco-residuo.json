@@ -1,27 +1,105 @@
 {
-  "schema": 1,
-  "comune": "Paciano",
-  "provincia": "PG",
-  "gestore": "TSA Trasimeno Servizi Ambientali",
-  "zona": "Attività · Secco residuo",
-  "valido_dal": "2026-11-29",
-  "valido_al": "2026-12-31",
-  "fonte": "https://www.tsaweb.it/MC-API/Risorse/StreamRisorsa.ashx?guid=bed3606a-0e13-4952-93de-e3aff4565c5f | https://www.tsaweb.it/articolo/a-paciano-cambia-la-frequenza-di-raccolta-del-secco-residuo",
-  "raccolte": {
-    "2026-12-01": [
-      "indifferenziato"
-    ],
-    "2026-12-15": [
-      "indifferenziato"
-    ],
-    "2026-12-29": [
-      "indifferenziato"
-    ]
-  },
-  "note": [
-    "Date lette nel calendario ufficiale 2026.",
-    "TSA conferma il passaggio a frequenza quindicinale anche per le attività. La frequenza settimanale per le attività ricettive termina il 30 settembre. Verificare carta, plastica e accesso alla ricicleria sul sito del gestore.",
-    "L’avviso TSA attesta i turni del secco anche per le attività. La raccolta settimanale riservata alla ricettività termina il 30 settembre."
+ "schema": 1,
+ "comune": "Paciano",
+ "provincia": "PG",
+ "gestore": "TSA Trasimeno Servizi Ambientali",
+ "zona": "Attività · Secco residuo",
+ "valido_dal": "2026-11-29",
+ "valido_al": "2027-12-31",
+ "fonte": "Calendario Paciano 2027 – https://www.tsaweb.it/MC-API/Risorse/StreamRisorsa.ashx?guid=4a49391e-2112-4b18-a936-da8248d19eb3",
+ "raccolte": {
+  "2026-12-01": [
+   "indifferenziato"
   ],
-  "esposizione": "Posizionare i contenitori su suolo pubblico la sera prima della data indicata."
+  "2026-12-15": [
+   "indifferenziato"
+  ],
+  "2026-12-29": [
+   "indifferenziato"
+  ],
+  "2027-01-12": [
+   "indifferenziato"
+  ],
+  "2027-01-26": [
+   "indifferenziato"
+  ],
+  "2027-02-09": [
+   "indifferenziato"
+  ],
+  "2027-02-23": [
+   "indifferenziato"
+  ],
+  "2027-03-09": [
+   "indifferenziato"
+  ],
+  "2027-03-23": [
+   "indifferenziato"
+  ],
+  "2027-04-06": [
+   "indifferenziato"
+  ],
+  "2027-04-20": [
+   "indifferenziato"
+  ],
+  "2027-05-04": [
+   "indifferenziato"
+  ],
+  "2027-05-18": [
+   "indifferenziato"
+  ],
+  "2027-06-01": [
+   "indifferenziato"
+  ],
+  "2027-06-15": [
+   "indifferenziato"
+  ],
+  "2027-06-29": [
+   "indifferenziato"
+  ],
+  "2027-07-13": [
+   "indifferenziato"
+  ],
+  "2027-07-27": [
+   "indifferenziato"
+  ],
+  "2027-08-10": [
+   "indifferenziato"
+  ],
+  "2027-08-24": [
+   "indifferenziato"
+  ],
+  "2027-09-07": [
+   "indifferenziato"
+  ],
+  "2027-09-21": [
+   "indifferenziato"
+  ],
+  "2027-10-05": [
+   "indifferenziato"
+  ],
+  "2027-10-19": [
+   "indifferenziato"
+  ],
+  "2027-11-02": [
+   "indifferenziato"
+  ],
+  "2027-11-16": [
+   "indifferenziato"
+  ],
+  "2027-11-30": [
+   "indifferenziato"
+  ],
+  "2027-12-14": [
+   "indifferenziato"
+  ],
+  "2027-12-28": [
+   "indifferenziato"
+  ]
+ },
+ "note": [
+  "Date del calendario 2027 del gestore, con le variazioni festive già comprese.",
+  "TSA conferma il passaggio a frequenza quindicinale anche per le attività. La frequenza settimanale per le attività ricettive termina il 30 settembre. Verificare carta, plastica e accesso alla ricicleria sul sito del gestore.",
+  "L’avviso TSA attesta i turni del secco anche per le attività. La raccolta settimanale riservata alla ricettività termina il 30 settembre."
+ ],
+ "esposizione": "Posizionare i contenitori su suolo pubblico la sera prima della data indicata."
 }

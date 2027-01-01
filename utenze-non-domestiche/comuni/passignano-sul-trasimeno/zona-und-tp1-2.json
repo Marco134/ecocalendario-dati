@@ -1,54 +1,503 @@
 {
-  "schema": 1,
-  "comune": "Passignano sul Trasimeno",
-  "provincia": "PG",
-  "gestore": "TSA Trasimeno Servizi Ambientali",
-  "zona": "Attività · Piazza Rigone, Castel Rigone Campagna e Trecine",
-  "valido_dal": "2026-11-29",
-  "valido_al": "2026-12-31",
-  "fonte": "https://www.tsaweb.it/MC-API/Risorse/StreamAttributoMediaOriginale.ashx?guid=B068BD14-E824-4FB2-B343-81787AE23347",
-  "raccolte": {
-    "2026-12-02": [
-      "indifferenziato"
-    ],
-    "2026-12-03": [
-      "plastica"
-    ],
-    "2026-12-05": [
-      "carta"
-    ],
-    "2026-12-10": [
-      "plastica"
-    ],
-    "2026-12-12": [
-      "carta"
-    ],
-    "2026-12-16": [
-      "indifferenziato"
-    ],
-    "2026-12-17": [
-      "plastica"
-    ],
-    "2026-12-19": [
-      "carta"
-    ],
-    "2026-12-24": [
-      "plastica"
-    ],
-    "2026-12-26": [
-      "carta"
-    ],
-    "2026-12-30": [
-      "indifferenziato"
-    ],
-    "2026-12-31": [
-      "plastica"
-    ]
-  },
-  "note": [
-    "Corrispondenza verificata solo per gli indirizzi elencati nella zona. Per le altre vie consultare la ricerca ufficiale TSA.",
-    "Carta e cartone, imballaggi in plastica e secco residuo secondo il prospetto commerciale. Le ecoisole sono disponibili anche alle attività.",
-    "Codice nel prospetto TSA: UND_TP1_2. Per il proprio indirizzo consultare la ricerca sul sito del gestore."
+ "schema": 1,
+ "comune": "Passignano sul Trasimeno",
+ "provincia": "PG",
+ "gestore": "TSA Trasimeno Servizi Ambientali",
+ "zona": "Attività · Piazza Rigone, Castel Rigone Campagna e Trecine",
+ "valido_dal": "2026-11-29",
+ "valido_al": "2027-12-31",
+ "fonte": "Calendario TSA 2027 – https://www.tsaweb.it/MC-API/Risorse/StreamAttributoMediaOriginale.ashx?guid=927C3EA5-E5BD-4629-A041-4F967051C626",
+ "raccolte": {
+  "2026-12-02": [
+   "indifferenziato"
   ],
-  "esposizione": "Posizionare i contenitori su suolo pubblico la sera prima della data indicata."
+  "2026-12-03": [
+   "plastica"
+  ],
+  "2026-12-05": [
+   "carta"
+  ],
+  "2026-12-10": [
+   "plastica"
+  ],
+  "2026-12-12": [
+   "carta"
+  ],
+  "2026-12-16": [
+   "indifferenziato"
+  ],
+  "2026-12-17": [
+   "plastica"
+  ],
+  "2026-12-19": [
+   "carta"
+  ],
+  "2026-12-24": [
+   "plastica"
+  ],
+  "2026-12-26": [
+   "carta"
+  ],
+  "2026-12-30": [
+   "indifferenziato"
+  ],
+  "2026-12-31": [
+   "plastica"
+  ],
+  "2027-01-02": [
+   "carta"
+  ],
+  "2027-01-06": [
+   "indifferenziato"
+  ],
+  "2027-01-07": [
+   "plastica"
+  ],
+  "2027-01-09": [
+   "carta"
+  ],
+  "2027-01-13": [
+   "indifferenziato"
+  ],
+  "2027-01-14": [
+   "plastica"
+  ],
+  "2027-01-16": [
+   "carta"
+  ],
+  "2027-01-21": [
+   "plastica"
+  ],
+  "2027-01-23": [
+   "carta"
+  ],
+  "2027-01-27": [
+   "indifferenziato"
+  ],
+  "2027-01-28": [
+   "plastica"
+  ],
+  "2027-01-30": [
+   "carta"
+  ],
+  "2027-02-04": [
+   "plastica"
+  ],
+  "2027-02-06": [
+   "carta"
+  ],
+  "2027-02-10": [
+   "indifferenziato"
+  ],
+  "2027-02-11": [
+   "plastica"
+  ],
+  "2027-02-13": [
+   "carta"
+  ],
+  "2027-02-18": [
+   "plastica"
+  ],
+  "2027-02-20": [
+   "carta"
+  ],
+  "2027-02-24": [
+   "indifferenziato"
+  ],
+  "2027-02-25": [
+   "plastica"
+  ],
+  "2027-02-27": [
+   "carta"
+  ],
+  "2027-03-04": [
+   "plastica"
+  ],
+  "2027-03-06": [
+   "carta"
+  ],
+  "2027-03-10": [
+   "indifferenziato"
+  ],
+  "2027-03-11": [
+   "plastica"
+  ],
+  "2027-03-13": [
+   "carta"
+  ],
+  "2027-03-18": [
+   "plastica"
+  ],
+  "2027-03-20": [
+   "carta"
+  ],
+  "2027-03-24": [
+   "indifferenziato"
+  ],
+  "2027-03-25": [
+   "plastica"
+  ],
+  "2027-03-27": [
+   "carta"
+  ],
+  "2027-04-01": [
+   "plastica"
+  ],
+  "2027-04-03": [
+   "carta"
+  ],
+  "2027-04-07": [
+   "indifferenziato"
+  ],
+  "2027-04-08": [
+   "plastica"
+  ],
+  "2027-04-10": [
+   "carta"
+  ],
+  "2027-04-15": [
+   "plastica"
+  ],
+  "2027-04-17": [
+   "carta"
+  ],
+  "2027-04-21": [
+   "indifferenziato"
+  ],
+  "2027-04-22": [
+   "plastica"
+  ],
+  "2027-04-24": [
+   "carta"
+  ],
+  "2027-04-29": [
+   "plastica"
+  ],
+  "2027-05-02": [
+   "carta"
+  ],
+  "2027-05-05": [
+   "indifferenziato"
+  ],
+  "2027-05-06": [
+   "plastica"
+  ],
+  "2027-05-08": [
+   "carta"
+  ],
+  "2027-05-12": [
+   "indifferenziato"
+  ],
+  "2027-05-13": [
+   "plastica"
+  ],
+  "2027-05-15": [
+   "carta"
+  ],
+  "2027-05-19": [
+   "indifferenziato"
+  ],
+  "2027-05-20": [
+   "plastica"
+  ],
+  "2027-05-22": [
+   "carta"
+  ],
+  "2027-05-26": [
+   "indifferenziato"
+  ],
+  "2027-05-27": [
+   "plastica"
+  ],
+  "2027-05-29": [
+   "carta"
+  ],
+  "2027-06-02": [
+   "indifferenziato"
+  ],
+  "2027-06-03": [
+   "plastica"
+  ],
+  "2027-06-05": [
+   "carta"
+  ],
+  "2027-06-09": [
+   "indifferenziato"
+  ],
+  "2027-06-10": [
+   "plastica"
+  ],
+  "2027-06-12": [
+   "carta"
+  ],
+  "2027-06-16": [
+   "indifferenziato"
+  ],
+  "2027-06-17": [
+   "plastica"
+  ],
+  "2027-06-19": [
+   "carta"
+  ],
+  "2027-06-23": [
+   "indifferenziato"
+  ],
+  "2027-06-24": [
+   "plastica"
+  ],
+  "2027-06-26": [
+   "carta"
+  ],
+  "2027-06-30": [
+   "indifferenziato"
+  ],
+  "2027-07-01": [
+   "plastica"
+  ],
+  "2027-07-03": [
+   "carta"
+  ],
+  "2027-07-07": [
+   "indifferenziato"
+  ],
+  "2027-07-08": [
+   "plastica"
+  ],
+  "2027-07-10": [
+   "carta"
+  ],
+  "2027-07-14": [
+   "indifferenziato"
+  ],
+  "2027-07-15": [
+   "plastica"
+  ],
+  "2027-07-17": [
+   "carta"
+  ],
+  "2027-07-21": [
+   "indifferenziato"
+  ],
+  "2027-07-22": [
+   "plastica"
+  ],
+  "2027-07-24": [
+   "carta"
+  ],
+  "2027-07-28": [
+   "indifferenziato"
+  ],
+  "2027-07-29": [
+   "plastica"
+  ],
+  "2027-07-31": [
+   "carta"
+  ],
+  "2027-08-04": [
+   "indifferenziato"
+  ],
+  "2027-08-05": [
+   "plastica"
+  ],
+  "2027-08-07": [
+   "carta"
+  ],
+  "2027-08-11": [
+   "indifferenziato"
+  ],
+  "2027-08-12": [
+   "plastica"
+  ],
+  "2027-08-14": [
+   "carta"
+  ],
+  "2027-08-18": [
+   "indifferenziato"
+  ],
+  "2027-08-19": [
+   "plastica"
+  ],
+  "2027-08-21": [
+   "carta"
+  ],
+  "2027-08-25": [
+   "indifferenziato"
+  ],
+  "2027-08-26": [
+   "plastica"
+  ],
+  "2027-08-28": [
+   "carta"
+  ],
+  "2027-09-01": [
+   "indifferenziato"
+  ],
+  "2027-09-02": [
+   "plastica"
+  ],
+  "2027-09-04": [
+   "carta"
+  ],
+  "2027-09-08": [
+   "indifferenziato"
+  ],
+  "2027-09-09": [
+   "plastica"
+  ],
+  "2027-09-11": [
+   "carta"
+  ],
+  "2027-09-15": [
+   "indifferenziato"
+  ],
+  "2027-09-16": [
+   "plastica"
+  ],
+  "2027-09-18": [
+   "carta"
+  ],
+  "2027-09-22": [
+   "indifferenziato"
+  ],
+  "2027-09-23": [
+   "plastica"
+  ],
+  "2027-09-25": [
+   "carta"
+  ],
+  "2027-09-29": [
+   "indifferenziato"
+  ],
+  "2027-09-30": [
+   "plastica"
+  ],
+  "2027-10-02": [
+   "carta"
+  ],
+  "2027-10-06": [
+   "indifferenziato"
+  ],
+  "2027-10-07": [
+   "plastica"
+  ],
+  "2027-10-09": [
+   "carta"
+  ],
+  "2027-10-14": [
+   "plastica"
+  ],
+  "2027-10-16": [
+   "carta"
+  ],
+  "2027-10-20": [
+   "indifferenziato"
+  ],
+  "2027-10-21": [
+   "plastica"
+  ],
+  "2027-10-23": [
+   "carta"
+  ],
+  "2027-10-28": [
+   "plastica"
+  ],
+  "2027-10-30": [
+   "carta"
+  ],
+  "2027-11-03": [
+   "indifferenziato"
+  ],
+  "2027-11-04": [
+   "plastica"
+  ],
+  "2027-11-06": [
+   "carta"
+  ],
+  "2027-11-11": [
+   "plastica"
+  ],
+  "2027-11-13": [
+   "carta"
+  ],
+  "2027-11-17": [
+   "indifferenziato"
+  ],
+  "2027-11-18": [
+   "plastica"
+  ],
+  "2027-11-20": [
+   "carta"
+  ],
+  "2027-11-25": [
+   "plastica"
+  ],
+  "2027-11-27": [
+   "carta"
+  ],
+  "2027-12-01": [
+   "indifferenziato"
+  ],
+  "2027-12-02": [
+   "plastica"
+  ],
+  "2027-12-04": [
+   "carta"
+  ],
+  "2027-12-09": [
+   "plastica"
+  ],
+  "2027-12-11": [
+   "carta"
+  ],
+  "2027-12-15": [
+   "indifferenziato"
+  ],
+  "2027-12-16": [
+   "plastica"
+  ],
+  "2027-12-18": [
+   "carta"
+  ],
+  "2027-12-22": [
+   "indifferenziato"
+  ],
+  "2027-12-23": [
+   "plastica"
+  ],
+  "2027-12-26": [
+   "carta"
+  ],
+  "2027-12-29": [
+   "indifferenziato"
+  ],
+  "2027-12-30": [
+   "plastica"
+  ]
+ },
+ "note": [
+  "Date del calendario 2027 del gestore, con le variazioni festive già comprese.",
+  "Corrispondenza verificata solo per gli indirizzi elencati nella zona. Per le altre vie consultare la ricerca ufficiale TSA.",
+  "Carta e cartone, imballaggi in plastica e secco residuo secondo il prospetto commerciale. Le ecoisole sono disponibili anche alle attività.",
+  "Codice nel prospetto TSA: UND_TP1_2. Per il proprio indirizzo consultare la ricerca sul sito del gestore."
+ ],
+ "esposizione": "Posizionare i contenitori su suolo pubblico la sera prima della data indicata.",
+ "eccezioni": [
+  {
+   "data": "2027-05-02",
+   "tipo": "spostato",
+   "raccolta": "carta",
+   "da": "2027-05-01"
+  },
+  {
+   "data": "2027-12-08",
+   "tipo": "annullato",
+   "raccolta": "indifferenziato"
+  },
+  {
+   "data": "2027-12-26",
+   "tipo": "spostato",
+   "raccolta": "carta",
+   "da": "2027-12-25"
+  }
+ ]
 }

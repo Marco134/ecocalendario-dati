@@ -1,96 +1,804 @@
 {
-  "schema": 1,
-  "comune": "Pisa",
-  "provincia": "PI",
-  "gestore": "Geofor S.p.A.",
-  "zona": "Cisanello, Pisanova, Piagge e Don Bosco · vie con residuo stradale",
-  "valido_dal": "2026-11-22",
-  "valido_al": "2026-12-31",
-  "fonte": "https://www.geofor.it/wp-content/uploads/2026/05/PISA-GENERALE-CALENDARIO-PAP-2026-Rev-1.pdf | https://www.geofor.it/Pisa/calendario-raccolta-porta-a-porta-Pisa/ | https://www.geofor.it/pisa-avvio-della-misurazione-dei-rifiuti-indifferenziati-a-cisanello-don-bosco-pisanova-e-piagge/ | https://www.geofor.it/pisa-4/",
-  "raccolte": {
-    "2026-11-23": [
-      "plastica"
-    ],
-    "2026-11-24": [
-      "organico"
-    ],
-    "2026-11-27": [
-      "carta"
-    ],
-    "2026-11-28": [
-      "organico"
-    ],
-    "2026-11-30": [
-      "plastica"
-    ],
-    "2026-12-01": [
-      "organico"
-    ],
-    "2026-12-04": [
-      "carta"
-    ],
-    "2026-12-05": [
-      "organico"
-    ],
-    "2026-12-07": [
-      "plastica"
-    ],
-    "2026-12-08": [
-      "organico"
-    ],
-    "2026-12-11": [
-      "carta"
-    ],
-    "2026-12-12": [
-      "organico"
-    ],
-    "2026-12-14": [
-      "plastica"
-    ],
-    "2026-12-15": [
-      "organico"
-    ],
-    "2026-12-18": [
-      "carta"
-    ],
-    "2026-12-19": [
-      "organico"
-    ],
-    "2026-12-21": [
-      "plastica"
-    ],
-    "2026-12-22": [
-      "organico"
-    ],
-    "2026-12-24": [
-      "carta"
-    ],
-    "2026-12-26": [
-      "organico"
-    ],
-    "2026-12-28": [
-      "plastica"
-    ],
-    "2026-12-29": [
-      "organico"
-    ],
-    "2026-12-31": [
-      "carta"
-    ]
-  },
-  "esposizione": "Esporre entro le 06:00 del giorno di raccolta. Consultare la nota per gli sfalci.",
-  "esposizione_entro": "06:00",
-  "note": [
-    "Il secco residuo si conferisce nei contenitori stradali ad accesso controllato nelle vie indicate dal gestore. Carta, organico e Multimateriale seguono il porta a porta. Il vetro da imballaggio va nelle campane verdi.",
-    "Nelle vie elencate dal gestore i nuovi contenitori per il residuo sono attivi dal 16 novembre 2026.",
-    "Il ritiro di sfalci e potature va prenotato. Massimo 9 colli da 10 kg ciascuno, lunghezza massima 1,5 m e diametro massimo 50 cm."
+ "schema": 1,
+ "comune": "Pisa",
+ "provincia": "PI",
+ "gestore": "Geofor S.p.A.",
+ "zona": "Cisanello, Pisanova, Piagge e Don Bosco · vie con residuo stradale",
+ "valido_dal": "2026-11-22",
+ "valido_al": "2027-12-31",
+ "fonte": "Geofor, Pisa 2027 (provvisorio) – https://www.geofor.it/wp-content/uploads/2026/12/PISA-GENERALE-CALENDARIO-PAP-2027-PROVVISORIO.pdf | https://www.geofor.it/Pisa/calendario-raccolta-porta-a-porta-Pisa/",
+ "raccolte": {
+  "2026-11-23": [
+   "plastica"
   ],
-  "eccezioni": [
-    {
-      "data": "2026-12-24",
-      "tipo": "spostato",
-      "raccolta": "carta",
-      "da": "2026-12-25"
-    }
+  "2026-11-24": [
+   "organico"
+  ],
+  "2026-11-27": [
+   "carta"
+  ],
+  "2026-11-28": [
+   "organico"
+  ],
+  "2026-11-30": [
+   "plastica"
+  ],
+  "2026-12-01": [
+   "organico"
+  ],
+  "2026-12-04": [
+   "carta"
+  ],
+  "2026-12-05": [
+   "organico"
+  ],
+  "2026-12-07": [
+   "plastica"
+  ],
+  "2026-12-08": [
+   "organico"
+  ],
+  "2026-12-11": [
+   "carta"
+  ],
+  "2026-12-12": [
+   "organico"
+  ],
+  "2026-12-14": [
+   "plastica"
+  ],
+  "2026-12-15": [
+   "organico"
+  ],
+  "2026-12-18": [
+   "carta"
+  ],
+  "2026-12-19": [
+   "organico"
+  ],
+  "2026-12-21": [
+   "plastica"
+  ],
+  "2026-12-22": [
+   "organico"
+  ],
+  "2026-12-24": [
+   "carta"
+  ],
+  "2026-12-26": [
+   "organico"
+  ],
+  "2026-12-28": [
+   "plastica"
+  ],
+  "2026-12-29": [
+   "organico"
+  ],
+  "2026-12-31": [
+   "carta"
+  ],
+  "2027-01-02": [
+   "organico"
+  ],
+  "2027-01-04": [
+   "plastica"
+  ],
+  "2027-01-05": [
+   "organico"
+  ],
+  "2027-01-08": [
+   "carta"
+  ],
+  "2027-01-09": [
+   "organico"
+  ],
+  "2027-01-11": [
+   "plastica"
+  ],
+  "2027-01-12": [
+   "organico"
+  ],
+  "2027-01-15": [
+   "carta"
+  ],
+  "2027-01-16": [
+   "organico"
+  ],
+  "2027-01-18": [
+   "plastica"
+  ],
+  "2027-01-19": [
+   "organico"
+  ],
+  "2027-01-22": [
+   "carta"
+  ],
+  "2027-01-23": [
+   "organico"
+  ],
+  "2027-01-25": [
+   "plastica"
+  ],
+  "2027-01-26": [
+   "organico"
+  ],
+  "2027-01-29": [
+   "carta"
+  ],
+  "2027-01-30": [
+   "organico"
+  ],
+  "2027-02-01": [
+   "plastica"
+  ],
+  "2027-02-02": [
+   "organico"
+  ],
+  "2027-02-05": [
+   "carta"
+  ],
+  "2027-02-06": [
+   "organico"
+  ],
+  "2027-02-08": [
+   "plastica"
+  ],
+  "2027-02-09": [
+   "organico"
+  ],
+  "2027-02-12": [
+   "carta"
+  ],
+  "2027-02-13": [
+   "organico"
+  ],
+  "2027-02-15": [
+   "plastica"
+  ],
+  "2027-02-16": [
+   "organico"
+  ],
+  "2027-02-19": [
+   "carta"
+  ],
+  "2027-02-20": [
+   "organico"
+  ],
+  "2027-02-22": [
+   "plastica"
+  ],
+  "2027-02-23": [
+   "organico"
+  ],
+  "2027-02-26": [
+   "carta"
+  ],
+  "2027-02-27": [
+   "organico"
+  ],
+  "2027-03-01": [
+   "plastica"
+  ],
+  "2027-03-02": [
+   "organico"
+  ],
+  "2027-03-05": [
+   "carta"
+  ],
+  "2027-03-06": [
+   "organico"
+  ],
+  "2027-03-08": [
+   "plastica"
+  ],
+  "2027-03-09": [
+   "organico"
+  ],
+  "2027-03-12": [
+   "carta"
+  ],
+  "2027-03-13": [
+   "organico"
+  ],
+  "2027-03-15": [
+   "plastica"
+  ],
+  "2027-03-16": [
+   "organico"
+  ],
+  "2027-03-19": [
+   "carta"
+  ],
+  "2027-03-20": [
+   "organico"
+  ],
+  "2027-03-22": [
+   "plastica"
+  ],
+  "2027-03-23": [
+   "organico"
+  ],
+  "2027-03-26": [
+   "carta"
+  ],
+  "2027-03-27": [
+   "organico"
+  ],
+  "2027-03-29": [
+   "plastica"
+  ],
+  "2027-03-30": [
+   "organico"
+  ],
+  "2027-04-02": [
+   "carta"
+  ],
+  "2027-04-03": [
+   "organico"
+  ],
+  "2027-04-05": [
+   "plastica"
+  ],
+  "2027-04-06": [
+   "organico"
+  ],
+  "2027-04-09": [
+   "carta"
+  ],
+  "2027-04-10": [
+   "organico"
+  ],
+  "2027-04-12": [
+   "plastica"
+  ],
+  "2027-04-13": [
+   "organico"
+  ],
+  "2027-04-16": [
+   "carta"
+  ],
+  "2027-04-17": [
+   "organico"
+  ],
+  "2027-04-19": [
+   "plastica"
+  ],
+  "2027-04-20": [
+   "organico"
+  ],
+  "2027-04-23": [
+   "carta"
+  ],
+  "2027-04-24": [
+   "organico"
+  ],
+  "2027-04-26": [
+   "plastica"
+  ],
+  "2027-04-27": [
+   "organico"
+  ],
+  "2027-04-30": [
+   "carta"
+  ],
+  "2027-05-03": [
+   "plastica"
+  ],
+  "2027-05-04": [
+   "organico"
+  ],
+  "2027-05-06": [
+   "organico"
+  ],
+  "2027-05-07": [
+   "carta"
+  ],
+  "2027-05-08": [
+   "organico"
+  ],
+  "2027-05-10": [
+   "plastica"
+  ],
+  "2027-05-11": [
+   "organico"
+  ],
+  "2027-05-13": [
+   "organico"
+  ],
+  "2027-05-14": [
+   "carta"
+  ],
+  "2027-05-15": [
+   "organico"
+  ],
+  "2027-05-17": [
+   "plastica"
+  ],
+  "2027-05-18": [
+   "organico"
+  ],
+  "2027-05-20": [
+   "organico"
+  ],
+  "2027-05-21": [
+   "carta"
+  ],
+  "2027-05-22": [
+   "organico"
+  ],
+  "2027-05-24": [
+   "plastica"
+  ],
+  "2027-05-25": [
+   "organico"
+  ],
+  "2027-05-27": [
+   "organico"
+  ],
+  "2027-05-28": [
+   "carta"
+  ],
+  "2027-05-29": [
+   "organico"
+  ],
+  "2027-05-31": [
+   "plastica"
+  ],
+  "2027-06-01": [
+   "organico"
+  ],
+  "2027-06-03": [
+   "organico"
+  ],
+  "2027-06-04": [
+   "carta"
+  ],
+  "2027-06-05": [
+   "organico"
+  ],
+  "2027-06-07": [
+   "plastica"
+  ],
+  "2027-06-08": [
+   "organico"
+  ],
+  "2027-06-10": [
+   "organico"
+  ],
+  "2027-06-11": [
+   "carta"
+  ],
+  "2027-06-12": [
+   "organico"
+  ],
+  "2027-06-14": [
+   "plastica"
+  ],
+  "2027-06-15": [
+   "organico"
+  ],
+  "2027-06-17": [
+   "organico"
+  ],
+  "2027-06-18": [
+   "carta"
+  ],
+  "2027-06-19": [
+   "organico"
+  ],
+  "2027-06-21": [
+   "plastica"
+  ],
+  "2027-06-22": [
+   "organico"
+  ],
+  "2027-06-24": [
+   "organico"
+  ],
+  "2027-06-25": [
+   "carta"
+  ],
+  "2027-06-26": [
+   "organico"
+  ],
+  "2027-06-28": [
+   "plastica"
+  ],
+  "2027-06-29": [
+   "organico"
+  ],
+  "2027-07-01": [
+   "organico"
+  ],
+  "2027-07-02": [
+   "carta"
+  ],
+  "2027-07-03": [
+   "organico"
+  ],
+  "2027-07-05": [
+   "plastica"
+  ],
+  "2027-07-06": [
+   "organico"
+  ],
+  "2027-07-08": [
+   "organico"
+  ],
+  "2027-07-09": [
+   "carta"
+  ],
+  "2027-07-10": [
+   "organico"
+  ],
+  "2027-07-12": [
+   "plastica"
+  ],
+  "2027-07-13": [
+   "organico"
+  ],
+  "2027-07-15": [
+   "organico"
+  ],
+  "2027-07-16": [
+   "carta"
+  ],
+  "2027-07-17": [
+   "organico"
+  ],
+  "2027-07-19": [
+   "plastica"
+  ],
+  "2027-07-20": [
+   "organico"
+  ],
+  "2027-07-22": [
+   "organico"
+  ],
+  "2027-07-23": [
+   "carta"
+  ],
+  "2027-07-24": [
+   "organico"
+  ],
+  "2027-07-26": [
+   "plastica"
+  ],
+  "2027-07-27": [
+   "organico"
+  ],
+  "2027-07-29": [
+   "organico"
+  ],
+  "2027-07-30": [
+   "carta"
+  ],
+  "2027-07-31": [
+   "organico"
+  ],
+  "2027-08-02": [
+   "plastica"
+  ],
+  "2027-08-03": [
+   "organico"
+  ],
+  "2027-08-05": [
+   "organico"
+  ],
+  "2027-08-06": [
+   "carta"
+  ],
+  "2027-08-07": [
+   "organico"
+  ],
+  "2027-08-09": [
+   "plastica"
+  ],
+  "2027-08-10": [
+   "organico"
+  ],
+  "2027-08-12": [
+   "organico"
+  ],
+  "2027-08-13": [
+   "carta"
+  ],
+  "2027-08-14": [
+   "organico"
+  ],
+  "2027-08-16": [
+   "plastica"
+  ],
+  "2027-08-17": [
+   "organico"
+  ],
+  "2027-08-19": [
+   "organico"
+  ],
+  "2027-08-20": [
+   "carta"
+  ],
+  "2027-08-21": [
+   "organico"
+  ],
+  "2027-08-23": [
+   "plastica"
+  ],
+  "2027-08-24": [
+   "organico"
+  ],
+  "2027-08-26": [
+   "organico"
+  ],
+  "2027-08-27": [
+   "carta"
+  ],
+  "2027-08-28": [
+   "organico"
+  ],
+  "2027-08-30": [
+   "plastica"
+  ],
+  "2027-08-31": [
+   "organico"
+  ],
+  "2027-09-02": [
+   "organico"
+  ],
+  "2027-09-03": [
+   "carta"
+  ],
+  "2027-09-04": [
+   "organico"
+  ],
+  "2027-09-06": [
+   "plastica"
+  ],
+  "2027-09-07": [
+   "organico"
+  ],
+  "2027-09-09": [
+   "organico"
+  ],
+  "2027-09-10": [
+   "carta"
+  ],
+  "2027-09-11": [
+   "organico"
+  ],
+  "2027-09-13": [
+   "plastica"
+  ],
+  "2027-09-14": [
+   "organico"
+  ],
+  "2027-09-16": [
+   "organico"
+  ],
+  "2027-09-17": [
+   "carta"
+  ],
+  "2027-09-18": [
+   "organico"
+  ],
+  "2027-09-20": [
+   "plastica"
+  ],
+  "2027-09-21": [
+   "organico"
+  ],
+  "2027-09-23": [
+   "organico"
+  ],
+  "2027-09-24": [
+   "carta"
+  ],
+  "2027-09-25": [
+   "organico"
+  ],
+  "2027-09-27": [
+   "plastica"
+  ],
+  "2027-09-28": [
+   "organico"
+  ],
+  "2027-09-30": [
+   "organico"
+  ],
+  "2027-10-01": [
+   "carta"
+  ],
+  "2027-10-02": [
+   "organico"
+  ],
+  "2027-10-04": [
+   "plastica"
+  ],
+  "2027-10-05": [
+   "organico"
+  ],
+  "2027-10-08": [
+   "carta"
+  ],
+  "2027-10-09": [
+   "organico"
+  ],
+  "2027-10-11": [
+   "plastica"
+  ],
+  "2027-10-12": [
+   "organico"
+  ],
+  "2027-10-15": [
+   "carta"
+  ],
+  "2027-10-16": [
+   "organico"
+  ],
+  "2027-10-18": [
+   "plastica"
+  ],
+  "2027-10-19": [
+   "organico"
+  ],
+  "2027-10-22": [
+   "carta"
+  ],
+  "2027-10-23": [
+   "organico"
+  ],
+  "2027-10-25": [
+   "plastica"
+  ],
+  "2027-10-26": [
+   "organico"
+  ],
+  "2027-10-29": [
+   "carta"
+  ],
+  "2027-10-30": [
+   "organico"
+  ],
+  "2027-11-01": [
+   "plastica"
+  ],
+  "2027-11-02": [
+   "organico"
+  ],
+  "2027-11-05": [
+   "carta"
+  ],
+  "2027-11-06": [
+   "organico"
+  ],
+  "2027-11-08": [
+   "plastica"
+  ],
+  "2027-11-09": [
+   "organico"
+  ],
+  "2027-11-12": [
+   "carta"
+  ],
+  "2027-11-13": [
+   "organico"
+  ],
+  "2027-11-15": [
+   "plastica"
+  ],
+  "2027-11-16": [
+   "organico"
+  ],
+  "2027-11-19": [
+   "carta"
+  ],
+  "2027-11-20": [
+   "organico"
+  ],
+  "2027-11-22": [
+   "plastica"
+  ],
+  "2027-11-23": [
+   "organico"
+  ],
+  "2027-11-26": [
+   "carta"
+  ],
+  "2027-11-27": [
+   "organico"
+  ],
+  "2027-11-29": [
+   "plastica"
+  ],
+  "2027-11-30": [
+   "organico"
+  ],
+  "2027-12-03": [
+   "carta"
+  ],
+  "2027-12-04": [
+   "organico"
+  ],
+  "2027-12-06": [
+   "plastica"
+  ],
+  "2027-12-07": [
+   "organico"
+  ],
+  "2027-12-10": [
+   "carta"
+  ],
+  "2027-12-11": [
+   "organico"
+  ],
+  "2027-12-13": [
+   "plastica"
+  ],
+  "2027-12-14": [
+   "organico"
+  ],
+  "2027-12-17": [
+   "carta"
+  ],
+  "2027-12-18": [
+   "organico"
+  ],
+  "2027-12-20": [
+   "plastica"
+  ],
+  "2027-12-21": [
+   "organico"
+  ],
+  "2027-12-23": [
+   "organico"
+  ],
+  "2027-12-24": [
+   "carta"
+  ],
+  "2027-12-27": [
+   "plastica"
+  ],
+  "2027-12-28": [
+   "organico"
+  ],
+  "2027-12-30": [
+   "organico"
+  ],
+  "2027-12-31": [
+   "carta"
   ]
+ },
+ "esposizione": "Esporre entro le 06:00 del giorno di raccolta. Consultare la nota per gli sfalci.",
+ "esposizione_entro": "06:00",
+ "note": [
+  "Calendario 2027 pubblicato dal gestore come provvisorio. Nessun servizio il 1° gennaio, il 1° maggio e il 25 dicembre, con recupero dell’organico il 23 e il 30 dicembre.",
+  "Il secco residuo si conferisce nei contenitori stradali ad accesso controllato nelle vie indicate dal gestore. Carta, organico e Multimateriale seguono il porta a porta. Il vetro da imballaggio va nelle campane verdi.",
+  "Nelle vie elencate dal gestore i nuovi contenitori per il residuo sono attivi dal 16 novembre 2026.",
+  "Il ritiro di sfalci e potature va prenotato. Massimo 9 colli da 10 kg ciascuno, lunghezza massima 1,5 m e diametro massimo 50 cm."
+ ],
+ "eccezioni": [
+  {
+   "data": "2026-12-24",
+   "tipo": "spostato",
+   "raccolta": "carta",
+   "da": "2026-12-25"
+  },
+  {
+   "data": "2026-12-31",
+   "tipo": "spostato",
+   "raccolta": "carta",
+   "da": "2027-01-01"
+  },
+  {
+   "data": "2027-05-01",
+   "tipo": "annullato",
+   "raccolta": "organico"
+  },
+  {
+   "data": "2027-12-23",
+   "tipo": "spostato",
+   "raccolta": "organico",
+   "da": "2027-12-25"
+  }
+ ]
 }

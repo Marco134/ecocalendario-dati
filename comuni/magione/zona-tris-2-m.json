@@ -1,46 +1,492 @@
 {
-  "schema": 1,
-  "comune": "Magione",
-  "provincia": "PG",
-  "gestore": "TSA Trasimeno Servizi Ambientali",
-  "zona": "Famiglie · Via Guglielmo di Agello",
-  "valido_dal": "2026-11-29",
-  "valido_al": "2026-12-31",
-  "esposizione": "Esporre su suolo pubblico la sera precedente.",
-  "fonte": "https://www.tsaweb.it/MC-API/Risorse/StreamAttributoMediaOriginale.ashx?guid=2BC7F172-DB4B-441B-B2A3-210056691975",
-  "note": [
-    "Abbinamento circoscritto agli indirizzi e civici verificati. Per altri indirizzi consultare la ricerca TSA.",
-    "I turni settimanali dell’8, del 25 e del 26 dicembre sono da verificare sul sito del gestore.",
-    "Vetro nelle campane stradali e metalli alla ricicleria o all’ecoisola abilitata."
+ "schema": 1,
+ "comune": "Magione",
+ "provincia": "PG",
+ "gestore": "TSA Trasimeno Servizi Ambientali",
+ "zona": "Famiglie · Via Guglielmo di Agello",
+ "valido_dal": "2026-11-29",
+ "valido_al": "2027-12-31",
+ "esposizione": "Esporre su suolo pubblico la sera precedente.",
+ "fonte": "Calendario TSA 2027 – https://www.tsaweb.it/MC-API/Risorse/StreamAttributoMediaOriginale.ashx?guid=140677BD-8F29-45E8-ABC0-9BDFDD2B35A9",
+ "note": [
+  "Date del calendario 2027 del gestore, con le variazioni festive già comprese.",
+  "L’organico segue i giorni fissi indicati nel calendario 2027. Il 25 dicembre non è inserito: verificare eventuali variazioni festive sul sito del gestore.",
+  "L’organico del 1° gennaio 2027 è spostato a domenica 3 gennaio (avviso TSA).",
+  "Abbinamento circoscritto agli indirizzi e civici verificati. Per altri indirizzi consultare la ricerca TSA.",
+  "Vetro nelle campane stradali e metalli alla ricicleria o all’ecoisola abilitata."
+ ],
+ "raccolte": {
+  "2026-12-01": [
+   "organico"
   ],
-  "raccolte": {
-    "2026-12-01": [
-      "organico"
-    ],
-    "2026-12-04": [
-      "organico"
-    ],
-    "2026-12-11": [
-      "organico"
-    ],
-    "2026-12-15": [
-      "organico"
-    ],
-    "2026-12-18": [
-      "organico"
-    ],
-    "2026-12-21": [
-      "indifferenziato"
-    ],
-    "2026-12-22": [
-      "organico",
-      "carta"
-    ],
-    "2026-12-23": [
-      "plastica"
-    ],
-    "2026-12-29": [
-      "organico"
-    ]
+  "2026-12-04": [
+   "organico"
+  ],
+  "2026-12-11": [
+   "organico"
+  ],
+  "2026-12-15": [
+   "organico"
+  ],
+  "2026-12-18": [
+   "organico"
+  ],
+  "2026-12-21": [
+   "indifferenziato"
+  ],
+  "2026-12-22": [
+   "organico",
+   "carta"
+  ],
+  "2026-12-23": [
+   "plastica"
+  ],
+  "2026-12-29": [
+   "organico"
+  ],
+  "2027-01-03": [
+   "organico"
+  ],
+  "2027-01-05": [
+   "organico"
+  ],
+  "2027-01-08": [
+   "organico"
+  ],
+  "2027-01-12": [
+   "organico"
+  ],
+  "2027-01-15": [
+   "organico"
+  ],
+  "2027-01-18": [
+   "indifferenziato"
+  ],
+  "2027-01-19": [
+   "carta",
+   "organico"
+  ],
+  "2027-01-20": [
+   "plastica"
+  ],
+  "2027-01-22": [
+   "organico"
+  ],
+  "2027-01-26": [
+   "organico"
+  ],
+  "2027-01-29": [
+   "organico"
+  ],
+  "2027-02-02": [
+   "organico"
+  ],
+  "2027-02-05": [
+   "organico"
+  ],
+  "2027-02-09": [
+   "organico"
+  ],
+  "2027-02-12": [
+   "organico"
+  ],
+  "2027-02-15": [
+   "indifferenziato"
+  ],
+  "2027-02-16": [
+   "carta",
+   "organico"
+  ],
+  "2027-02-17": [
+   "plastica"
+  ],
+  "2027-02-19": [
+   "organico"
+  ],
+  "2027-02-23": [
+   "organico"
+  ],
+  "2027-02-26": [
+   "organico"
+  ],
+  "2027-03-02": [
+   "organico"
+  ],
+  "2027-03-05": [
+   "organico"
+  ],
+  "2027-03-09": [
+   "organico"
+  ],
+  "2027-03-12": [
+   "organico"
+  ],
+  "2027-03-15": [
+   "indifferenziato"
+  ],
+  "2027-03-16": [
+   "carta",
+   "organico"
+  ],
+  "2027-03-17": [
+   "plastica"
+  ],
+  "2027-03-19": [
+   "organico"
+  ],
+  "2027-03-23": [
+   "organico"
+  ],
+  "2027-03-26": [
+   "organico"
+  ],
+  "2027-03-30": [
+   "organico"
+  ],
+  "2027-04-02": [
+   "organico"
+  ],
+  "2027-04-06": [
+   "organico"
+  ],
+  "2027-04-09": [
+   "organico"
+  ],
+  "2027-04-12": [
+   "indifferenziato"
+  ],
+  "2027-04-13": [
+   "carta",
+   "organico"
+  ],
+  "2027-04-14": [
+   "plastica"
+  ],
+  "2027-04-16": [
+   "organico"
+  ],
+  "2027-04-20": [
+   "organico"
+  ],
+  "2027-04-23": [
+   "organico"
+  ],
+  "2027-04-27": [
+   "organico"
+  ],
+  "2027-04-30": [
+   "organico"
+  ],
+  "2027-05-04": [
+   "organico"
+  ],
+  "2027-05-07": [
+   "organico"
+  ],
+  "2027-05-10": [
+   "indifferenziato"
+  ],
+  "2027-05-11": [
+   "carta",
+   "organico"
+  ],
+  "2027-05-12": [
+   "plastica"
+  ],
+  "2027-05-14": [
+   "organico"
+  ],
+  "2027-05-18": [
+   "organico"
+  ],
+  "2027-05-21": [
+   "organico"
+  ],
+  "2027-05-25": [
+   "organico"
+  ],
+  "2027-05-28": [
+   "organico"
+  ],
+  "2027-06-01": [
+   "organico"
+  ],
+  "2027-06-04": [
+   "organico"
+  ],
+  "2027-06-07": [
+   "indifferenziato"
+  ],
+  "2027-06-08": [
+   "carta",
+   "organico"
+  ],
+  "2027-06-09": [
+   "plastica"
+  ],
+  "2027-06-11": [
+   "organico"
+  ],
+  "2027-06-15": [
+   "organico"
+  ],
+  "2027-06-18": [
+   "organico"
+  ],
+  "2027-06-22": [
+   "organico"
+  ],
+  "2027-06-25": [
+   "organico"
+  ],
+  "2027-06-29": [
+   "organico"
+  ],
+  "2027-07-02": [
+   "organico"
+  ],
+  "2027-07-05": [
+   "indifferenziato"
+  ],
+  "2027-07-06": [
+   "carta",
+   "organico"
+  ],
+  "2027-07-07": [
+   "plastica"
+  ],
+  "2027-07-09": [
+   "organico"
+  ],
+  "2027-07-13": [
+   "organico"
+  ],
+  "2027-07-16": [
+   "organico"
+  ],
+  "2027-07-20": [
+   "organico"
+  ],
+  "2027-07-23": [
+   "organico"
+  ],
+  "2027-07-27": [
+   "organico"
+  ],
+  "2027-07-30": [
+   "organico"
+  ],
+  "2027-08-02": [
+   "indifferenziato"
+  ],
+  "2027-08-03": [
+   "carta",
+   "organico"
+  ],
+  "2027-08-04": [
+   "plastica"
+  ],
+  "2027-08-06": [
+   "organico"
+  ],
+  "2027-08-10": [
+   "organico"
+  ],
+  "2027-08-13": [
+   "organico"
+  ],
+  "2027-08-17": [
+   "organico"
+  ],
+  "2027-08-20": [
+   "organico"
+  ],
+  "2027-08-24": [
+   "organico"
+  ],
+  "2027-08-27": [
+   "organico"
+  ],
+  "2027-08-30": [
+   "indifferenziato"
+  ],
+  "2027-08-31": [
+   "carta",
+   "organico"
+  ],
+  "2027-09-01": [
+   "plastica"
+  ],
+  "2027-09-03": [
+   "organico"
+  ],
+  "2027-09-07": [
+   "organico"
+  ],
+  "2027-09-10": [
+   "organico"
+  ],
+  "2027-09-14": [
+   "organico"
+  ],
+  "2027-09-17": [
+   "organico"
+  ],
+  "2027-09-21": [
+   "organico"
+  ],
+  "2027-09-24": [
+   "organico"
+  ],
+  "2027-09-27": [
+   "indifferenziato"
+  ],
+  "2027-09-28": [
+   "carta",
+   "organico"
+  ],
+  "2027-09-29": [
+   "plastica"
+  ],
+  "2027-10-01": [
+   "organico"
+  ],
+  "2027-10-05": [
+   "organico"
+  ],
+  "2027-10-08": [
+   "organico"
+  ],
+  "2027-10-12": [
+   "organico"
+  ],
+  "2027-10-15": [
+   "organico"
+  ],
+  "2027-10-19": [
+   "organico"
+  ],
+  "2027-10-22": [
+   "organico"
+  ],
+  "2027-10-25": [
+   "indifferenziato"
+  ],
+  "2027-10-26": [
+   "carta",
+   "organico"
+  ],
+  "2027-10-27": [
+   "plastica"
+  ],
+  "2027-10-29": [
+   "organico"
+  ],
+  "2027-11-02": [
+   "organico"
+  ],
+  "2027-11-05": [
+   "organico"
+  ],
+  "2027-11-09": [
+   "organico"
+  ],
+  "2027-11-12": [
+   "organico"
+  ],
+  "2027-11-16": [
+   "organico"
+  ],
+  "2027-11-19": [
+   "organico"
+  ],
+  "2027-11-22": [
+   "indifferenziato"
+  ],
+  "2027-11-23": [
+   "carta",
+   "organico"
+  ],
+  "2027-11-24": [
+   "plastica"
+  ],
+  "2027-11-26": [
+   "organico"
+  ],
+  "2027-11-30": [
+   "organico"
+  ],
+  "2027-12-03": [
+   "organico"
+  ],
+  "2027-12-07": [
+   "organico"
+  ],
+  "2027-12-10": [
+   "organico"
+  ],
+  "2027-12-14": [
+   "organico"
+  ],
+  "2027-12-17": [
+   "organico"
+  ],
+  "2027-12-20": [
+   "indifferenziato"
+  ],
+  "2027-12-21": [
+   "carta",
+   "organico"
+  ],
+  "2027-12-22": [
+   "plastica"
+  ],
+  "2027-12-24": [
+   "organico"
+  ],
+  "2027-12-28": [
+   "organico"
+  ],
+  "2027-12-31": [
+   "organico"
+  ]
+ },
+ "eccezioni": [
+  {
+   "data": "2026-12-08",
+   "tipo": "annullato",
+   "raccolta": "carta"
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "annullato",
+   "raccolta": "organico"
+  },
+  {
+   "data": "2026-12-25",
+   "tipo": "annullato",
+   "raccolta": "organico"
+  },
+  {
+   "data": "2027-01-03",
+   "tipo": "spostato",
+   "raccolta": "organico",
+   "da": "2027-01-01"
+  },
+  {
+   "data": "2027-01-06",
+   "tipo": "annullato",
+   "raccolta": "plastica"
+  },
+  {
+   "data": "2027-03-29",
+   "tipo": "annullato",
+   "raccolta": "indifferenziato"
+  },
+  {
+   "data": "2027-12-08",
+   "tipo": "annullato",
+   "raccolta": "plastica"
   }
+ ]
 }

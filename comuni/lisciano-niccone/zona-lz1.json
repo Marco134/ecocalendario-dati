@@ -1,28 +1,199 @@
 {
-  "schema": 1,
-  "comune": "Lisciano Niccone",
-  "provincia": "PG",
-  "gestore": "GESENU per conto di Sogeco",
-  "zona": "LZ1 · Calendario comunale",
-  "valido_dal": "2026-11-29",
-  "valido_al": "2026-12-31",
-  "fonte": "https://www.lisciano.org/images/calendario-rifiuti-2026.pdf",
-  "raccolte": {
-    "2026-12-05": [
-      "indifferenziato"
-    ],
-    "2026-12-12": [
-      "plastica"
-    ],
-    "2026-12-19": [
-      "carta"
-    ],
-    "2026-12-26": [
-      "plastica"
-    ]
-  },
-  "note": [
-    "Il ritiro di plastica e metalli del 26 dicembre è riportato in calendario. Organico nei contenitori stradali."
+ "schema": 1,
+ "comune": "Lisciano Niccone",
+ "provincia": "PG",
+ "gestore": "GESENU per conto di Sogeco",
+ "zona": "LZ1 · Calendario comunale",
+ "valido_dal": "2026-11-29",
+ "valido_al": "2027-12-31",
+ "fonte": "Calendario raccolta porta a porta 2027, Comune di Lisciano Niccone – https://comune.liscianoniccone.pg.it/documenti/3708780/calendario-raccolta-porta-2027",
+ "raccolte": {
+  "2026-12-05": [
+   "indifferenziato"
   ],
-  "esposizione": "Esporre la sera precedente."
+  "2026-12-12": [
+   "plastica"
+  ],
+  "2026-12-19": [
+   "carta"
+  ],
+  "2026-12-26": [
+   "plastica"
+  ],
+  "2027-01-02": [
+   "indifferenziato"
+  ],
+  "2027-01-09": [
+   "plastica"
+  ],
+  "2027-01-16": [
+   "carta"
+  ],
+  "2027-01-23": [
+   "plastica"
+  ],
+  "2027-01-30": [
+   "indifferenziato"
+  ],
+  "2027-02-06": [
+   "plastica"
+  ],
+  "2027-02-13": [
+   "carta"
+  ],
+  "2027-02-20": [
+   "plastica"
+  ],
+  "2027-02-27": [
+   "indifferenziato"
+  ],
+  "2027-03-06": [
+   "plastica"
+  ],
+  "2027-03-13": [
+   "carta"
+  ],
+  "2027-03-20": [
+   "plastica"
+  ],
+  "2027-03-27": [
+   "indifferenziato"
+  ],
+  "2027-04-03": [
+   "plastica"
+  ],
+  "2027-04-10": [
+   "carta"
+  ],
+  "2027-04-17": [
+   "plastica"
+  ],
+  "2027-04-24": [
+   "indifferenziato"
+  ],
+  "2027-05-02": [
+   "plastica"
+  ],
+  "2027-05-08": [
+   "carta"
+  ],
+  "2027-05-15": [
+   "plastica"
+  ],
+  "2027-05-22": [
+   "indifferenziato"
+  ],
+  "2027-05-29": [
+   "plastica"
+  ],
+  "2027-06-05": [
+   "carta"
+  ],
+  "2027-06-12": [
+   "plastica"
+  ],
+  "2027-06-19": [
+   "indifferenziato"
+  ],
+  "2027-06-26": [
+   "plastica"
+  ],
+  "2027-07-03": [
+   "carta"
+  ],
+  "2027-07-10": [
+   "plastica"
+  ],
+  "2027-07-17": [
+   "indifferenziato"
+  ],
+  "2027-07-24": [
+   "plastica"
+  ],
+  "2027-07-31": [
+   "carta"
+  ],
+  "2027-08-07": [
+   "plastica"
+  ],
+  "2027-08-14": [
+   "indifferenziato"
+  ],
+  "2027-08-21": [
+   "plastica"
+  ],
+  "2027-08-28": [
+   "carta"
+  ],
+  "2027-09-04": [
+   "plastica"
+  ],
+  "2027-09-11": [
+   "indifferenziato"
+  ],
+  "2027-09-18": [
+   "plastica"
+  ],
+  "2027-09-25": [
+   "carta"
+  ],
+  "2027-10-02": [
+   "plastica"
+  ],
+  "2027-10-09": [
+   "indifferenziato"
+  ],
+  "2027-10-16": [
+   "plastica"
+  ],
+  "2027-10-23": [
+   "carta"
+  ],
+  "2027-10-30": [
+   "plastica"
+  ],
+  "2027-11-06": [
+   "indifferenziato"
+  ],
+  "2027-11-13": [
+   "plastica"
+  ],
+  "2027-11-20": [
+   "carta"
+  ],
+  "2027-11-27": [
+   "plastica"
+  ],
+  "2027-12-04": [
+   "indifferenziato"
+  ],
+  "2027-12-11": [
+   "plastica"
+  ],
+  "2027-12-18": [
+   "carta"
+  ],
+  "2027-12-26": [
+   "plastica"
+  ]
+ },
+ "note": [
+  "Date del calendario 2027 del gestore, con le variazioni festive già comprese.",
+  "Plastica e metalli si raccolgono insieme. Organico nei contenitori stradali."
+ ],
+ "esposizione": "Esporre la sera precedente.",
+ "eccezioni": [
+  {
+   "data": "2027-05-02",
+   "tipo": "spostato",
+   "raccolta": "plastica",
+   "da": "2027-05-01"
+  },
+  {
+   "data": "2027-12-26",
+   "tipo": "spostato",
+   "raccolta": "plastica",
+   "da": "2027-12-25"
+  }
+ ]
 }
