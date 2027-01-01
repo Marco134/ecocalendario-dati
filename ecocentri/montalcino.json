@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "aggiornato": "2027-01-01",
+ "gestore": "Sei Toscana",
+ "numero_verde": "800127484",
+ "fonte": "https://seitoscana.it/comuni/montalcino/centro-di-raccolta",
+ "centri": [
+  {
+   "id": "sei-toscana-montalcino",
+   "tipo": "raccolta",
+   "comune": "Montalcino",
+   "indirizzo": "Loc. Pian dell'Asso",
+   "per": "domestiche",
+   "orari": {
+    "2": [
+     [
+      "08:30",
+      "12:30"
+     ]
+    ],
+    "6": [
+     [
+      "08:30",
+      "12:30"
+     ]
+    ],
+    "4": [
+     [
+      "14:00",
+      "18:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "lat": 43.066022998741,
+   "lon": 11.547772928533,
+   "fonte": "https://seitoscana.it/comuni/montalcino/centro-di-raccolta"
+  }
+ ]
+}
