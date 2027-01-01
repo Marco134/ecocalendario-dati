@@ -7978,8 +7978,7 @@
         "paladina",
         "palazzolo-sull-oglio",
         "pescarolo-ed-uniti",
-        "rovato",
-        "san-daniele-po"
+        "rovato"
       ],
       "telefono": "800 437678",
       "fonte": "https://www.apricaspa.it/",
@@ -16313,6 +16312,26 @@
       ],
       "regole_en": [
         "Free booked home collection; specify waste type, maximum dimensions 2.5 m. Book via Aprica, PULIamo or telephone."
+      ]
+    },
+    {
+      "id": "aprica-san-daniele-po",
+      "nome": "Aprica · San Daniele Po",
+      "gestori": [],
+      "comuni": [
+        "san-daniele-po"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "fonte": "https://content.apricaspa.it/sites/default/files/2026-12/san-daniele-calendario-rd-2027.pdf | https://www.apricaspa.it/",
+      "prenotazione": true,
+      "prenota_url": "https://www.apricaspa.it/",
+      "verificato": "2027-01-01",
+      "regole": [
+        "Contattare il numero verde Aprica, PULIamo o il sito per verificare disponibilità, prenotazione, condizioni e costi del ritiro. Il PDF 2027 non specifica il servizio a domicilio."
+      ],
+      "regole_en": [
+        "Contact Aprica to confirm availability, booking conditions and cost. The 2027 PDF does not specify home pickup details."
       ]
     }
   ]
