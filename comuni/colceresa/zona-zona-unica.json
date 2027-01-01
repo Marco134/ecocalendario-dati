@@ -1,70 +1,346 @@
 {
- "schema": 1,
- "comune": "Colceresa",
- "provincia": "VI",
- "gestore": "Etra",
- "zona": "Zona unica",
- "valido_dal": "2026-11-29",
- "valido_al": "2027-01-31",
- "esposizione": "Il calendario non indica l’orario di esposizione: verificare sul sito del gestore.",
- "fonte": "Calendario 2026 Etra – https://www.etraspa.it/sites/etraspa.it/files/ColceresaA4_1Z_2026.pdf",
- "raccolte": {
-  "2026-12-01": [
-   "indifferenziato"
-  ],
-  "2026-12-02": [
-   "carta"
-  ],
-  "2026-12-03": [
-   "plastica"
-  ],
-  "2026-12-04": [
-   "vetro"
-  ],
-  "2026-12-15": [
-   "indifferenziato"
-  ],
-  "2026-12-16": [
-   "carta"
-  ],
-  "2026-12-17": [
-   "plastica"
-  ],
-  "2026-12-29": [
-   "indifferenziato"
-  ],
-  "2026-12-30": [
-   "carta"
-  ],
-  "2026-12-31": [
-   "plastica"
-  ],
-  "2027-01-02": [
-   "vetro"
-  ],
-  "2027-01-12": [
-   "indifferenziato"
-  ],
-  "2027-01-13": [
-   "carta"
-  ],
-  "2027-01-14": [
-   "plastica"
-  ],
-  "2027-01-26": [
-   "indifferenziato"
-  ],
-  "2027-01-27": [
-   "carta"
-  ],
-  "2027-01-28": [
-   "plastica"
-  ],
-  "2027-01-29": [
-   "vetro"
+  "schema": 1,
+  "comune": "Colceresa",
+  "provincia": "VI",
+  "gestore": "Etra",
+  "zona": "Zona unica",
+  "valido_dal": "2026-11-29",
+  "valido_al": "2028-01-31",
+  "esposizione": "Esporre la sera prima del giorno di raccolta.",
+  "fonte": "Calendario 2026 Etra – https://www.etraspa.it/sites/etraspa.it/files/ColceresaA4_1Z_2026.pdf | Calendario Etra 2027 – https://www.etraspa.it/sites/etraspa.it/files/Colceresa.pdf",
+  "raccolte": {
+    "2026-12-01": [
+      "indifferenziato"
+    ],
+    "2026-12-02": [
+      "carta"
+    ],
+    "2026-12-03": [
+      "plastica"
+    ],
+    "2026-12-04": [
+      "vetro"
+    ],
+    "2026-12-15": [
+      "indifferenziato"
+    ],
+    "2026-12-16": [
+      "carta"
+    ],
+    "2026-12-17": [
+      "plastica"
+    ],
+    "2026-12-29": [
+      "indifferenziato"
+    ],
+    "2026-12-30": [
+      "carta"
+    ],
+    "2026-12-31": [
+      "plastica"
+    ],
+    "2027-01-02": [
+      "vetro"
+    ],
+    "2027-01-12": [
+      "indifferenziato"
+    ],
+    "2027-01-13": [
+      "carta"
+    ],
+    "2027-01-14": [
+      "plastica"
+    ],
+    "2027-01-26": [
+      "indifferenziato"
+    ],
+    "2027-01-27": [
+      "carta"
+    ],
+    "2027-01-28": [
+      "plastica"
+    ],
+    "2027-01-29": [
+      "vetro"
+    ],
+    "2027-02-09": [
+      "indifferenziato"
+    ],
+    "2027-02-10": [
+      "carta"
+    ],
+    "2027-02-11": [
+      "plastica"
+    ],
+    "2027-02-23": [
+      "indifferenziato"
+    ],
+    "2027-02-24": [
+      "carta"
+    ],
+    "2027-02-25": [
+      "plastica"
+    ],
+    "2027-02-26": [
+      "vetro"
+    ],
+    "2027-03-09": [
+      "indifferenziato"
+    ],
+    "2027-03-10": [
+      "carta"
+    ],
+    "2027-03-11": [
+      "plastica"
+    ],
+    "2027-03-23": [
+      "indifferenziato"
+    ],
+    "2027-03-24": [
+      "carta"
+    ],
+    "2027-03-25": [
+      "plastica"
+    ],
+    "2027-03-26": [
+      "vetro"
+    ],
+    "2027-04-06": [
+      "indifferenziato"
+    ],
+    "2027-04-07": [
+      "carta"
+    ],
+    "2027-04-08": [
+      "plastica"
+    ],
+    "2027-04-20": [
+      "indifferenziato"
+    ],
+    "2027-04-21": [
+      "carta"
+    ],
+    "2027-04-22": [
+      "plastica"
+    ],
+    "2027-04-23": [
+      "vetro"
+    ],
+    "2027-05-04": [
+      "indifferenziato"
+    ],
+    "2027-05-05": [
+      "carta"
+    ],
+    "2027-05-06": [
+      "plastica"
+    ],
+    "2027-05-18": [
+      "indifferenziato"
+    ],
+    "2027-05-19": [
+      "carta"
+    ],
+    "2027-05-20": [
+      "plastica"
+    ],
+    "2027-05-21": [
+      "vetro"
+    ],
+    "2027-06-01": [
+      "indifferenziato"
+    ],
+    "2027-06-02": [
+      "carta"
+    ],
+    "2027-06-03": [
+      "plastica"
+    ],
+    "2027-06-15": [
+      "indifferenziato"
+    ],
+    "2027-06-16": [
+      "carta"
+    ],
+    "2027-06-17": [
+      "plastica"
+    ],
+    "2027-06-18": [
+      "vetro"
+    ],
+    "2027-06-29": [
+      "indifferenziato"
+    ],
+    "2027-06-30": [
+      "carta"
+    ],
+    "2027-07-01": [
+      "plastica"
+    ],
+    "2027-07-13": [
+      "indifferenziato"
+    ],
+    "2027-07-14": [
+      "carta"
+    ],
+    "2027-07-15": [
+      "plastica"
+    ],
+    "2027-07-16": [
+      "vetro"
+    ],
+    "2027-07-27": [
+      "indifferenziato"
+    ],
+    "2027-07-28": [
+      "carta"
+    ],
+    "2027-07-29": [
+      "plastica"
+    ],
+    "2027-08-10": [
+      "indifferenziato"
+    ],
+    "2027-08-11": [
+      "carta"
+    ],
+    "2027-08-12": [
+      "plastica"
+    ],
+    "2027-08-13": [
+      "vetro"
+    ],
+    "2027-08-24": [
+      "indifferenziato"
+    ],
+    "2027-08-25": [
+      "carta"
+    ],
+    "2027-08-26": [
+      "plastica"
+    ],
+    "2027-09-07": [
+      "indifferenziato"
+    ],
+    "2027-09-08": [
+      "carta"
+    ],
+    "2027-09-09": [
+      "plastica"
+    ],
+    "2027-09-10": [
+      "vetro"
+    ],
+    "2027-09-21": [
+      "indifferenziato"
+    ],
+    "2027-09-22": [
+      "carta"
+    ],
+    "2027-09-23": [
+      "plastica"
+    ],
+    "2027-10-05": [
+      "indifferenziato"
+    ],
+    "2027-10-06": [
+      "carta"
+    ],
+    "2027-10-07": [
+      "plastica"
+    ],
+    "2027-10-08": [
+      "vetro"
+    ],
+    "2027-10-19": [
+      "indifferenziato"
+    ],
+    "2027-10-20": [
+      "carta"
+    ],
+    "2027-10-21": [
+      "plastica"
+    ],
+    "2027-11-02": [
+      "indifferenziato"
+    ],
+    "2027-11-03": [
+      "carta"
+    ],
+    "2027-11-04": [
+      "plastica"
+    ],
+    "2027-11-05": [
+      "vetro"
+    ],
+    "2027-11-16": [
+      "indifferenziato"
+    ],
+    "2027-11-17": [
+      "carta"
+    ],
+    "2027-11-18": [
+      "plastica"
+    ],
+    "2027-11-30": [
+      "indifferenziato"
+    ],
+    "2027-12-01": [
+      "carta"
+    ],
+    "2027-12-02": [
+      "plastica"
+    ],
+    "2027-12-03": [
+      "vetro"
+    ],
+    "2027-12-14": [
+      "indifferenziato"
+    ],
+    "2027-12-15": [
+      "carta"
+    ],
+    "2027-12-16": [
+      "plastica"
+    ],
+    "2027-12-28": [
+      "indifferenziato"
+    ],
+    "2027-12-29": [
+      "carta"
+    ],
+    "2027-12-30": [
+      "plastica"
+    ],
+    "2027-12-31": [
+      "vetro"
+    ],
+    "2028-01-11": [
+      "indifferenziato"
+    ],
+    "2028-01-12": [
+      "carta"
+    ],
+    "2028-01-13": [
+      "plastica"
+    ],
+    "2028-01-25": [
+      "indifferenziato"
+    ],
+    "2028-01-26": [
+      "carta"
+    ],
+    "2028-01-27": [
+      "plastica"
+    ],
+    "2028-01-28": [
+      "vetro"
+    ]
+  },
+  "note": [
+    "Gennaio 2027 verificato sul calendario precedente e sul PDF 2027. Nuova edizione valida da febbraio 2027 fino al 31 gennaio 2028.",
+    "Segnalazione di mancata raccolta dopo le 12:00 del giorno previsto ed entro due giorni, al numero 800 247842 (tasto 1). Recupero entro 24 ore dalla chiamata, esclusi i festivi.",
+    "Il calendario 2027 non riporta ritiri dell’organico a domicilio. Per le modalità di conferimento consultare il gestore.",
+    "Il 25 dicembre 2027 non è previsto alcun ritiro; i turni di dicembre sono riportati come da calendario."
   ]
- },
- "note": [
-  "Date dal calendario 2026 di Etra, che arriva fino a gennaio 2027."
- ]
 }
