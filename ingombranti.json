@@ -7964,7 +7964,6 @@
         "bassano-bresciano",
         "bonate-sopra",
         "bovezzo",
-        "caino",
         "canneto-sull-oglio",
         "cappella-de-picenardi",
         "cavriana",
@@ -16294,6 +16293,26 @@
       ],
       "regole_en": [
         "Call Etra to request bulky waste pickup; confirm fees and conditions. Alternatively, use an eligible recycling centre: up to 6 m³ per year, max 2 m³ per day."
+      ]
+    },
+    {
+      "id": "aprica-caino",
+      "nome": "Aprica · Caino",
+      "gestori": [],
+      "comuni": [
+        "caino"
+      ],
+      "telefono": "800 437678",
+      "orari": "Lun–ven 08:00–20:00; sab 08:00–15:00",
+      "fonte": "https://www.comune.caino.bs.it/s3/1047/allegati/news/2026/2026-11-04-calendario-rifiuti-caino_2027.pdf",
+      "prenotazione": true,
+      "prenota_url": "https://www.apricaspa.it/",
+      "verificato": "2027-01-01",
+      "regole": [
+        "Ritiro gratuito a domicilio su prenotazione, specificare la tipologia; dimensioni massime 2,5 m. Prenotazione via sito Aprica, app PULIamo o numero verde."
+      ],
+      "regole_en": [
+        "Free booked home collection; specify waste type, maximum dimensions 2.5 m. Book via Aprica, PULIamo or telephone."
       ]
     }
   ]
