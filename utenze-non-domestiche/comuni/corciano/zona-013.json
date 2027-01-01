@@ -1,45 +1,372 @@
 {
-  "schema": 1,
-  "comune": "Corciano",
-  "provincia": "PG",
-  "gestore": "TSA Trasimeno Servizi Ambientali",
-  "zona": "Conca del Sole, Colle della Trinità, Cipresso, Chiugiana e Rigo",
-  "valido_dal": "2026-11-29",
-  "valido_al": "2026-12-31",
-  "fonte": "https://www.tsaweb.it/MC-Admin/SezioneRisorse/Stream/Risorsa.aspx?id=7470&dummy=671478828 | https://www.tsaweb.it/pagine/calendari-raccolta-corciano",
-  "raccolte": {
-    "2026-12-03": [
-      "carta"
-    ],
-    "2026-12-05": [
-      "indifferenziato"
-    ],
-    "2026-12-10": [
-      "plastica"
-    ],
-    "2026-12-12": [
-      "indifferenziato"
-    ],
-    "2026-12-17": [
-      "carta"
-    ],
-    "2026-12-19": [
-      "indifferenziato"
-    ],
-    "2026-12-24": [
-      "plastica"
-    ],
-    "2026-12-26": [
-      "indifferenziato"
-    ],
-    "2026-12-31": [
-      "carta"
-    ]
-  },
-  "note": [
-    "Date lette nel prospetto ufficiale 2026.",
-    "Applicazione a tutte le utenze indicata da TSA per i prospetti generali. Raccolta pomeridiana. Se l’utenza partecipa al progetto mastelli di via Perella, scegliere la scheda dedicata.",
-    "Nel prospetto TSA questa è la zona 013. Per le vie, vedere lo stradario del prospetto generale."
+ "schema": 1,
+ "comune": "Corciano",
+ "provincia": "PG",
+ "gestore": "TSA Trasimeno Servizi Ambientali",
+ "zona": "Conca del Sole, Colle della Trinità, Cipresso, Chiugiana e Rigo",
+ "valido_dal": "2026-11-29",
+ "valido_al": "2027-12-31",
+ "fonte": "https://www.tsaweb.it/MC-API/Risorse/StreamRisorsa.ashx?guid=de44e191-e534-4544-851f-09e87d720ba9 | https://www.tsaweb.it/pagine/calendari-raccolta-corciano",
+ "raccolte": {
+  "2026-12-03": [
+   "carta"
   ],
-  "esposizione": "Il calendario non indica l’orario di esposizione ordinario: verificare sul sito del gestore."
+  "2026-12-05": [
+   "indifferenziato"
+  ],
+  "2026-12-10": [
+   "plastica"
+  ],
+  "2026-12-12": [
+   "indifferenziato"
+  ],
+  "2026-12-17": [
+   "carta"
+  ],
+  "2026-12-19": [
+   "indifferenziato"
+  ],
+  "2026-12-24": [
+   "plastica"
+  ],
+  "2026-12-26": [
+   "indifferenziato"
+  ],
+  "2026-12-31": [
+   "carta"
+  ],
+  "2027-01-02": [
+   "indifferenziato"
+  ],
+  "2027-01-07": [
+   "plastica"
+  ],
+  "2027-01-09": [
+   "indifferenziato"
+  ],
+  "2027-01-14": [
+   "carta"
+  ],
+  "2027-01-16": [
+   "indifferenziato"
+  ],
+  "2027-01-21": [
+   "plastica"
+  ],
+  "2027-01-23": [
+   "indifferenziato"
+  ],
+  "2027-01-28": [
+   "carta"
+  ],
+  "2027-01-30": [
+   "indifferenziato"
+  ],
+  "2027-02-04": [
+   "plastica"
+  ],
+  "2027-02-06": [
+   "indifferenziato"
+  ],
+  "2027-02-11": [
+   "carta"
+  ],
+  "2027-02-13": [
+   "indifferenziato"
+  ],
+  "2027-02-18": [
+   "plastica"
+  ],
+  "2027-02-20": [
+   "indifferenziato"
+  ],
+  "2027-02-25": [
+   "carta"
+  ],
+  "2027-02-27": [
+   "indifferenziato"
+  ],
+  "2027-03-04": [
+   "plastica"
+  ],
+  "2027-03-06": [
+   "indifferenziato"
+  ],
+  "2027-03-11": [
+   "carta"
+  ],
+  "2027-03-13": [
+   "indifferenziato"
+  ],
+  "2027-03-18": [
+   "plastica"
+  ],
+  "2027-03-20": [
+   "indifferenziato"
+  ],
+  "2027-03-25": [
+   "carta"
+  ],
+  "2027-03-27": [
+   "indifferenziato"
+  ],
+  "2027-04-01": [
+   "plastica"
+  ],
+  "2027-04-03": [
+   "indifferenziato"
+  ],
+  "2027-04-08": [
+   "carta"
+  ],
+  "2027-04-10": [
+   "indifferenziato"
+  ],
+  "2027-04-15": [
+   "plastica"
+  ],
+  "2027-04-17": [
+   "indifferenziato"
+  ],
+  "2027-04-22": [
+   "carta"
+  ],
+  "2027-04-24": [
+   "indifferenziato"
+  ],
+  "2027-04-29": [
+   "plastica"
+  ],
+  "2027-05-02": [
+   "indifferenziato"
+  ],
+  "2027-05-06": [
+   "carta"
+  ],
+  "2027-05-08": [
+   "indifferenziato"
+  ],
+  "2027-05-13": [
+   "plastica"
+  ],
+  "2027-05-15": [
+   "indifferenziato"
+  ],
+  "2027-05-20": [
+   "carta"
+  ],
+  "2027-05-22": [
+   "indifferenziato"
+  ],
+  "2027-05-27": [
+   "plastica"
+  ],
+  "2027-05-29": [
+   "indifferenziato"
+  ],
+  "2027-06-03": [
+   "carta"
+  ],
+  "2027-06-05": [
+   "indifferenziato"
+  ],
+  "2027-06-10": [
+   "plastica"
+  ],
+  "2027-06-12": [
+   "indifferenziato"
+  ],
+  "2027-06-17": [
+   "carta"
+  ],
+  "2027-06-19": [
+   "indifferenziato"
+  ],
+  "2027-06-24": [
+   "plastica"
+  ],
+  "2027-06-26": [
+   "indifferenziato"
+  ],
+  "2027-07-01": [
+   "carta"
+  ],
+  "2027-07-03": [
+   "indifferenziato"
+  ],
+  "2027-07-08": [
+   "plastica"
+  ],
+  "2027-07-10": [
+   "indifferenziato"
+  ],
+  "2027-07-15": [
+   "carta"
+  ],
+  "2027-07-17": [
+   "indifferenziato"
+  ],
+  "2027-07-22": [
+   "plastica"
+  ],
+  "2027-07-24": [
+   "indifferenziato"
+  ],
+  "2027-07-29": [
+   "carta"
+  ],
+  "2027-07-31": [
+   "indifferenziato"
+  ],
+  "2027-08-05": [
+   "plastica"
+  ],
+  "2027-08-07": [
+   "indifferenziato"
+  ],
+  "2027-08-12": [
+   "carta"
+  ],
+  "2027-08-14": [
+   "indifferenziato"
+  ],
+  "2027-08-19": [
+   "plastica"
+  ],
+  "2027-08-21": [
+   "indifferenziato"
+  ],
+  "2027-08-26": [
+   "carta"
+  ],
+  "2027-08-28": [
+   "indifferenziato"
+  ],
+  "2027-09-02": [
+   "plastica"
+  ],
+  "2027-09-04": [
+   "indifferenziato"
+  ],
+  "2027-09-09": [
+   "carta"
+  ],
+  "2027-09-11": [
+   "indifferenziato"
+  ],
+  "2027-09-16": [
+   "plastica"
+  ],
+  "2027-09-18": [
+   "indifferenziato"
+  ],
+  "2027-09-23": [
+   "carta"
+  ],
+  "2027-09-25": [
+   "indifferenziato"
+  ],
+  "2027-09-30": [
+   "plastica"
+  ],
+  "2027-10-02": [
+   "indifferenziato"
+  ],
+  "2027-10-07": [
+   "carta"
+  ],
+  "2027-10-09": [
+   "indifferenziato"
+  ],
+  "2027-10-14": [
+   "plastica"
+  ],
+  "2027-10-16": [
+   "indifferenziato"
+  ],
+  "2027-10-21": [
+   "carta"
+  ],
+  "2027-10-23": [
+   "indifferenziato"
+  ],
+  "2027-10-28": [
+   "plastica"
+  ],
+  "2027-10-30": [
+   "indifferenziato"
+  ],
+  "2027-11-04": [
+   "carta"
+  ],
+  "2027-11-06": [
+   "indifferenziato"
+  ],
+  "2027-11-11": [
+   "plastica"
+  ],
+  "2027-11-13": [
+   "indifferenziato"
+  ],
+  "2027-11-18": [
+   "carta"
+  ],
+  "2027-11-20": [
+   "indifferenziato"
+  ],
+  "2027-11-25": [
+   "plastica"
+  ],
+  "2027-11-27": [
+   "indifferenziato"
+  ],
+  "2027-12-02": [
+   "carta"
+  ],
+  "2027-12-04": [
+   "indifferenziato"
+  ],
+  "2027-12-09": [
+   "plastica"
+  ],
+  "2027-12-11": [
+   "indifferenziato"
+  ],
+  "2027-12-16": [
+   "carta"
+  ],
+  "2027-12-18": [
+   "indifferenziato"
+  ],
+  "2027-12-23": [
+   "plastica"
+  ],
+  "2027-12-26": [
+   "indifferenziato"
+  ],
+  "2027-12-30": [
+   "carta"
+  ]
+ },
+ "note": [
+  "Date lette nel prospetto ufficiale 2027.",
+  "Applicazione a tutte le utenze indicata da TSA per i prospetti generali. Raccolta pomeridiana. Se l’utenza partecipa al progetto mastelli di via Perella, scegliere la scheda dedicata.",
+  "Nel prospetto TSA questa è la zona 013. Per le vie, vedere lo stradario del prospetto generale.",
+  "Le raccolte spostate per festività sono già alla data indicata dal gestore."
+ ],
+ "esposizione": "Il calendario non indica l’orario di esposizione ordinario: verificare sul sito del gestore.",
+ "eccezioni": [
+  {
+   "data": "2027-05-02",
+   "tipo": "spostato",
+   "raccolta": "indifferenziato",
+   "da": "2027-05-01"
+  },
+  {
+   "data": "2027-12-26",
+   "tipo": "spostato",
+   "raccolta": "indifferenziato",
+   "da": "2027-12-25"
+  }
+ ]
 }
