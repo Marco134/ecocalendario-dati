@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "aggiornato": "2027-01-01",
+ "gestore": "Sei Toscana",
+ "numero_verde": "800127484",
+ "fonte": "https://seitoscana.it/comuni/casole-delsa/centro-di-raccolta",
+ "centri": [
+  {
+   "id": "sei-toscana-casole-d-elsa",
+   "tipo": "raccolta",
+   "comune": "Casole d’Elsa",
+   "indirizzo": "Loc. Il Piano",
+   "per": "domestiche",
+   "orari": {
+    "6": [
+     [
+      "08:30",
+      "12:30"
+     ]
+    ],
+    "2": [
+     [
+      "15:00",
+      "18:00"
+     ]
+    ],
+    "4": [
+     [
+      "15:00",
+      "18:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "lat": 43.35499397,
+   "lon": 11.0586405,
+   "fonte": "https://seitoscana.it/comuni/casole-delsa/centro-di-raccolta",
+   "avviso": "Orario invernale attuale; per il periodo estivo consultare gli orari stagionali pubblicati sul sito ufficiale."
+  }
+ ]
+}

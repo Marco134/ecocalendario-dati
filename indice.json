@@ -6698,16 +6698,17 @@
           "id": "nord",
           "nome": "Nord",
           "file": "comuni/casole-d-elsa/zona-nord.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "sud",
           "nome": "Sud",
           "file": "comuni/casole-d-elsa/zona-sud.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://seitoscana.it/comuni/casole-delsa/raccolta-rifiuti"
+      "zone_url": "https://seitoscana.it/comuni/casole-delsa/raccolta-rifiuti",
+      "ecocentri": "ecocentri/casole-d-elsa.json"
     },
     {
       "id": "caspoggio",
