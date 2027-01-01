@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "aggiornato": "2027-01-01",
+ "gestore": "Sei Toscana",
+ "numero_verde": "800127484",
+ "fonte": "https://seitoscana.it/comuni/san-gimignano/centro-di-raccolta",
+ "centri": [
+  {
+   "id": "sei-toscana-san-gimignano",
+   "tipo": "raccolta",
+   "comune": "San Gimignano",
+   "indirizzo": "Loc. Fugnano",
+   "per": "domestiche",
+   "orari": {
+    "2": [
+     [
+      "09:00",
+      "12:00"
+     ],
+     [
+      "15:00",
+      "18:00"
+     ]
+    ],
+    "4": [
+     [
+      "09:00",
+      "12:00"
+     ],
+     [
+      "15:00",
+      "18:00"
+     ]
+    ],
+    "5": [
+     [
+      "09:00",
+      "12:00"
+     ],
+     [
+      "15:00",
+      "18:00"
+     ]
+    ],
+    "6": [
+     [
+      "09:00",
+      "12:00"
+     ],
+     [
+      "15:00",
+      "18:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "lat": 43.47187788,
+   "lon": 11.03003319,
+   "fonte": "https://seitoscana.it/comuni/san-gimignano/centro-di-raccolta"
+  }
+ ]
+}
