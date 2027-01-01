@@ -25702,22 +25702,23 @@
           "id": "centro-storico",
           "nome": "Centro storico",
           "file": "comuni/sansepolcro/zona-centro-storico.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-collina-rosa",
           "nome": "Zona Collina rosa",
           "file": "comuni/sansepolcro/zona-zona-collina-rosa.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-collina-arancione",
           "nome": "Zona Collina arancione",
           "file": "comuni/sansepolcro/zona-zona-collina-arancione.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://seitoscana.it/comuni/sansepolcro/raccolta-rifiuti"
+      "zone_url": "https://seitoscana.it/comuni/sansepolcro/raccolta-rifiuti",
+      "ecocentri": "ecocentri/sansepolcro.json"
     },
     {
       "id": "sant-agata-li-battiati",

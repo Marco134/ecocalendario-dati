@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "aggiornato": "2027-01-01",
+ "gestore": "Sei Toscana",
+ "numero_verde": "800127484",
+ "fonte": "https://seitoscana.it/comuni/sansepolcro/centro-di-raccolta",
+ "centri": [
+  {
+   "id": "sei-toscana-sansepolcro",
+   "tipo": "raccolta",
+   "comune": "Sansepolcro",
+   "indirizzo": "Loc. Gricignano",
+   "per": "domestiche",
+   "orari": {
+    "1": [
+     [
+      "09:30",
+      "12:30"
+     ],
+     [
+      "15:00",
+      "17:00"
+     ]
+    ],
+    "3": [
+     [
+      "09:30",
+      "12:30"
+     ],
+     [
+      "15:00",
+      "17:00"
+     ]
+    ],
+    "5": [
+     [
+      "09:30",
+      "12:30"
+     ],
+     [
+      "15:00",
+      "17:00"
+     ]
+    ],
+    "6": [
+     [
+      "09:30",
+      "12:30"
+     ],
+     [
+      "15:00",
+      "17:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "lat": 43.551985117888,
+   "lon": 12.102054914967,
+   "fonte": "https://seitoscana.it/comuni/sansepolcro/centro-di-raccolta",
+   "avviso": "Orario invernale attuale; per il periodo estivo consultare gli orari stagionali pubblicati sul sito ufficiale."
+  }
+ ]
+}
