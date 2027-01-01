@@ -5,9 +5,9 @@
  "gestore": "ASP – Asti Servizi Pubblici",
  "zona": "Città · zona 5",
  "valido_dal": "2026-11-29",
- "valido_al": "2026-12-31",
+ "valido_al": "2027-12-31",
  "esposizione": "Organico, indifferenziato e carta: svuotamento dei cassonetti dalle 13. Plastica e lattine: esporre il sacchetto su strada entro le 13 del martedì. Verde: esporre il cassonetto entro le 13 del venerdì.",
- "fonte": "Il servizio nella città di Asti – https://asp.asti.it/igiene-urbana/raccolta-differenziata/il-servizio-in-citta-2/",
+ "fonte": "Il servizio nella città di Asti – https://asp.asti.it/igiene-urbana/raccolta-differenziata/il-servizio-in-citta-2/ | Variazioni festive 2027 – https://asp.asti.it/wp-content/uploads/2026/12/calendario-raccolta-festivit%C3%A0-citt%C3%A0-2027-rev02.pdf",
  "raccolte": {
   "2026-12-01": [
    "organico",
@@ -46,15 +46,554 @@
    "organico",
    "carta",
    "plastica"
+  ],
+  "2027-01-02": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-01-05": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-01-08": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-01-12": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-01-15": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-01-19": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-01-22": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-01-26": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-01-29": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-02-02": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-02-05": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-02-09": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-02-12": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-02-16": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-02-19": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-02-23": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-02-26": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-03-02": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-03-05": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-03-09": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-03-12": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-03-16": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-03-19": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-03-23": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-03-26": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-03-30": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-04-02": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-04-06": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-04-09": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-04-13": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-04-16": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-04-20": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-04-23": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-04-27": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-04-30": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-05-04": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-05-07": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-05-11": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-05-14": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-05-18": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-05-21": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-05-25": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-05-28": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-06-01": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-06-04": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-06-08": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-06-11": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-06-15": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-06-18": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-06-22": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-06-25": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-06-29": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-07-02": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-07-06": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-07-09": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-07-13": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-07-16": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-07-20": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-07-23": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-07-27": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-07-30": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-08-03": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-08-06": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-08-10": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-08-13": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-08-17": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-08-20": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-08-24": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-08-27": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-08-31": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-09-03": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-09-07": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-09-10": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-09-14": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-09-17": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-09-21": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-09-24": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-09-28": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-10-01": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-10-05": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-10-08": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-10-12": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-10-15": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-10-19": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-10-22": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-10-26": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-10-29": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-11-02": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-11-05": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-11-09": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-11-12": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-11-16": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-11-19": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-11-23": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-11-26": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-11-30": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-12-03": [
+   "indifferenziato",
+   "organico",
+   "sfalci"
+  ],
+  "2027-12-07": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-12-10": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-12-14": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-12-17": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-12-21": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-12-24": [
+   "indifferenziato",
+   "organico"
+  ],
+  "2027-12-28": [
+   "carta",
+   "organico",
+   "plastica"
+  ],
+  "2027-12-31": [
+   "indifferenziato",
+   "organico"
   ]
  },
  "note": [
-  "Schema settimanale pubblicato da ASP, ripetuto ogni settimana (confermato da Marco il 29/11/2026).",
+  "Schema settimanale pubblicato da ASP senza scadenza, ripetuto ogni settimana, con le variazioni festive 2027 del gestore. Fonte ricontrollata il 1° gennaio 2027.",
+  "Organico e indifferenziato del 1° gennaio 2027 sono spostati a sabato 2 gennaio.",
+  "Potature e ramaglie: fino al 20 febbraio 2027 raccolta mensile (settimane dall’11 al 16 gennaio e dall’1 al 6 febbraio), poi ogni settimana dal 22 febbraio. Le date sono inserite fino al 4 dicembre: la frequenza dell’inverno successivo non è ancora pubblicata.",
   "Zona 5: corso Alfieri (dal 424/393), corso Torino (dispari fino al 139, pari fino al 298), corso Ivrea (fino al 125/90), corso XXV Aprile e vie vicine.",
   "Nel quartiere Torretta plastica e lattine vanno nei cassonetti stradali sperimentali.",
-  "Il 25 dicembre le raccolte del venerdì sono tolte: il gestore non ha ancora pubblicato le variazioni festive 2026, verificare sul sito del gestore.",
-  "Potature e ramaglie: dal 7 dicembre 2026 al 20 febbraio 2027 il servizio settimanale è sospeso (raccolta mensile dall’11 al 16 gennaio e dall’1 al 6 febbraio 2027).",
   "Elenco delle vie della zona sul sito del gestore.",
   "Ingombranti e potature: ritiro gratuito a domicilio su prenotazione, numero verde 800 991141."
+ ],
+ "eccezioni": [
+  {
+   "data": "2026-12-25",
+   "tipo": "annullato",
+   "raccolta": "indifferenziato"
+  },
+  {
+   "data": "2026-12-25",
+   "tipo": "annullato",
+   "raccolta": "organico"
+  },
+  {
+   "data": "2027-01-02",
+   "tipo": "spostato",
+   "raccolta": "indifferenziato",
+   "da": "2027-01-01"
+  },
+  {
+   "data": "2027-01-02",
+   "tipo": "spostato",
+   "raccolta": "organico",
+   "da": "2027-01-01"
+  }
  ]
 }
