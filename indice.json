@@ -6865,22 +6865,23 @@
           "id": "zona-a",
           "nome": "Zona A",
           "file": "comuni/castagneto-carducci/zona-zona-a.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-b",
           "nome": "Zona B",
           "file": "comuni/castagneto-carducci/zona-zona-b.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-c",
           "nome": "Zona C",
           "file": "comuni/castagneto-carducci/zona-zona-c.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://seitoscana.it/comuni/castagneto-carducci/raccolta-rifiuti"
+      "zone_url": "https://seitoscana.it/comuni/castagneto-carducci/raccolta-rifiuti",
+      "ecocentri": "ecocentri/castagneto-carducci.json"
     },
     {
       "id": "castagneto-po",
