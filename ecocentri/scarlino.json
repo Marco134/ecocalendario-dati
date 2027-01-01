@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "aggiornato": "2027-01-01",
+ "gestore": "Sei Toscana",
+ "numero_verde": "800127484",
+ "fonte": "https://seitoscana.it/comuni/scarlino/centro-di-raccolta",
+ "centri": [
+  {
+   "id": "sei-toscana-scarlino",
+   "tipo": "raccolta",
+   "comune": "Scarlino",
+   "indirizzo": "Località La Pieve",
+   "per": "domestiche",
+   "orari": {
+    "2": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ],
+    "6": [
+     [
+      "08:00",
+      "13:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "lat": 42.9273403,
+   "lon": 10.84495874,
+   "fonte": "https://seitoscana.it/comuni/scarlino/centro-di-raccolta",
+   "avviso": "Orario invernale attuale; per il periodo estivo consultare gli orari stagionali pubblicati sul sito ufficiale."
+  }
+ ]
+}
