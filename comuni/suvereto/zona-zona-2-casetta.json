@@ -5,9 +5,9 @@
  "gestore": "Sei Toscana",
  "zona": "Zona 2 – Casetta",
  "valido_dal": "2026-11-29",
- "valido_al": "2026-12-31",
+ "valido_al": "2027-12-31",
  "esposizione": "Esporre i rifiuti entro le ore 7.00.",
- "fonte": "Pieghevole raccolta differenziata Sei Toscana – https://static.seitoscana.it/gestionerifiuti/613/PIEGHEVOLE%20SUVERETO%20CASETTA_pap%20Zona%202_DEF3_gCOdO.pdf",
+ "fonte": "Pieghevole raccolta differenziata Sei Toscana – https://static.seitoscana.it/gestionerifiuti/613/PIEGHEVOLE%20SUVERETO%20CASETTA_pap%20Zona%202_DEF3_gCOdO.pdf | https://seitoscana.it/comuni/suvereto/raccolta-rifiuti | https://seitoscana.it/avvisi/629",
  "raccolte": {
   "2026-12-02": [
    "organico",
@@ -43,12 +43,197 @@
   "2026-12-30": [
    "organico",
    "plastica"
+  ],
+  "2027-01-02": [
+   "indifferenziato"
+  ],
+  "2027-01-09": [
+   "indifferenziato"
+  ],
+  "2027-01-16": [
+   "indifferenziato"
+  ],
+  "2027-01-23": [
+   "indifferenziato"
+  ],
+  "2027-01-30": [
+   "indifferenziato"
+  ],
+  "2027-02-06": [
+   "indifferenziato"
+  ],
+  "2027-02-13": [
+   "indifferenziato"
+  ],
+  "2027-02-20": [
+   "indifferenziato"
+  ],
+  "2027-02-27": [
+   "indifferenziato"
+  ],
+  "2027-03-06": [
+   "indifferenziato"
+  ],
+  "2027-03-13": [
+   "indifferenziato"
+  ],
+  "2027-03-20": [
+   "indifferenziato"
+  ],
+  "2027-03-27": [
+   "indifferenziato"
+  ],
+  "2027-04-03": [
+   "indifferenziato"
+  ],
+  "2027-04-10": [
+   "indifferenziato"
+  ],
+  "2027-04-17": [
+   "indifferenziato"
+  ],
+  "2027-04-24": [
+   "indifferenziato"
+  ],
+  "2027-05-01": [
+   "indifferenziato"
+  ],
+  "2027-05-08": [
+   "indifferenziato"
+  ],
+  "2027-05-15": [
+   "indifferenziato"
+  ],
+  "2027-05-22": [
+   "indifferenziato"
+  ],
+  "2027-05-29": [
+   "indifferenziato"
+  ],
+  "2027-06-05": [
+   "indifferenziato"
+  ],
+  "2027-06-12": [
+   "indifferenziato"
+  ],
+  "2027-06-19": [
+   "indifferenziato"
+  ],
+  "2027-06-26": [
+   "indifferenziato"
+  ],
+  "2027-07-03": [
+   "indifferenziato"
+  ],
+  "2027-07-10": [
+   "indifferenziato"
+  ],
+  "2027-07-17": [
+   "indifferenziato"
+  ],
+  "2027-07-24": [
+   "indifferenziato"
+  ],
+  "2027-07-31": [
+   "indifferenziato"
+  ],
+  "2027-08-07": [
+   "indifferenziato"
+  ],
+  "2027-08-14": [
+   "indifferenziato"
+  ],
+  "2027-08-21": [
+   "indifferenziato"
+  ],
+  "2027-08-28": [
+   "indifferenziato"
+  ],
+  "2027-09-04": [
+   "indifferenziato"
+  ],
+  "2027-09-11": [
+   "indifferenziato"
+  ],
+  "2027-09-18": [
+   "indifferenziato"
+  ],
+  "2027-09-25": [
+   "indifferenziato"
+  ],
+  "2027-10-02": [
+   "indifferenziato"
+  ],
+  "2027-10-09": [
+   "indifferenziato"
+  ],
+  "2027-10-16": [
+   "indifferenziato"
+  ],
+  "2027-10-23": [
+   "indifferenziato"
+  ],
+  "2027-10-30": [
+   "indifferenziato"
+  ],
+  "2027-11-06": [
+   "indifferenziato"
+  ],
+  "2027-11-13": [
+   "indifferenziato"
+  ],
+  "2027-11-20": [
+   "indifferenziato"
+  ],
+  "2027-11-27": [
+   "indifferenziato"
+  ],
+  "2027-12-04": [
+   "indifferenziato"
+  ],
+  "2027-12-11": [
+   "indifferenziato"
+  ],
+  "2027-12-18": [
+   "indifferenziato"
+  ],
+  "2027-12-25": [
+   "indifferenziato"
   ]
  },
  "note": [
   "Schema settimanale del pieghevole Sei Toscana, ripetuto ogni settimana (modello confermato da Marco il 29/11/2026).",
   "Zona 2: Colombaia, San Rocco, Prata, Case, Forni, Valdicciola, Barbiconi e Poggetto Masino.",
   "Festivi dell’8, 25 e 26 dicembre esclusi: verificare sul sito del gestore.",
-  "Per sapere la propria zona: verificare sul sito del gestore."
+  "Per sapere la propria zona: verificare sul sito del gestore.",
+  "Schema settimanale senza scadenza verificato sul sito ufficiale il 01/01/2027. Per le festività del 2027 non ancora comunicate verificare gli avvisi del gestore.",
+  "Festività gennaio 2027: ritiri del 1 e 6 gennaio regolari. https://seitoscana.it/avvisi/629"
+ ],
+ "eccezioni": [
+  {
+   "data": "2026-12-26",
+   "tipo": "annullato",
+   "raccolta": "carta"
+  },
+  {
+   "data": "2026-12-26",
+   "tipo": "annullato",
+   "raccolta": "indifferenziato"
+  },
+  {
+   "data": "2026-12-26",
+   "tipo": "annullato",
+   "raccolta": "organico"
+  },
+  {
+   "data": "2027-01-06",
+   "tipo": "annullato",
+   "raccolta": "organico"
+  },
+  {
+   "data": "2027-01-06",
+   "tipo": "annullato",
+   "raccolta": "plastica"
+  }
  ]
 }

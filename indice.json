@@ -27435,22 +27435,23 @@
           "id": "zona-1",
           "nome": "Zona 1",
           "file": "comuni/suvereto/zona-zona-1.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-2",
           "nome": "Zona 2",
           "file": "comuni/suvereto/zona-zona-2.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "zona-2-casetta",
           "nome": "Zona 2 – Casetta",
           "file": "comuni/suvereto/zona-zona-2-casetta.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://seitoscana.it/comuni/suvereto/raccolta-rifiuti"
+      "zone_url": "https://seitoscana.it/comuni/suvereto/raccolta-rifiuti",
+      "ecocentri": "ecocentri/suvereto.json"
     },
     {
       "id": "taceno",
