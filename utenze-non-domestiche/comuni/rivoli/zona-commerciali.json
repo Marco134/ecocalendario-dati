@@ -5,8 +5,8 @@
  "gestore": "Cidiu S.p.A.",
  "zona": "Giri cartone, vetro e plastica · attività",
  "valido_dal": "2026-11-27",
- "valido_al": "2026-12-31",
- "fonte": "https://cidiu.it/cidiu/comune-di-rivoli/ | https://cidiu.it/cidiu/wp-content/uploads/2026/08/Rivoli_festivi_2026_ver2.pdf",
+ "valido_al": "2027-02-28",
+ "fonte": "https://cidiu.it/cidiu/comune-di-rivoli/ | https://cidiu.it/cidiu/wp-content/uploads/2026/12/Rivoli_festivi_2026_ver3.pdf",
  "raccolte": {
   "2026-11-27": [
    "carta"
@@ -98,10 +98,196 @@
   "2026-12-31": [
    "carta",
    "vetro"
+  ],
+  "2027-01-02": [
+   "vetro"
+  ],
+  "2027-01-04": [
+   "carta"
+  ],
+  "2027-01-05": [
+   "vetro"
+  ],
+  "2027-01-06": [
+   "carta",
+   "plastica"
+  ],
+  "2027-01-07": [
+   "carta",
+   "vetro"
+  ],
+  "2027-01-08": [
+   "carta"
+  ],
+  "2027-01-09": [
+   "vetro"
+  ],
+  "2027-01-11": [
+   "carta"
+  ],
+  "2027-01-12": [
+   "vetro"
+  ],
+  "2027-01-13": [
+   "carta",
+   "plastica"
+  ],
+  "2027-01-14": [
+   "carta",
+   "vetro"
+  ],
+  "2027-01-15": [
+   "carta"
+  ],
+  "2027-01-16": [
+   "vetro"
+  ],
+  "2027-01-18": [
+   "carta"
+  ],
+  "2027-01-19": [
+   "vetro"
+  ],
+  "2027-01-20": [
+   "carta",
+   "plastica"
+  ],
+  "2027-01-21": [
+   "carta",
+   "vetro"
+  ],
+  "2027-01-22": [
+   "carta"
+  ],
+  "2027-01-23": [
+   "vetro"
+  ],
+  "2027-01-25": [
+   "carta"
+  ],
+  "2027-01-26": [
+   "vetro"
+  ],
+  "2027-01-27": [
+   "carta",
+   "plastica"
+  ],
+  "2027-01-28": [
+   "carta",
+   "vetro"
+  ],
+  "2027-01-29": [
+   "carta"
+  ],
+  "2027-01-30": [
+   "vetro"
+  ],
+  "2027-02-01": [
+   "carta"
+  ],
+  "2027-02-02": [
+   "vetro"
+  ],
+  "2027-02-03": [
+   "carta",
+   "plastica"
+  ],
+  "2027-02-04": [
+   "carta",
+   "vetro"
+  ],
+  "2027-02-05": [
+   "carta"
+  ],
+  "2027-02-06": [
+   "vetro"
+  ],
+  "2027-02-08": [
+   "carta"
+  ],
+  "2027-02-09": [
+   "vetro"
+  ],
+  "2027-02-10": [
+   "carta",
+   "plastica"
+  ],
+  "2027-02-11": [
+   "carta",
+   "vetro"
+  ],
+  "2027-02-12": [
+   "carta"
+  ],
+  "2027-02-13": [
+   "vetro"
+  ],
+  "2027-02-15": [
+   "carta"
+  ],
+  "2027-02-16": [
+   "vetro"
+  ],
+  "2027-02-17": [
+   "carta",
+   "plastica"
+  ],
+  "2027-02-18": [
+   "carta",
+   "vetro"
+  ],
+  "2027-02-19": [
+   "carta"
+  ],
+  "2027-02-20": [
+   "vetro"
+  ],
+  "2027-02-22": [
+   "carta"
+  ],
+  "2027-02-23": [
+   "vetro"
+  ],
+  "2027-02-24": [
+   "carta",
+   "plastica"
+  ],
+  "2027-02-25": [
+   "carta",
+   "vetro"
+  ],
+  "2027-02-26": [
+   "carta"
+  ],
+  "2027-02-27": [
+   "vetro"
   ]
  },
  "esposizione": "Usare la dotazione aziendale e seguire indicazioni per la sede. Verificare il giro con Cidiu.",
  "note": [
-  "La riga UND indica cartone lunedì, mercoledì, giovedì e venerdì, vetro martedì, giovedì e sabato, plastica mercoledì. Verificare il profilo assegnato al civico. Nei festivi esclusi chiedere conferma a Cidiu."
+  "Cartone lunedì, mercoledì, giovedì e venerdì, vetro martedì, giovedì e sabato, plastica mercoledì, dalla riga «Utenze non domestiche» del gestore. Verificare il profilo assegnato al proprio civico.",
+  "Il 1° gennaio non è inserito: il gestore sposta la carta al 2 gennaio senza citare il giro del cartone. I nuovi turni dei festivi sono annunciati entro fine febbraio 2027."
+ ],
+ "eccezioni": [
+  {
+   "data": "2026-12-08",
+   "tipo": "annullato",
+   "raccolta": "vetro"
+  },
+  {
+   "data": "2026-12-25",
+   "tipo": "annullato",
+   "raccolta": "carta"
+  },
+  {
+   "data": "2026-12-26",
+   "tipo": "annullato",
+   "raccolta": "vetro"
+  },
+  {
+   "data": "2027-01-01",
+   "tipo": "annullato",
+   "raccolta": "carta"
+  }
  ]
 }
