@@ -8921,16 +8921,17 @@
           "id": "porta-a-porta",
           "nome": "Porta a porta",
           "file": "comuni/chiusdino/zona-porta-a-porta.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "luriano",
           "nome": "Luriano",
           "file": "comuni/chiusdino/zona-luriano.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://seitoscana.it/comuni/chiusdino/raccolta-rifiuti"
+      "zone_url": "https://seitoscana.it/comuni/chiusdino/raccolta-rifiuti",
+      "ecocentri": "ecocentri/chiusdino.json"
     },
     {
       "id": "chivasso",
