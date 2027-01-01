@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-31",
+  "aggiornato": "2027-01-01",
   "nota": "Canali per segnalare un mancato ritiro. Il telefono è quello del gestore in ingombranti.json (numero verde, obbligatorio per ARERA); qui il modulo online ufficiale e gli orari del servizio clienti, dove li abbiamo trovati sul sito del gestore. Le voci sono legate per id a ingombranti.json.",
   "gestori": [
     {
@@ -4593,6 +4593,16 @@
         "vallerano"
       ],
       "telefono": "800 955029"
+    },
+    {
+      "id": "secam-albosaggia",
+      "comuni": [
+        "albosaggia"
+      ],
+      "telefono": "800919106",
+      "orari": "Lun–ven 08:30–12:30 e 14:00–17:00",
+      "fonte": "https://www.secam.net/comuni/albosaggia/",
+      "verificato": "2027-01-01"
     }
   ]
 }

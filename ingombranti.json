@@ -1,7 +1,34 @@
 {
   "schema": 1,
-  "aggiornato": "2026-12-31",
+  "aggiornato": "2027-01-01",
   "gestori": [
+    {
+      "prenota_url": null,
+      "account": null,
+      "account_en": null,
+      "data": "comunicata",
+      "stampa": "promemoria",
+      "cartello": null,
+      "esponi_entro": null,
+      "verificato": "2027-01-01",
+      "id": "secam-albosaggia",
+      "nome": "Comune di Albosaggia",
+      "gestori": [],
+      "comuni": [
+        "albosaggia"
+      ],
+      "telefono": "0342510376",
+      "orari": null,
+      "orari_en": null,
+      "regole": [
+        "Digita 5 oppure scrivi a tecnico@comune.albosaggia.so.it. Ritiro mensile su richiesta per famiglie in regola con la TARI. Massimo 3 m³ e due ritiri o conferimenti diretti all’anno."
+      ],
+      "regole_en": [
+        "Press 5 or email tecnico@comune.albosaggia.so.it. Monthly service by request for households up to date with TARI payments. Maximum 3 m³ and two pickups or drop-offs per year."
+      ],
+      "fonte": "https://www.halleyweb.com/c014002/zf/index.php/servizi-aggiuntivi/index/index/idtesto/20255",
+      "tipo_numero": "telefono"
+    },
     {
       "id": "zuwa-acquaviva-collecroce",
       "nome": "ZuWa Servizi Ecologici",
