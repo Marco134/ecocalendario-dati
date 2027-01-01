@@ -1,43 +1,360 @@
 {
-  "schema": 1,
-  "comune": "Bettona",
-  "provincia": "PG",
-  "gestore": "GESENU",
-  "zona": "Organico frazioni · Zona 2",
-  "valido_dal": "2026-11-29",
-  "valido_al": "2026-12-31",
-  "fonte": "https://www.gesenu.it/MC-API/Risorse/StreamRisorsa.ashx?guid=c83b00a9-6804-47a2-9bdb-6b7c7a7cd678",
-  "raccolte": {
-    "2026-12-01": [
-      "organico"
-    ],
-    "2026-12-04": [
-      "organico"
-    ],
-    "2026-12-08": [
-      "organico"
-    ],
-    "2026-12-11": [
-      "organico"
-    ],
-    "2026-12-15": [
-      "organico"
-    ],
-    "2026-12-18": [
-      "organico"
-    ],
-    "2026-12-22": [
-      "organico"
-    ],
-    "2026-12-25": [
-      "organico"
-    ],
-    "2026-12-29": [
-      "organico"
-    ]
-  },
-  "note": [
-    "Verificare via e civico nel prospetto. Il gestore indica il ritiro dell’organico anche nei festivi. Per gli altri materiali consultare la ricerca per indirizzo."
+ "schema": 1,
+ "comune": "Bettona",
+ "provincia": "PG",
+ "gestore": "GESENU",
+ "zona": "Organico frazioni · Zona 2",
+ "valido_dal": "2026-11-29",
+ "valido_al": "2027-12-31",
+ "fonte": "https://www.gesenu.it/MC-API/Risorse/StreamRisorsa.ashx?guid=c83b00a9-6804-47a2-9bdb-6b7c7a7cd678",
+ "raccolte": {
+  "2026-12-01": [
+   "organico"
   ],
-  "esposizione": "Esporre la sera precedente."
+  "2026-12-04": [
+   "organico"
+  ],
+  "2026-12-08": [
+   "organico"
+  ],
+  "2026-12-11": [
+   "organico"
+  ],
+  "2026-12-15": [
+   "organico"
+  ],
+  "2026-12-18": [
+   "organico"
+  ],
+  "2026-12-22": [
+   "organico"
+  ],
+  "2026-12-25": [
+   "organico"
+  ],
+  "2026-12-29": [
+   "organico"
+  ],
+  "2027-01-01": [
+   "organico"
+  ],
+  "2027-01-05": [
+   "organico"
+  ],
+  "2027-01-08": [
+   "organico"
+  ],
+  "2027-01-12": [
+   "organico"
+  ],
+  "2027-01-15": [
+   "organico"
+  ],
+  "2027-01-19": [
+   "organico"
+  ],
+  "2027-01-22": [
+   "organico"
+  ],
+  "2027-01-26": [
+   "organico"
+  ],
+  "2027-01-29": [
+   "organico"
+  ],
+  "2027-02-02": [
+   "organico"
+  ],
+  "2027-02-05": [
+   "organico"
+  ],
+  "2027-02-09": [
+   "organico"
+  ],
+  "2027-02-12": [
+   "organico"
+  ],
+  "2027-02-16": [
+   "organico"
+  ],
+  "2027-02-19": [
+   "organico"
+  ],
+  "2027-02-23": [
+   "organico"
+  ],
+  "2027-02-26": [
+   "organico"
+  ],
+  "2027-03-02": [
+   "organico"
+  ],
+  "2027-03-05": [
+   "organico"
+  ],
+  "2027-03-09": [
+   "organico"
+  ],
+  "2027-03-12": [
+   "organico"
+  ],
+  "2027-03-16": [
+   "organico"
+  ],
+  "2027-03-19": [
+   "organico"
+  ],
+  "2027-03-23": [
+   "organico"
+  ],
+  "2027-03-26": [
+   "organico"
+  ],
+  "2027-03-30": [
+   "organico"
+  ],
+  "2027-04-02": [
+   "organico"
+  ],
+  "2027-04-06": [
+   "organico"
+  ],
+  "2027-04-09": [
+   "organico"
+  ],
+  "2027-04-13": [
+   "organico"
+  ],
+  "2027-04-16": [
+   "organico"
+  ],
+  "2027-04-20": [
+   "organico"
+  ],
+  "2027-04-23": [
+   "organico"
+  ],
+  "2027-04-27": [
+   "organico"
+  ],
+  "2027-04-30": [
+   "organico"
+  ],
+  "2027-05-04": [
+   "organico"
+  ],
+  "2027-05-07": [
+   "organico"
+  ],
+  "2027-05-11": [
+   "organico"
+  ],
+  "2027-05-14": [
+   "organico"
+  ],
+  "2027-05-18": [
+   "organico"
+  ],
+  "2027-05-21": [
+   "organico"
+  ],
+  "2027-05-25": [
+   "organico"
+  ],
+  "2027-05-28": [
+   "organico"
+  ],
+  "2027-06-01": [
+   "organico"
+  ],
+  "2027-06-04": [
+   "organico"
+  ],
+  "2027-06-08": [
+   "organico"
+  ],
+  "2027-06-11": [
+   "organico"
+  ],
+  "2027-06-15": [
+   "organico"
+  ],
+  "2027-06-18": [
+   "organico"
+  ],
+  "2027-06-22": [
+   "organico"
+  ],
+  "2027-06-25": [
+   "organico"
+  ],
+  "2027-06-29": [
+   "organico"
+  ],
+  "2027-07-02": [
+   "organico"
+  ],
+  "2027-07-06": [
+   "organico"
+  ],
+  "2027-07-09": [
+   "organico"
+  ],
+  "2027-07-13": [
+   "organico"
+  ],
+  "2027-07-16": [
+   "organico"
+  ],
+  "2027-07-20": [
+   "organico"
+  ],
+  "2027-07-23": [
+   "organico"
+  ],
+  "2027-07-27": [
+   "organico"
+  ],
+  "2027-07-30": [
+   "organico"
+  ],
+  "2027-08-03": [
+   "organico"
+  ],
+  "2027-08-06": [
+   "organico"
+  ],
+  "2027-08-10": [
+   "organico"
+  ],
+  "2027-08-13": [
+   "organico"
+  ],
+  "2027-08-17": [
+   "organico"
+  ],
+  "2027-08-20": [
+   "organico"
+  ],
+  "2027-08-24": [
+   "organico"
+  ],
+  "2027-08-27": [
+   "organico"
+  ],
+  "2027-08-31": [
+   "organico"
+  ],
+  "2027-09-03": [
+   "organico"
+  ],
+  "2027-09-07": [
+   "organico"
+  ],
+  "2027-09-10": [
+   "organico"
+  ],
+  "2027-09-14": [
+   "organico"
+  ],
+  "2027-09-17": [
+   "organico"
+  ],
+  "2027-09-21": [
+   "organico"
+  ],
+  "2027-09-24": [
+   "organico"
+  ],
+  "2027-09-28": [
+   "organico"
+  ],
+  "2027-10-01": [
+   "organico"
+  ],
+  "2027-10-05": [
+   "organico"
+  ],
+  "2027-10-08": [
+   "organico"
+  ],
+  "2027-10-12": [
+   "organico"
+  ],
+  "2027-10-15": [
+   "organico"
+  ],
+  "2027-10-19": [
+   "organico"
+  ],
+  "2027-10-22": [
+   "organico"
+  ],
+  "2027-10-26": [
+   "organico"
+  ],
+  "2027-10-29": [
+   "organico"
+  ],
+  "2027-11-02": [
+   "organico"
+  ],
+  "2027-11-05": [
+   "organico"
+  ],
+  "2027-11-09": [
+   "organico"
+  ],
+  "2027-11-12": [
+   "organico"
+  ],
+  "2027-11-16": [
+   "organico"
+  ],
+  "2027-11-19": [
+   "organico"
+  ],
+  "2027-11-23": [
+   "organico"
+  ],
+  "2027-11-26": [
+   "organico"
+  ],
+  "2027-11-30": [
+   "organico"
+  ],
+  "2027-12-03": [
+   "organico"
+  ],
+  "2027-12-07": [
+   "organico"
+  ],
+  "2027-12-10": [
+   "organico"
+  ],
+  "2027-12-14": [
+   "organico"
+  ],
+  "2027-12-17": [
+   "organico"
+  ],
+  "2027-12-21": [
+   "organico"
+  ],
+  "2027-12-24": [
+   "organico"
+  ],
+  "2027-12-28": [
+   "organico"
+  ],
+  "2027-12-31": [
+   "organico"
+  ]
+ },
+ "note": [
+  "Verificare via e civico nel prospetto. Il gestore indica il ritiro dell’organico anche nei festivi. Per gli altri materiali consultare la ricerca per indirizzo.",
+  "Schema settimanale pubblicato dal gestore senza scadenza, ripetuto ogni settimana. Fonte ricontrollata il 1° gennaio 2027.",
+  "Il gestore indica il ritiro anche nei festivi."
+ ],
+ "esposizione": "Esporre la sera precedente."
 }
