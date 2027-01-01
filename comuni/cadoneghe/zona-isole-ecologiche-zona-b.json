@@ -1,75 +1,428 @@
 {
- "schema": 1,
- "comune": "Cadoneghe",
- "provincia": "PD",
- "gestore": "Etra",
- "zona": "Isole ecologiche · zona B",
- "valido_dal": "2026-11-29",
- "valido_al": "2027-01-31",
- "esposizione": "Il calendario non indica l’orario di esposizione: verificare sul sito del gestore.",
- "fonte": "Calendario 2026 Etra – https://www.etraspa.it/sites/etraspa.it/files/CALENDARIO_Cadoneghegen_2026.pdf",
- "raccolte": {
-  "2026-12-01": [
-   "organico"
-  ],
-  "2026-12-04": [
-   "organico"
-  ],
-  "2026-12-08": [
-   "organico",
-   "sfalci"
-  ],
-  "2026-12-11": [
-   "organico"
-  ],
-  "2026-12-15": [
-   "organico"
-  ],
-  "2026-12-18": [
-   "organico"
-  ],
-  "2026-12-22": [
-   "organico"
-  ],
-  "2026-12-26": [
-   "organico"
-  ],
-  "2026-12-29": [
-   "organico"
-  ],
-  "2027-01-02": [
-   "organico"
-  ],
-  "2027-01-05": [
-   "organico"
-  ],
-  "2027-01-08": [
-   "organico"
-  ],
-  "2027-01-12": [
-   "organico"
-  ],
-  "2027-01-15": [
-   "organico"
-  ],
-  "2027-01-19": [
-   "organico",
-   "sfalci"
-  ],
-  "2027-01-22": [
-   "organico"
-  ],
-  "2027-01-26": [
-   "organico"
-  ],
-  "2027-01-29": [
-   "organico"
+  "schema": 1,
+  "comune": "Cadoneghe",
+  "provincia": "PD",
+  "gestore": "Etra",
+  "zona": "Isole ecologiche · zona B",
+  "valido_dal": "2026-11-29",
+  "valido_al": "2028-01-31",
+  "esposizione": "Esporre la sera prima del giorno di raccolta.",
+  "fonte": "Calendario 2026 Etra – https://www.etraspa.it/sites/etraspa.it/files/CALENDARIO_Cadoneghegen_2026.pdf | Calendario Etra 2027 – https://www.etraspa.it/sites/etraspa.it/files/Cadoneghe.pdf",
+  "raccolte": {
+    "2026-12-01": [
+      "organico"
+    ],
+    "2026-12-04": [
+      "organico"
+    ],
+    "2026-12-08": [
+      "organico",
+      "sfalci"
+    ],
+    "2026-12-11": [
+      "organico"
+    ],
+    "2026-12-15": [
+      "organico"
+    ],
+    "2026-12-18": [
+      "organico"
+    ],
+    "2026-12-22": [
+      "organico"
+    ],
+    "2026-12-26": [
+      "organico"
+    ],
+    "2026-12-29": [
+      "organico"
+    ],
+    "2027-01-02": [
+      "organico"
+    ],
+    "2027-01-05": [
+      "organico"
+    ],
+    "2027-01-08": [
+      "organico"
+    ],
+    "2027-01-12": [
+      "organico"
+    ],
+    "2027-01-15": [
+      "organico"
+    ],
+    "2027-01-19": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-01-22": [
+      "organico"
+    ],
+    "2027-01-26": [
+      "organico"
+    ],
+    "2027-01-29": [
+      "organico"
+    ],
+    "2027-02-02": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-02-05": [
+      "organico"
+    ],
+    "2027-02-09": [
+      "organico"
+    ],
+    "2027-02-12": [
+      "organico"
+    ],
+    "2027-02-16": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-02-19": [
+      "organico"
+    ],
+    "2027-02-23": [
+      "organico"
+    ],
+    "2027-02-26": [
+      "organico"
+    ],
+    "2027-03-02": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-03-05": [
+      "organico"
+    ],
+    "2027-03-09": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-03-12": [
+      "organico"
+    ],
+    "2027-03-16": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-03-19": [
+      "organico"
+    ],
+    "2027-03-23": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-03-26": [
+      "organico"
+    ],
+    "2027-03-30": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-04-02": [
+      "organico"
+    ],
+    "2027-04-06": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-04-09": [
+      "organico"
+    ],
+    "2027-04-13": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-04-16": [
+      "organico"
+    ],
+    "2027-04-20": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-04-23": [
+      "organico"
+    ],
+    "2027-04-27": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-04-30": [
+      "organico"
+    ],
+    "2027-05-04": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-05-07": [
+      "organico"
+    ],
+    "2027-05-11": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-05-14": [
+      "organico"
+    ],
+    "2027-05-18": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-05-21": [
+      "organico"
+    ],
+    "2027-05-25": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-05-28": [
+      "organico"
+    ],
+    "2027-06-01": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-06-04": [
+      "organico"
+    ],
+    "2027-06-08": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-06-11": [
+      "organico"
+    ],
+    "2027-06-15": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-06-18": [
+      "organico"
+    ],
+    "2027-06-22": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-06-25": [
+      "organico"
+    ],
+    "2027-06-29": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-07-02": [
+      "organico"
+    ],
+    "2027-07-06": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-07-09": [
+      "organico"
+    ],
+    "2027-07-13": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-07-16": [
+      "organico"
+    ],
+    "2027-07-20": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-07-23": [
+      "organico"
+    ],
+    "2027-07-27": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-07-30": [
+      "organico"
+    ],
+    "2027-08-03": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-08-06": [
+      "organico"
+    ],
+    "2027-08-10": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-08-13": [
+      "organico"
+    ],
+    "2027-08-17": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-08-20": [
+      "organico"
+    ],
+    "2027-08-24": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-08-27": [
+      "organico"
+    ],
+    "2027-08-31": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-09-03": [
+      "organico"
+    ],
+    "2027-09-07": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-09-10": [
+      "organico"
+    ],
+    "2027-09-14": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-09-17": [
+      "organico"
+    ],
+    "2027-09-21": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-09-24": [
+      "organico"
+    ],
+    "2027-09-28": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-10-01": [
+      "organico"
+    ],
+    "2027-10-05": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-10-08": [
+      "organico"
+    ],
+    "2027-10-12": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-10-15": [
+      "organico"
+    ],
+    "2027-10-19": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-10-22": [
+      "organico"
+    ],
+    "2027-10-26": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-10-29": [
+      "organico"
+    ],
+    "2027-11-02": [
+      "organico"
+    ],
+    "2027-11-05": [
+      "organico"
+    ],
+    "2027-11-09": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-11-12": [
+      "organico"
+    ],
+    "2027-11-16": [
+      "organico"
+    ],
+    "2027-11-19": [
+      "organico"
+    ],
+    "2027-11-23": [
+      "organico",
+      "sfalci"
+    ],
+    "2027-11-26": [
+      "organico"
+    ],
+    "2027-11-30": [
+      "organico"
+    ],
+    "2027-12-03": [
+      "organico"
+    ],
+    "2027-12-07": [
+      "sfalci",
+      "organico"
+    ],
+    "2027-12-10": [
+      "organico"
+    ],
+    "2027-12-14": [
+      "organico"
+    ],
+    "2027-12-17": [
+      "organico"
+    ],
+    "2027-12-21": [
+      "organico"
+    ],
+    "2027-12-24": [
+      "organico"
+    ],
+    "2027-12-28": [
+      "organico"
+    ],
+    "2027-12-31": [
+      "organico"
+    ],
+    "2028-01-04": [
+      "organico"
+    ],
+    "2028-01-07": [
+      "organico"
+    ],
+    "2028-01-11": [
+      "organico"
+    ],
+    "2028-01-14": [
+      "organico"
+    ],
+    "2028-01-18": [
+      "sfalci",
+      "organico"
+    ],
+    "2028-01-21": [
+      "organico"
+    ],
+    "2028-01-25": [
+      "organico"
+    ],
+    "2028-01-28": [
+      "organico"
+    ]
+  },
+  "note": [
+    "Date dal nuovo calendario ufficiale Etra, valido fino al 31 gennaio 2028. Per la propria zona consultare l’elenco delle vie nel PDF (pagina 27).",
+    "Verde e ramaglie: servizio indicato nel calendario; verificare con Etra condizioni di accesso e tariffa.",
+    "Segnalazione di mancata raccolta dopo le 12:00 del giorno previsto ed entro due giorni, al numero 800 247842 (tasto 1). Recupero entro 24 ore dalla chiamata, esclusi i festivi.",
+    "Per le isole ecologiche il calendario riporta solo organico e verde/ramaglie: per le altre frazioni consultare il gestore."
   ]
- },
- "note": [
-  "Per sapere la propria zona: elenco delle vie nel calendario del Comune sul sito del gestore.",
-  "Il calendario delle isole ecologiche riporta solo umido e verde: per gli altri rifiuti verificare sul sito del gestore.",
-  "Date dal calendario 2026 di Etra, che arriva fino a gennaio 2027.",
-  "Verde e ramaglie: servizio indicato nel calendario, verificare sul sito del gestore se è ad adesione."
- ]
 }
