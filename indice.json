@@ -106,16 +106,17 @@
           "id": "fuori-dal-centro-storico",
           "nome": "Fuori dal centro storico",
           "file": "comuni/abbadia-san-salvatore/zona-fuori-dal-centro-storico.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "centro-storico",
           "nome": "Centro storico",
           "file": "comuni/abbadia-san-salvatore/zona-centro-storico.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://seitoscana.it/comuni/abbadia-san-salvatore/raccolta-rifiuti"
+      "zone_url": "https://seitoscana.it/comuni/abbadia-san-salvatore/raccolta-rifiuti",
+      "ecocentri": "ecocentri/abbadia-san-salvatore.json"
     },
     {
       "id": "acquapendente",
