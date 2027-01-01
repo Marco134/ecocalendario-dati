@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "aggiornato": "2027-01-01",
+ "gestore": "Sei Toscana",
+ "numero_verde": "800127484",
+ "fonte": "https://seitoscana.it/comuni/campiglia-marittima/centro-di-raccolta",
+ "centri": [
+  {
+   "id": "sei-toscana-campiglia-marittima",
+   "tipo": "raccolta",
+   "comune": "Campiglia Marittima",
+   "indirizzo": "Località Venturina Terme - Via Sardegna",
+   "per": "domestiche",
+   "orari": {
+    "1": [
+     [
+      "07:30",
+      "13:30"
+     ]
+    ],
+    "3": [
+     [
+      "07:30",
+      "13:30"
+     ]
+    ],
+    "5": [
+     [
+      "07:30",
+      "13:30"
+     ]
+    ],
+    "6": [
+     [
+      "07:30",
+      "13:30"
+     ],
+     [
+      "14:30",
+      "17:30"
+     ]
+    ],
+    "7": [
+     [
+      "07:30",
+      "12:30"
+     ]
+    ],
+    "2": [
+     [
+      "13:30",
+      "17:30"
+     ]
+    ],
+    "4": [
+     [
+      "13:30",
+      "17:30"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "lat": 43.01925278,
+   "lon": 10.60329722,
+   "fonte": "https://seitoscana.it/comuni/campiglia-marittima/centro-di-raccolta",
+   "avviso": "Orario invernale attuale; per il periodo estivo consultare gli orari stagionali pubblicati sul sito ufficiale."
+  }
+ ]
+}
