@@ -1,61 +1,407 @@
 {
- "schema": 1,
- "comune": "Galzignano Terme",
- "provincia": "PD",
- "gestore": "Etra",
- "zona": "Zona B",
- "valido_dal": "2026-11-29",
- "valido_al": "2027-01-31",
- "esposizione": "Il calendario non indica l’orario di esposizione: verificare sul sito del gestore.",
- "fonte": "Calendario 2026 Etra – https://www.etraspa.it/sites/etraspa.it/files/GalzignanoA4_2Z_2026.pdf",
- "raccolte": {
-  "2026-12-04": [
-   "carta"
-  ],
-  "2026-12-07": [
-   "sfalci"
-  ],
-  "2026-12-11": [
-   "indifferenziato",
-   "plastica"
-  ],
-  "2026-12-18": [
-   "carta"
-  ],
-  "2026-12-22": [
-   "vetro"
-  ],
-  "2026-12-26": [
-   "indifferenziato",
-   "plastica"
-  ],
-  "2027-01-02": [
-   "carta"
-  ],
-  "2027-01-08": [
-   "indifferenziato",
-   "plastica"
-  ],
-  "2027-01-15": [
-   "carta"
-  ],
-  "2027-01-18": [
-   "sfalci"
-  ],
-  "2027-01-19": [
-   "vetro"
-  ],
-  "2027-01-22": [
-   "indifferenziato",
-   "plastica"
-  ],
-  "2027-01-29": [
-   "carta"
+  "schema": 1,
+  "comune": "Galzignano Terme",
+  "provincia": "PD",
+  "gestore": "Etra",
+  "zona": "Zona B",
+  "valido_dal": "2026-11-29",
+  "valido_al": "2028-01-31",
+  "esposizione": "Esporre la sera prima del giorno di raccolta.",
+  "fonte": "Calendario 2026 Etra – https://www.etraspa.it/sites/etraspa.it/files/GalzignanoA4_2Z_2026.pdf | Calendario Etra 2027 – https://www.etraspa.it/sites/etraspa.it/files/Galzignano%20Terme%20%281%29.pdf",
+  "raccolte": {
+    "2026-12-04": [
+      "carta"
+    ],
+    "2026-12-07": [
+      "sfalci"
+    ],
+    "2026-12-11": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2026-12-18": [
+      "carta"
+    ],
+    "2026-12-22": [
+      "vetro"
+    ],
+    "2026-12-26": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-01-02": [
+      "carta"
+    ],
+    "2027-01-08": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-01-15": [
+      "carta"
+    ],
+    "2027-01-18": [
+      "sfalci"
+    ],
+    "2027-01-19": [
+      "vetro"
+    ],
+    "2027-01-22": [
+      "plastica",
+      "indifferenziato"
+    ],
+    "2027-01-29": [
+      "carta"
+    ],
+    "2027-02-01": [
+      "sfalci"
+    ],
+    "2027-02-05": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-02-12": [
+      "carta"
+    ],
+    "2027-02-15": [
+      "sfalci"
+    ],
+    "2027-02-16": [
+      "vetro"
+    ],
+    "2027-02-19": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-02-26": [
+      "carta"
+    ],
+    "2027-03-01": [
+      "sfalci"
+    ],
+    "2027-03-05": [
+      "plastica",
+      "indifferenziato"
+    ],
+    "2027-03-08": [
+      "sfalci"
+    ],
+    "2027-03-12": [
+      "carta"
+    ],
+    "2027-03-15": [
+      "sfalci"
+    ],
+    "2027-03-16": [
+      "vetro"
+    ],
+    "2027-03-19": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-03-22": [
+      "sfalci"
+    ],
+    "2027-03-26": [
+      "carta"
+    ],
+    "2027-03-29": [
+      "sfalci"
+    ],
+    "2027-04-02": [
+      "plastica",
+      "indifferenziato"
+    ],
+    "2027-04-05": [
+      "sfalci"
+    ],
+    "2027-04-09": [
+      "carta"
+    ],
+    "2027-04-12": [
+      "sfalci"
+    ],
+    "2027-04-13": [
+      "vetro"
+    ],
+    "2027-04-16": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-04-19": [
+      "sfalci"
+    ],
+    "2027-04-23": [
+      "carta"
+    ],
+    "2027-04-26": [
+      "sfalci"
+    ],
+    "2027-04-30": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-05-03": [
+      "sfalci"
+    ],
+    "2027-05-07": [
+      "carta"
+    ],
+    "2027-05-10": [
+      "sfalci"
+    ],
+    "2027-05-11": [
+      "vetro"
+    ],
+    "2027-05-14": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-05-17": [
+      "sfalci"
+    ],
+    "2027-05-21": [
+      "carta"
+    ],
+    "2027-05-24": [
+      "sfalci"
+    ],
+    "2027-05-28": [
+      "plastica",
+      "indifferenziato"
+    ],
+    "2027-05-31": [
+      "sfalci"
+    ],
+    "2027-06-04": [
+      "carta"
+    ],
+    "2027-06-07": [
+      "sfalci"
+    ],
+    "2027-06-08": [
+      "vetro"
+    ],
+    "2027-06-11": [
+      "plastica",
+      "indifferenziato"
+    ],
+    "2027-06-14": [
+      "sfalci"
+    ],
+    "2027-06-18": [
+      "carta"
+    ],
+    "2027-06-21": [
+      "sfalci"
+    ],
+    "2027-06-25": [
+      "plastica",
+      "indifferenziato"
+    ],
+    "2027-06-28": [
+      "sfalci"
+    ],
+    "2027-07-02": [
+      "carta"
+    ],
+    "2027-07-05": [
+      "sfalci"
+    ],
+    "2027-07-06": [
+      "vetro"
+    ],
+    "2027-07-09": [
+      "plastica",
+      "indifferenziato"
+    ],
+    "2027-07-12": [
+      "sfalci"
+    ],
+    "2027-07-16": [
+      "carta"
+    ],
+    "2027-07-19": [
+      "sfalci"
+    ],
+    "2027-07-23": [
+      "plastica",
+      "indifferenziato"
+    ],
+    "2027-07-26": [
+      "sfalci"
+    ],
+    "2027-07-30": [
+      "carta"
+    ],
+    "2027-08-02": [
+      "sfalci"
+    ],
+    "2027-08-03": [
+      "vetro"
+    ],
+    "2027-08-06": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-08-09": [
+      "sfalci"
+    ],
+    "2027-08-13": [
+      "carta"
+    ],
+    "2027-08-16": [
+      "sfalci"
+    ],
+    "2027-08-20": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-08-23": [
+      "sfalci"
+    ],
+    "2027-08-27": [
+      "carta"
+    ],
+    "2027-08-30": [
+      "sfalci"
+    ],
+    "2027-08-31": [
+      "vetro"
+    ],
+    "2027-09-03": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-09-06": [
+      "sfalci"
+    ],
+    "2027-09-10": [
+      "carta"
+    ],
+    "2027-09-13": [
+      "sfalci"
+    ],
+    "2027-09-17": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-09-20": [
+      "sfalci"
+    ],
+    "2027-09-24": [
+      "carta"
+    ],
+    "2027-09-27": [
+      "sfalci"
+    ],
+    "2027-09-28": [
+      "vetro"
+    ],
+    "2027-10-01": [
+      "plastica",
+      "indifferenziato"
+    ],
+    "2027-10-04": [
+      "sfalci"
+    ],
+    "2027-10-08": [
+      "carta"
+    ],
+    "2027-10-11": [
+      "sfalci"
+    ],
+    "2027-10-15": [
+      "plastica",
+      "indifferenziato"
+    ],
+    "2027-10-18": [
+      "sfalci"
+    ],
+    "2027-10-22": [
+      "carta"
+    ],
+    "2027-10-25": [
+      "sfalci"
+    ],
+    "2027-10-26": [
+      "vetro"
+    ],
+    "2027-10-29": [
+      "plastica",
+      "indifferenziato"
+    ],
+    "2027-11-05": [
+      "carta"
+    ],
+    "2027-11-08": [
+      "sfalci"
+    ],
+    "2027-11-12": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-11-19": [
+      "carta"
+    ],
+    "2027-11-22": [
+      "sfalci"
+    ],
+    "2027-11-23": [
+      "vetro"
+    ],
+    "2027-11-26": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-12-03": [
+      "carta"
+    ],
+    "2027-12-06": [
+      "sfalci"
+    ],
+    "2027-12-10": [
+      "indifferenziato",
+      "plastica"
+    ],
+    "2027-12-17": [
+      "carta"
+    ],
+    "2027-12-21": [
+      "vetro"
+    ],
+    "2027-12-24": [
+      "plastica",
+      "indifferenziato"
+    ],
+    "2027-12-31": [
+      "carta"
+    ],
+    "2028-01-07": [
+      "plastica",
+      "indifferenziato"
+    ],
+    "2028-01-14": [
+      "carta"
+    ],
+    "2028-01-17": [
+      "sfalci"
+    ],
+    "2028-01-18": [
+      "vetro"
+    ],
+    "2028-01-21": [
+      "plastica",
+      "indifferenziato"
+    ],
+    "2028-01-28": [
+      "carta"
+    ]
+  },
+  "note": [
+    "Date dal nuovo calendario ufficiale Etra, valido fino al 31 gennaio 2028. Per la propria zona consultare l’elenco delle vie nel PDF (pagina 27).",
+    "Verde e ramaglie: servizio indicato nel calendario; verificare con Etra condizioni di accesso e tariffa.",
+    "Segnalazione di mancata raccolta dopo le 12:00 del giorno previsto ed entro due giorni, al numero 800 247842 (tasto 1). Recupero entro 24 ore dalla chiamata, esclusi i festivi.",
+    "Il PDF non indica ritiri a domicilio dell’organico; verificare la modalità di conferimento con Etra.",
+    "Ultimo giorno Ecomobile 9 gennaio 2027; dal 1 gennaio conferire al centro di raccolta di Montegrotto Terme, come indicato in copertina."
   ]
- },
- "note": [
-  "Per sapere la propria zona: elenco delle vie sul sito del gestore o nell’app Etra.",
-  "Date dal calendario 2026 di Etra, che arriva fino a gennaio 2027.",
-  "Verde e ramaglie: servizio indicato nel calendario, verificare sul sito del gestore se è ad adesione."
- ]
 }
