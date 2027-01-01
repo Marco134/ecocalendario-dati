@@ -5,10 +5,10 @@
  "gestore": "SECAM S.p.A.",
  "zona": "unica",
  "valido_dal": "2026-11-21",
- "valido_al": "2026-12-31",
+ "valido_al": "2027-06-30",
  "esposizione": "Esponi i sacchi e i contenitori entro le 6:00 del giorno di raccolta. Sacco nero: secco residuo; sacco giallo: plastica e lattine. Il vetro, dove non indicato, va nelle campane stradali. Info: numero verde SECAM 800 919 106.",
  "esposizione_entro": "06:00",
- "fonte": "Calendario raccolte 2026 SECAM – https://www.secam.net/wp-content/uploads/2025/12/Montagna.pdf",
+ "fonte": "SECAM, raccolte gennaio–giugno 2027 – https://www.comune.montagnainvaltellina.so.it/novita/comunicati_stampa/novita_154.html",
  "raccolte": {
   "2026-11-25": [
    "indifferenziato"
@@ -39,6 +39,194 @@
   ],
   "2026-12-30": [
    "indifferenziato"
+  ],
+  "2027-01-06": [
+   "indifferenziato"
+  ],
+  "2027-01-08": [
+   "carta"
+  ],
+  "2027-01-09": [
+   "plastica"
+  ],
+  "2027-01-13": [
+   "indifferenziato"
+  ],
+  "2027-01-15": [
+   "carta"
+  ],
+  "2027-01-20": [
+   "indifferenziato"
+  ],
+  "2027-01-22": [
+   "plastica"
+  ],
+  "2027-01-27": [
+   "indifferenziato"
+  ],
+  "2027-01-29": [
+   "carta"
+  ],
+  "2027-02-03": [
+   "indifferenziato"
+  ],
+  "2027-02-05": [
+   "plastica"
+  ],
+  "2027-02-10": [
+   "indifferenziato"
+  ],
+  "2027-02-12": [
+   "carta"
+  ],
+  "2027-02-17": [
+   "indifferenziato",
+   "sfalci"
+  ],
+  "2027-02-19": [
+   "plastica"
+  ],
+  "2027-02-24": [
+   "indifferenziato"
+  ],
+  "2027-02-26": [
+   "carta"
+  ],
+  "2027-03-03": [
+   "indifferenziato",
+   "sfalci"
+  ],
+  "2027-03-05": [
+   "plastica"
+  ],
+  "2027-03-10": [
+   "indifferenziato"
+  ],
+  "2027-03-12": [
+   "carta"
+  ],
+  "2027-03-17": [
+   "indifferenziato",
+   "sfalci"
+  ],
+  "2027-03-19": [
+   "plastica"
+  ],
+  "2027-03-24": [
+   "indifferenziato"
+  ],
+  "2027-03-26": [
+   "carta"
+  ],
+  "2027-03-31": [
+   "indifferenziato",
+   "sfalci"
+  ],
+  "2027-04-02": [
+   "plastica"
+  ],
+  "2027-04-07": [
+   "indifferenziato",
+   "sfalci"
+  ],
+  "2027-04-09": [
+   "carta"
+  ],
+  "2027-04-14": [
+   "indifferenziato",
+   "sfalci"
+  ],
+  "2027-04-16": [
+   "plastica"
+  ],
+  "2027-04-21": [
+   "indifferenziato",
+   "sfalci"
+  ],
+  "2027-04-23": [
+   "carta"
+  ],
+  "2027-04-28": [
+   "indifferenziato"
+  ],
+  "2027-04-30": [
+   "plastica"
+  ],
+  "2027-05-05": [
+   "indifferenziato",
+   "sfalci"
+  ],
+  "2027-05-07": [
+   "carta"
+  ],
+  "2027-05-12": [
+   "indifferenziato",
+   "sfalci"
+  ],
+  "2027-05-14": [
+   "plastica"
+  ],
+  "2027-05-19": [
+   "indifferenziato",
+   "sfalci"
+  ],
+  "2027-05-21": [
+   "carta"
+  ],
+  "2027-05-26": [
+   "indifferenziato",
+   "sfalci"
+  ],
+  "2027-05-28": [
+   "plastica"
+  ],
+  "2027-06-02": [
+   "indifferenziato"
+  ],
+  "2027-06-04": [
+   "carta"
+  ],
+  "2027-06-09": [
+   "indifferenziato",
+   "sfalci"
+  ],
+  "2027-06-11": [
+   "plastica"
+  ],
+  "2027-06-16": [
+   "indifferenziato",
+   "sfalci"
+  ],
+  "2027-06-18": [
+   "carta"
+  ],
+  "2027-06-23": [
+   "indifferenziato",
+   "sfalci"
+  ],
+  "2027-06-25": [
+   "plastica"
+  ],
+  "2027-06-30": [
+   "indifferenziato",
+   "sfalci"
   ]
- }
+ },
+ "note": [
+  "SECAM definirà il calendario del secondo semestre in base alla distribuzione dei nuovi cassonetti smart.",
+  "Raccolta confermata dal calendario SECAM il 06/01/2027: indifferenziato.",
+  "Raccolta confermata dal calendario SECAM il 02/06/2027: indifferenziato."
+ ],
+ "eccezioni": [
+  {
+   "data": "2027-01-01",
+   "tipo": "annullato",
+   "raccolta": "carta"
+  },
+  {
+   "data": "2027-06-02",
+   "tipo": "annullato",
+   "raccolta": "sfalci"
+  }
+ ]
 }
