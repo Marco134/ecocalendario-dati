@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "aggiornato": "2027-01-01",
+ "gestore": "Sei Toscana",
+ "numero_verde": "800127484",
+ "fonte": "https://seitoscana.it/comuni/sassetta/centro-di-raccolta | https://seitoscana.it/comuni/castagneto-carducci/centro-di-raccolta",
+ "accesso": "I residenti di Sassetta sono autorizzati al centro di Castagneto Carducci.",
+ "centri": [
+  {
+   "id": "sei-toscana-castagneto-carducci",
+   "tipo": "raccolta",
+   "comune": "Castagneto Carducci",
+   "indirizzo": "Via del Fosso - Donoratico",
+   "per": "domestiche",
+   "orari": {
+    "1": [
+     [
+      "09:00",
+      "12:00"
+     ],
+     [
+      "14:00",
+      "16:50"
+     ]
+    ],
+    "2": [
+     [
+      "09:00",
+      "12:00"
+     ],
+     [
+      "14:00",
+      "16:50"
+     ]
+    ],
+    "3": [
+     [
+      "09:00",
+      "12:00"
+     ],
+     [
+      "14:00",
+      "16:50"
+     ]
+    ],
+    "4": [
+     [
+      "09:00",
+      "12:00"
+     ],
+     [
+      "14:00",
+      "16:50"
+     ]
+    ],
+    "5": [
+     [
+      "09:00",
+      "12:00"
+     ],
+     [
+      "14:00",
+      "16:50"
+     ]
+    ],
+    "6": [
+     [
+      "09:00",
+      "12:00"
+     ],
+     [
+      "14:00",
+      "16:50"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "lat": 43.184270469173,
+   "lon": 10.54852400666,
+   "fonte": "https://seitoscana.it/comuni/castagneto-carducci/centro-di-raccolta"
+  }
+ ]
+}
