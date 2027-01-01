@@ -32289,7 +32289,7 @@
           "id": "unica",
           "nome": "Tutto il comune",
           "file": "comuni/ala/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
       "regole": "regole/dolomiti-vallagarina.json"
@@ -32307,7 +32307,7 @@
           "id": "unica",
           "nome": "Tutto il comune",
           "file": "comuni/avio/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
       "regole": "regole/dolomiti-vallagarina.json"
@@ -32325,13 +32325,13 @@
           "id": "besenello",
           "nome": "Besenello",
           "file": "comuni/besenello/zona-besenello.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "dietrobeseno",
           "nome": "Dietrobeseno",
           "file": "comuni/besenello/zona-dietrobeseno.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
       "zone_url": "https://dolomitiambiente.it/it/besenello/domestica/raccolta-differenziata/calendario-di-raccolta",
@@ -32350,7 +32350,7 @@
           "id": "unica",
           "nome": "Tutto il comune",
           "file": "comuni/calliano/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
       "regole": "regole/dolomiti-vallagarina.json"
@@ -32368,7 +32368,7 @@
           "id": "unica",
           "nome": "Tutto il comune",
           "file": "comuni/isera/zona-unica.json",
-          "valido_al": "2027-01-02"
+          "valido_al": "2027-12-31"
         }
       ],
       "regole": "regole/dolomiti-vallagarina.json"
@@ -32386,7 +32386,7 @@
           "id": "unica",
           "nome": "Tutto il comune",
           "file": "comuni/nomi/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
       "regole": "regole/dolomiti-vallagarina.json"
@@ -32404,7 +32404,7 @@
           "id": "unica",
           "nome": "Tutto il comune",
           "file": "comuni/pomarolo/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
       "regole": "regole/dolomiti-vallagarina.json"
@@ -32422,7 +32422,7 @@
           "id": "unica",
           "nome": "Tutto il comune",
           "file": "comuni/villa-lagarina/zona-unica.json",
-          "valido_al": "2027-01-02"
+          "valido_al": "2027-12-31"
         }
       ],
       "regole": "regole/dolomiti-vallagarina.json"
@@ -32440,7 +32440,7 @@
           "id": "unica",
           "nome": "Tutto il comune",
           "file": "comuni/volano/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
       "regole": "regole/dolomiti-vallagarina.json"
@@ -32456,11 +32456,18 @@
       "zone": [
         {
           "id": "unica",
-          "nome": "Brentonico e frazioni",
+          "nome": "Brentonico e frazioni, esclusa Castione",
           "file": "comuni/brentonico/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
+        },
+        {
+          "id": "castione",
+          "nome": "Castione",
+          "file": "comuni/brentonico/zona-castione.json",
+          "valido_al": "2027-12-31"
         }
       ],
+      "zone_url": "https://dolomitiambiente.it/it/brentonico/domestica/raccolta-differenziata/calendario-di-raccolta",
       "regole": "regole/dolomiti-vallagarina.json"
     },
     {
@@ -32476,7 +32483,7 @@
           "id": "unica",
           "nome": "Tutto il comune",
           "file": "comuni/folgaria/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
       "regole": "regole/dolomiti-vallagarina.json"
@@ -32494,7 +32501,7 @@
           "id": "unica",
           "nome": "Tutto il comune",
           "file": "comuni/lavarone/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
       "regole": "regole/dolomiti-vallagarina.json"
@@ -32512,7 +32519,7 @@
           "id": "unica",
           "nome": "Tutto il comune",
           "file": "comuni/luserna/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
       "regole": "regole/dolomiti-vallagarina.json"
@@ -32530,19 +32537,19 @@
           "id": "mori",
           "nome": "Mori e località del calendario omonimo",
           "file": "comuni/mori/zona-mori.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "besagno",
           "nome": "Besagno",
           "file": "comuni/mori/zona-besagno.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "loppio-val-di-gresta",
           "nome": "Loppio e Val di Gresta",
           "file": "comuni/mori/zona-loppio-val-di-gresta.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
       "zone_url": "https://dolomitiambiente.it/it/mori/domestica/raccolta-differenziata/calendario-di-raccolta",
@@ -32561,7 +32568,7 @@
           "id": "unica",
           "nome": "Tutto il comune",
           "file": "comuni/nogaredo/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
       "regole": "regole/dolomiti-vallagarina.json"
@@ -32579,7 +32586,7 @@
           "id": "unica",
           "nome": "Tutto il comune",
           "file": "comuni/ronzo-chienis/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
       "regole": "regole/dolomiti-vallagarina.json"
@@ -32622,7 +32629,7 @@
           "id": "unica",
           "nome": "Tutto il comune",
           "file": "comuni/terragnolo/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
       "regole": "regole/dolomiti-vallagarina.json"
@@ -32640,7 +32647,7 @@
           "id": "unica",
           "nome": "Tutto il comune",
           "file": "comuni/trambileno/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
       "regole": "regole/dolomiti-vallagarina.json"
@@ -32749,7 +32756,7 @@
           "id": "unica",
           "nome": "Tutto il comune",
           "file": "comuni/vallarsa/zona-unica.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
       "regole": "regole/dolomiti-vallagarina.json"
