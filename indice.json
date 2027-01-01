@@ -23141,16 +23141,17 @@
           "id": "serre-di-rapolano",
           "nome": "Serre di Rapolano",
           "file": "comuni/rapolano-terme/zona-serre-di-rapolano.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "rapolano-terme-e-armaiolo",
           "nome": "Rapolano Terme e Armaiolo",
           "file": "comuni/rapolano-terme/zona-rapolano-terme-e-armaiolo.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://seitoscana.it/comuni/rapolano-terme/raccolta-rifiuti"
+      "zone_url": "https://seitoscana.it/comuni/rapolano-terme/raccolta-rifiuti",
+      "ecocentri": "ecocentri/rapolano-terme.json"
     },
     {
       "id": "rasura",
