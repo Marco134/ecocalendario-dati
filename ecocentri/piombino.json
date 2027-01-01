@@ -1,0 +1,127 @@
+{
+ "schema": 1,
+ "aggiornato": "2027-01-01",
+ "gestore": "Sei Toscana",
+ "numero_verde": "800127484",
+ "fonte": "https://seitoscana.it/comuni/piombino/centri-di-raccolta",
+ "centri": [
+  {
+   "id": "sei-toscana-piombino-1",
+   "tipo": "raccolta",
+   "comune": "Piombino",
+   "indirizzo": "Località Fiorentina",
+   "per": "domestiche",
+   "orari": {
+    "1": [
+     [
+      "09:00",
+      "12:00"
+     ],
+     [
+      "14:00",
+      "16:30"
+     ]
+    ],
+    "2": [
+     [
+      "09:00",
+      "12:00"
+     ],
+     [
+      "14:00",
+      "16:30"
+     ]
+    ],
+    "3": [
+     [
+      "09:00",
+      "12:00"
+     ],
+     [
+      "14:00",
+      "16:30"
+     ]
+    ],
+    "4": [
+     [
+      "09:00",
+      "12:00"
+     ],
+     [
+      "14:00",
+      "16:30"
+     ]
+    ],
+    "5": [
+     [
+      "09:00",
+      "12:00"
+     ],
+     [
+      "14:00",
+      "16:30"
+     ]
+    ],
+    "6": [
+     [
+      "09:00",
+      "12:00"
+     ],
+     [
+      "14:00",
+      "16:30"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "lat": 42.96318056,
+   "lon": 10.53730833,
+   "fonte": "https://seitoscana.it/comuni/piombino/centri-di-raccolta"
+  },
+  {
+   "id": "sei-toscana-piombino-2",
+   "tipo": "raccolta",
+   "comune": "Piombino",
+   "indirizzo": "Via della bonifica Riotorto",
+   "per": "domestiche",
+   "orari": {
+    "1": [
+     [
+      "08:30",
+      "12:30"
+     ]
+    ],
+    "3": [
+     [
+      "08:30",
+      "12:30"
+     ],
+     [
+      "13:30",
+      "16:00"
+     ]
+    ],
+    "5": [
+     [
+      "08:30",
+      "12:30"
+     ]
+    ],
+    "6": [
+     [
+      "08:30",
+      "12:30"
+     ],
+     [
+      "13:30",
+      "16:00"
+     ]
+    ]
+   },
+   "chiuso": false,
+   "lat": 42.978966667,
+   "lon": 10.680986111,
+   "fonte": "https://seitoscana.it/comuni/piombino/centri-di-raccolta"
+  }
+ ]
+}

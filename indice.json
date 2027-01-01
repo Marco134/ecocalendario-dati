@@ -21507,22 +21507,23 @@
           "id": "centro-storico",
           "nome": "Centro storico",
           "file": "comuni/piombino/zona-centro-storico.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "montegemoli",
           "nome": "Montegemoli",
           "file": "comuni/piombino/zona-montegemoli.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         },
         {
           "id": "populonia-alta",
           "nome": "Populonia Alta",
           "file": "comuni/piombino/zona-populonia-alta.json",
-          "valido_al": "2026-12-31"
+          "valido_al": "2027-12-31"
         }
       ],
-      "zone_url": "https://seitoscana.it/comuni/piombino/raccolta-rifiuti"
+      "zone_url": "https://seitoscana.it/comuni/piombino/raccolta-rifiuti",
+      "ecocentri": "ecocentri/piombino.json"
     },
     {
       "id": "piombino-dese",
