@@ -29,6 +29,14 @@ jobs:
             sleep 2
           done
           for f in pdf/*; do [ -f "$f" ] || continue; head -c 1024 "$f" | grep -q '%PDF' || { echo "SCARTATO $(basename "$f")"; rm -f "$f"; }; done
+      # Copia temporanea (30 giorni): resta leggibile anche se la release ha raggiunto i 1000 file.
+      - name: Allega i PDF all'esecuzione
+        uses: actions/upload-artifact@v4
+        with:
+          name: pdf
+          path: pdf/
+          if-no-files-found: ignore
+          retention-days: 30
       - name: Salva nella release pdf-ufficiali
         env:
           GH_TOKEN: ${{ github.token }}
