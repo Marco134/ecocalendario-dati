@@ -6,7 +6,7 @@
   "zona": "Utenze non domestiche",
   "valido_dal": "2026-12-12",
   "valido_al": "2027-12-31",
-  "fonte": "https://www.servecomarchese.it/wp-content/uploads/2026/07/NUOVO-CALENDARIO-DI-RACCOLTA-TARSIA.jpg",
+  "fonte": "https://www.servecomarchese.it/wp-content/uploads/2026/07/NUOVO-CALENDARIO-DI-RACCOLTA-TARSIA.jpg | https://www.servecomarchese.it/wp-content/uploads/2026/12/Comune-di-Tarsia-MODIFICATO.jpg",
   "esposizione": "Esporre la sera precedente dalle 20:00 alle 24:00.",
   "raccolte": {
     "2026-12-12": [
@@ -40,6 +40,9 @@
       "indifferenziato"
     ],
     "2026-12-24": [
+      "vetro"
+    ],
+    "2026-12-26": [
       "organico"
     ],
     "2026-12-28": [
@@ -52,16 +55,16 @@
       "indifferenziato"
     ],
     "2026-12-31": [
-      "organico"
+      "plastica"
     ],
     "2027-01-02": [
-      "vetro"
+      "organico"
     ],
     "2027-01-04": [
       "organico"
     ],
     "2027-01-05": [
-      "carta"
+      "indifferenziato"
     ],
     "2027-01-07": [
       "organico"
@@ -968,8 +971,9 @@
     ]
   },
   "note": [
-    "Per il 25 e il 26 dicembre 2026 verificare eventuali ritiri e recuperi sul sito del gestore o del Comune.",
+    "Dal 21 dicembre 2026 al 9 gennaio 2027 le date sono quelle dell’avviso festività del gestore. Nessun servizio il 25 dicembre, il 1° e il 6 gennaio.",
     "Venerdì plastica e metalli. Vetro ogni sabato per le attività.",
-    "Schema settimanale senza scadenza. Per i festivi nazionali 2027 non sono indicati turni non confermati. Consultare gli avvisi del Comune o di Marchese per recuperi, feste locali e variazioni."
+    "Schema settimanale senza scadenza. Per i festivi nazionali 2027 non sono indicati turni non confermati. Consultare gli avvisi del Comune o di Marchese per recuperi, feste locali e variazioni.",
+    "Nell’avviso sabato 2 gennaio ha umido e abiti usati: il ritiro del vetro delle attività quel giorno non è indicato."
   ]
 }
