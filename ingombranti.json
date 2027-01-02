@@ -7847,7 +7847,6 @@
       "nome": "Aprica · Lodigiano",
       "gestori": [],
       "comuni": [
-        "bertonico",
         "boffalora-d-adda",
         "caselle-landi",
         "castelgerundo",
@@ -17553,6 +17552,26 @@
         "Book online, via PULIamo or by phone; dismantle and safely place items outside the booked address at the indicated time, without blocking access."
       ],
       "fonte": "https://www.apricaspa.it/it/berlingo/servizi/prenotazione-ritiro-ingombranti | https://content.apricaspa.it/sites/default/files/2026-12/berlingo-calendario-rd-2027.pdf",
+      "verificato": "2027-01-02"
+    },
+    {
+      "id": "aprica-bertonico",
+      "nome": "Aprica · Bertonico",
+      "gestori": [],
+      "comuni": [
+        "bertonico"
+      ],
+      "telefono": "800 437678",
+      "tipo_numero": "numero_verde",
+      "prenotazione": false,
+      "prenota_url": null,
+      "regole": [
+        "Il sito comunale/gestore indica il centro di raccolta per gli ingombranti. Per verificare la disponibilità e le condizioni del ritiro a domicilio, contattare Aprica oppure consultare PULIamo."
+      ],
+      "regole_en": [
+        "Use the collection centre for bulky waste. Ask Aprica or check PULIamo for the availability and terms of home pickup."
+      ],
+      "fonte": "https://www.apricaspa.it/it/bertonico/servizi/centro-raccolta-rifiuti | https://www.apricaspa.it/it/bertonico/servizi/puliamo | https://content.apricaspa.it/sites/default/files/2026-12/bertonico-calendario-rd-2027.pdf",
       "verificato": "2027-01-02"
     }
   ]
