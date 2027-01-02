@@ -17,48 +17,13 @@
     ],
     "controllati": 22,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
-   }
-  ]
- },
- {
-  "regione": "Calabria",
-  "esiti": [
-   {
-    "gestore": "Servizi Ecologici Marchese",
-    "comuni": 1,
-    "zone": 1,
-    "scadenza": "2026-12-31",
-    "stato": "portale",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://www.servecomarchese.it/wp-content/uploads/2026/06/CALENDARIO-PIANE-CRATI-1-1.jpg"
-    ],
-    "controllati": 1,
-    "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:13 UTC"
    }
   ]
  },
  {
   "regione": "Campania",
   "esiti": [
-   {
-    "gestore": "Comune di Arpaise",
-    "comuni": 1,
-    "zone": 1,
-    "scadenza": "2027-01-02",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://comune.arpaise.bn.it/wp-content/uploads/2025/12/528e910e-f172-47a8-bbef-8223da568e9d.pdf"
-    ],
-    "controllati": 1,
-    "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
-   },
    {
     "gestore": "Irpiniambiente",
     "comuni": 1,
@@ -72,7 +37,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:13 UTC"
    }
   ]
  },
@@ -92,7 +57,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:13 UTC"
    },
    {
     "gestore": "Progetto Ambiente SpA",
@@ -140,7 +105,7 @@
     ],
     "controllati": 7,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC",
+    "quando": "2027-01-02 12:13 UTC",
     "dal": "2026-12-31"
    }
   ]
@@ -163,24 +128,7 @@
     ],
     "controllati": 173,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
-   },
-   {
-    "gestore": "Valle Camonica Servizi",
-    "comuni": 32,
-    "zone": 34,
-    "scadenza": "2027-01-31",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://vallecamonicaservizi.it/comuni/angolo-terme/",
-     "https://vallecamonicaservizi.it/comuni/artogne/",
-     "https://vallecamonicaservizi.it/comuni/berzo-demo/"
-    ],
-    "controllati": 69,
-    "errori": 0,
-    "quando": "2027-01-01 19:48 UTC"
+    "quando": "2027-01-02 12:16 UTC"
    },
    {
     "gestore": "Aprica",
@@ -197,38 +145,7 @@
     ],
     "controllati": 15,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
-   },
-   {
-    "gestore": "SECAM S.p.A.",
-    "comuni": 1,
-    "zone": 1,
-    "scadenza": "2026-12-31",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://www.secam.net/wp-content/uploads/2025/12/Ponte.pdf"
-    ],
-    "controllati": 1,
-    "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
-   },
-   {
-    "gestore": "Mantova Ambiente S.r.l. e AMSA S.p.A.",
-    "comuni": 1,
-    "zone": 2,
-    "scadenza": "2026-12-31",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://static.mantovaambiente.it/4a/cc/pieghevole_ud_settimo_v01.pdf",
-     "https://www.amsa.it/it/settimo-milanese/servizi/raccolta-differenziata"
-    ],
-    "controllati": 2,
-    "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:15 UTC"
    },
    {
     "gestore": "Mantova Ambiente",
@@ -244,36 +161,23 @@
     ],
     "controllati": 2,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:15 UTC"
    },
    {
     "gestore": "Val Cavallina Servizi",
-    "comuni": 2,
-    "zone": 2,
-    "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "http://www.vcsonline.it/wp-content/uploads/2022/10/calendario-raccolta-2027_GRONE.pdf",
-      "motivo": "NOVITÀ – Calendario raccolte e orari 2027 – Grone Capoluogo",
-      "nuovo": false
-     },
-     {
-      "url": "https://www.vcsonline.it/wp-content/uploads/2026/12/Calendario_2027_Grone_Frazioni_PROVVISORIO_Gennaio.pdf",
-      "motivo": "NOVITÀ – Calendario raccolte e orari 2027 – Grone Frazioni (PROVVISORIO, solo pe",
-      "nuovo": false
-     }
-    ],
+    "comuni": 1,
+    "zone": 1,
+    "scadenza": "2027-01-31",
+    "stato": "irraggiungibile",
+    "trovati": [],
     "modificati": [],
     "fonti": [
      "https://www.vcsonline.it/comuni/grone/",
-     "https://www.vcsonline.it/wp-content/uploads/2025/12/calendario-raccolta-2026_PIANICO_REV4.pdf",
      "https://www.vcsonline.it/wp-content/uploads/2026/12/Calendario_2027_Grone_Frazioni_PROVVISORIO_Gennaio.pdf"
     ],
-    "controllati": 3,
-    "errori": 0,
-    "quando": "2027-01-01 19:47 UTC",
-    "dal": "2027-01-01"
+    "controllati": 2,
+    "errori": 2,
+    "quando": "2027-01-02 12:16 UTC"
    }
   ]
  },
@@ -294,28 +198,13 @@
     ],
     "controllati": 2,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:13 UTC"
    }
   ]
  },
  {
   "regione": "Piemonte",
   "esiti": [
-   {
-    "gestore": "STR – Verde Gufo (CoAbSeR)",
-    "comuni": 1,
-    "zone": 4,
-    "scadenza": "2026-12-31",
-    "stato": "non ancora",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://coabser.it/pdf/calendari_raccolte/alba.pdf"
-    ],
-    "controllati": 1,
-    "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
-   },
    {
     "gestore": "Teknoservice (Consorzio Canavesano Ambiente)",
     "comuni": 47,
@@ -331,76 +220,24 @@
     ],
     "controllati": 17,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:14 UTC"
    },
    {
     "gestore": "Cidiu S.p.A.",
-    "comuni": 15,
-    "zone": 73,
+    "comuni": 14,
+    "zone": 64,
     "scadenza": "2026-12-31",
-    "stato": "uscito",
-    "trovati": [
-     {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Alpignano_Nord_carta_2027.pdf",
-      "motivo": "Calendario raccolta quindicinale carta – zona Nord 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Buttigliera_carta_2027.pdf",
-      "motivo": "Calendario raccolta quindicinale carta 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Collegno-Terracorta_vetro-lattine_2027_.pdf",
-      "motivo": "Calendario raccolta quindicinale vetro/lattine a Terracorta 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Giaveno_Bianca_carta_2027.pdf",
-      "motivo": "Calendario raccolta quindicinale carta zona bianca 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Druento_CARTA_2027.pdf",
-      "motivo": "Calendario raccolta quindicinale della carta 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Coazze_Abbonamento_sfalci2027.pdf",
-      "motivo": "Costi e modalità di adesione, variazione o disdetta",
-      "nuovo": true
-     },
-     {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Alpignano_Sud_carta_2027.pdf",
-      "motivo": "Calendario raccolta quindicinale carta – zona Sud 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/11/Calendario_Coazze_intero_sfalci2027.pdf",
-      "motivo": "Calendario sfalci abbonamento intero – 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Giaveno_Rosa_carta_2027.pdf",
-      "motivo": "Calendario raccolta quindicinale carta zona rosa 2027",
-      "nuovo": false
-     },
-     {
-      "url": "https://cidiu.it/cidiu/wp-content/uploads/2026/12/Buttigliera_vetro-lattine_2027.pdf",
-      "motivo": "Calendario raccolta quindicinale vetro/lattine 2027",
-      "nuovo": false
-     }
-    ],
+    "stato": "irraggiungibile",
+    "trovati": [],
     "modificati": [],
     "fonti": [
      "https://cidiu.it/cidiu/comune-di-alpignano/",
      "https://cidiu.it/cidiu/comune-di-buttigliera-alta/",
      "https://cidiu.it/cidiu/comune-di-coazze/"
     ],
-    "controllati": 12,
-    "errori": 0,
-    "quando": "2027-01-01 19:47 UTC",
-    "dal": "2026-12-30"
+    "controllati": 9,
+    "errori": 9,
+    "quando": "2027-01-02 12:14 UTC"
    },
    {
     "gestore": "Cooperativa Sociale Risorse",
@@ -417,22 +254,7 @@
     ],
     "controllati": 20,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
-   },
-   {
-    "gestore": "ConSer VCO",
-    "comuni": 54,
-    "zone": 57,
-    "scadenza": "2026-12-31",
-    "stato": "irraggiungibile",
-    "trovati": [],
-    "modificati": [],
-    "fonti": [
-     "https://www.conservco.it/it/calendari-raccolta-2026/"
-    ],
-    "controllati": 1,
-    "errori": 1,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:14 UTC"
    },
    {
     "gestore": "Co.Va.R. 14",
@@ -444,7 +266,7 @@
      {
       "url": "https://teknoserviceitalia.b-cdn.net/wp-content/uploads/2026/12/INGOMBRANTI-E-RAEE-VENTIMIGLIA-2027-1.pdf",
       "motivo": "CALENDARIO 2027 INGOMBRANTI E RAEE VENTIMIGLIA",
-      "nuovo": true
+      "nuovo": false
      }
     ],
     "modificati": [],
@@ -455,7 +277,7 @@
     ],
     "controllati": 13,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC",
+    "quando": "2027-01-02 12:14 UTC",
     "dal": "2027-01-01"
    },
    {
@@ -473,7 +295,7 @@
     ],
     "controllati": 11,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:14 UTC"
    },
    {
     "gestore": "SETA S.p.A.",
@@ -486,7 +308,7 @@
     "fonti": [],
     "controllati": 0,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:14 UTC"
    },
    {
     "gestore": "Acsel S.p.A.",
@@ -499,7 +321,7 @@
     "fonti": [],
     "controllati": 0,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:14 UTC"
    },
    {
     "gestore": "SCS – Società Canavesana Servizi",
@@ -565,7 +387,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC",
+    "quando": "2027-01-02 12:14 UTC",
     "dal": "2026-12-14"
    }
   ]
@@ -593,7 +415,7 @@
     ],
     "controllati": 2,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC",
+    "quando": "2027-01-02 12:13 UTC",
     "dal": "2026-12-28"
    },
    {
@@ -611,7 +433,7 @@
     ],
     "controllati": 5,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:13 UTC"
    },
    {
     "gestore": "Navita",
@@ -627,7 +449,7 @@
     ],
     "controllati": 2,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:13 UTC"
    },
    {
     "gestore": "Si.Eco S.p.A.",
@@ -643,7 +465,7 @@
     ],
     "controllati": 2,
     "errori": 1,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:13 UTC"
    },
    {
     "gestore": "Teknoservice S.r.l.",
@@ -659,7 +481,7 @@
     ],
     "controllati": 2,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:13 UTC"
    },
    {
     "gestore": "Cogeir",
@@ -674,7 +496,7 @@
     ],
     "controllati": 1,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:13 UTC"
    },
    {
     "gestore": "Ciclat · Teknowaste",
@@ -690,7 +512,7 @@
     ],
     "controllati": 2,
     "errori": 2,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:13 UTC"
    }
   ]
  },
@@ -699,20 +521,20 @@
   "esiti": [
    {
     "gestore": "Etra",
-    "comuni": 28,
-    "zone": 67,
+    "comuni": 6,
+    "zone": 12,
     "scadenza": "2027-01-31",
     "stato": "non ancora",
     "trovati": [],
     "modificati": [],
     "fonti": [
-     "https://rosa-api.municipiumapp.it/s3/5951/allegati/ecologia/ecocentro/202511_ecologia_chiusura_cdr_via_prati.pdf",
      "https://www.etraspa.it/calendari-la-raccolta-differenziata-2026",
-     "https://www.etraspa.it/sites/etraspa.it/files/A-CittadellaA4_3Z_2026.pdf"
+     "https://www.etraspa.it/sites/etraspa.it/files/A-CittadellaA4_3Z_2026.pdf",
+     "https://www.etraspa.it/sites/etraspa.it/files/B_CittadellaA4_3Z_2026.pdf"
     ],
-    "controllati": 40,
+    "controllati": 11,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:13 UTC"
    },
    {
     "gestore": "Veritas",
@@ -728,7 +550,7 @@
     ],
     "controllati": 2,
     "errori": 0,
-    "quando": "2027-01-01 19:47 UTC"
+    "quando": "2027-01-02 12:13 UTC"
    }
   ]
  }
