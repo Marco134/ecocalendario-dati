@@ -7977,8 +7977,7 @@
         "nave",
         "paladina",
         "palazzolo-sull-oglio",
-        "pescarolo-ed-uniti",
-        "rovato"
+        "pescarolo-ed-uniti"
       ],
       "telefono": "800 437678",
       "fonte": "https://www.apricaspa.it/",
@@ -17403,6 +17402,28 @@
         "Request bulky waste pickup by phone or email segreteria@secam.net. Confirm terms and costs."
       ],
       "fonte": "https://www.secam.net/comuni/ponte-in-valtellina/",
+      "verificato": "2027-01-02"
+    },
+    {
+      "id": "aprica-rovato",
+      "nome": "Aprica · Rovato",
+      "gestori": [],
+      "comuni": [
+        "rovato"
+      ],
+      "telefono": "800 437678",
+      "tipo_numero": "numero_verde",
+      "prenotazione": true,
+      "prenota_url": "https://www.apricaspa.it/it/rovato/servizi/prenotazione-ritiro-ingombranti",
+      "regole": [
+        "Ritiro gratuito per utenze domestiche: massimo 5 colli, una prenotazione al mese per nucleo familiare.",
+        "Prenotare online, con app PULIamo o al numero verde. Smontare e mettere in sicurezza gli oggetti, esporli davanti al civico nella fascia indicata senza intralciare il passaggio."
+      ],
+      "regole_en": [
+        "Free household collection: up to five items, one booking per household per month.",
+        "Book online, via PULIamo or by phone. Dismantle and safely place items outside the booked address at the indicated time, without blocking access."
+      ],
+      "fonte": "https://www.apricaspa.it/it/rovato/servizi/prenotazione-ritiro-ingombranti | https://content.apricaspa.it/sites/default/files/2026-12/rovato-calendario-rd-2027.pdf",
       "verificato": "2027-01-02"
     }
   ]
