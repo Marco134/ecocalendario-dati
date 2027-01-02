@@ -7901,7 +7901,6 @@
       "nome": "Aprica · Bresciano",
       "gestori": [],
       "comuni": [
-        "berlingo",
         "borgo-san-giacomo",
         "borgosatollo",
         "brandico",
@@ -17532,6 +17531,28 @@
         "Book online, via PULIamo or by phone; dismantle and safely place items outside the booked address at the indicated time, without blocking access."
       ],
       "fonte": "https://www.apricaspa.it/it/bergamo/servizi/prenotazione-ritiro-ingombranti | https://www.bergamonews.it/2026/12/28/bergamo-rafforza-la-gestione-rifiuti-pulizie-e-ritiri-piu-frequenti-novita-fototrappole-e-casette-dellacqua/947168/",
+      "verificato": "2027-01-02"
+    },
+    {
+      "id": "aprica-berlingo",
+      "nome": "Aprica · Berlingo",
+      "gestori": [],
+      "comuni": [
+        "berlingo"
+      ],
+      "telefono": "800 437678",
+      "tipo_numero": "numero_verde",
+      "prenotazione": true,
+      "prenota_url": "https://www.apricaspa.it/it/berlingo/servizi/prenotazione-ritiro-ingombranti",
+      "regole": [
+        "Ritiro gratuito per utenze domestiche: massimo 5 colli, una prenotazione al mese per nucleo familiare.",
+        "Prenotare online, con app PULIamo o al numero verde; smontare e mettere in sicurezza gli oggetti, esporli davanti al civico nella fascia indicata senza intralciare il passaggio."
+      ],
+      "regole_en": [
+        "Free collection: up to five items, one booking per household per month.",
+        "Book online, via PULIamo or by phone; dismantle and safely place items outside the booked address at the indicated time, without blocking access."
+      ],
+      "fonte": "https://www.apricaspa.it/it/berlingo/servizi/prenotazione-ritiro-ingombranti | https://content.apricaspa.it/sites/default/files/2026-12/berlingo-calendario-rd-2027.pdf",
       "verificato": "2027-01-02"
     }
   ]
