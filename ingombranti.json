@@ -7987,25 +7987,6 @@
       ]
     },
     {
-      "id": "aprica-bergamo",
-      "nome": "Aprica · Bergamo",
-      "gestori": [],
-      "comuni": [
-        "bergamo"
-      ],
-      "telefono": "800 437678",
-      "fonte": "https://www.apricaspa.it/it/bergamo",
-      "prenotazione": true,
-      "prenota_url": "https://www.apricaspa.it/it/bergamo",
-      "verificato": "2026-11-28",
-      "regole": [
-        "Ingombranti e pericolosi alla piattaforma ecologica di via Goltara 23 (lunedì-sabato 8-13 e 14-19, con Carta Regionale o Nazionale dei Servizi). Ritiro a domicilio su prenotazione Aprica 800 437678."
-      ],
-      "regole_en": [
-        "Bulky waste: Via Goltara 23 platform or book with Aprica on 800 437678."
-      ]
-    },
-    {
       "id": "teknoservice-bisceglie",
       "nome": "Teknoservice S.r.l. · Bisceglie",
       "gestori": [],
@@ -17529,6 +17510,28 @@
         "Book online, via PULIamo or by phone; dismantle and safely place items outside the booked address at the indicated time, without blocking access."
       ],
       "fonte": "https://www.apricaspa.it/it/bedizzole/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2027-01-02"
+    },
+    {
+      "id": "aprica-bergamo",
+      "nome": "Aprica · Bergamo",
+      "gestori": [],
+      "comuni": [
+        "bergamo"
+      ],
+      "telefono": "800 437678",
+      "tipo_numero": "numero_verde",
+      "prenotazione": true,
+      "prenota_url": "https://www.apricaspa.it/it/bergamo/servizi/prenotazione-ritiro-ingombranti",
+      "regole": [
+        "La pagina di prenotazione Aprica indica 2 ritiri gratuiti annui. Il nuovo appalto annuncia il potenziamento a 4 entro aprile 2027: verificare le condizioni attive al momento della richiesta.",
+        "Prenotare online, con app PULIamo o al numero verde; smontare e mettere in sicurezza gli oggetti, esporli davanti al civico nella fascia indicata senza intralciare il passaggio."
+      ],
+      "regole_en": [
+        "Aprica currently lists two free collections per year. The new contract announces four by April 2027; confirm current conditions when booking.",
+        "Book online, via PULIamo or by phone; dismantle and safely place items outside the booked address at the indicated time, without blocking access."
+      ],
+      "fonte": "https://www.apricaspa.it/it/bergamo/servizi/prenotazione-ritiro-ingombranti | https://www.bergamonews.it/2026/12/28/bergamo-rafforza-la-gestione-rifiuti-pulizie-e-ritiri-piu-frequenti-novita-fototrappole-e-casette-dellacqua/947168/",
       "verificato": "2027-01-02"
     }
   ]
