@@ -7955,7 +7955,6 @@
       "nome": "Aprica · Bergamasca, Comasco, Cremonese, Mantovano, Brianza",
       "gestori": [],
       "comuni": [
-        "bonate-sopra",
         "bovezzo",
         "canneto-sull-oglio",
         "cappella-de-picenardi",
@@ -17593,6 +17592,26 @@
         "Book online, via PULIamo or by phone; dismantle and safely place items outside the booked address at the indicated time, without blocking access."
       ],
       "fonte": "https://www.apricaspa.it/it/boffalora-dadda/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2027-01-02"
+    },
+    {
+      "id": "aprica-bonate-sopra",
+      "nome": "Aprica · Bonate Sopra",
+      "gestori": [],
+      "comuni": [
+        "bonate-sopra"
+      ],
+      "telefono": "800 437678",
+      "tipo_numero": "numero_verde",
+      "prenotazione": false,
+      "prenota_url": null,
+      "regole": [
+        "Ingombranti conferibili al centro di raccolta; per eventuale ritiro a domicilio chiedere conferma ad Aprica. Il PDF 2027 indica il ritiro trimestrale del ferro di grandi dimensioni (esclusi elettrodomestici), il primo sabato del mese nei mesi indicati."
+      ],
+      "regole_en": [
+        "Take bulky waste to the collection centre; ask Aprica about possible household pickup. Quarterly large scrap metal collection on the first Saturday of the indicated months, excluding electrical appliances."
+      ],
+      "fonte": "https://www.apricaspa.it/it/bonate-sopra/servizi/centro-raccolta-rifiuti | https://content.apricaspa.it/sites/default/files/2026-12/bonate-sopra-calendario-rd-2027.pdf",
       "verificato": "2027-01-02"
     }
   ]
