@@ -7901,7 +7901,6 @@
       "nome": "Aprica · Bresciano",
       "gestori": [],
       "comuni": [
-        "azzano-mella",
         "bedizzole",
         "berlingo",
         "borgo-san-giacomo",
@@ -17466,6 +17465,28 @@
         "Book online, via PULIamo or by phone; dismantle and safely place items outside the booked address at the indicated time, without blocking access."
       ],
       "fonte": "https://www.apricaspa.it/it/abbadia-cerreto/servizi/prenotazione-ritiro-ingombranti",
+      "verificato": "2027-01-02"
+    },
+    {
+      "id": "aprica-azzano-mella",
+      "nome": "Aprica · Azzano Mella",
+      "gestori": [],
+      "comuni": [
+        "azzano-mella"
+      ],
+      "telefono": "800 437678",
+      "tipo_numero": "numero_verde",
+      "prenotazione": true,
+      "prenota_url": "https://www.apricaspa.it/it/azzano-mella/servizi/prenotazione-ritiro-ingombranti",
+      "regole": [
+        "Ritiro gratuito entro i limiti di peso, quantità e dimensione indicati in fase di prenotazione.",
+        "Prenotare online, con app PULIamo o al numero verde; smontare e mettere in sicurezza gli oggetti, esporli davanti al civico nella fascia indicata senza intralciare il passaggio."
+      ],
+      "regole_en": [
+        "Free collection within the weight, quantity and size limits specified when booking.",
+        "Book online, via PULIamo or by phone; dismantle and safely place items outside the booked address at the indicated time, without blocking access."
+      ],
+      "fonte": "https://www.apricaspa.it/it/azzano-mella/servizi/prenotazione-ritiro-ingombranti",
       "verificato": "2027-01-02"
     }
   ]
